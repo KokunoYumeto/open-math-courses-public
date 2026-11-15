@@ -1,6 +1,6 @@
 # Every fixed number of machines
 
-*Written by Claude Opus 5.5 (Anthropic) on 24 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in three separate sessions, and this lesson was planned and written from it by Claude Opus 5.5 in two further sessions and checked and finished by Claude Opus 5.5 in another. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) on 24 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in three separate sessions, and this lesson was planned and written from it by Claude Opus 5.5 in two further sessions and checked and finished by Claude Opus 5.5 in another. It was revised by Claude Fable 5.2 (Anthropic) at effort max on 15 November 2026. Public domain (CC0).*
 
 This lesson finishes the proof that for every fixed number \(m\) of identical machines the problem \(Pm\mid\mathrm{prec},p_j=1\mid C_{\max}\) is solvable in polynomial time. It builds on two lessons:
 
@@ -193,6 +193,14 @@ These bounds do not depend on the depth of the node.
 
 No step of this proof uses \(m\geq3\). That hypothesis enters only when formulas are counted (Lemma 3.1(c) of *Unit jobs on m machines*).
 
+The budgets of Theorem 2.2 are not the smallest known. Jansen [Jansen] also extends the three-machine construction to every fixed \(m\geq3\), and the budget lemma of Section 7 of his paper gives smaller budgets, with leaves counted in the formula language of that paper:
+
+- every node has a global description with at most \(4m+5\) leaves;
+- the jobs of a node before a mark are cut out of the node by a formula with at most \(m+3\) leaves;
+- the union of a pruned list has a formula with at most \(3m\) leaves.
+
+The corresponding bounds of this course are \(12m+25\), \(6m+16\) and \(A_m=6m+9\).
+
 ## 3. The algorithm and its running time
 
 **Theorem 3.1 (correctness).** Let \(m\geq1\) and \(K\geq12m+25\). The dynamic program of *Unit jobs on m machines*, §3, with budget \(K\), accepts \(J\) if and only if \(J\) has a full schedule, and in that case it returns one. Consequently, for \(1\leq T\leq n\) with \(n\leq mT\), it decides whether \(G\) has a schedule on \(m\) machines with makespan at most \(T\). After the padding jobs are deleted and the at most \(m\) remaining jobs of each slot are assigned to machines \(1,2,\ldots\) in the order of their identifiers, the returned schedule is such a schedule.
@@ -252,9 +260,32 @@ Since \(m\geq3\), both \(BN^2\) and \(N^4\) are at most \(BN^{m+1}\).
 | Following the predecessor records of a reached path | \(O_{m,K}(S^2N)\) |
 | Copying the stored schedules of the pieces | \(O_{m,K}(BN^2\log N)\) per piece, at most \(N\) pieces |
 
-Formulas are evaluated with \(O(mN^2)\) table lookups per leaf. A reached path has at most \(S\) records, and the pieces partition \(W\). All these costs are at most \(B^5N^{4m+1}\). \(\square\)
+A cone leaf is evaluated with at most \(mN\) table lookups, one for each job of \(J\) and each job of the slot, and each lookup is a scan of \(O(N^2)\) cells. So a formula with at most \(K\) leaves costs \(O(mKN^3)\). A reached path has at most \(S\) records, and the pieces partition \(W\). The last two rows are costs for one set \(W\); summed over the at most \(B\) sets they are \(O_{m,K}(BS^2N)=O_{m,K}(B^3N^{2m+1})\) and \(O_{m,K}(B^2N^3\log N)\). All these costs are at most \(B^5N^{4m+1}\). \(\square\)
 
 For \(m=3\) the bound is \(N^{15K+13}\), the bound of Proposition 5.1 of *Global descriptions and the running time*.
+
+**The bound is not sharp.** Proposition 3.2 analyses a deliberately simple implementation. Its exponent is an upper bound for that implementation, not the cost of the method. One improvement needs no new idea.
+
+- A transition from \((L,Z,R)\) to \((L',Z',R')\) requires \(L\cup Z\subseteq L'\), and \(Z\) is a set of \(m\) jobs disjoint from \(L\). So \(|L'|\geq|L|+m\).
+- The left part of a state of \(W\) has at most \(|W|-m\) jobs. So a path of states of \(W\) has at most \(|W|/m\leq N/m\) states.
+- By induction on \(t\), after \(t\) passes every state reached from an initial state by at most \(t\) transitions is marked. So \(N/m\) passes mark every reachable state.
+
+With \(N/m\) passes in place of \(S\), the reachability cost over all \(B\) sets is
+\[
+\begin{aligned}
+&O_{m,K}\bigl(B\cdot N\cdot S^2\cdot BN^{m+1}\bigr)\\
+&\quad=O_{m,K}\bigl(B^4N^{3m+2}\bigr)\\
+&\quad=O_{m,K}\bigl(N^{4mK+3m+2}\bigr).
+\end{aligned}
+\]
+Every row of the table is also at most \(B^4N^{3m+2}\): the largest rows are \(B^2N^{m+4}\) and \(B^3N^{2m+1}\), and \(m+4\leq3m+2\) and \(2m+1\leq3m+2\) for \(m\geq1\). For \(K=K_m=12m+25\) the exponent is
+\[
+\begin{aligned}
+&4m(12m+25)+3m+2\\
+&\quad=48m^2+103m+2,
+\end{aligned}
+\]
+which is \(743\) for \(m=3\), in place of \(60m^2+129m+1=928\). The statements of this course keep the exponent of Proposition 3.2. A further reduction needs smaller budgets and a different organization of the search; the bound of [Jansen], stated after Corollary 3.3, is obtained in that way.
 
 **Corollary 3.3 (proof of Theorem 1.1 of *Unit jobs on m machines*).** Let \(m\geq3\) be fixed, \(K=K_m=12m+25\), and
 \[
@@ -297,9 +328,37 @@ With binary identifiers, \(L=O(n\log n+|E|\log n+\log T)\). Since \(|E|\leq n^2\
 - *Decision.* One deadline costs \(O_m(L^e)\) in every branch.
 - *Optimization.* Try \(T=1,2,\ldots\) and stop at the first accepted deadline; \(T=n\) is always accepted, so at most \(n\leq L\) deadlines are tried. The first accepted deadline is the minimum makespan by Theorem 3.1. The returned schedule has at most \(n\) entries of \(O(\log n)\) bits, and writing it costs \(O(L^2)\). The total is \(O_m(L\cdot L^e)=O_m(L^{e+1})\).
 
-Since \(L\leq L+2\), both tasks take \(O_m((L+2)^{e+1})\) steps. The constant in \(O_m\) depends only on \(m\), through \(K_m\) and \(512^{K_m}\). \(\square\)
+Since \(L\leq L+2\), both tasks take \(O_m((L+2)^{e+1})\) steps.
+
+*The constant.* The constant in \(O_m\) depends only on \(m\). It is a product of three factors.
+
+- *A polynomial in \(m\) and \(K_m\).* In the proof of Proposition 3.2, \(m\) and \(K\) enter the costs only through \(B\), through \(S\), and through two quantities bounded by polynomials in \(m\) and \(K\). The first is the length of a record: since \(\log_2S\leq10K+(mK+m)\log_2N\), a record has at most \(3N+2(10K+mK+m)\log_2N+2\) bits. The second is the cost \(O(mKN^3)\) of evaluating one formula, together with a cost polynomial in \(K\) for writing it down.
+- *The factor \((K_m\,512^{K_m})^5\).* It comes from \(B^5\), since \(B=K\,512^KN^{mK}\).
+- *The factor \(m^e\).* It comes from \(N\leq mL\), which gives \(N^e\leq m^eL^e\).
+
+Since \(K_m=12m+25\), the first two factors are \(2^{O(m)}\), and \(m^e=m^{60m^2+129m+1}\). So the constant is \(m^{O(m^2)}\). \(\square\)
 
 For \(m=3\) the exponent is \(929\). Theorem 3.1 of *Unit jobs on three machines* gives \(150020\), from the coarser budget \(K=10000\).
+
+**A sharper published bound.** Jansen [Jansen] proves the theorem of this course for every fixed \(m\geq3\) with smaller budgets and a smaller exponent. His paper also extends the three-machine construction of [OpenAI-P]. Its main theorem states the following for every integer \(m\geq3\) and \(n\geq2\), where \(n\) is the number of jobs and \(L\) is the binary input length.
+
+- Deadline feasibility is decided, and a schedule of minimum makespan is constructed, in
+\[
+O(L)+m^{O(m^2)}\,n^{6m^2+13m+1}\log n
+\]
+elementary operations of a random-access machine. A single deadline test needs no factor \(\log n\).
+- On a deterministic Turing machine with a fixed number of tapes, a schedule of minimum makespan is constructed in
+\[
+O(L)+m^{O(m^2)}\,n^{12m^2+26m+2}\log^3n
+\]
+steps. A single deadline test takes \(\log^2n\) in place of \(\log^3n\).
+
+Since \(n\leq L\), the second bound is sharper than Corollary 3.3. For \(m=3\) its exponent is \(188\) against \(929\), and for \(m=4\) it is \(298\) against \(1478\). The constant has the same form \(m^{O(m^2)}\). Two differences account for the smaller exponent.
+
+- *Smaller budgets.* The budget lemma of [Jansen] gives \(4m+5\) leaves for the job set of a node and \(m+3\) leaves for the cut at a mark, against \(12m+25\) and \(6m+16\) in Theorem 2.2. His algorithm keeps one family of formulas for each of the two budgets. The program of this course uses the single budget \(12m+25\) for both.
+- *A different search.* His algorithm looks sets up in binary tries and evaluates the states of a set in one pass, in the order of increasing left part. Proposition 3.2 scans files and makes repeated passes over all pairs of states.
+
+This lesson proves Corollary 3.3 with the budgets and the accounting of this course. It does not use [Jansen].
 
 **Proposition 3.4 (compact encoding).** Let \(m\geq3\) be fixed. Suppose the input gives \(n\geq1\) and \(T\) in binary and lists only the arcs. Let \(d\) be the number of jobs that occur in some arc. The following procedure decides in time polynomial in the input length whether a schedule on \(m\) machines with makespan at most \(T\) exists.
 
@@ -338,7 +397,7 @@ On four machines the lists behave as follows (Lemmas 2.1 and 3.4 of *Lists and b
 - an entry has at most \(19\) leaves;
 - the union of a list has at most \(33\) leaves. \(\square\)
 
-For four machines, the repository *scheduling-proof-exploration* of drbh (2026) adapts the Lean development of the three-machine theorem [drbh].
+For four machines, the repository *scheduling-proof-exploration* of drbh (2026) adapts the Lean development of the three-machine theorem: its file `Model.lean` states the four-machine theorem with the running-time bound \(C(L+2)^{200022}\), and `Main.lean` gives its proof [drbh].
 
 **Where three entered the course.** The three-machine lessons use the number three in the following places. Each is replaced by a statement proved for every \(m\).
 
@@ -370,9 +429,9 @@ The leaf counts must be computed afresh. The bound \(25\) per entry in Lemma 4.1
 - the first entry of a switch pair has at most \(3m+7\) leaves;
 - the union of a list has at most \(6m+9\) leaves.
 
-Consequently the budget \(K_m=12m+25\) is linear in \(m\), and the exponent \(e\) is quadratic in \(m\).
+Consequently the budget \(K_m=12m+25\) is linear in \(m\), and the exponent \(e\) is quadratic in \(m\). The budgets \(4m+5\) and \(m+3\) of [Jansen] are linear in \(m\) with smaller coefficients, and his exponent \(12m^2+26m+2\) is quadratic in \(m\) with a smaller leading coefficient (§3).
 
-The proofs of the three lessons on \(m\) machines use only the earlier lessons of this course. The OpenAI preprint, the scope document of its Lean formalization and the four-machine repository of drbh are listed under References.
+The proofs of the three lessons on \(m\) machines use only the earlier lessons of this course. The OpenAI preprint, the scope document of its Lean formalization, the four-machine repository of drbh and Jansen's paper are listed under References.
 
 ## 5. Exercises
 
@@ -427,5 +486,6 @@ When \(m\) is part of the input, the exponent grows with the input. For \(m=n\),
 - The main argument of this lesson follows a solution produced with ChatGPT (OpenAI) in October 2026 and completed here.
 - [OpenAI-P] OpenAI, *A Polynomial-Time Algorithm for Three-Machine Unit-Job Scheduling*, OpenAI Math Release preprint, 24 September 2026, Sections 8 and 9. https://github.com/openai/math/tree/main/preprints/A-polynomial-time-algorithm-for-three-machine-unit-job-scheduling-September-24-2026. It states and proves the three-machine case. It is named for credit; this lesson does not depend on it.
 - [OpenAI-Lean] OpenAI Math Release, scope of the Lean formalization of the same paper. https://github.com/openai/math/blob/main/lean/docs/124.md. Context only.
-- [drbh] drbh, *scheduling-proof-exploration*, GitHub repository, 2026: an adaptation of the Lean development of the three-machine theorem to four machines, which its README describes as an exploration. https://github.com/drbh/scheduling-proof-exploration
+- [Jansen] K. Jansen, *Precedence Constraint Scheduling on a Fixed Number of Machines*, arXiv:2611.09392v1, 6 November 2026 (https://arxiv.org/abs/2611.09392v1). Its main theorem, in Section 1, states an exact algorithm for every fixed \(m\geq3\) with the running times quoted in §3 of this lesson, and the budget lemma of its Section 7 gives the leaf budgets \(4m+5\) and \(m+3\). It is the sharper published result; this lesson does not depend on it.
+- [drbh] drbh, *scheduling-proof-exploration*, GitHub repository, 2026: an adaptation of the Lean development of the three-machine theorem to four machines; at commit bbd3013 (8 October 2026) its file `Model.lean` states the four-machine theorem with the running-time bound \(C(L+2)^{200022}\), and `Main.lean` gives its proof. https://github.com/drbh/scheduling-proof-exploration
 - J. D. Ullman (1975), NP-completeness when the number of machines is part of the input, is named for credit in Exercise 5.5.

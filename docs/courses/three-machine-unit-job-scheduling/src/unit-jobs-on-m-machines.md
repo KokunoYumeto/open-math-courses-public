@@ -1,6 +1,6 @@
 # Unit jobs on m machines
 
-*Written by Claude Opus 5.5 (Anthropic) on 24 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in three separate sessions, and this lesson was planned and written from it by Claude Opus 5.5 in two further sessions and checked and finished by Claude Opus 5.5 in another. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) on 24 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in three separate sessions, and this lesson was planned and written from it by Claude Opus 5.5 in two further sessions and checked and finished by Claude Opus 5.5 in another. It was revised by Claude Fable 5.2 (Anthropic) at effort max on 15 November 2026. Public domain (CC0).*
 
 The first eight lessons of this course prove that unit jobs with precedence constraints can be scheduled optimally on three identical machines in polynomial time. The number three enters that proof in only a few places. This lesson and the two lessons that follow it prove the same theorem for every fixed number \(m\) of machines. They are [Lists and boundaries on m machines](lists-and-boundaries-on-m-machines.md) and [Every fixed number of machines](every-fixed-number-of-machines.md).
 
@@ -46,7 +46,7 @@ steps on a deterministic multitape Turing machine. Here \(L\) is the length of t
 O_m\bigl(N^{60m^2+129m+1}\bigr)
 \]
 steps.
-- *Constants.* The constants implied by \(O_m\) are effective functions of \(m\).
+- *Constants.* The constants implied by \(O_m\) are effective functions of \(m\), of the form \(m^{O(m^2)}\) (Corollary 3.3 of *Every fixed number of machines*).
 
 The exponent grows quadratically with \(m\). No bound uniform in \(m\) is claimed, and the theorem says nothing about instances in which \(m\) grows with the input.
 
@@ -54,13 +54,28 @@ The proof is spread over three lessons. Correctness rests on three results of th
 
 For \(m=3\) the exponent is \(929\). This is far smaller than the exponent \(150020\) of Theorem 3.1 of *Unit jobs on three machines*, because the leaf counts of the two following lessons are sharper. Theorem 1.1 for \(m=3\) contains that theorem.
 
+**A sharper published result.** Jansen [Jansen] proves the same theorem with a smaller exponent. The main theorem of his paper states that, for every integer \(m\geq3\) and \(n\geq2\), a schedule of minimum makespan is constructed on a deterministic Turing machine with a fixed number of tapes in
+\[
+O(L)+m^{O(m^2)}\,n^{12m^2+26m+2}\log^3n
+\]
+steps, and in
+\[
+O(L)+m^{O(m^2)}\,n^{6m^2+13m+1}\log n
+\]
+elementary operations of a random-access machine. A single deadline test takes \(\log^2n\) in place of \(\log^3n\) on tapes, and needs no factor \(\log n\) on the random-access machine. Here \(n\) is the number of jobs and \(L\) is the binary input length, so \(n\leq L\).
+
+- For \(m=3\) his exponent on tapes is \(188\), against \(929\) in Theorem 1.1.
+- His leaf budgets are \(4m+5\) for the job sets of the nodes and \(m+3\) for the cuts at the marks. This course proves \(12m+25\) and \(6m+16\).
+
+The exponents of Theorem 1.1 are upper bounds for a simple implementation and are not sharp. The two accountings are compared in §3 of *Every fixed number of machines*. The three lessons on \(m\) machines prove Theorem 1.1 as stated, with the budgets of this course, and do not use [Jansen].
+
 For \(m=1\) and \(m=2\) the problem was already known to be polynomial, by the results named below. The arguments of this course also show that the algorithm is correct for these values. Only the stated time bound uses \(m\geq3\).
 
 **What was known.**
 
 - *Two machines.* Fujii, Kasami and Ninomiya (1969) solved the problem, and Coffman and Graham (1972) gave an optimal list-scheduling rule.
 - *Variable machine count.* When \(m\) is part of the input, the problem is NP-complete (Ullman, 1975).
-- *Three or more machines.* Garey and Johnson (1979) listed three machines among the open problems of their book, and the complexity was open for every fixed \(m\geq3\). OpenAI's theorem of 2026, the subject of the first eight lessons, settles three machines. For four machines, the repository *scheduling-proof-exploration* of drbh (2026) adapts the Lean development of the three-machine theorem and describes itself as an exploration [drbh].
+- *Three or more machines.* Garey and Johnson (1979) listed three machines among the open problems of their book, and the complexity was open for every fixed \(m\geq3\). OpenAI's theorem of 2026, the subject of the first eight lessons, settles three machines. For four machines, the repository *scheduling-proof-exploration* of drbh (2026) adapts the Lean development of the three-machine theorem, stating and proving the four-machine theorem in Lean [drbh]. For every fixed \(m\geq3\), Jansen (2026) proves the theorem with the running time stated after Theorem 1.1 [Jansen].
 - *Special orders.* Polynomial algorithms exist for opposing forests (Garey, Johnson, Tarjan and Yannakakis, 1983) and for orders of bounded height (Dolev and Warmuth, 1984).
 - *Exact algorithms.* Nederlof, Swennenhuis and Węgrzycki gave an algorithm with running time \((1+\frac nm)^{O(\sqrt{nm})}\). This is not polynomial for fixed \(m\).
 - *Approximation.* Levey and Rothvoß, Garg, Li, and Das and Wiese gave approximation schemes. These approximate the optimum and do not decide a deadline exactly.
@@ -447,7 +462,8 @@ A companion \(w\) in \(r\) is not a successor of \(x\), because \(w\) was earlie
 - [Garg] S. Garg, *Quasi-PTAS for scheduling with precedences using LP hierarchies*, arXiv:1708.04369 (https://arxiv.org/abs/1708.04369).
 - [Li] S. Li, *Towards PTAS for precedence constrained scheduling via combinatorial algorithms*, arXiv:2004.01231 (https://arxiv.org/abs/2004.01231).
 - [DW22] S. Das and A. Wiese, *A simpler QPTAS for scheduling jobs with precedence constraints*, arXiv:2501.09091 (https://arxiv.org/abs/2501.09091).
-- [drbh] drbh, *scheduling-proof-exploration*, GitHub repository, 2026: an adaptation of the Lean development of the three-machine theorem to four machines, which its README describes as an exploration. https://github.com/drbh/scheduling-proof-exploration
+- [Jansen] K. Jansen, *Precedence Constraint Scheduling on a Fixed Number of Machines*, arXiv:2611.09392v1, 6 November 2026 (https://arxiv.org/abs/2611.09392v1). Its main theorem, in Section 1, states an exact algorithm for every fixed \(m\geq3\) with the running times quoted in §1 of this lesson, and the budget lemma of its Section 7 gives the leaf budgets \(4m+5\) and \(m+3\). It is the sharper published result; the lessons on \(m\) machines do not depend on it.
+- [drbh] drbh, *scheduling-proof-exploration*, GitHub repository, 2026: an adaptation of the Lean development of the three-machine theorem to four machines; at commit bbd3013 (8 October 2026) its file `Model.lean` states the four-machine theorem with the running-time bound \(C(L+2)^{200022}\), and `Main.lean` gives its proof. https://github.com/drbh/scheduling-proof-exploration
 - R. L. Graham, E. L. Lawler, J. K. Lenstra and A. H. G. Rinnooy Kan, *Optimization and approximation in deterministic sequencing and scheduling: a survey* (1979), introduces the three-field notation. https://ir.cwi.nl/pub/18052
 - M. Fujii, T. Kasami and K. Ninomiya (1969), E. G. Coffman and R. L. Graham (1972), J. D. Ullman (1975), M. R. Garey and D. S. Johnson (1979), M. R. Garey, D. S. Johnson, R. E. Tarjan and M. Yannakakis (1983), and D. Dolev and M. K. Warmuth (1984) are named for credit. The course does not use their results.
 - The main argument of this lesson and of the two lessons on \(m\) machines that follow it follows a solution produced with ChatGPT (OpenAI) in October 2026 and completed here.
