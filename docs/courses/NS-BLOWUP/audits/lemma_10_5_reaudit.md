@@ -12,20 +12,21 @@ The controlling comparison is with pages 121–123 of OpenAI’s [original PDF](
 
 The source proof cites the \(L^p\) boundedness of the Riesz transforms; this is classical Calderón–Zygmund theory. The proofs below give the precise tools used here; no novelty claim is made.
 
+The pairings (25) and (38), which place the \(L^6\) norm on the cut-off difference field and only the \(L^2\) norm on \(u\), are due to Adrian Nache: (25) appears in §5.1 of his *Incomparable pressure-flux bounds in a Navier–Stokes comparison argument* (7 December 2026, doi:10.5281/zenodo.25015377), where the resulting order \(R^{-2}\) is also noted, and (38) in a personal communication of 10 December 2026.
+
 ## Statement proved
 
 Let \(u,p\) and \(v,P\) be smooth solutions on \(\mathbb R^3\times[0,T]\) of the incompressible viscosity-one equation with the same force and the same initial velocity. Assume
 
 \[
 u,v\in L^\infty(0,T;L^2(\mathbb R^3)),\qquad
-u\in L^\infty(0,T;L^6(\mathbb R^3)),\qquad
 \|\nabla u(\,\cdot\,,t)\|_\infty\in L^1(0,T).
 \tag{1}
 \]
 
 Then \(u=v\) on \(\mathbb R^3\times[0,T]\). In particular, the compact spatial support assumed for the reference field in the source lemma is not needed for the comparison step.
 
-For the compactly supported reference field of the source, the expanding-cutoff error can be bounded by \(C_TR^{-4/3}\), which strengthens the displayed source bound \(C_TR^{-1}\).
+Under (1), and in particular for the compactly supported reference field of the source, the expanding-cutoff error is bounded by \(C_TR^{-2}\), which strengthens the displayed source bound \(C_TR^{-1}\).
 
 ## 1. Pressure-gradient recovery
 
@@ -208,14 +209,15 @@ Young’s convolution inequality therefore gives
 \tag{22}
 \]
 
-Let
+In the first sum in (18), place the cutoff on the difference field:
 
 \[
-U_6=\sup_{0\le t\le T}\|u(t)\|_6.
+\varphi_R^4g_{ij}
+=(\varphi_R^4w_i)w_j+(\varphi_R^4w_i)u_j+u_i(\varphi_R^4w_j).
 \tag{23}
 \]
 
-The first sum in (18) satisfies
+Since \(\frac16+\frac12=\frac23\), Hölder’s inequality and (4) give
 
 \[
 \|\varphi_R^4w_iw_j\|_{3/2}\le B_RM,
@@ -223,8 +225,8 @@ The first sum in (18) satisfies
 \]
 
 \[
-\|\varphi_R^4w_iu_j\|_{3/2}\le MU_6,\qquad
-\|\varphi_R^4u_iw_j\|_{3/2}\le U_6M.
+\|\varphi_R^4w_iu_j\|_{3/2}\le B_RU_2,\qquad
+\|\varphi_R^4u_iw_j\|_{3/2}\le U_2B_R.
 \tag{25}
 \]
 
@@ -232,7 +234,7 @@ The \(L^{3/2}\) bound for each double Riesz transform proved in §5.3 then yield
 
 \[
 \left\|\sum_{i,j}R_iR_j(a_Rg_{ij})\right\|_{3/2}
-\le C M(B_R+2U_6).
+\le C B_R(M+2U_2).
 \tag{26}
 \]
 
@@ -289,12 +291,12 @@ and Hölder gives (30)–(31). Combining (22), (26), and (29)–(31) gives the c
 
 \[
 \left|\int_{\mathbb R^3}\pi w\cdot\nabla\chi_R\right|
-\le C R^{-1}M(B_R+2U_6)B_R^{1/2}M^{1/2}
+\le C R^{-1}(M+2U_2)M^{1/2}B_R^{3/2}
 +C G R^{-7/4}B_R^{3/4}M^{1/4}.
 \tag{33}
 \]
 
-After uniform \(L^2\) and \(L^6\) bounds are placed in \(C_T\), this is exactly the source estimate (10.19).
+After the uniform \(L^2\) bounds are placed in \(C_T\), this is the source estimate (10.19) without its term \(C_TR^{-1}B_R^{1/2}\), whose origin is explained in §4.
 
 ## 3. Difference energy and the stronger remainder
 
@@ -344,21 +346,22 @@ For the stronger theorem, keep \(v=w+u\). The additional term obeys
 \[
 \begin{aligned}
 CR^{-1}\int\varphi_R^7|w|^2|u|
-&\le CR^{-1}U_6\|\varphi_R^{7/2}w\|_{12/5}^2\\
-&\le CR^{-1}U_6B_R^{1/2}M^{3/2}.
+&\le CR^{-1}\|\varphi_R^4w\|_6\|\varphi_R^3w\|_3\|u\|_2\\
+&\le CR^{-1}U_2M^{1/2}B_R^{3/2}.
 \end{aligned}
 \tag{38}
 \]
 
-The last step uses \(\varphi_R^{7/2}\le\varphi_R\) and the exact interpolation
+The first step is Hölder’s inequality for the factorization
 
 \[
-\|\varphi_Rw\|_{12/5}
-\le B_R^{1/4}M^{3/4},
+\varphi_R^7|w|^2|u|=(\varphi_R^4|w|)(\varphi_R^3|w|)|u|,
 \qquad
-\frac5{12}=\frac{1/4}{6}+\frac{3/4}{2}.
+\frac16+\frac13+\frac12=1;
 \tag{39}
 \]
+
+the second uses (30) and (4).
 
 For \(0<\beta<2\), \(a>0\), and \(\delta>0\), direct maximization of \(ax^\beta-\delta x^2\) over \(x\ge0\) gives
 
@@ -375,7 +378,6 @@ Substituting (16) into (33), (37), and (38) leaves only these positive powers of
 
 \[
 CR^{-1}A_R^{3/2},\qquad
-CR^{-1}A_R^{1/2},\qquad
 CR^{-7/4}A_R^{3/4}.
 \tag{41}
 \]
@@ -383,14 +385,14 @@ CR^{-7/4}A_R^{3/4}.
 Their remainders under (40) have powers
 
 \[
-R^{-4},\qquad R^{-4/3},\qquad R^{-14/5},
+R^{-4},\qquad R^{-14/5},
 \tag{42}
 \]
 
 respectively. The terms obtained from the \(R^{-1}M\) part of (16), together with (36), have powers
 
 \[
-R^{-5/2},\qquad R^{-3/2},\qquad R^{-5/2},\qquad R^{-2}.
+R^{-5/2},\qquad R^{-5/2},\qquad R^{-2}.
 \tag{43}
 \]
 
@@ -398,7 +400,7 @@ Choose the finitely many \(\delta\)’s in (40) so that their sum is at most \(1
 
 \[
 \frac12E_R'+\frac12A_R^2
-\le K(t)E_R+C_TR^{-4/3}.
+\le K(t)E_R+C_TR^{-2}.
 \tag{44}
 \]
 
@@ -408,14 +410,16 @@ If the initial velocities agree, then \(E_R(0)=0\). Gronwall’s inequality and 
 
 \[
 E_R(t)\le
-2C_TR^{-4/3}\int_0^t
+2C_TR^{-2}\int_0^t
 \exp\left(2\int_s^tK(a)\,da\right)\,ds.
 \tag{45}
 \]
 
 Every fixed spatial ball lies in the region where \(\chi_R=1\) once \(R\) is large. Letting \(R\to\infty\) in (45) shows that the \(L^2\) mass of \(w(t)\) on every fixed ball is zero. Smoothness gives \(w=0\) pointwise, including the time endpoints.
 
-## 4. The \(L^6\) input follows from the source’s stronger regularity
+## 4. The \(L^6\) bound in the source’s estimate (10.19)
+
+In the source’s estimate (10.19), the factor \(C_T(B_R+1)\) multiplying \(R^{-1}B_R^{1/2}\) is the \(L^{3/2}\) bound for the first sum in (18). Its constant part bounds the mixed products through \(\|w\|_2\) alone; Hölder’s inequality then gives \(\|\varphi_R^4w_iu_j\|_{3/2}\le\|w\|_2\|u\|_6\), which requires a uniform \(L^6\) bound on \(u\). That bound follows from the source’s regularity.
 
 If \(u(t)\in L^2\) and \(L=\|\nabla u(t)\|_{\mathrm{op},\infty}>0\), let \(a=|u(x,t)|\). On the ball of radius \(a/(2L)\) centered at \(x\),
 
@@ -450,7 +454,7 @@ Also,
 \tag{49}
 \]
 
-If \(L=0\), the field is spatially constant and its \(L^2\) membership makes it zero. Thus the source’s smooth compactly supported reference field has the required uniform \(L^6\) bound on every interval \([0,T]\), \(T<1\).
+If \(L=0\), the field is spatially constant and its \(L^2\) membership makes it zero. Thus the source’s smooth compactly supported reference field has a uniform \(L^6\) bound on every interval \([0,T]\), \(T<1\), and the source’s estimate (10.19) holds as displayed.
 
 ## 5. Proofs of the analytical tools used above
 
@@ -626,11 +630,11 @@ Density extends this operator uniquely to \(L^{3/2}\). For inputs also in \(L^2\
 
 ![Cutoff geometry and exact remainder powers](assets/lemma_10_5_cutoff_flux.png)
 
-The figure records the exact proof flow from the transition annulus through the Riesz and commutator terms to the three Young remainders. The two-dimensional section is a schematic of the spatial cutoff, without fixing its outer support radius. Its [reproducible source](assets/lemma_10_5_cutoff_flux.py) and equations (14)–(45) above give every displayed power. The source comparison is OpenAI, Lemma 10.5, pages 121–123; §5 supplies the analytical tools. The remainder is a proved estimate, with no assertion of optimality.
+The figure records the exact proof flow from the transition annulus through the Riesz, transport and commutator terms to the two Young remainders and the cutoff-Laplacian term. The two-dimensional section is a schematic of the spatial cutoff, without fixing its outer support radius. Its [reproducible source](assets/lemma_10_5_cutoff_flux.py) and equations (14)–(45) above give every displayed power. The source comparison is OpenAI, Lemma 10.5, pages 121–123; §5 supplies the analytical tools. The remainder is a proved estimate, with no assertion of optimality.
 
 The written proof of Lemma 10.5 is mathematically sound under the constructed-field inputs stated there. The pressure-gradient argument does not require a hidden pressure-growth hypothesis. The calculation above proves two underclaims:
 
-1. the source cutoff remainder \(C_TR^{-1}\) improves to \(C_TR^{-4/3}\);
-2. compact support of the reference velocity can be replaced by the three conditions in (1).
+1. the source cutoff remainder \(C_TR^{-1}\) improves to \(C_TR^{-2}\);
+2. compact support of the reference velocity can be replaced by the conditions in (1).
 
 These strengthen the comparison step only. The profile, correction and local-realization arguments are the separate suppliers assembled in [I0–I7](local-construction-assembly-audit.md). The compact localization, force extension, actual receiving hypotheses, energy and blowup implications are proved in [F0–F8](terminal-force-and-blowup-audit.md).

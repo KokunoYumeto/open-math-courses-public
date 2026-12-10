@@ -50,11 +50,11 @@ def main() -> None:
     ax1.set_xlim(0, 1)
     ax1.set_ylim(0, 1)
     rows = [
-        (0.90, r"local Riesz terms", r"$R^{-1}A_R^{3/2}$ and $R^{-1}A_R^{1/2}$", "#2b5d7d"),
+        (0.90, r"local Riesz and transport terms", r"$R^{-1}A_R^{3/2}$", "#2b5d7d"),
         (0.72, r"commutator kernel", r"$\|K_R\|_{4/3}=C R^{-3/4}$", "#72549a"),
         (0.54, r"commutator flux", r"$R^{-7/4}A_R^{3/4}$", "#72549a"),
-        (0.34, r"Young remainders", r"$R^{-4},\ R^{-4/3},\ R^{-14/5}$", "#9b3a2c"),
-        (0.14, r"dominant expanding-cutoff error", r"$C_T R^{-4/3}$", "#9b3a2c"),
+        (0.34, r"Young remainders; cutoff Laplacian", r"$R^{-4},\ R^{-14/5};\ R^{-2}$", "#9b3a2c"),
+        (0.14, r"dominant expanding-cutoff error", r"$C_T R^{-2}$", "#9b3a2c"),
     ]
     for y, label, formula, color in rows:
         ax1.text(0.03, y, label, fontsize=12, color="#252525", va="center")

@@ -44,7 +44,7 @@ The collection contains the following mathematical derivations:
 
 - [Compact forcing, energy and the final blowup argument](terminal-force-and-blowup-audit.md), F0–F8: full curl localization, every terminal force derivative, the original compact jet-extension series, uniform energy and dissipation, actual comparison inputs, the original inner-growth path, every positive-viscosity factor and the periodic construction.
 
-- [Whole-space comparison and analytical tools](lemma_10_5_reaudit.md), equations (1)–(64): pressure-gradient recovery without a pressure-growth assumption, the complete cutoff flux, the retained R^(-4/3) error, weaker reference-field hypotheses, and proofs of the exact Sobolev and double-Riesz bounds used in the argument.
+- [Whole-space comparison and analytical tools](lemma_10_5_reaudit.md), equations (1)–(64): pressure-gradient recovery without a pressure-growth assumption, the complete cutoff flux, the R^(-2) cutoff error, weaker reference-field hypotheses, and proofs of the exact Sobolev and double-Riesz bounds used in the argument.
 
 The separate [eventually stationary computation construction](eventually-stationary-computation-audit.md), with a [typeset reader](eventually-stationary-computation.html), proves the finite reversible recorder, exact rectangle motions, fixed detector, mean-zero spatial clock, residual force, global classical uniqueness, bounded energy and effective evaluation on the flat three-torus. SC7 gives periodic and solenoidal alternatives. SC8 gives complete slow-clock coefficients and a positive lower bound for stationary forcing. The rapidly decreasing-force and velocity-field detection constructions are developed in the following two notes.
 

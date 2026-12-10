@@ -440,7 +440,7 @@ The unchanged inner profile and the full summation remainder give this estimate 
 Continuity implies that the essential supremum is at least this pointwise value: every smaller value is exceeded in a neighborhood of the point. Since N1.43 holds at every sufficiently small positive \(\tau\), the norm has full limit \(+\infty\), which implies the source’s stated limsup conclusion.
 
 To exclude a different global smooth solution, one also needs a comparison theorem. For any \(T<1\), the constructed compact field is in
-\(L^\infty([0,T];L^2\cap L^6)\) and has
+\(L^\infty([0,T];L^2)\) and has
 \(\nabla u\in L^1([0,T];L^\infty)\).
 A smooth competitor with bounded kinetic energy supplies the other \(L^\infty_tL^2_x\) input. The complete [whole-space comparison proof, equations (1)–(64)](../audits/lemma_10_5_reaudit.md) proves equality on \([0,T]\), without assuming decay of the competitor’s pressure. It retains the expanding spatial cutoff flux and proves its Sobolev and pressure estimates. Thus a global smooth competitor would equal \(u\) on every such interval. It would be bounded on a compact neighborhood of \((0,1)\), contradicting N1.43 along \(x_\tau\to0\). N1.7 transfers this conclusion to every viscosity.
 

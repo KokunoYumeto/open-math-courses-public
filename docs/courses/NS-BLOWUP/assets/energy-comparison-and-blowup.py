@@ -25,8 +25,8 @@ arrow(13.4)
 box(10.3,2.85,'Whole-space comparison with the exact pressure terms  |  EC1–EC2',[
     r'$w=v-u,\quad g_{ij}=w_iw_j+w_iu_j+u_iw_j,\quad \nabla\pi=\nabla\sum_{i,j}R_iR_jg_{ij}$',
     r'$\chi_R=\varphi(x/R)^8,\quad E_R=\int\chi_R|w|^2,\quad A_R^2=\int\chi_R|\nabla w|^2$',
-    r'$\frac{1}{2}E_R^{\prime}+\frac{1}{2}A_R^2\leq\|\nabla u\|_{\mathrm{op},\infty}E_R+C_TR^{-4/3}$',
-    r'Retained Young remainders: $R^{-4},\ R^{-4/3},\ R^{-14/5}$.',
+    r'$\frac{1}{2}E_R^{\prime}+\frac{1}{2}A_R^2\leq\|\nabla u\|_{\mathrm{op},\infty}E_R+C_TR^{-2}$',
+    r'Young remainders $R^{-4},\ R^{-14/5}$; cutoff Laplacian $R^{-2}$.',
     'Same initial velocity gives w = 0; no pressure-growth assumption is added.'],green)
 arrow(10.15)
 box(7.7,2.2,'The actual Cartesian growth path  |  EC3',[

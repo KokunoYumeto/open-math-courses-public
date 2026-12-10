@@ -1,6 +1,6 @@
 # Energy, comparison and the final blowup conclusions
 
-*NS-BLOWUP N7.2. Exposition by GPT-6 Astra (OpenAI). This independent exposition is dedicated to CC0.*
+*NS-BLOWUP N7.2. Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, with contributions to EC1 and EC2 by Claude Opus 5.5 (Anthropic) at effort max. This independent exposition is dedicated to CC0.*
 
 The [preceding lesson](localizing-the-field-and-extending-the-force.md), LF0–LF5, constructs the actual compactly supported velocity and pressure before time one and a smooth compact force through that time. The [local-field lesson](constructing-the-actual-local-field.md), PL0–PL7 and LC0–LC8, proves every local input and the growth path. This lesson completes the energy, comparison, growth, viscosity and periodic conclusions for those same fields.
 
@@ -37,16 +37,15 @@ Let \(u,p\) and \(v,P\) be smooth solutions on \(\mathbb R^3\times[0,T]\) of the
 
 \[
 u,v\in L^\infty(0,T;L^2(\mathbb R^3)),\qquad
-u\in L^\infty(0,T;L^6(\mathbb R^3)),\qquad
 \|\nabla u(\,\cdot\,,t)\|_\infty\in L^1(0,T).
 \tag{CP1}
 \]
 
 Then \(u=v\) on \(\mathbb R^3\times[0,T]\). In particular, the compact spatial support assumed for the reference field in the source lemma is not needed for the comparison step.
 
-The essential-time norm bounds hold at every individual time in the closed interval: choose interior times approaching that time outside the exceptional null set, use smooth pointwise convergence, and apply Fatou to the squared or sixth powers. This also supplies the endpoint bounds used below.
+The essential-time norm bounds hold at every individual time in the closed interval: choose interior times approaching that time outside the exceptional null set, use smooth pointwise convergence, and apply Fatou to the squared velocities. This also supplies the endpoint bounds used below.
 
-For the compactly supported reference field of the source, the expanding-cutoff error can be bounded by \(C_TR^{-4/3}\), which strengthens the displayed source bound \(C_TR^{-1}\).
+Under (CP1), and in particular for the compactly supported reference field of the source, the expanding-cutoff error is bounded by \(C_TR^{-2}\), which strengthens the displayed source bound \(C_TR^{-1}\).
 
 ### EC1.1. Pressure-gradient recovery
 
@@ -229,14 +228,15 @@ Young’s convolution inequality therefore gives
 \tag{CP22}
 \]
 
-Let
+In the first sum in (CP18), place the cutoff on the difference field:
 
 \[
-U_6=\sup_{0\le t\le T}\|u(t)\|_6.
+\varphi_R^4g_{ij}
+=(\varphi_R^4w_i)w_j+(\varphi_R^4w_i)u_j+u_i(\varphi_R^4w_j).
 \tag{CP23}
 \]
 
-The first sum in (CP18) satisfies
+Since \(\frac16+\frac12=\frac23\), Hölder’s inequality and (CP4) give
 
 \[
 \|\varphi_R^4w_iw_j\|_{3/2}\le B_RM,
@@ -244,8 +244,8 @@ The first sum in (CP18) satisfies
 \]
 
 \[
-\|\varphi_R^4w_iu_j\|_{3/2}\le MU_6,\qquad
-\|\varphi_R^4u_iw_j\|_{3/2}\le U_6M.
+\|\varphi_R^4w_iu_j\|_{3/2}\le B_RU_2,\qquad
+\|\varphi_R^4u_iw_j\|_{3/2}\le U_2B_R.
 \tag{CP25}
 \]
 
@@ -253,7 +253,7 @@ The \(L^{3/2}\) bound for each double Riesz transform proved in EC1.5.3 then yie
 
 \[
 \left\|\sum_{i,j}R_iR_j(a_Rg_{ij})\right\|_{3/2}
-\le C M(B_R+2U_6).
+\le C B_R(M+2U_2).
 \tag{CP26}
 \]
 
@@ -310,12 +310,12 @@ and Hölder gives (CP30)–(CP31). Combining (CP22), (CP26), and (CP29)–(CP31)
 
 \[
 \left|\int_{\mathbb R^3}\pi w\cdot\nabla\chi_R\right|
-\le C R^{-1}M(B_R+2U_6)B_R^{1/2}M^{1/2}
+\le C R^{-1}(M+2U_2)M^{1/2}B_R^{3/2}
 +C G R^{-7/4}B_R^{3/4}M^{1/4}.
 \tag{CP33}
 \]
 
-After uniform \(L^2\) and \(L^6\) bounds are placed in \(C_T\), this is exactly the source estimate (10.19).
+After the uniform \(L^2\) bounds are placed in \(C_T\), this is the source estimate (10.19) without its term \(C_TR^{-1}B_R^{1/2}\), whose origin is explained in EC1.4.
 
 ### EC1.3. Difference energy and the stronger remainder
 
@@ -365,21 +365,22 @@ For the stronger theorem, keep \(v=w+u\). The additional term obeys
 \[
 \begin{aligned}
 CR^{-1}\int\varphi_R^7|w|^2|u|
-&\le CR^{-1}U_6\|\varphi_R^{7/2}w\|_{12/5}^2\\
-&\le CR^{-1}U_6B_R^{1/2}M^{3/2}.
+&\le CR^{-1}\|\varphi_R^4w\|_6\|\varphi_R^3w\|_3\|u\|_2\\
+&\le CR^{-1}U_2M^{1/2}B_R^{3/2}.
 \end{aligned}
 \tag{CP38}
 \]
 
-The last step uses \(\varphi_R^{7/2}\le\varphi_R\) and the exact interpolation
+The first step is Hölder’s inequality for the factorization
 
 \[
-\|\varphi_Rw\|_{12/5}
-\le B_R^{1/4}M^{3/4},
+\varphi_R^7|w|^2|u|=(\varphi_R^4|w|)(\varphi_R^3|w|)|u|,
 \qquad
-\frac5{12}=\frac{1/4}{6}+\frac{3/4}{2}.
+\frac16+\frac13+\frac12=1;
 \tag{CP39}
 \]
+
+the second uses (CP30) and (CP4).
 
 For \(0<\beta<2\), \(a>0\), and \(\delta>0\), direct maximization of \(ax^\beta-\delta x^2\) over \(x\ge0\) gives
 
@@ -396,7 +397,6 @@ Substituting (CP16) into (CP33), (CP37), and (CP38) leaves only these positive p
 
 \[
 CR^{-1}A_R^{3/2},\qquad
-CR^{-1}A_R^{1/2},\qquad
 CR^{-7/4}A_R^{3/4}.
 \tag{CP41}
 \]
@@ -404,14 +404,14 @@ CR^{-7/4}A_R^{3/4}.
 Their remainders under (CP40) have powers
 
 \[
-R^{-4},\qquad R^{-4/3},\qquad R^{-14/5},
+R^{-4},\qquad R^{-14/5},
 \tag{CP42}
 \]
 
 respectively. The terms obtained from the \(R^{-1}M\) part of (CP16), together with (CP36), have powers
 
 \[
-R^{-5/2},\qquad R^{-3/2},\qquad R^{-5/2},\qquad R^{-2}.
+R^{-5/2},\qquad R^{-5/2},\qquad R^{-2}.
 \tag{CP43}
 \]
 
@@ -419,7 +419,7 @@ Choose the finitely many \(\delta\)’s in (CP40) so that their sum is at most \
 
 \[
 \frac12E_R'+\frac12A_R^2
-\le K(t)E_R+C_TR^{-4/3}.
+\le K(t)E_R+C_TR^{-2}.
 \tag{CP44}
 \]
 
@@ -429,14 +429,16 @@ If the initial velocities agree, then \(E_R(0)=0\). Gronwall’s inequality and 
 
 \[
 E_R(t)\le
-2C_TR^{-4/3}\int_0^t
+2C_TR^{-2}\int_0^t
 \exp\left(2\int_s^tK(a)\,da\right)\,ds.
 \tag{CP45}
 \]
 
 Every fixed spatial ball lies in the region where \(\chi_R=1\) once \(R\) is large. Letting \(R\to\infty\) in (CP45) shows that the \(L^2\) mass of \(w(t)\) on every fixed ball is zero. Smoothness gives \(w=0\) pointwise, including the time endpoints.
 
-### EC1.4. The \(L^6\) input follows from the source’s stronger regularity
+### EC1.4. The \(L^6\) bound in the source’s estimate (10.19)
+
+In the source’s estimate (10.19), the factor \(C_T(B_R+1)\) multiplying \(R^{-1}B_R^{1/2}\) is the \(L^{3/2}\) bound for the first sum in (CP18). Its constant part bounds the mixed products through \(\|w\|_2\) alone; Hölder’s inequality then gives \(\|\varphi_R^4w_iu_j\|_{3/2}\le\|w\|_2\|u\|_6\), which requires a uniform \(L^6\) bound on \(u\). That bound follows from the source’s regularity.
 
 If \(u(t)\in L^2\) and \(L=\|\nabla u(t)\|_{\mathrm{op},\infty}>0\), let \(a=|u(x,t)|\). On the ball of radius \(a/(2L)\) centered at \(x\),
 
@@ -471,7 +473,7 @@ Also,
 \tag{CP49}
 \]
 
-If \(L=0\), the field is spatially constant and its \(L^2\) membership makes it zero. Thus the source’s smooth compactly supported reference field has the required uniform \(L^6\) bound on every interval \([0,T]\), \(T<1\).
+If \(L=0\), the field is spatially constant and its \(L^2\) membership makes it zero. Thus the source’s smooth compactly supported reference field has a uniform \(L^6\) bound on every interval \([0,T]\), \(T<1\), and the source’s estimate (10.19) holds as displayed.
 
 ### EC1.5. Proofs of the analytical tools used above
 
@@ -645,11 +647,10 @@ Density extends this operator uniquely to \(L^{3/2}\). For inputs also in \(L^2\
 
 ## EC2. The actual whole-space comparison inputs
 
-EC1 contains the complete comparison proof, equations (CP1)–(CP64), including its analytical tools in EC1.5. It includes pressure-gradient recovery, the exact Riesz commutator, every cutoff power, the full difference-energy identity, and an \(R^{-4/3}\) remainder. EC1.5 proves both the homogeneous Sobolev inequality and the required \(L^{3/2}\) double-Riesz bound, retaining the distributional local term and explicit admissible constants. This is classical singular-integral theory (Calderón–Zygmund theory); no novelty is claimed. The source comparison on original pages 121–123 confirms that no pressure-growth hypothesis is assumed.
+EC1 contains the complete comparison proof, equations (CP1)–(CP64), including its analytical tools in EC1.5. It includes pressure-gradient recovery, the exact Riesz commutator, every cutoff power, the full difference-energy identity, and an \(R^{-2}\) remainder. EC1.5 proves both the homogeneous Sobolev inequality and the required \(L^{3/2}\) double-Riesz bound, retaining the distributional local term and explicit admissible constants. This is classical singular-integral theory (Calderón–Zygmund theory); no novelty is claimed. The source comparison on original pages 121–123 confirms that no pressure-growth hypothesis is assumed.
 
 For clarity, here are the actual inputs and their receiving estimates. Fix T<1 and let \(v_c,P_c\) be any smooth solution with the same force and initial velocity and with \(v_c\in L^\infty(0,T;L^2(\mathbb R^3))\). The constructed u has its \(L^\infty_tL^2_x\) bound from EC0.2. Its fixed compact support and smoothness on \(\mathcal K\times[0,T]\) give
 \[
-\sup_{0\le t\le T}\|u(t)\|_6<\infty,\qquad
 \sup_{0\le t\le T}\|\nabla u(t)\|_\infty<\infty.
 \tag{EC2.1}
 \]
@@ -684,20 +685,20 @@ The full comparison note proves, with constants depending on T and these supplie
 \[
 B_R\le C(A_R+R^{-1}\|w\|_2),\qquad
 \left|\int\pi w\cdot\nabla\chi_R\right|
-\le C_T\{R^{-1}(B_R+1)B_R^{1/2}+R^{-7/4}B_R^{3/4}\}.
+\le C_T\{R^{-1}B_R^{3/2}+R^{-7/4}B_R^{3/4}\}.
 \tag{EC2.4}
 \]
 Its commutator kernel is bounded by
 \(C|y|^{-3}\min\{|y|/R,1\}\), whose \(L^{4/3}\) norm is \(O(R^{-3/4})\). This is the full outer contribution; it is not discarded because the original pressure is unknown at infinity. Pairing the difference equation with \(\chi_Rw\) and retaining transport, pressure and Laplacian fluxes then gives
 \[
 \frac12E_R'+\frac12A_R^2
-\le\|\nabla u(t)\|_\infty E_R+C_TR^{-4/3}.
+\le\|\nabla u(t)\|_\infty E_R+C_TR^{-2}.
 \tag{EC2.5}
 \]
-Equations (CP34)–(CP44) prove every term in this inequality. The Young remainders are \(R^{-4}\), \(R^{-4/3}\), \(R^{-14/5}\); all other displayed remainders decay faster. The original \(R^{-1}\) bound follows too.
+Equations (CP34)–(CP44) prove every term in this inequality. The Young remainders are \(R^{-4}\) and \(R^{-14/5}\), the other remainders are \(R^{-5/2}\), and the cutoff Laplacian gives \(R^{-2}\). The original \(R^{-1}\) bound follows too.
 
 Since E_R(0)=0, multiply EC2.5 by
-\(\exp(-2\int_0^t\|\nabla u(s)\|_\infty ds)\), integrate, and use EC2.1. This yields \(E_R(t)\le C_T'R^{-4/3}\), uniformly for \(0\le t\le T\). Every fixed spatial ball has \(\chi_R=1\) when R is sufficiently large. Letting R→∞ makes the \(L^2\) norm of w on that ball zero. Smoothness gives \(v_c=u\) pointwise on \(\mathbb R^3\times[0,T]\). Thus the actual constructed field satisfies the precise comparison conclusion of Lemma 10.5.
+\(\exp(-2\int_0^t\|\nabla u(s)\|_\infty ds)\), integrate, and use EC2.1. This yields \(E_R(t)\le C_T'R^{-2}\), uniformly for \(0\le t\le T\). Every fixed spatial ball has \(\chi_R=1\) when R is sufficiently large. Letting R→∞ makes the \(L^2\) norm of w on that ball zero. Smoothness gives \(v_c=u\) pointwise on \(\mathbb R^3\times[0,T]\). Thus the actual constructed field satisfies the precise comparison conclusion of Lemma 10.5.
 
 ## EC3. The original growth path and exclusion of a global competitor
 
@@ -967,7 +968,7 @@ No terminal velocity value is inserted. The growth path guarantees a nonzero vel
 
 ### Exercise 2. Stability when the initial velocities differ
 
-Keep the same force and all three comparison hypotheses in (CP1), but allow different initial velocities. Prove the resulting quantitative comparison, including a dissipation bound, at every prescribed \(\nu>0\).
+Keep the same force and the comparison hypotheses in (CP1), but allow different initial velocities. Prove the resulting quantitative comparison, including a dissipation bound, at every prescribed \(\nu>0\).
 
 **Solution.** First work at viscosity one with the same \(w=v-u\), \(K(t)=\|\nabla u(t)\|_{\mathrm{op},\infty}\), cutoff and all pressure terms. Nothing in (CP2)–(CP44) uses the equality of initial velocities. Define
 \[
@@ -977,7 +978,7 @@ H(t)=2\int_0^tK(a)\,da,\qquad E_0=\|v(0)-u(0)\|_2^2.
 Multiplying (CP44) by \(2e^{-H(t)}\) and integrating gives
 \[
 e^{-H(t)}E_R(t)+\int_0^t e^{-H(s)}A_R(s)^2\,ds
-\le E_R(0)+2C_TR^{-4/3}\int_0^t e^{-H(s)}\,ds.
+\le E_R(0)+2C_TR^{-2}\int_0^t e^{-H(s)}\,ds.
 \tag{EC7.6}
 \]
 At every spatial point \(\chi_R\to1\), with \(0\le\chi_R\le1\). Dominated convergence applies to the two fixed-time squared velocities, and Fatou applies to the nonnegative spacetime gradient integrals. Neither argument requires that the cutoffs be monotone in \(R\). Hence
@@ -998,7 +999,7 @@ H_\nu(t)&=2\int_0^t\|\nabla u_\nu(s)\|_{\mathrm{op},\infty}\,ds.
 \end{aligned}
 \tag{EC7.8}
 \]
-The \(L^2\), \(L^6\) and time-integrable gradient hypotheses are preserved by the fixed positive scaling, with their actual finite norm factors. Taking the first term alone gives \(\|w_\nu(t)\|_2\le e^{H_\nu(t)/2}\|w_\nu(0)\|_2\). Zero initial difference recovers the original uniqueness conclusion. This strengthening belongs to the editorial argument; it does not change the source lemma.
+The \(L^2\) and time-integrable gradient hypotheses are preserved by the fixed positive scaling, with their actual finite norm factors. Taking the first term alone gives \(\|w_\nu(t)\|_2\le e^{H_\nu(t)/2}\|w_\nu(0)\|_2\). Zero initial difference recovers the original uniqueness conclusion. This strengthening belongs to the editorial argument; it does not change the source lemma.
 
 ### Exercise 3. Both physical rescalings, every derivative and every norm
 
@@ -1092,7 +1093,7 @@ The last two statements follow either from (EC7.12) and EC0 or from the full per
 \left[1-\frac{\tau_0}{\lambda^2},\ 1+\frac1{\lambda^2}\right].
 \tag{EC7.16}
 \]
-The spatial support is \(\lambda^{-1}\mathcal K_\nu\). Equation (EC5.4) proves growth to infinity along the same compressed path at time one for each such finite \(\lambda\). On each interval before one, the compressed whole-space field has fixed compact support, a uniform energy bound, a finite L6 bound and bounded spatial gradient. EC1 therefore identifies any global smooth bounded-energy competitor with that field there; the same compressed growth path contradicts its smoothness at time one. Periodic uniqueness in EC5 gives the corresponding exclusion on the torus. Thus these are consequences of the actual construction, not assumptions about a small-force problem. There is no claim that all force norms or derivative bounds are small: the last line of (EC7.12) and (EC7.10) retain their positive powers of \(\lambda\). No novelty is asserted.
+The spatial support is \(\lambda^{-1}\mathcal K_\nu\). Equation (EC5.4) proves growth to infinity along the same compressed path at time one for each such finite \(\lambda\). On each interval before one, the compressed whole-space field has fixed compact support, a uniform energy bound and bounded spatial gradient. EC1 therefore identifies any global smooth bounded-energy competitor with that field there; the same compressed growth path contradicts its smoothness at time one. Periodic uniqueness in EC5 gives the corresponding exclusion on the torus. Thus these are consequences of the actual construction, not assumptions about a small-force problem. There is no claim that all force norms or derivative bounds are small: the last line of (EC7.12) and (EC7.10) retain their positive powers of \(\lambda\). No novelty is asserted.
 
 ### Exercise 5. The exact speed predicate and the stronger actual growth
 
@@ -1135,6 +1136,8 @@ OpenAI, *Finite Time Blowup for Navier–Stokes*, [original 166-page paper](http
 The supplying [terminal proof](../audits/terminal-force-and-blowup-audit.md), F0–F8, and [complete comparison proof](../audits/lemma_10_5_reaudit.md), statement and sections 1–5.3, equations (1)–(64), supply the corresponding arguments. EC0 and EC2–EC5 retain all F4–F8 arguments. EC1 retains the complete comparison calculation and its analytical tools. The stronger cutoff remainder and reference-field hypotheses are editorial consequences, with their full proofs in EC1. EC6 and EC7 give the stated additional comparisons and consequences with complete arguments; no novelty is claimed.
 
 The classical singular-integral theory used here is Calderón–Zygmund theory. EC1.5 proves the precise Sobolev and double-Riesz bounds used here, including the local distributional term and explicit admissible constants.
+
+The pairings (CP25) and (CP38), which place the \(L^6\) norm on the cut-off difference field and only the \(L^2\) norm on \(u\), are due to Adrian Nache: (CP25) appears in §5.1 of his *Incomparable pressure-flux bounds in a Navier–Stokes comparison argument* (7 December 2026, doi:10.5281/zenodo.25015377), where the resulting order \(R^{-2}\) is also noted, and (CP38) in a personal communication of 10 December 2026.
 
 The formal definitions, theorem declarations and coordinate adapters in EC6 are from the author repository at commit f9e8bc5b38b6e212696e8a30e3e91517af887bbd. They specify the formal statements compared with the mathematical proofs in EC0–EC5.
 

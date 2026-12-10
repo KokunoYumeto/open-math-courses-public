@@ -220,11 +220,10 @@ The nonnegative dissipation integrals increase to their value on [0,1), bounded 
 
 ## F5. The actual whole-space comparison inputs
 
-The full comparison proof is [the re-audit of Lemma 10.5](lemma_10_5_reaudit.md), equations (1)–(49), with its analytical tools proved in §5. It includes pressure-gradient recovery, the exact Riesz commutator, every cutoff power, the full difference-energy identity, and an \(R^{-4/3}\) remainder. Section 5 proves both the homogeneous Sobolev inequality and the required \(L^{3/2}\) double-Riesz bound, retaining the distributional local term and explicit admissible constants. This is classical singular-integral theory (Calderón–Zygmund theory); no novelty is claimed. The source comparison on original pages 121–123 confirms that no pressure-growth hypothesis is assumed.
+The full comparison proof is [the re-audit of Lemma 10.5](lemma_10_5_reaudit.md), equations (1)–(49), with its analytical tools proved in §5. It includes pressure-gradient recovery, the exact Riesz commutator, every cutoff power, the full difference-energy identity, and an \(R^{-2}\) remainder. Section 5 proves both the homogeneous Sobolev inequality and the required \(L^{3/2}\) double-Riesz bound, retaining the distributional local term and explicit admissible constants. This is classical singular-integral theory (Calderón–Zygmund theory); no novelty is claimed. The source comparison on original pages 121–123 confirms that no pressure-growth hypothesis is assumed.
 
 For clarity, here are the actual inputs and their receiving estimates. Fix T<1 and let \(v_c,P_c\) be any smooth solution with the same force and initial velocity and with \(v_c\in L^\infty(0,T;L^2(\mathbb R^3))\). The constructed u has its \(L^\infty_tL^2_x\) bound from F4.2. Its fixed compact support and smoothness on \(\mathcal K\times[0,T]\) give
 \[
-\sup_{0\le t\le T}\|u(t)\|_6<\infty,\qquad
 \sup_{0\le t\le T}\|\nabla u(t)\|_\infty<\infty.
 \tag{F5.1}
 \]
@@ -259,20 +258,20 @@ The full comparison note proves, with constants depending on T and these supplie
 \[
 B_R\le C(A_R+R^{-1}\|w\|_2),\qquad
 \left|\int\pi w\cdot\nabla\chi_R\right|
-\le C_T\{R^{-1}(B_R+1)B_R^{1/2}+R^{-7/4}B_R^{3/4}\}.
+\le C_T\{R^{-1}B_R^{3/2}+R^{-7/4}B_R^{3/4}\}.
 \tag{F5.4}
 \]
 Its commutator kernel is bounded by
 \(C|y|^{-3}\min\{|y|/R,1\}\), whose \(L^{4/3}\) norm is \(O(R^{-3/4})\). This is the full outer contribution; it is not discarded because the original pressure is unknown at infinity. Pairing the difference equation with \(\chi_Rw\) and retaining transport, pressure and Laplacian fluxes then gives
 \[
 \frac12E_R'+\frac12A_R^2
-\le\|\nabla u(t)\|_\infty E_R+C_TR^{-4/3}.
+\le\|\nabla u(t)\|_\infty E_R+C_TR^{-2}.
 \tag{F5.5}
 \]
-Equations (34)–(44) of that note prove every term in this inequality. The Young remainders are \(R^{-4}\), \(R^{-4/3}\), \(R^{-14/5}\); all other displayed remainders decay faster. The original \(R^{-1}\) bound follows too.
+Equations (34)–(44) of that note prove every term in this inequality. The Young remainders are \(R^{-4}\) and \(R^{-14/5}\), the other remainders are \(R^{-5/2}\), and the cutoff Laplacian gives \(R^{-2}\). The original \(R^{-1}\) bound follows too.
 
 Since E_R(0)=0, multiply F5.5 by
-\(\exp(-2\int_0^t\|\nabla u(s)\|_\infty ds)\), integrate, and use F5.1. This yields \(E_R(t)\le C_T'R^{-4/3}\), uniformly for \(0\le t\le T\). Every fixed spatial ball has \(\chi_R=1\) when R is sufficiently large. Letting R→∞ makes the \(L^2\) norm of w on that ball zero. Smoothness gives \(v_c=u\) pointwise on \(\mathbb R^3\times[0,T]\). Thus the actual constructed field satisfies the precise comparison conclusion of Lemma 10.5.
+\(\exp(-2\int_0^t\|\nabla u(s)\|_\infty ds)\), integrate, and use F5.1. This yields \(E_R(t)\le C_T'R^{-2}\), uniformly for \(0\le t\le T\). Every fixed spatial ball has \(\chi_R=1\) when R is sufficiently large. Letting R→∞ makes the \(L^2\) norm of w on that ball zero. Smoothness gives \(v_c=u\) pointwise on \(\mathbb R^3\times[0,T]\). Thus the actual constructed field satisfies the precise comparison conclusion of Lemma 10.5.
 
 ## F6. The original growth path and exclusion of a global competitor
 

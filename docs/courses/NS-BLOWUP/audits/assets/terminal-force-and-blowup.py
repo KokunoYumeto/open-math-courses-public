@@ -54,7 +54,7 @@ def main():
     box(ax,.025,.095,.45,.205,"Energy and comparison — F4–F5",[
         r"$\|u(t)\|_2^2+2\int_0^t\|\nabla u\|_2^2\leq\mathcal{F}(t)^2$",
         r"$\mathcal{F}(t)=\int_0^t\|f(s)\|_2\,ds$",
-        r"$E_R(t)\leq C_T R^{-4/3}\ \Rightarrow\ v_c=u\ (t<1)$"
+        r"$E_R(t)\leq C_T R^{-2}\ \Rightarrow\ v_c=u\ (t<1)$"
     ],"#e7f0ef")
     box(ax,.525,.095,.45,.205,"Original inner path — F6–F8",[
         r"$x_\tau=(\sqrt{2X_{\rm in}\tau},0,0)$",
