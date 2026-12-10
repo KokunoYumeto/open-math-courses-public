@@ -254,7 +254,7 @@ For \(T=\mathbb Z/4\oplus\mathbb Z/2\oplus\mathbb Z/2\) and \(p=2\), the socle h
 
 ## In Noether's words
 
-Read Sections 9–12 of [Ideal Theory in Ring Domains, work 19](https://github.com/KokunoYumeto/emmy-noether-en/blob/main/source/Noether_English_ED0014.tex) for modules, polynomial rings, arithmetic and differential expressions, and elementary-divisor theory. The [German authority edition](https://doi.org/10.5281/zenodo.21908301) preserves the original notation. Noether's hypotheses and definitions differ from the unital commutative module convention used for our primary and socle theorems.
+Read Sections 9–12 of [Ideal Theory in Ring Domains, work 19](https://github.com/KokunoYumeto/emmy-noether-en/blob/main/source/Noether_English_ED0014.tex) for modules, polynomial rings, arithmetic and differential expressions, and elementary-divisor theory. The [German authority edition](https://openmaths.org/editions/emmy-noether/) preserves the original notation. Noether's hypotheses and definitions differ from the unital commutative module convention used for our primary and socle theorems.
 
 ## References
 

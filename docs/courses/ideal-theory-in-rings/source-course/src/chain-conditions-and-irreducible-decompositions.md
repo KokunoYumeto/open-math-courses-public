@@ -186,7 +186,7 @@ Their socles are spanned by \(x^2\) and \(xy\). The witnesses \(y\) and \(x^2\) 
 
 ## In Noether's words
 
-Noether's 1921 paper treats intersections as least common multiples and sums as greatest common divisors. Her divisibility convention reverses containment. Sections 2–3 establish finite irreducible decompositions and equality of their counts. Her rings may have no identity; our unital convention becomes important for the residue-field and socle language. The entire work can be read in the [linked English edition, work 19](https://github.com/KokunoYumeto/emmy-noether-en/blob/main/source/Noether_English_ED0014.tex) alongside the [German authority edition](https://doi.org/10.5281/zenodo.21908301). Those linked editions retain their own rights.
+Noether's 1921 paper treats intersections as least common multiples and sums as greatest common divisors. Her divisibility convention reverses containment. Sections 2–3 establish finite irreducible decompositions and equality of their counts. Her rings may have no identity; our unital convention becomes important for the residue-field and socle language. The entire work can be read in the [linked English edition, work 19](https://github.com/KokunoYumeto/emmy-noether-en/blob/main/source/Noether_English_ED0014.tex) alongside the [German authority edition](https://openmaths.org/editions/emmy-noether/). Those linked editions retain their own rights.
 
 ## References
 

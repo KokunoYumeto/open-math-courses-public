@@ -299,11 +299,11 @@ These two ideals are not comaximal: their sum is \((x,y)\). The complex variety 
 
 ## In Noether's words
 
-[Elimination Theory and General Ideal Theory, work 24](https://zenodo.org/records/21923146/files/00_EMMY_NOETHER_EN_COMPLETE_LINKED_READER.pdf) announces the arithmetic dimension in its introduction and develops zeros in Sections 2–3, dimension in Section 4, and absolute prime ideals in Section 7. Thus absolute primality occurs later than the initial zero theory. The short announcements are works 18 and 25. [The German authority](https://zenodo.org/records/21908301/files/10-de.pdf) gives the original text.
+[Elimination Theory and General Ideal Theory, work 24](https://openmaths.org/editions/emmy-noether/) announces the arithmetic dimension in its introduction and develops zeros in Sections 2–3, dimension in Section 4, and absolute prime ideals in Section 7. Thus absolute primality occurs later than the initial zero theory. The short announcements are works 18 and 25. [The German authority](https://openmaths.org/editions/emmy-noether/) gives the original text.
 
 ## References
 
-* Emmy Noether, [*Eliminationstheorie und allgemeine Idealtheorie*, work 24 in the freely readable German edition](https://zenodo.org/records/21908301/files/10-de.pdf), Mathematische Annalen **90** (1923), 229–261, introduction and Sections 1–4, 7; [freely readable English edition](https://zenodo.org/records/21923146/files/00_EMMY_NOETHER_EN_COMPLETE_LINKED_READER.pdf), work 24.
+* Emmy Noether, [*Eliminationstheorie und allgemeine Idealtheorie*, work 24 in the freely readable German edition](https://openmaths.org/editions/emmy-noether/), Mathematische Annalen **90** (1923), 229–261, introduction and Sections 1–4, 7; [freely readable English edition](https://openmaths.org/editions/emmy-noether/), work 24.
 * The Stacks project authors, freely accessible comparison statements: [separable extensions, Tag 030I](https://stacks.math.columbia.edu/tag/030I); [geometric reducedness, Tag 0322](https://stacks.math.columbia.edu/tag/0322); [algebraically closed constants, Tag 037P](https://stacks.math.columbia.edu/tag/037P); [algebraic-closure test for geometric integrality, Tag 0FWF](https://stacks.math.columbia.edu/tag/0FWF). The source retains its GFDL licence. Lemmas 5.A–5.D and Theorem 5.1 above supply the complete proofs needed here, including the finitely generated separability convention and arbitrary test extensions.
 
 ## Editable sources

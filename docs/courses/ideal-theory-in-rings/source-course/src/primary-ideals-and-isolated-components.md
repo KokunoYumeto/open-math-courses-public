@@ -157,7 +157,7 @@ For the Artinian ring \(k[\epsilon]/(\epsilon^2)\times k[\delta]/(\delta^3)\), t
 
 ## In Noether's words
 
-Sections 4–8 of [Ideal Theory in Ring Domains, work 19](https://github.com/KokunoYumeto/emmy-noether-en/blob/main/source/Noether_English_ED0014.tex) distinguish primary components, directional relative primality and coprimality. Definition V and Theorems X–XII govern the relative decomposition; Section 7 treats isolated ideals; Section 8 treats coprime factors. The modern localization formulation above fixes which direction of prime containment is meant. [The German authority](https://doi.org/10.5281/zenodo.21908301) accompanies the English edition.
+Sections 4–8 of [Ideal Theory in Ring Domains, work 19](https://github.com/KokunoYumeto/emmy-noether-en/blob/main/source/Noether_English_ED0014.tex) distinguish primary components, directional relative primality and coprimality. Definition V and Theorems X–XII govern the relative decomposition; Section 7 treats isolated ideals; Section 8 treats coprime factors. The modern localization formulation above fixes which direction of prime containment is meant. [The German authority](https://openmaths.org/editions/emmy-noether/) accompanies the English edition.
 
 ## References
 

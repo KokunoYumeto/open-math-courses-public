@@ -239,7 +239,7 @@ It takes value one on \(Q_j=t_{v_j}\widetilde G_j^{-m_j}\), and minus one on \(h
 
 ## 7. Proof sources and use in the construction {#sources}
 
-The exact source antecedent is the [frozen programme archive](https://zenodo.org/records/22678442/files/28_s6_complete_public_project_frozen_2026-09-06.zip), member `project/supporting_materials/workbench/research/finite_filling_certificates.tex`, FF30–FF41. Its original marked central surfaces and characters are constructed completely in [lesson 1](finite-quotients-and-line-bundles.md). The originating manuscript was produced with Claude under Levent Alpöge's direction. Philip Engel's [original-author treatment](https://arxiv.org/abs/2609.38442v1), Sections 3 and 6, is a related geometric route; no reading of all of Section 6 is claimed here.
+The exact source antecedent is the frozen programme archive, member `project/supporting_materials/workbench/research/finite_filling_certificates.tex`, FF30–FF41. Its original marked central surfaces and characters are constructed completely in [lesson 1](finite-quotients-and-line-bundles.md). The originating manuscript was produced with Claude under Levent Alpöge's direction. Philip Engel's [original-author treatment](https://arxiv.org/abs/2609.38442v1), Sections 3 and 6, is a related geometric route; no reading of all of Section 6 is claimed here.
 
 The normal disc and boundary calculation above is complete. [Lesson 3, Theorem 3.1 and Exercise 3](varying-finite-fillings.md#varying-quotient) construct the actual varying finite filling and the equivariant real-analytic map that carries every deck transformation and attachment map above to that filling. The comparison retains the original periods and does not assert a holomorphic product structure.
 

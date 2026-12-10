@@ -410,7 +410,7 @@ The earlier retained nodal-family argument did not assert extension of its chose
 \frac{1/(-1-2)}{1/(1-2)}=\frac13.
 \tag{5.10}
 \]
-Thus (5.4)–(5.9) give another fully specified extending choice on the same proper family. They do not claim a new extension result. The correction note's original source is in [its published source archive](https://zenodo.org/records/23003415/files/00_s6_independent_correction_note_source_v1.0.zip); the later review reproduces the extension in its Section 5, under “The test family, audited and sharpened.”
+Thus (5.4)–(5.9) give another fully specified extending choice on the same proper family. They do not claim a new extension result. The correction note's original source is in its published source archive; the later review reproduces the extension in its Section 5, under “The test family, audited and sharpened.”
 
 ## 6. Both endpoint spaces vanish, but the ambient space has dimension one {#exact-counterexample}
 
@@ -478,7 +478,7 @@ The nonzero section (6.7) lifts globally by construction, so the connecting map 
 
 The constructed total space is proper over a disc; it is not asserted to be a compact threefold with vanishing integral first and second cohomology. Thus this example proves the failure of the specified sheaf-level implication, including its extension-to-the-total-space refinement. A conclusion about a compact-threefold theorem requires its additional global hypotheses and its own complete argument.
 
-The exact normalization-kernel calculation in Section 2 and the dimension in (6.4) are taught here from the results recorded in the later review, Section 5, with source labels “prop:kernel” and “prop:sharp.” See [the published review source](https://zenodo.org/records/23003415/files/00-claude-opus-5-5-s6-paper-source.zip), member s6/paper/s6/s5_correction.tex. These are existing results, independently calculated in this lesson; no priority is claimed.
+The exact normalization-kernel calculation in Section 2 and the dimension in (6.4) are taught here from the results recorded in the later review, Section 5, with source labels “prop:kernel” and “prop:sharp.” See the published review source, member s6/paper/s6/s5_correction.tex. These are existing results, independently calculated in this lesson; no priority is claimed.
 
 ## 7. Relative differential forms on the actual total-space charts {#relative-differentials}
 
