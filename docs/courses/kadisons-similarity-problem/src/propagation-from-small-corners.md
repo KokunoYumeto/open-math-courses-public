@@ -1,6 +1,6 @@
 # Propagation from small corners
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The word structure of the previous lesson reduces the free corner estimate to a comparison of the operators \(B_k\), which describe the averaged operator \(G\) on the \(k\)th word level, with \(B_0\), which describes it on \(L^2(A_0)\). This lesson shows that on words with a repeated letter the operator \(B_k\) acts like \(B_0\), with an error independent of \(k\) [OpenAI-288, Section 4]. Two ingredients combine. First, on vectors whose right support is a small projection, \(G\) agrees up to \(c_0\varepsilon\) with a right multiplication: the cyclic implementation theorem applied in a corner, then extended by matrix units. Second, a word with a repeated letter \(x_n\), a rescaled power of a Haar unitary of a small corner, carries the error vector \(A_nx_ny\); as \(n\to\infty\), the part of it that is not carried isometrically tends to zero. Assembling orthogonal copies of \(L^2(A_0)\) from all word levels then yields a subspace on which \(G\) acts, up to \(2c_0\varepsilon\), as \(I\otimes B_0\), and a compressed commutator estimate.
 

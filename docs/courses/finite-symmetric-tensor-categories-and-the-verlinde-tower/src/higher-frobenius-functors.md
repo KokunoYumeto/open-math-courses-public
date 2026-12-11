@@ -1,6 +1,6 @@
 # Higher Frobenius functors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For a finite symmetric tensor category \(\mathcal C\) the tensor power \(X^{\otimes q}\), \(q=p^r\), carries an action of the symmetric group \(S_q\) by permutation of the factors. Coulembier and Flake proposed to turn this action into a functor to \(\mathcal C\boxtimes\operatorname{Ver}_{p^r}\) by restricting it to an elementary abelian group acting regularly on the \(q\) factors and applying a suitable symmetric monoidal functor \(\Theta\colon\operatorname{Rep}_k(E_r)\to\operatorname{Ver}_{p^r}\) [CF]. They showed that \(\Theta\) exists once the restricted tilting theorem holds, which Lessons 3 and 4 proved. This lesson records their construction, shows how to evaluate the resulting functor \(\Phi\) at projective objects, and proves the criterion by which \(\Phi\) will be shown to be exact: it is enough that \(\Theta\) does not kill one module of the form \(\operatorname{Hom}(Q,P^{\otimes q})\).
 

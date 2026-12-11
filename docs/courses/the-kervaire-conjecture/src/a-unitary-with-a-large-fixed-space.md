@@ -1,6 +1,6 @@
 # A unitary with a large fixed space
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The proof of the planar boundary theorem needs a unitary matrix that mixes \(k\) copies of a word disk and fixes many vectors. This lesson proves the statement that supplies it [OpenAI-K, Lemma 3.1]: if signs \(s_1,\ldots,s_n\) add up to \(\pm1\), then every unitary \(P\) of size \(nk\) can be multiplied by a block-diagonal matrix \(\operatorname{diag}(X^{s_1},\ldots,X^{s_n})\), with one unitary \(X\) of size \(k\), so that the product fixes a \(k\)-dimensional subspace. The proof is a degree computation modulo two, in the spirit of Gerstenhaber and Rothaus [Gerstenhaber–Rothaus 1962, Theorem 1]: a map between manifolds of the same dimension has odd degree, so it is onto. To make the dimensions agree, the domain records a unitary together with a \(k\)-plane that it fixes.
 

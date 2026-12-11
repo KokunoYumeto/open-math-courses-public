@@ -1,6 +1,6 @@
 # Triangulations from cubic bipartite graphs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The dual of a cubic map has triangular faces, and a bipartition of the cubic graph colours these triangles black and white. This lesson shows that the dual of a cubic, bipartite, \(3\)-connected sphere map is a *sphere triangulation* (Theorem 2.3), counts the parts of a triangle-coloured map on one side of a cycle (Corollary 3.1 and Lemma 3.2), and shows how to cut a triangulation along a separating triangle (Lemma 4.2). Notation and results are those of [Sphere maps](sphere-maps.md): for a dart \(d\), \(\operatorname{face}(d)\) is the face on its left, a cycle has two sides (Theorem 3.2 there), and the Euler count \(I-E_{\mathcal A}+|\mathcal A|=1\) holds for each side (Proposition 3.5 there).
 

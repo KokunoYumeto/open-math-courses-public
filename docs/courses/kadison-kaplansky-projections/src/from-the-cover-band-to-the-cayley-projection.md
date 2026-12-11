@@ -1,6 +1,6 @@
 # From the cover band to the Cayley projection
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson completes the construction. The realization theorem gives a weighted adjacency operator \(T_P\) on the voltage cover, close in norm to the compressed model operator. The model's separated upper band passes to \(T_P\), with fiber traces exactly equal to those of the transverse projections, and its identity trace, weighted by the ball sizes \(\mathfrak w_i\), is small because the band sits on the active layers. On the Cayley graph of the group \(\Gamma\), the matrix \(T\) with the same weights agrees with the direct sum of the copies on their disjoint assigned domains, up to an adjacency on a forest of small norm, so it has a separated upper band too. Its spectral projection \(p_0\) is compared with the upper spaces of all indexed copies, an equivariant space of small trace, and this bounds the trace of \(p_0\) by a number below \(\frac12\) [OpenAI-KK, Sections 10 and 11].
 

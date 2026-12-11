@@ -1,6 +1,6 @@
 # Kernel clustering and the Gaussian constant
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Khot and Naor introduced the Gaussian partition problem of this course to determine how well kernel clustering can be approximated [KhNa]. This lesson proves the hardness half of their programme with the identity matrix as target, using the Gaussian propeller bound of [Five or more cells and the propeller bound](five-or-more-cells-and-the-propeller-bound.md), Theorem 7.1. With
 \[

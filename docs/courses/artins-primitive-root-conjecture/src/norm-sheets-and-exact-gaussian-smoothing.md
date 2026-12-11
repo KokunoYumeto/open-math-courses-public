@@ -1,6 +1,6 @@
 # Norm sheets and exact Gaussian smoothing
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The global Whittaker function of the cubic theta representation factors, by [*Cubic theta and its Whittaker coefficients*](cubic-theta-and-its-whittaker-coefficients.md), into the exterior spherical values, which produce the coefficient of \(B_m(Z)\), and a component at the places of \(S\). This lesson chooses that component and controls it. At the finite places of \(S\) it is the indicator of a small subgroup; at the complex places it is a Bessel function \(K_{1/3}\), multiplied by a power of the norm and an angular character. Integrated over the set of \(y\in F_S^\times\) of fixed norm \(u\), a **norm sheet**, it becomes a one-variable profile with rapid decay at both ends. A kernel constructed from the Mellin transform of this profile turns it exactly into the Gaussian \(P_G\) of the coefficient family.
 

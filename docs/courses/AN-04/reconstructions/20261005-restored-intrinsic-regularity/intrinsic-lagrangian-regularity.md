@@ -414,4 +414,4 @@ Suppose the endpoint membership held microlocally at \((0,e_1)\). The full-symbo
 
 - [Hörmander IV, §25.1] Lars Hörmander, *The Analysis of Linear Partial Differential Operators IV: Fourier Integral Operators*, Classics in Mathematics, Springer, 2009, reprint of the 1994 edition, e-ISBN 978-3-642-00136-9, [DOI 10.1007/978-3-642-00136-9](https://doi.org/10.1007/978-3-642-00136-9), §25.1, printed pp. 4–10.
 
-*AI-assisted exposition: GPT-6.1 Sol and GPT-6 Astra (OpenAI). Original programme text: CC0 to the extent rights exist; cited human works retain their own terms.*
+*AI-created exposition: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme text: CC0 to the extent rights exist; cited human works retain their own terms.*

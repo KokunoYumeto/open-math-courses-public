@@ -1,6 +1,6 @@
 # Interchanging hyperfunction integration and analytic substitution
 
-*Original exposition and proofs: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Original exposition and proofs: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 Contracting two kernels produces another kernel. To identify its action with two successive actions, integration must commute with an admitted singular product. We prove the stronger underlying fact: noncharacteristic analytic substitution commutes with proper fiber integration. It applies at critical points of the analytic map as well as at regular points.
 

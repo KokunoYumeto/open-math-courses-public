@@ -1,6 +1,6 @@
 # The tensor estimate
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For a moment pair \((V,\varphi)\) and a test function \(f\), the lesson on moment coordinates defined the matrix field \(B=\tau\,D_x^2f\,\tau\), the vector field \(W=\delta_\mu B\) and the function \(u=\delta_\mu W=A(A-1)f\). This lesson proves the inequality of [OpenAI-L, Section 6] between them:
 \[

@@ -1,6 +1,6 @@
 # Coherent returns, reconstruction and accumulated rank
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The labelled tower still contains short cycles and short *bicycles*. The pruning removes them by deleting the vertices of every short bad configuration; it must remove an arbitrarily small fraction of every layer. This is a first-moment count: the expected number of bad configurations rooted in a layer must be much smaller than the layer. The count separates *choices* from *constraints*. Once the labels and heights of a configuration are fixed, two incident evaluations reconstruct the state at each vertex, so the only free choices are a few endpoint bits; the constraints are the conditions that the reconstructed states really are states, with zero inactive coordinates, and these have small probability. This lesson defines the configurations counted first, *coherent returns*, proves that a pattern has at most one realization, and gives the probabilistic tool that multiplies the probabilities of constraints tested at successive source blocks [OpenAI-BCI, Sections 4.1-4.3].
 

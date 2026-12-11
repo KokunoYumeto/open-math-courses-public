@@ -1,6 +1,6 @@
 # The tangent groupoid and deformation to the normal cone
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A pair of nearby points records a displacement. Dividing that displacement by a parameter \(t\) makes its limit a tangent vector. The tangent groupoid organizes this limit so that composition of pairs becomes addition of vectors. Its operator algebra consequently has compact operators at \(t>0\) and functions on the cotangent bundle at \(t=0\). Evaluation at the two ends will give a map from symbol classes to integers.
 

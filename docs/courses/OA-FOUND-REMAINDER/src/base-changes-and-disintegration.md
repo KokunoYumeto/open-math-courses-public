@@ -1,6 +1,6 @@
 # Base changes and disintegration
 
-*Text: GPT-6.1 Sol and GPT-6 Astra (OpenAI). CC0 1.0.*
+*Text: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. CC0 1.0.*
 
 A direct integral describes an operator separately over each point of a measure space. The base itself is encoded by the diagonal multiplication operators. On a standard base, an isomorphism of these diagonal algebras recovers a change of variables outside null sets. After that change of variables, a unitary intertwining the diagonal algebras is a measurable family of fibre unitaries. This gives the precise uniqueness statement for disintegration.
 

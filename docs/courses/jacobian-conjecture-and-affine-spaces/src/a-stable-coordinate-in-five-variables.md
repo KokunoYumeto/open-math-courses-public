@@ -1,6 +1,6 @@
 # A stable coordinate in five variables
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A polynomial \(f\in k[x_1,\ldots,x_n]\) is a **coordinate** if \(k[x_1,\ldots,x_n]=k[f,f_2,\ldots,f_n]\) for some polynomials \(f_2,\ldots,f_n\), and a **one-stable coordinate** if it is a coordinate of \(k[x_1,\ldots,x_n,w]\) for one further variable \(w\). The stable coordinate conjecture asked whether every one-stable coordinate is a coordinate. This lesson shows that the polynomial \(H\) of [A fourfold whose cylinder is affine space](a-fourfold-whose-cylinder-is-affine-space.md) is a one-stable coordinate of \(P=k[p,s,u,F,J]\) which is not a coordinate of \(P\). The complementary coordinates are written down explicitly. They come from a short transfer lemma: a polynomial of the form \(\lambda+d\,(S(\lambda)+ew)\) with \(d\) divisible by \(e\) is a coordinate, with an explicit partner obtained from a difference quotient.
 

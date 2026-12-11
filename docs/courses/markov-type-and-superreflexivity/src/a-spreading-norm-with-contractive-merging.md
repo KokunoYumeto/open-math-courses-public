@@ -1,6 +1,6 @@
 # A spreading norm with contractive merging
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the first of the two main statements: a real Banach space \(X\) that is not superreflexive carries a norm \(N\) on finite sequences that does not change when zeros are inserted, does not increase when neighbouring entries are added up, and whose finite pieces embed in \(X\) almost isometrically. The starting point is a space \(Y\) that is finitely representable in \(X\) and not reflexive. A vector of the bidual that is far from \(Y\) gives a triangular array of vectors and functionals; Ramsey's theorem makes the norms of their combinations independent of the positions; an average over finer and finer subdivisions gives the behaviour under merging.
 

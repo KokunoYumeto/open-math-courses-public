@@ -1,6 +1,6 @@
 # Entropy enrichment
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Sample a point of a walk with bounded steps at a random time, and reduce it modulo many prime factors at once. How uniformly are the residues spread? This lesson proves that a simple random operation spreads them further. Starting from the sampled time, look at a long stretch of the walk ahead, pick one of its distinct differences uniformly at random, and move to one of the two endpoints of that difference. The residues of the new point carry, on average over random coordinates, at least half of the maximal possible entropy plus half of the entropy fraction that the old point had, up to a small error. Iterating the operation at decreasing scales drives the entropy of the residues to almost its maximal value, whatever the starting time.
 

@@ -1,6 +1,6 @@
 # Quadratic mass growth
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(P\) be the separating current of [Taming, compatibility and a separating current](taming-compatibility-and-a-separating-current.md) (Proposition 5.1 there), with trace measure \(\mu\) and fiber measure \(\lambda\) on the bundle \(\mathscr C\) of unit complex-line bivectors. This lesson proves that \(\mu\) of a geodesic ball of radius \(s\) is at most \(Cs^2\), uniformly in the centre: the trace measure is at most two-dimensional, as for the area measure of a surface. The proof tests \(P\) against closed invariant forms built from two radial functions, \(\log\sqrt{s^2+t^2}\) and \(\sqrt{s^2+t^2}\), where \(t\) is the distance to the centre. The closed lift \(B\) of the first lesson makes these forms invariant, and the main work is to show that the correction \(B\) adds only errors of lower order near the centre.
 

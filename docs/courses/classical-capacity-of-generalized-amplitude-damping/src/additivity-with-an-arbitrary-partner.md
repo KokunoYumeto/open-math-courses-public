@@ -1,6 +1,6 @@
 # Additivity with an arbitrary partner
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The one-use estimate of the previous lesson, Lemma 2.1 of [Output entropy of damping blocks](output-entropy-of-damping-blocks.md), holds next to an arbitrary finite-dimensional channel \(\mathcal N\). This lesson uses it to prove that the generalized amplitude-damping channel \(\mathcal A=\mathcal A_{\gamma,\nu}\) is additive with every such partner, for the Holevo information (Theorem 1.1), for the minimum output entropy (Theorem 2.1), and for the regularized Holevo information, hence, under the coding theorem, for the classical capacity (Theorem 3.1). The partner is arbitrary: its own Holevo information need not be additive. The last section computes special cases: ordinary amplitude damping, the symmetry \(\nu\leftrightarrow1-\nu\), the unital channel \(\nu=\frac12\), and the endpoints.
 

@@ -1,6 +1,6 @@
 # Repeated tensor tests
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the central identity \(U=D\): the comparison contraction \(U=L^*R\) between the two relative products equals the unitary \(D=\exp(iX\otimes Y)\) [OAI, Theorem 6.2]. Consequently \(R=LD\): multiplying \(x\in N\) and \(a\in\mathrm B\) in the order \(xa\) is the same as multiplying in the order \(ax\) after letting the bicentralizer flow act on \(a\) by the modular energy of \(x\) (Corollary 1.2). For eigenoperators this is the relation \(xa=\gamma_h(a)x\); the theorem extends it to all of \(N\), whose elements in general have no point spectrum.
 

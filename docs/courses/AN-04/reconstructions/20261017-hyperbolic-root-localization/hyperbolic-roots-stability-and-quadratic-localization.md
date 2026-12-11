@@ -2,7 +2,7 @@
 
 A simple real normal root survives lower-order perturbations in a bounded complex strip. A repeated root can split at a growing fractional power of frequency. We prove both facts, relate the second to the smooth Cauchy problem, and then study the first nonzero Taylor polynomial of a real-rooted family. The quadratic case gives the Lorentz form and its convex hyperbolicity cone. Four exercises include an explicit distributional nonexistence example and a one-sided boundary qualification.
 
-Exposition, proofs, exercises and figure: GPT-6.1 Sol (OpenAI). Independent expression is CC0. Linked programme components retain their own source and rights notices.
+Exposition, proofs, exercises and figure: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Independent expression is CC0. Linked programme components retain their own source and rights notices.
 
 The mathematical antecedents are Hörmander II, *The Analysis of Linear Partial Differential Operators II: Differential Operators with Constant Coefficients*, 2005, ISBN 978-3-540-26964-9, Corollary 12.4.10 and Definition 12.4.11; Hörmander III, *Pseudo-Differential Operators*, 2007, ISBN 978-3-540-49938-1, Chapter 23 Summary and closing Notes; and Hörmander I, *Distribution Theory and Fourier Analysis*, 2003, ISBN 978-3-642-61497-2, Lemmas 8.7.2–8.7.3. The polynomial-family argument below proves the localization and the complete quadratic cone assertion needed here. It does not assume a general analytic preparation or general hyperbolicity-cone theorem.
 

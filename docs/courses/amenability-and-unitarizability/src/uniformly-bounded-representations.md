@@ -1,6 +1,6 @@
 # Uniformly bounded representations
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A representation of a group by bounded invertible operators on a Hilbert space is *uniformly bounded* if the norms of all its operators have a common bound. Every unitary representation is uniformly bounded, and so is every representation of the form \(g\mapsto S\,u(g)\,S^{-1}\) with \(u\) unitary and \(S\) a fixed bounded invertible operator. Day and Dixmier showed in 1950 that for an amenable group nothing else occurs: every uniformly bounded representation is of that form (Theorem 1.2). Dixmier asked whether this property characterizes amenable groups. Ehrenpreis and Mautner found uniformly bounded representations of \(SL_2(\mathbb R)\) that are not similar to unitary ones, and such representations were later found for free groups, hence for every group with a free subgroup of rank two; the survey [Pi] describes this work, and [EM] and [MO] treat further classes of groups. OpenAI proved in September 2026 that the answer is yes for every discrete group [OpenAI-U]:
 

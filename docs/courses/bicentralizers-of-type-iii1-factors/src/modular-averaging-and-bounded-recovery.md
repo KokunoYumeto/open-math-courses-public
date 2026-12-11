@@ -1,6 +1,6 @@
 # Modular averaging and bounded recovery
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(\varphi\) be a faithful normal state on a von Neumann algebra \(M\), with standard vector \(\xi\) and modular operator \(\Delta\). A vector of \(L^2(M)\) whose spectral measure for \(\log\Delta\) sits near a point \(s\) behaves like an approximate eigenvector, and the elements \(w\in M\) with \(w\xi\) of this kind almost satisfy \(\varphi w=e^sw\varphi\). The difficulty is that such vectors \(w\xi\) need not come from elements \(w\) of bounded norm. This lesson proves the bounded recovery theorem of [OpenAI-recovery]: when the centralizer of \(\varphi\) is trivial, a positive averaged quantity \(\|TU_th\|^2\) on narrow spectral bands, for any bounded operator \(T\), is already witnessed by elements of \(M\) of uniformly bounded norm with spectral support in comparable bands. The proof averages along the modular group, uses random phases to control fourth moments, truncates in the polar decomposition as Haagerup and Musat do [HM], and restores the spectral band with a Fourier filter.
 

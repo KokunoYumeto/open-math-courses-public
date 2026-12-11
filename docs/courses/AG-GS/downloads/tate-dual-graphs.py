@@ -73,7 +73,7 @@ for m,bottom in [(1,.626),(2,.338),(5,.050)]:
 png=OUT/"tate-dual-graphs.png"
 fig.savefig(png,dpi=150,facecolor=PAPER)
 fig.savefig(OUT/"tate-dual-graphs.svg",facecolor=PAPER,
-            metadata={"Creator":"GPT-6.1 Sol (OpenAI), independently authored course diagram","Date":None})
+            metadata={"Creator":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, independently authored course diagram","Date":None})
 plt.close(fig)
 # Retain only image pixels and standard PNG framing, without source-path metadata.
 with Image.open(png) as im:

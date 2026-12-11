@@ -150,7 +150,7 @@ Choose a basis \(X_1,\ldots,X_d\) of \(\mathfrak h^0_p\) from the union of the s
 
 The human construction source is Hideki Ozeki, [*Infinitesimal Holonomy Groups of Bundle Connections*, the freely accessible full paper, Nagoya Mathematical Journal 10 (1956), 105–123](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D679899223A1E8A85B5F7D4802C0C866/S002776300000012Xa.pdf/infinitesimal-holonomy-groups-of-bundle-connections.pdf), Sections 3–4. The subgroup construction and curvature-generation prerequisites are supplied by the exact earlier programme proofs named above. Our normalization of exterior differentiation gives (A.9). No onward reference in that paper substitutes for a proof here.
 
-New exposition and proof details: GPT-6 Astra (OpenAI), October 2026, CC0 1.0. No source prose, page image or source PDF is reproduced in the reading edition.
+New exposition and proof details: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0. No source prose, page image or source PDF is reproduced in the reading edition.
 
 ## B. When infinitesimal information determines holonomy
 
@@ -278,7 +278,7 @@ equal \(H^{\mathrm{loc}}_p\). By A.5 they generate \(H^0_p\), proving
 the conclusion. This argument does not assume constant infinitesimal
 dimension. \(\square\)
 
-The human source is Ozeki's [freely accessible full paper](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D679899223A1E8A85B5F7D4802C0C866/S002776300000012Xa.pdf/infinitesimal-holonomy-groups-of-bundle-connections.pdf), Section 5 and Proposition 2 in Section 4. The coefficient ODE, analytic continuation and all prerequisites used above have their complete proofs here or at the exact programme locators stated above. New exposition and proof details: GPT-6 Astra (OpenAI), October 2026, CC0 1.0.
+The human source is Ozeki's [freely accessible full paper](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D679899223A1E8A85B5F7D4802C0C866/S002776300000012Xa.pdf/infinitesimal-holonomy-groups-of-bundle-connections.pdf), Section 5 and Proposition 2 in Section 4. The coefficient ODE, analytic continuation and all prerequisites used above have their complete proofs here or at the exact programme locators stated above. New exposition and proof details: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0.
 
 ## C. Three tests on a circle bundle
 
@@ -399,7 +399,7 @@ all these loops contract in the plane. The full and restricted
 groups are therefore \(U(1)\). This supplies the same separation
 with a compactly supported smooth potential. \(\square\)
 
-These calculations use the complete abelian-transport proof in Connections E.1, the smooth flat factor in Local tools 0.5, and the programme's curvature-generation theorem, with the exact locators given in each solution. New exposition and examples: GPT-6 Astra (OpenAI), October 2026, CC0 1.0.
+These calculations use the complete abelian-transport proof in Connections E.1, the smooth flat factor in Local tools 0.5, and the programme's curvature-generation theorem, with the exact locators given in each solution. New exposition and examples: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0.
 
 ## D. Covering spaces with all lifting prerequisites
 

@@ -1,6 +1,6 @@
 # Semicircular elements on the full Fock space
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The first four lessons proved that \(L(\mathbb F_n)\cong L(\mathbb F_{n+1})\) for \(n\ge3\). The remaining lessons prove that \(L(\mathbb F_2)\cong L(\mathbb F_3)\) as well, so that all free group factors of finite rank \(n\ge2\) are isomorphic; this is the main theorem of [OAI]. The route is Voiculescu's computation of a corner of a free group factor: for a projection \(p\) of trace \(\frac12\), \(pL(\mathbb F_n)p\cong L(\mathbb F_{4n-3})\) (last lesson). With \(n=2\) and \(n=3\) the corners are \(L(\mathbb F_5)\) and \(L(\mathbb F_9)\), which are isomorphic by the rank step, and a II₁ factor is determined by any of its corners of trace \(\frac12\).
 

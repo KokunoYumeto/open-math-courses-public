@@ -1,6 +1,6 @@
 # Crossed products by integers and real numbers: Fourier coordinates and mapping tori
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A discrete action has an implementing unitary inside a unital crossed product. A flow has a unitary group in the multiplier algebra, whose Fourier functional calculus supplies the corresponding generators. When a flow is periodic, its real crossed product can be unfolded into a family of compact-group crossed products with twisted endpoints. We will construct that family, prove it fills the mapping torus, and use translation on the real line to prepare the Wiener–Hopf extension.
 

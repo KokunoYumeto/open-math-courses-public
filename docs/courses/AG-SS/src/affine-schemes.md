@@ -1,6 +1,6 @@
 # Affine schemes
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text: CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text: CC0 1.0.*
 
 The prime spectrum records where algebraic equations vanish. Its structure sheaf records which fractions are available near those points. This turns a ring into a locally ringed space, and turns a module into a sheaf with the same localization behaviour. The central result is that every quasi-coherent module on this space comes from a single module over the ring.
 

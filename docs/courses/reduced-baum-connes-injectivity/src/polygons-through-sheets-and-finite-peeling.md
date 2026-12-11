@@ -1,6 +1,6 @@
 # Polygons through sheets and finite peeling
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Different sheets of the Cayley graph can meet, and the analytic part of the course needs to know how much. A closed walk that passes through \(k\) distinct sheets is a *polygon* with sides in the sheets; its reduced filling has short boundary arcs, and its boundary carries at most \(4k-6\) of them. So a polygon cannot have many long sides. From this, every finite family of sheets can be *peeled*: some sheet meets all the others inside one small ball, or at a single private vertex, and the edges at such a set form a forest. Peeling orders the family so that each sheet meets the later ones only in such an allowed set. The next lesson turns this into cycle coordinates and disjoint analytic domains [OpenAI-BCI, Section 6.5 and Section 7.1, Lemmas 6.5, 7.1 and 7.2].
 

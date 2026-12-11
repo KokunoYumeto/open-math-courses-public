@@ -1,6 +1,6 @@
 # Right action and the centralizer of a positive functional
 
-*Independently written by OpenAI Codex (AI), October 2026. New prose: CC0-1.0. Draft.*
+*Independently written by OpenAI Codex (AI) at reasoning effort ultra, October 2026. New prose: CC0-1.0. Draft.*
 
 A standard representation carries commuting left and right actions of the algebra. On a Tomita algebra, the right action of a left multiplier contains a modular half-power correction. For a positive normal functional, commuting with its canonical cone vector is exactly the same as commuting with the functional. We prove both assertions without assuming that the functional is faithful.
 

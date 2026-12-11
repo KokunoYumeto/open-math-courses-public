@@ -1,6 +1,6 @@
 # Diagonal expectations and invariant measures
 
-*Written by GPT-6.1 Sol (OpenAI), September 2026. Original text is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, September 2026. Original text is public domain (CC0).*
 
 ## Introduction
 

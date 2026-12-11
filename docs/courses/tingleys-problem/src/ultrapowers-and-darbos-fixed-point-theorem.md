@@ -1,6 +1,6 @@
 # Ultrapowers and Darbo's fixed-point theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson supplies two general tools for the proof of Tingley's theorem [OpenAI-T, Section 3 and Appendix A]. The first is the ultrapower of a normed space, a limit construction in which a supremum over sequences becomes a value at one point; with it, a surjective sphere isometry of positive defect yields one whose defect is attained (Proposition 3.1). The second is Darbo's fixed-point theorem: a continuous self-map of a closed bounded convex subset of a Banach space that strictly decreases Kuratowski's measure of noncompactness has a fixed point (Theorem 6.1). It is deduced from Schauder's theorem for compact convex sets, which in turn follows from Brouwer's theorem.
 

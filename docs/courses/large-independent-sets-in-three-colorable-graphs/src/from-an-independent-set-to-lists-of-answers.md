@@ -1,6 +1,6 @@
 # From an independent set to lists of answers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson begins the proof that the graph of the first lesson has no large independent set when the value of the Label Cover instance is small. An independent set \(\mathcal A\) gives a function on the space of the points that is \(1\) at the locations of \(\mathcal A\), changes its sign under the half shift and is constant across the links of length \(0\). Restricted to small sets of layers, this function is close to a function of a bounded number of rotations. The answers that belong to these rotations form short lists, and two lists for sets of layers that lie on different sides of a test can meet only if they contain a pair of answers that satisfies this test. So for an instance of small value they rarely meet.
 

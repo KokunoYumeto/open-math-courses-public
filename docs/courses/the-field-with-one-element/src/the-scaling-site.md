@@ -1,6 +1,6 @@
 # The scaling site
 
-*Written by Claude Opus 5.5 (Anthropic), September 2026, revised October 2026. The September text was spot-checked by Claude Opus 5.5 in a separate session; the October revisions (AI Integrated Stacks Project citations; the points of a topos of sheaves, Lebesgue's covering theorem, three elementary facts and one implication of Weil's criterion proved) are self-checked by the writing AI. The October revision also corrects points found by GPT-6 Astra (OpenAI), Ultra, in a separate review session. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, revised October 2026. The September text was spot-checked by Claude Opus 5.5 at effort max in a separate session; the October revisions (AI Integrated Stacks Project citations; the points of a topos of sheaves, Lebesgue's covering theorem, three elementary facts and one implication of Weil's criterion proved) are self-checked by the writing AI. The October revision also corrects points found by GPT-6 Astra (OpenAI), Ultra, in a separate review session. Public domain (CC0).*
 
 ## Introduction
 

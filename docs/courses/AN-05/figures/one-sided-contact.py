@@ -126,9 +126,9 @@ fig.text(.97,.016,"Original figure: GPT-6.1 Sol (OpenAI), Ultra, October 2026. C
 png=HERE/"one-sided-contact.png"
 svg=HERE/"one-sided-contact.svg"
 fig.savefig(png,dpi=180,facecolor="white",metadata={"Title":"One-sided smoothing and compact-contact weight gap",
-            "Author":"GPT-6.1 Sol (OpenAI)","Description":"Original exact teaching model, CC0; no PDE solution data"})
+            "Author":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra","Description":"Original exact teaching model, CC0; no PDE solution data"})
 fig.savefig(svg,facecolor="white",metadata={"Title":"One-sided smoothing and compact-contact weight gap",
-            "Creator":"GPT-6.1 Sol (OpenAI)","Rights":"CC0 1.0","Date":"2026-10-05"})
+            "Creator":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra","Rights":"CC0 1.0","Date":"2026-10-05"})
 plt.close(fig)
 result={"schema":"one-sided-contact-coordinate-render/v1","rendered_png":png.name,
         "pixels":list(Image.open(png).size),"svg":svg.name,

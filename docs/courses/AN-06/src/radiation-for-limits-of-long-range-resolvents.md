@@ -1,6 +1,6 @@
 # Radiation for limits of long-range resolvents
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 
 **Working question: Which directional information survives a resolvent graph limit?** Weak endpoint bounds permit persistent shell mass, so they do not by themselves select an outgoing wave. Symbols vanishing on the outgoing normal bundle test the unwanted directions. Their action lies in the vanishing-tail space after the graph limit, providing a radiation statement compatible with the full-order rough perturbation.

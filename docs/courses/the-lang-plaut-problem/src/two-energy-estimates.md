@@ -1,6 +1,6 @@
 # Two energy estimates
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 We continue the proof by contradiction of [Lipschitz sheets and a lexicographic maximum](lipschitz-sheets-and-a-lexicographic-maximum.md): \(f:S\to\mathbb R^k\) satisfies (2.1) there, and \(K\), \(A\), \(B\) are defined by its sheets. Near a good point where the derivative columns of a sheet \(F\) have squared lengths close to \((A,B)\), we add one coordinate \(re_{j,i}\) at a fresh fine level \(j\) and obtain new sheets \(F_1,\dots,F_N\), each within \(Dr\) of \(F\) on its strips. This lesson shows that their derivatives are close to that of \(F\) in mean square, in a rectangle \(Q\) tiled by period blocks of the strips at level \(j\) (Proposition 2.1) [OpenAI-L, Section 4]. Two features of the strips are used: a horizontal strip of colour \(i\) crosses the whole rectangle, so \(F_i-F\) can be integrated along its full width; and the vertical strips of level \(j\) are \(n\) times wider than the horizontal ones, so that integrating across one of them already gives an error of order \(1/n\). The horizontal estimate comes with the factor \(n^2\), which the lesson [Crossings and the Lang–Plaut problem](crossings-and-the-lang-plaut-problem.md) needs because the horizontal lines it uses are \(n\) times longer than the vertical ones.
 

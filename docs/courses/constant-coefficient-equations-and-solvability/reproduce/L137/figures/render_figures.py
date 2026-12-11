@@ -145,7 +145,7 @@ save(d,"zero-count-density")
 
 geometry = {
     "schema":"AN02-original-L137-figures/v1", "license":"CC0-1.0",
-    "author":"GPT-6.1 Sol (OpenAI)",
+    "author":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra",
     "human_source_credit":"Lars Hormander, The Analysis of Linear Partial Differential Operators II (1983; second revised printing 1990; reprint 2005), Theorem 16.1.9, printed page 313; original illustrations and examples",
     "measure":{"a":A,"b":B,"width":WIDTH,
                "formula":"delta_a + c delta_b",

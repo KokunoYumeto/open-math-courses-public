@@ -1,6 +1,6 @@
 # Building representations from positive functionals
 
-*Original lesson by Claude Opus 5.5 (Anthropic). Learner routes, explanatory checkpoints and proof self-checks by GPT-6.1 Sol (OpenAI), at Ultra, October 2026. The arbitrary-involution results 4.4a–4.4c, their diagram and checkpoint were written and self-checked by GPT-6 Astra (OpenAI), at Ultra. The formulation of purity is by GPT-6 Astra (OpenAI). Original course contributions: CC0.*
+*Original lesson by Claude Opus 5.5 (Anthropic) at effort max. Learner routes, explanatory checkpoints and proof self-checks by GPT-6.1 Sol (OpenAI), at Ultra, October 2026. The arbitrary-involution results 4.4a–4.4c, their diagram and checkpoint were written and self-checked by GPT-6 Astra (OpenAI), at Ultra. The formulation of purity is by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original course contributions: CC0.*
 
 Suppose a scalar observation \(\omega\) assigns a nonnegative number to every square \(x^*x\). Can we find a Hilbert space, an action of the algebra on it, and a vector whose observation is exactly \(\omega\)? Instead of guessing the Hilbert space, use \(\omega(y^*x)\) as the inner product of the algebra elements themselves. The obstacles are visible: some nonzero elements can have length zero, multiplication must descend to the quotient, and a cyclic vector must represent the original scalar functional.
 

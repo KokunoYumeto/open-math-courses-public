@@ -1,6 +1,6 @@
 # Imprimitivity bimodules and Morita equivalence
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A matrix algebra and its coefficient algebra are usually different algebras, but their Hilbert-module theories are connected by a rectangular module. Strong Morita equivalence abstracts that connection. Its implementing module has two full inner products, and each inner product turns a vector pair into an operator on the other side. The resulting compatibility identifies one algebra with the compact operators of the module.
 

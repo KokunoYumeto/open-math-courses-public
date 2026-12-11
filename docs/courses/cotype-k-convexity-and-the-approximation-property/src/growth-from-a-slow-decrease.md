@@ -1,6 +1,6 @@
 # Growth from a slow decrease
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the key step of the decay theorem (Lemma 2.1): if the Walsh norms of an operator decrease slowly between the indices \(n-2m\) and \(n\), then the Walsh norm at index \(2(n-2m)\), almost twice as large, is still comparable to the one at \(n\). The proof turns a Walsh test into three bounded scalar functions to which the coefficient lemma of [A Fourier coefficient of binary rank two](a-fourier-coefficient-of-binary-rank-two.md) applies; a coefficient of binary rank \(k\ge2\) then produces a Walsh test with \(k\) independent factors. To make the scalar functions depend only on sign matrices, the vectors of the Walsh test are replaced by *frames*, linearly independent tuples, on which the general linear group over \(\mathbb F_2\) acts transitively with prescribed pairings (Lemma 1.1).
 

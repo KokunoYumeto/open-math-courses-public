@@ -1,6 +1,6 @@
 # The Zarankiewicz formula
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves Zarankiewicz's formula \(\operatorname{cr}(K_{m,n})=d_md_n\) [OpenAI-B, Theorem 1.1]. The upper bound is Zarankiewicz's drawing, Proposition 4.1 of [Drawings and crossing numbers](drawings-and-crossing-numbers.md). For the lower bound with \(n=2s+1\) odd, the form \(J\) of a normal drawing is cut into \(n\times n\) blocks, one for each pair of vertices of the first class. A linear map built from interpolation weights sends each block to an \(s^2\times s^2\) matrix: diagonal blocks become invertible, an off-diagonal block becomes a matrix whose rank is at most the number of crossings between two stars, and the cycle pairing of [Signed crossings and cycles](signed-crossings-and-cycles.md) gives the images the form \(X_i-Y_k\). The rank inequality of [An intersection inequality for subspaces](an-intersection-inequality-for-subspaces.md) then counts the crossings. Even \(n\) follows by deleting vertices.
 

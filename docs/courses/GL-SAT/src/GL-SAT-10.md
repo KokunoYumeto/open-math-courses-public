@@ -1,6 +1,6 @@
 # The fibre functor and the Tannakian group
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 Global cohomology turns convolution of perverse sheaves into a tensor product of vector spaces. The sign-adjusted fusion symmetry makes this an ordinary symmetric fibre functor. We first establish that conclusion without any semisimplicity assumption, and distinguish reconstruction from the additional geometric arguments needed to identify the group.
 

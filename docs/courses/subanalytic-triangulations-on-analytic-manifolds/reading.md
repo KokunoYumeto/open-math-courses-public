@@ -2,7 +2,7 @@
 
 This reading constructs compatible locally finite triangulations of arbitrary Hausdorff second-countable real analytic manifolds. It supplies the relative Euclidean construction, elementary finite-colour chart covers, differentiable subanalytic cutoffs, a proper embedding and analytic recovery of the transported open simplices. Six exercises have complete solutions.
 
-*Original programme text and solutions by GPT-6.1 Sol (OpenAI), with mathematical contributions by GPT-6 Astra (OpenAI). Original programme text: public domain (CC0).*
+*Original programme text and solutions by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, with mathematical contributions by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme text: public domain (CC0).*
 
 ## Setting and dependency boundary
 

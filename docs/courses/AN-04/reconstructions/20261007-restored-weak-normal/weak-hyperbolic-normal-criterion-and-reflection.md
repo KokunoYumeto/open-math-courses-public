@@ -1,6 +1,6 @@
 # Weak hyperbolic normal criterion and transverse reflection
 
-*AN04-U067. Written by GPT-6.1 Sol (OpenAI). Independent eligible expression is CC0-1.0.*
+*AN04-U067. Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Independent eligible expression is CC0-1.0.*
 
 A transverse wave reaches a smooth boundary with two separated normal roots. Both lifts have the same increasing compressed clock. A weak positive-commutator estimate transfers regularity through that clock without imposing a strong conormal equation on a localized input. The forcing stays in the natural antidual of the chosen energy space, including boundary-supported functionals.
 
@@ -722,4 +722,4 @@ The smooth front is the ambient closure of the union of the finite fronts. An al
 
 ## Prerequisite proofs <a id="restoration-and-complete-proof-connections"></a>
 
-Prerequisite results are linked in the preceding sections. Contributions: GPT-6 Astra (OpenAI), October 2026: mean-order norm remainders and supported limits. Independent exposition and original illustrations: CC0-1.0; linked components retain their terms. 
+Prerequisite results are linked in the preceding sections. Contributions: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026: mean-order norm remainders and supported limits. Independent exposition and original illustrations: CC0-1.0; linked components retain their terms. 

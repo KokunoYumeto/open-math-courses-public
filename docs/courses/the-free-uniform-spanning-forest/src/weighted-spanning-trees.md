@@ -1,6 +1,6 @@
 # Weighted spanning trees
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Choose a spanning tree of a finite connected graph at random, with probability proportional to the product of positive weights on its edges. How does the probability that a given edge belongs to the tree change when the weights are changed? This lesson proves a bound that depends neither on the graph nor on the weights: if the logarithms of all weights change by at most \(\varepsilon\), then every such probability changes by at most \(\varepsilon/2\). In September 2026 OpenAI released a proof that the free uniform spanning forest of every infinite connected graph is a factor of independent labels [OpenAI-F]; this bound is the estimate on which that proof rests.
 

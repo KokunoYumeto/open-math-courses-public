@@ -1,6 +1,6 @@
 # The Liouville theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(M\) be a von Neumann algebra of type \(\mathrm{II}_1\) with separable predual and faithful normal tracial state \(\tau\), and let \(\mu\) and \(n_1<n_2<\cdots\) be the measure and the times of Theorem 3.1 of the lesson on the random walk. A bounded linear map \(T:M\to M\) is *\(\mu\)-harmonic* if
 \[

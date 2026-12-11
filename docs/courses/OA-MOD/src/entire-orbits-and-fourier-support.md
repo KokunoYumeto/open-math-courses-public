@@ -124,7 +124,7 @@ Both endpoint frequencies occur, and the bound is attained at every height. No s
 
 ![The coordinate frequencies are minus two and two. Their maximum modulus is exp of twice the absolute imaginary height.](assets/exponential-type-sharpness.png)
 
-Original illustration: OpenAI Codex (AI). The two coordinate atoms and
+Original illustration: OpenAI Codex (AI) at reasoning effort ultra. The two coordinate atoms and
 three modulus curves are the exact example (PW.10); the lower axis uses
 a logarithmic scale. Reproducible source:
 render-exponential-type-sharpness.py.

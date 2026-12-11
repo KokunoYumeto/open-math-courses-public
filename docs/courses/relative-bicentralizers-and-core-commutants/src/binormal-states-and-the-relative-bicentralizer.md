@@ -1,6 +1,6 @@
 # Binormal states and the relative bicentralizer
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(M\) act standardly on \(H=L^2(M)\). A state \(\Phi\) of \(B(H)\) is *binormal* if its restrictions to \(M\) and to \(M'\) are normal. Such a state need not be normal. Marrakchi proved that a binormal state is the vector state of a vector in the \(L^2\) space of an ultrapower of \(A\mathbin{\bar\otimes}M\), with \(A\) abelian, when \(M\) is finite or semifinite, and for general \(M\) when the state is concentrated at the point \(1\) of the spectrum of a relative modular operator [M1, Theorems 2.1, 2.4 and 2.9]. For an inclusion \(N\subset M\) with expectation this yields the identity
 \[

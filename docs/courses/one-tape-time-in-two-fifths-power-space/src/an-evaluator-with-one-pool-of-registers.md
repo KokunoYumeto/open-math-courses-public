@@ -1,6 +1,6 @@
 # An evaluator with one pool of registers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Suppose that many words of \(d\) bits are defined one from another by rules, and that one of them is wanted. The direct way computes a word from its dependencies and keeps each dependency in storage while the next one is computed; along a chain of dependencies this needs many words of storage at once. The evaluator of this lesson needs three registers in all, however long the chains are. A procedure adds the wanted word to one register and gives all other registers back as it found them, whatever they contained. So a caller can leave its own intermediate results in the registers while a callee uses the same registers. The idea is due to J. Cook and I. Mertz; the form given here, with its second kind of rule and its count of the stack, is from [OpenAI-S].
 

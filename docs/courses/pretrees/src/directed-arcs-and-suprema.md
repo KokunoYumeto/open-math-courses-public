@@ -1,6 +1,6 @@
 # Directed arcs and suprema
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An arc of a pretree with a chosen direction runs towards something: towards its last point if it has one, and otherwise towards a place that may or may not be a point of the pretree. This lesson makes this precise in two ways. First, every directed arc \(A\) defines a flow, \(\operatorname{flow}(A)\), which is the flow towards the last point if there is one (Proposition 2.4). Two directed arcs that share a final part define the same flow, and conversely two directed arcs that meet and define the same flow share a final part (Lemmas 2.3 and 2.6). Second, a point \(b\) is a *supremum* of a directed arc if the arc ends at \(b\) or runs up to \(b\) without reaching it. The main result (Theorem 4.3) says that a pretree is complete, in the sense that every arc is an interval, exactly when every directed arc has a supremum.
 

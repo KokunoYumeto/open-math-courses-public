@@ -1,6 +1,6 @@
 # Divisor sums and primes in progressions
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The weights of [Prime gaps and adjacent intervals](prime-gaps-and-adjacent-intervals.md) are built from smooth divisor sums: Möbius-weighted sums over divisors of the shifted integers \(m+b\), cut off smoothly at a small power of \(X\). Their moments are averages over \(X<m\le2X\) of products of such sums, sometimes multiplied by \(\vartheta(m+a)\), which detects a prime at a further shift \(a\). This lesson replaces every such average by an explicit finite sum, the density sum, with an error smaller than any fixed power of \(1/\log X\). Without the prime factor the replacement is elementary counting in residue classes. With it, the replacement is an application of the Bombieri–Vinogradov theorem, extended here to intervals with moving endpoints and to moduli weighted by \(K^{\omega(q)}\).
 

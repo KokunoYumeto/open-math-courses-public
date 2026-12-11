@@ -72,7 +72,7 @@ save(d,"usc-supremum")
 
 geometry = {
     "schema":"AN02-original-L132-figures/v1", "license":"CC0-1.0",
-    "author":"GPT-6.1 Sol (OpenAI)",
+    "author":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra",
     "human_source_credit":"Lars Hörmander, The Analysis of Linear Partial Differential Operators II (1983; second revised printing 1990; reprint 2005), section 16.1, Lemma 16.1.3 and Corollary 16.1.5; original illustrations and disk example",
     "poisson":{
         "dimension":2, "domain":"open unit disk", "boundary":"(cos(theta),sin(theta))",

@@ -1,6 +1,6 @@
 # Entire growth and convex real carriers
 
-*Exposition, proofs and exercises: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Exposition, proofs and exercises: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 An entire Fourier–Laplace transform can grow faster than every polynomial on the real axes and still represent a compactly carried analytic functional. The appropriate estimate allows every positive exponential error. We construct the functional by rotating Laplace contours, recover all its moments, and determine its convex real carrier. A support function records a convex hull; an example shows why it cannot record holes in a nonconvex set.
 

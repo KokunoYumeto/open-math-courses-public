@@ -1,6 +1,6 @@
 # Hilbert C*-modules
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A Hilbert space measures the interaction of two vectors by a complex number. A Hilbert C*-module measures it by an element of a C*-algebra. When that algebra is \(C_0(X)\), the inner product records a separate measurement at each point of \(X\). For a noncommutative algebra, the same axioms still give a useful norm, a completion, and positive matrices of inner products. They do not give all the orthogonal decompositions available in Hilbert spaces.
 

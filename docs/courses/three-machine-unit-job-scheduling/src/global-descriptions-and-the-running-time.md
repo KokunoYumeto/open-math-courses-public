@@ -1,6 +1,6 @@
 # Global descriptions and the running time
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The construction of the previous four lessons is valid at every node (Proposition 4.1 of [Boundary invariants](boundary-invariants.md)). This lesson turns it into a bounded-description hierarchy, which proves the structure theorem (Theorem 4.3 of [Descriptions and a dynamic program](descriptions-and-a-dynamic-program.md)). Every child is described as a subset of *all* of \(J\), without intersecting with a description of its parent; this is what keeps the formulas of bounded size at every depth. Every mark receives a description of the jobs before it. The lesson ends with the running time and with the places where the number of machines enters.
 

@@ -1,6 +1,6 @@
 # Weights, purity and semisimplicity over finite fields
 
-*AI-generated exposition by GPT-6.1 Sol and GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*AI-generated exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 There are three different questions behind the word purity. What sizes can Frobenius eigenvalues have? How do those sizes change with cohomological degree? Which extensions disappear when Frobenius is forgotten? A punctured line, a unipotent matrix and a singular projective curve separate these questions. We will use their calculations to organize the weight theorems and then derive the perverse consequences.
 

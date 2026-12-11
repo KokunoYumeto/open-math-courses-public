@@ -1,6 +1,6 @@
 # Six and ten labels
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [Supports at equality](supports-at-equality.md) showed that an admissible map on the lines of \(\mathbb R^k\) with \(N_k\) labels has a support complex whose facets have \(k\) labels and form a cycle modulo two. This lesson turns that information into a contradiction for \(k=4\), \(N_4=10\), by finite combinatorics. For \(k=3\) the triangles of a six-label complex form a rigid configuration, a *six-label triangle system* (Section 1). In a ten-label complex, the six labels outside each tetrahedron carry such a system, and moving from a tetrahedron to a neighbouring one transports these systems along transpositions of labels; the rigidity of six-label systems then forces the tetrahedra into a block pattern that cannot close up (Section 2). Section 3 assembles the counterexample to Borsuk's conjecture in dimension nine and in every higher dimension.
 

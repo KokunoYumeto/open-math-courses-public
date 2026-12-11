@@ -50,9 +50,9 @@ with tempfile.TemporaryDirectory(prefix="an02-own260-mpl-") as cfg:
     bx.legend(loc="upper right",fontsize=9);bx.grid(alpha=.2)
     fig.tight_layout(w_pad=2.3)
     fig.savefig(OUT/"gaussian-sources-and-distant-tails.png",dpi=165,
-                metadata={"Author":"GPT-6.1 Sol (OpenAI)"})
+                metadata={"Author":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra"})
     fig.savefig(OUT/"gaussian-sources-and-distant-tails.svg",
-                metadata={"Creator":"GPT-6.1 Sol (OpenAI)"})
+                metadata={"Creator":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra"})
     plt.close(fig)
 geometry=dict(precision_decimal_digits=90,q="32",
     operator="Two-variable Laplacian with an additional analytic parameter;epsilon=0",

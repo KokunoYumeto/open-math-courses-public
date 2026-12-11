@@ -1,6 +1,6 @@
 # A full cone in a tensor power
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(D\) be a nonzero unital C\*-algebra without characters. This lesson finds, in a finite maximal tensor power \(P\) of \(D\), a full element \(w\) with \(w^2=0\) (Lemma 2.4), and turns it into a unital homomorphism from the matrix cone
 \[

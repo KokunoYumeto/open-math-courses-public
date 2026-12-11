@@ -1,6 +1,6 @@
 # Combining the long-range resolvent estimates
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 
 **Working question: Which error remains after the two frequency estimates are combined?** The off-energy inverse and the near-energy commutator control complementary frequency regions. The rough short-range term still has to map between their weighted spaces. Symmetry gives a second map from the first, and absorption removes a weaker exterior norm while retaining a compact interior observation. That retained observation explains why this estimate alone does not exclude eigenvalues.

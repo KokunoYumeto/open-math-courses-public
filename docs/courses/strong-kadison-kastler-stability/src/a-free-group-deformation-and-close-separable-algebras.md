@@ -1,6 +1,6 @@
 # A free-group deformation and close separable algebras
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [Convergent sequences and a relative tensor norm](convergent-sequences-and-a-relative-tensor-norm.md) reduced Theorem 2.3 of [Close operator algebras](close-operator-algebras.md) to a construction inside one Hilbert space \(L\): a unital C\*-algebra \(D\) with trivial center, and two unital subalgebras \(P,Q\subseteq D\), conjugate by a unitary close to \(I\), such that \(P\) has the spatial tensor-norm identity relative to \(D\) and \(Q\) does not. This lesson carries out the construction with the free group on countably many generators and so proves Theorem 2.3 [OpenAI-289b, Sections 3 to 5].
 

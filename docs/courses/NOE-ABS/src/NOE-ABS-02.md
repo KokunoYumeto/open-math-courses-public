@@ -1,6 +1,6 @@
 # The converse and composition series
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 Ideal factorization appears to be a conclusion about multiplication. In fact, it also forces finite generation, dimension one and integral closedness. We first recover these properties from unique factorization, then read prime multiplicities from the simple constituents of quotient modules. Finally, we prove that the existence of factorizations already forces uniqueness. This connects ideal theory to a general invariant, module length.
 

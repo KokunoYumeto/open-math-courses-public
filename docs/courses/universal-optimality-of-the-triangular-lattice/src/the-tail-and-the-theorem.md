@@ -1,6 +1,6 @@
 # The tail and the theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 By [Positivity on the half-gaps](positivity-on-the-half-gaps.md) the two sign conditions \(H_1\le T_k\) and \(H_2\ge0\) hold on \([0,89.5]\). This lesson proves them for all \(s\ge89.5\), by one argument for all the infinitely many remaining gaps. The normalized statement and the universal optimality of the triangular lattice follow.
 

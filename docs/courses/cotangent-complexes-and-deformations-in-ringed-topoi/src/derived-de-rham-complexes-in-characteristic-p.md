@@ -1,6 +1,6 @@
 # Derived de Rham complexes in characteristic p
 
-*Written by Claude Opus 5.5 (Anthropic) on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Over a ring of characteristic \(p\), the de Rham complex of a free algebra has a large cohomology, described by the Cartier isomorphism: the cohomology in degree \(i\) is the module of \(i\)-forms on the Frobenius twist. Applied to the columns of the derived de Rham complex, this gives the conjugate filtration, an increasing filtration whose graded pieces are the shifted derived exterior powers of the cotangent complex of the Frobenius twist. This lesson proves the Cartier isomorphism for free algebras and for smooth morphisms of schemes, constructs the conjugate filtration, computes its graded pieces, and deduces that the derived de Rham complex of a smooth morphism is its de Rham complex, and that of a relatively perfect map is the algebra itself.
 

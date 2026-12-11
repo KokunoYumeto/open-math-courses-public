@@ -1,6 +1,6 @@
 # The double commutant theorem
 
-*Originally written by Claude Opus 5.5 (Anthropic), September 2026, with a separate historical AI spot-check. GPT-6.1 Sol (OpenAI), at the Ultra setting, read, replayed and revised the full lesson and all eight original solutions, supplied the probability-product and polar-limit arguments, and compared the exact programme prerequisites, October 2026. Public domain (CC0).*
+*Originally written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, with a separate historical AI spot-check. GPT-6.1 Sol (OpenAI), at the Ultra setting, read, replayed and revised the full lesson and all eight original solutions, supplied the probability-product and polar-limit arguments, and compared the exact programme prerequisites, October 2026. Public domain (CC0).*
 
 This lesson proves von Neumann's double commutant theorem and builds the first tools that rest on it. Let \(M\) be a \(*\)-algebra of operators on a Hilbert space \(H\). The theorem says that \(M\) is dense in its bicommutant \(M''\) for each of the six usual operator topologies, once the projection onto the subspace \([MH]\) is split off. In particular, a nondegenerate \(*\)-algebra satisfies \(M=M''\) exactly when it is closed in one of these topologies. So an algebraic condition and a topological condition describe the same algebras, the von Neumann algebras, and later lessons use both descriptions.
 

@@ -1,6 +1,6 @@
 # Recovery from four values
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(F\) assign to every real number a set of natural numbers. Suppose that \(F\) is a Borel function, that it takes every value at most countably often, and that the value at a sum is computable from the values at the summands. No relation between a real number \(x\) and the set \(F(x)\) is assumed: \(F(x)\) need not compute the cut of \(x\). This lesson proves that nevertheless an irrational number \(t\) can be computed from four values of \(F\), at arguments that are formed from \(t\) and two auxiliary real numbers \(u,v\), for all pairs \((u,v)\) outside a meager set.
 

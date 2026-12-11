@@ -1,6 +1,6 @@
 # Roth's theorem and its consequences
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; sections 6–8 by Claude Opus 5.5 (Anthropic). Self-checked by the writing AI. Original material is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; sections 6–8 by Claude Opus 5.5 (Anthropic) at effort max. Self-checked by the writing AI. Original material is public domain (CC0).*
 
 The two previous lessons supply opposite index bounds. An integer polynomial can have large index at an algebraic point, with height exponential in its degree. At rational points with separated denominators and degrees, that height forces its index to be small. Good approximation would make all the low-weight derivatives too small to be nonzero rationals. This is the contradiction which proves Roth's theorem.
 

@@ -1,6 +1,6 @@
 # A counterexample in dimension three
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves that the Jacobian conjecture is false. An explicit polynomial map of three-dimensional space, with rational coefficients, has Jacobian determinant identically \(-2\) and takes the same value at three different points. So it is a Keller map without an inverse. Everything here is a finite computation, and we do it by hand. The key is a system of coordinates adapted to the map, in which its components become three short rational expressions. The same coordinates describe every fibre of the map through the roots of a cubic equation, and show that a general point has exactly three preimages.
 

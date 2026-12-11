@@ -1,6 +1,6 @@
 # Projective space, relative Proj and maps to projective space
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text: CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text: CC0 1.0.*
 
 A point of projective space is often written as a list of coordinates up to a common scalar. Over a scheme, the scalar can vary from one open set to another. The coordinates then belong to an invertible sheaf rather than necessarily to the structure sheaf. This lesson proves that description, extends it to degree-one generated graded rings, and constructs relative Proj by gluing over the base. Projective bundles will parametrize invertible **quotients** throughout.
 

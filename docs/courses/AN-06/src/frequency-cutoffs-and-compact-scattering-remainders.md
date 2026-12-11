@@ -1,6 +1,6 @@
 # Frequency cutoffs and compact scattering remainders
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: How can a full-order perturbation become compact after a frequency cutoff?** The localized derivative example in the guide is noncompact on its natural graph space, yet a smooth compact frequency cutoff turns it into a square-integrable kernel. For rough coefficients one still needs local multiplication control and a decaying tail. This compactness is used to make the forcing term continuous in energy; it does not retroactively make the original perturbation compact.
 

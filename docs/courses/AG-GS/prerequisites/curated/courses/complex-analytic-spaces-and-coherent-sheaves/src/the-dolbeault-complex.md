@@ -1,6 +1,6 @@
 # The Dolbeault complex
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 On a complex manifold, differential forms split by type, and the exterior derivative splits as \(d=\partial+\bar\partial\). The \(\bar\partial\)-operator is the Cauchy–Riemann operator in all degrees: a function is holomorphic exactly when \(\bar\partial f=0\). This lesson proves that \(\bar\partial\)-closed forms are locally \(\bar\partial\)-exact (the Dolbeault–Grothendieck lemma), so that smooth forms of type \((p,\bullet)\) form a resolution of the sheaf of holomorphic \(p\)-forms by sheaves without higher cohomology. The resulting Dolbeault isomorphism computes the cohomology of holomorphic vector bundles by solving \(\bar\partial\)-equations, and it is the bridge to the \(L^2\) methods of the next lessons.
 

@@ -1,4 +1,4 @@
-"""Exact operator square for AR37a--AR38; Codex, CC0 1.0."""
+"""Exact operator square for AR37a--AR38; Codex at reasoning effort ultra, CC0 1.0."""
 from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")

@@ -1,6 +1,6 @@
 # Hypercontractivity of the heat operators
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The heat operators \(P_t\) do not increase any of the norms \(\|\cdot\|_p\). This lesson proves more: \(P_t\) maps functions with a finite norm \(\|\cdot\|_p\) to functions whose norm \(\|\cdot\|_q\), for an exponent \(q>p\) that depends on \(t\), is not larger, with the constant \(1\). This is *hypercontractivity*. The constant \(1\) is what allows the passage from the circle to a torus of any dimension without a loss. The proof on the circle differentiates the norm along the heat equation and uses the logarithmic Sobolev inequality of the previous lesson; this method is due to L. Gross.
 

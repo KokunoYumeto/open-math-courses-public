@@ -1,6 +1,6 @@
 # Programmable slots
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The synthesis circuit of this course is built in two stages. First its one-qubit gates may be read from arbitrary tables, indexed by the values of other qubits: such a gate is a *programmable slot*. The geometry of the circuit, its registers and the positions of its slots, depends only on the sizes, while everything that depends on the target unitary sits in the tables. The last lesson stores finite approximations of these tables in one Boolean oracle. This lesson defines slots and builds three tools from few of them: state preparation (Lemma 2.1), permutations of the computational basis (Lemma 2.2) and Fourier transforms (Lemma 2.3).
 

@@ -2,7 +2,7 @@
 
 Which return-time prescriptions preserve the original real time of a flow? Begin with the suspension coordinates and their base measure. Periods give necessary obstructions; an eigenfunction gives a direct phase-section construction. On free orbits, a bounded section supplies a starting chart. We then study two different operations: controlled motion of the section into a dense group, and an exact tiling by two permitted lengths.
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original expression and the original diagrams are dedicated under CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original expression and the original diagrams are dedicated under CC0.*
 
 The mathematical questions include Takesaki III, XIII section 3, Exercise 1(a)–(d), printed pp. 56–57, and the compatible-correction method of Theorem 3.26. The closing comparison identifies the source clauses and their mathematical qualifications. The teaching order follows the distinct constructions and their obstructions. All flow conjugacies preserve the real time parameter, and the AF convention remains the countable principal convention.
 

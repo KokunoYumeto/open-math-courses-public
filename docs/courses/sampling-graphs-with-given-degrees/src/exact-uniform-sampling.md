@@ -1,6 +1,6 @@
 # Exact uniform sampling
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The mixing theorem of [The switch chain](the-switch-chain.md) and [Disjoint pair resamplings](disjoint-pair-resamplings.md) says that after polynomially many steps the switch chain is close to uniform. This lesson removes the remaining error and proves:
 

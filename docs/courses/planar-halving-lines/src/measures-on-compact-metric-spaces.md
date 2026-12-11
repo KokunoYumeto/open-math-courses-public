@@ -1,6 +1,6 @@
 # Measures on compact metric spaces
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The limit argument of this course replaces sequences of finite point configurations by limiting measures and limiting sets. This lesson collects the tools, with proofs, on a compact metric space \(K\): regularity of finite Borel measures; weak convergence and its inequalities for open and closed sets; compactness of bounded sequences of measures; Hausdorff limits of closed sets; and conditional measures of a measure on a product \(Z\times[0,1]\) given the first coordinate. Two results are taken from other courses: the Riesz representation theorem, Theorem 2.2 of the programme's lesson [Haar measure on locally compact groups](course:AN-01/prerequisites/riesz/positive-riesz), and the monotone class theorem, 136B of [Fremlin], the text of the core course [Measure and Integration](https://kokunoyumeto.github.io/program-matematika-indonesia/en/#course-D10). Later lessons also use the Radon–Nikodym theorem [Fremlin, 232E] and the Lebesgue decomposition [Fremlin, 232I] from that course.
 

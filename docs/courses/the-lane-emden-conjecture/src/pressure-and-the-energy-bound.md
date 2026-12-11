@@ -1,6 +1,6 @@
 # Pressure and the energy bound
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson contains the last steps of OpenAI's proof [OpenAI-LE, Sections 5 and 6]. It proves the pressure estimate (4.1) of [A localized virial identity](a-localized-virial-identity.md) (Proposition 4.1 below), deduces the uniform energy bound, Proposition 5.1 of [Positive solutions and their potentials](positive-solutions-and-their-potentials.md), and with it the nonexistence theorem and the Lane–Emden conjecture.
 

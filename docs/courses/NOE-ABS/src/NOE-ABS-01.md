@@ -1,6 +1,6 @@
 # Noether's axioms for Dedekind domains
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 The two factorizations \(6=2\cdot3=(1+\sqrt{-5})(1-\sqrt{-5})\) show that elements can fail to factor uniquely. Ideals recover the missing structure. This lesson explains why a short list of ring properties forces every nonzero ideal to be invertible and then to factor uniquely. The proof takes place in the fraction field throughout; it does not infer factorization from discrete valuations.
 

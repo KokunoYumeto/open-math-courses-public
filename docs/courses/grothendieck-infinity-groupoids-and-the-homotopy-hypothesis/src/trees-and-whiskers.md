@@ -1,6 +1,6 @@
 # Trees and whiskers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The inductive step of the main theorem builds, for each model, an object of partial paths: cells moving along cells of one dimension higher. Its representing objects are glued from free models on finite globular sets that are not pasting schemes: pasting schemes with extra *whiskers*, a new cell attached to each cell of one dimension. This lesson proves that these free models are contractible, using only the expansions of higher index already available in the descending induction. The key case is a *tree diagram*: in one dimension, the arrows form a tree instead of a string. Comparing a tree with a string on the same vertices gives maps in both directions whose composite is homotopic to the identity on generators; duplicating the generators by expansions of higher index turns these homotopies on generators into a statement about the whole model.
 

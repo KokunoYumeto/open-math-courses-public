@@ -1,6 +1,6 @@
 # Every copy meets the leaf diagonal
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson counts the ordered copies of the pattern \(H\) in the matrix \(A_h\) of [Ordered copies and tree matrices](ordered-copies-and-tree-matrices.md), whose notation is used throughout. The anchor \(S\) is dense in its first \(32\) rows and columns, while variable positions see few anchor groups; this forces the \(64\times64\) part of every copy into the anchor groups of a single mode. The last two rows and columns of the copy must then form a body of that mode, and the order relations of the tree leave a body equal to \(P\) only at a diagonal leaf cell. Hence all copies pass through one of only \(m=2^h\) cells (Proposition 3.1).
 

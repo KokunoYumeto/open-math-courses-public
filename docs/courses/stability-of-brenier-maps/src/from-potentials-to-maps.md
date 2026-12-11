@@ -1,6 +1,6 @@
 # From potentials to maps
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The previous lesson, [Moving sites with fixed masses](moving-sites-with-fixed-masses.md), bounds the distance of the affine potentials of two finite targets linearly by their Wasserstein distance. This lesson converts that bound into a bound on the gradients, which are the optimal maps, at the cost of the exponent \(\frac13\): an elementary interpolation inequality on coordinate slices controls the gradient difference of two convex functions by \(h^{-2}\) times their squared distance plus \(h\). Approximation by finite targets then gives existence and uniqueness of optimal maps for all targets, and the theorem of [Optimal maps of finite affine maxima](optimal-maps-of-finite-affine-maxima.md).
 

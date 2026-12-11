@@ -1,6 +1,6 @@
 # Intermediate extensions and intersection complexes
 
-*AI-generated exposition by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*AI-generated exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 An intersection complex can be calculated by answering a local question: after extending across a stratum, which stalk degrees must be removed? The answer is one degree stricter than perversity alone. We first derive that cutoff and its costalk counterpart. We then use them to recognize simple objects and to calculate four singular varieties. The examples distinguish a perverse constant sheaf from an intersection complex, and a singular variety from one that fails the cohomological smoothness test.
 

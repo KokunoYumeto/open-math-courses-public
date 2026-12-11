@@ -1,6 +1,6 @@
 # Descent to a Verlinde category
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Lesson 7 produced an exact symmetric tensor functor \(\Phi\colon\mathcal C\to\mathcal C\boxtimes\mathcal W\), with \(\mathcal W=\operatorname{Ver}_q(k)\) and \(q=p^r\), which is semilinear for \(a\mapsto a^q\). Its target still contains \(\mathcal C\). This lesson removes that factor and proves the main theorem (Theorem 5.1 of Lesson 1). The idea goes back to Etingof and Ostrik, who iterated their ordinary Frobenius functor [EO, Section 10]. For a simple object \(S\) and a composition factor \(A\boxtimes B\) of \(\Phi(S)\), the Frobenius–Perron dimension of \(A\) is at most that of \(S\), and equality forces \(S\) into the subcategory \(\mathcal C_{\mathrm{ex}}\) on which the Frobenius functor of Etingof and Ostrik is exact (Lemma 3.1); the proof compares Frobenius–Perron dimensions with a congruence modulo \(p\) in the Grothendieck ring. Iterating \(\Phi\) at most as many times as there are simple objects therefore lands every first component in \(\mathcal C_{\mathrm{ex}}\), and the closure of \(\mathcal C_{\mathrm{ex}}\) under extensions admits a fibre functor to \(\operatorname{Ver}_p\), or to \(\operatorname{Ver}_4^+\) when \(p=2\).
 

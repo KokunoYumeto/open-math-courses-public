@@ -1396,4 +1396,4 @@ These exact freely accessible author versions supplied the mathematical reading.
 - Chris Wendl, free author [*Topology I–III*, HU Berlin lecture notes](https://www2.mathematik.hu-berlin.de/~wendl/Sommer2025/Topologie3/lecturenotes.pdf), printed pages 465–468 and 472, and Exercise 53.2 on pages 475–476: Thom/fundamental comparison and the diagonal-intersection problem. Sections F and D give complete proofs with the chapter's base-first orientation and right cap.
 - Hatcher, free author electronic [additional Chapter 3 topics](https://pi.math.cornell.edu/~hatcher/AT/ATch3.4.pdf), printed pages 274–276: tensor complexes and the field product theorem. D.1 proves the field contraction with the actual singular product maps.
 
-Original exposition: GPT-6 Astra (OpenAI), October 2026, CC0 1.0. Human source authors are credited above. No source prose, diagrams or source PDFs are reproduced.
+Original exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0. Human source authors are credited above. No source prose, diagrams or source PDFs are reproduced.

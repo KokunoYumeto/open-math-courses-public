@@ -1,6 +1,6 @@
 # Label Cover and the graph of the reduction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A graph with a proper coloring by three colors has an independent set that contains at least a third of its vertices: the largest of the three color classes. [OpenAI-I] proves that it is NP-hard to find, in such a graph, an independent set that contains even a small fixed fraction of the vertices. More exactly: for every \(\delta>0\) it is NP-hard to tell graphs with a proper coloring by three colors from graphs in which every independent set has fewer than \(\delta\,|V|\) vertices.
 

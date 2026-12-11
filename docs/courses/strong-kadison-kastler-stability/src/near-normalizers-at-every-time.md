@@ -1,6 +1,6 @@
 # Near normalizers at every time
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(M,N\) be a prepared pair with common vector \(\Omega\) and modular groups \(U_M(t)=\Delta_M^{it}\), \(U_N(t)=\Delta_N^{it}\). The unitaries \(W(t)=U_N(t)U_M(t)^*\) nearly normalize \(M\): conjugation by \(W(t)\) moves \(M\) by at most twice the completely bounded distance. This lesson proves that each \(W(t)\) is close to an exact normalizer of \(M\), with a bound uniform in \(t\) (Theorem 1.1). The proof makes the comparison of modular cuts into a statement about the frequency nest, replaces the field \(W\) by analytic multipliers, and smooths them into a norm-continuous path of approximate normalizers. The path is then factored by the infinitesimal estimates for type III factors, and a completely positive limit recovers an exact normalizer at each time [OpenAI-289, Section 7].
 

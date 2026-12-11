@@ -1,6 +1,6 @@
 # Minimal invariant sets and diametral sequences
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A map \(F:C\to C\) of a subset of a normed space is *nonexpansive* if \(\|F(a)-F(b)\|\le\|a-b\|\) for all \(a,b\in C\). In 1965 Browder and Göhde proved that every nonexpansive self-map of a nonempty closed bounded convex subset of a uniformly convex Banach space has a fixed point [Br], and Kirk proved the same in reflexive spaces for sets with *normal structure* (Theorem 3.2 below). Whether the conclusion holds in every reflexive Banach space, with the given norm, remained open; partial answers, examples without normal structure such as Karlovitz's [Ka], and examples showing that some hypothesis is needed (Exercise 5.3) accumulated over the following decades. OpenAI proved in September 2026 [OpenAI-K]:
 

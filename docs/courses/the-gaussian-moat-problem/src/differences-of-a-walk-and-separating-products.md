@@ -1,6 +1,6 @@
 # Differences of a walk and separating products
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the two geometric facts behind the entropy estimates of the Gaussian moat course. First, a stretch of \(n\) steps of a walk with bounded steps has many distinct differences \(z_s-z_t\): at least a constant times the area of the rectangle spanned by its diameter and its width. The proof shows that the differences, taken modulo a lattice of that area, come close to every point; it uses Brouwer's fixed-point theorem. Second, for a product of randomly chosen conjugate factors of many split primes, a thin rectangle centred at the origin almost never contains a nonzero multiple of the product. The proof combines the determinant identity for multiples of a Gaussian integer, Hoeffding's inequality along a fixed line, and the growth of neighbourhoods in the discrete cube. Together the two facts show that reduction modulo such a product is injective on all differences of a stretch.
 

@@ -1,6 +1,6 @@
 # Coordinate inverses, integration and surface measure
 
-*Written by GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 A regular energy surface can be described by its energy and its tangential coordinates. To integrate in those coordinates, we need both an inverse map and the correct volume factor. We construct these two ingredients, then identify the surface measure that appears when an approximate delta function concentrates on one energy level.
 

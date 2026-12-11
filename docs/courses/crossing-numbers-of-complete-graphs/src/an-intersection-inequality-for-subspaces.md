@@ -1,6 +1,6 @@
 # An intersection inequality for subspaces
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(U_1,\ldots,U_m\) and \(V_1,\ldots,V_m\) be subspaces of an \(N\)-dimensional real vector space such that each \(U_i\) meets its partner \(V_i\) only in \(0\). How large can the intersections \(U_i\cap V_j\) of the other pairs be in total? Splitting the space into two halves and the indices into two groups shows that the total can reach \(\lfloor m^2/4\rfloor N\). This lesson proves that it cannot be larger [OpenAI-B, Lemma 2.1], by interpolating vectors with polynomials and counting the zeros of a determinant. Applied to graphs of linear maps, the inequality becomes a lower bound for the ranks of differences \(X_i-Y_j\) of matrices [OpenAI-B, Corollary 2.3], which is the algebraic heart of [The Zarankiewicz formula](the-zarankiewicz-formula.md). Nothing in this lesson refers to drawings.
 

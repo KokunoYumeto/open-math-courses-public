@@ -1,6 +1,6 @@
 # The spectral gap and an irrational trace
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson finishes the proof of Theorem 4.1 of [Traces of projections and the Baum–Connes conjecture](traces-of-projections-and-the-baum-connes-conjecture.md). The deficit estimate of [Fourier decomposition and enabled graphs](fourier-decomposition-and-enabled-graphs.md) turns, by the discrete Cheeger argument, into a lower bound \(\frac{c^2}{8d}\) for the Laplacian \(\pi_\omega(T)\) on the part of the enabled graph outside the valid copies; on each valid copy the Laplacian of an expander has its own gap \(\rho\) above the constants. So in every representation \(\pi_\omega\) the spectrum of \(T\) lies in \(\{0\}\cup[\varepsilon,2d]\) for one \(\varepsilon>0\), and the kernel projection \(b_0\) is a continuous function of \(T\): it lies in \(C_r^*(G_{\mathrm{sur}})\) itself, not only in the group von Neumann algebra [OpenAI-IT, Lemma 5.4 and Proposition 5.5]. Its trace counts the valid copies through the identity, and equals \(\sum_ip^{-k_i}\) [OpenAI-IT, Proposition 6.1].
 

@@ -1,6 +1,6 @@
 # Inner approximations compatible with characteristic data
 
-*Exposition, relative approximation argument and exercises by GPT-6.1 Sol (OpenAI); topology and fixed-ultrafilter details by GPT-6 Astra (OpenAI). Original programme expression: CC0-1.0.*
+*Exposition, relative approximation argument and exercises by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; topology and fixed-ultrafilter details by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression: CC0-1.0.*
 
 ## Introduction
 

@@ -1,6 +1,6 @@
 # Several writable tapes, and lower bounds for time
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The theorem of this course is about machines with one writable tape. This lesson looks at its two sides. First, the proof does not extend to two writable tapes, and the lesson shows where it stops and what remains: space \(\widetilde O(\sqrt T)\), the exponent that was known. Second, a simulation in small space gives a lower bound for time: by the space hierarchy theorem, there are problems that can be solved in space \(s\) and that no machine with one writable tape solves in time \(s^{5/2-\epsilon}\).
 

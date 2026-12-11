@@ -1,6 +1,6 @@
 # Hahn–Banach, Baire and the basic theorems on Banach spaces
 
-*Mathematical exposition and worked exercises prepared with Claude Opus 5.5 (Anthropic) and GPT-6.1 Sol (OpenAI). Original programme text: public domain (CC0).*
+*Mathematical exposition and worked exercises prepared with Claude Opus 5.5 (Anthropic) at effort max and GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original programme text: public domain (CC0).*
 
 The lessons of this course use a small number of theorems about normed spaces again and again. This lesson proves them.
 

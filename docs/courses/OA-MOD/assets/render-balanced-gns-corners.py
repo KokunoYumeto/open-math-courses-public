@@ -48,6 +48,6 @@ for a,b,t in zip(xs,xs[1:],[r'$J_\Omega$',r'$L$',r'$J_\Omega$']):
 label(4.5,.75,r'$W=U_{11}^*CU_{12}=J_\varphi J_B$',20,blue)
 label(4.5,.31,'Arbitrary faithful normal semifinite weights · no common GNS space assumed',12,muted)
 target=Path(__file__).with_name('balanced-gns-corners.png')
-fig.savefig(target,dpi=100,facecolor=fig.get_facecolor(),metadata={'Title':'Balanced GNS corners and the commutant flip','Author':'OpenAI Codex (AI)','Description':'Original diagram of OA-MOD-BT-01--03; exact corner maps, no source artwork.'})
+fig.savefig(target,dpi=100,facecolor=fig.get_facecolor(),metadata={'Title':'Balanced GNS corners and the commutant flip','Author':'OpenAI Codex (AI) at reasoning effort ultra','Description':'Original diagram of OA-MOD-BT-01--03; exact corner maps, no source artwork.'})
 plt.close(fig)
 print(target)

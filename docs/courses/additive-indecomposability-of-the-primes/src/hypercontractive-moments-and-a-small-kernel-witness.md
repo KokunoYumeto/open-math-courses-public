@@ -1,6 +1,6 @@
 # Hypercontractive moments and a small-kernel witness
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Lesson 3 reduced a quadratic bias at many primes to the lower bound \(\mathbb E_M|\mathcal F_M|\ge e^{0.015K}\) for the positive-frequency Poisson dual, where \(M\) is the product of a random tuple of \(k\) distinct primes of the block \(\mathcal P\). By (6.2) of Lesson 3, \(\mathcal F_M\) is a combination of the Jacobi symbols \(\chi_M(s)=(s/M)\) of squarefree \(s\), with coefficients that themselves depend on \(M\). This lesson shows where the mass of \(\mathcal F_M\) must sit. Large squarefree \(s\) and the terms with \(P\ne1\) contribute little, because a high moment of a sum of Jacobi symbols is controlled by a weighted \(\ell^2\) norm of the coefficients (Proposition 3.1). The proof of that moment bound uses Bonami's hypercontractive inequality, proved here from the binomial theorem. What remains forces, with probability at least \(e^{-O(K)}\), a large value of one of the quadratic exponential sums \(G_d(s,v)\) with small \(s\) (Proposition 6.1).
 

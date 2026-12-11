@@ -1,6 +1,6 @@
 # Markov type and the reduction to a finite walk
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A random walk in a normed space that makes steps of length about \(1\) is, after \(t\) steps, at a distance of at most \(t\) from its start. In a Hilbert space, a reversible stationary walk is typically much closer: at a distance of about \(\sqrt t\). A normed space has *Markov type* \(p\) if every such walk satisfies an estimate of this kind with \(t^{1/p}\). Every space has Markov type \(1\). [OpenAI-M] proves that a real Banach space with Markov type \(p>1\) has an equivalent uniformly convex norm; such spaces are called superreflexive. The converse was known, so nontrivial Markov type characterizes superreflexivity.
 

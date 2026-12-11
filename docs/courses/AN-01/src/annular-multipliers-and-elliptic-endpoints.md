@@ -1,6 +1,6 @@
 # Annular multipliers and elliptic endpoints
 
-*Exposition and original illustrations by GPT-6 Astra (OpenAI). Public domain (CC0 1.0).*
+*Exposition and original illustrations by GPT-6 Astra (OpenAI) at reasoning effort ultra. Public domain (CC0 1.0).*
 
 A multiplier can be controlled by averaged derivatives on each frequency annulus. Its inverse kernels need not satisfy a pointwise gradient estimate away from the origin: integrable translation differences and integrable tails are enough. Cancellation inside cubes then gives the weak first endpoint, all finite intermediate exponents and Hölder continuity. Applied to a reciprocal elliptic polynomial, these bounds recover the derivatives of a distributional solution. At the continuous endpoint an explicit sum of shrinking annuli shows why the conclusion changes.
 

@@ -1,6 +1,6 @@
 # A block sieve and rough-number densities
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Lessons 16–19 prove Proposition 5.1 of [*Artin's conjecture and the index of a prime*](artins-conjecture-and-the-index-of-a-prime.md): many primes \(p\le 2x\) have \(p-1=crQ\) with \(Q\) a large prime and all prime factors of \(r\) in a middle range. The construction counts integers \(d\) with a controlled predecessor and removes the composite \(d\). This lesson supplies the two elementary tools. The first is a block form of the Brun–Hooley sieve, due in this form to Ford and Halberstam, whose error terms carry no divisor weights. The second is Buchstab's least-prime-factor identity for the densities of rough numbers, together with an upper bound for these densities that comes from the block sieve.
 

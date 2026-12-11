@@ -1,6 +1,6 @@
 # Prolongation, differential invariants and the projective group
 
-*GPT-6.1 Sol (OpenAI); Sections 4.2–4.10: GPT-6 Astra (OpenAI). Original exposition and diagrams: CC0 1.0.*
+*GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; Sections 4.2–4.10: GPT-6 Astra (OpenAI) at reasoning effort ultra. Original exposition and diagrams: CC0 1.0.*
 
 
 
@@ -506,7 +506,7 @@ This is the required prolongation equality, with the same $q$ for every field sp
 
 The orbit-symbol application requires both a common finite-level invariant domain and an actual specialization comparison for the full symbol annihilators. Lemma 4.7 supplies the algebraic bound after that comparison. In the point-action setting of Section 4.16, Theorem 4.28 constructs the domain and the full relation presentation, including the required first-derivative stabilizer-image equality. Theorem 4.30 supplies the quotient-symbol cohomology argument. Theorem 4.38 proves the affine quotient and polynomial induction arguments, and Theorem 4.45 identifies the actual regular differential jet action to which they apply.
 
-*Figure 4.2 and Sections 4.7–4.8: GPT-6 Astra (OpenAI). CC0 1.0.*
+*Figure 4.2 and Sections 4.7–4.8: GPT-6 Astra (OpenAI) at reasoning effort ultra. CC0 1.0.*
 
 ### 4.9. An actual pseudogroup: stable total images and a necessary domain restriction
 
@@ -598,7 +598,7 @@ There are two distinct failures of the proposed section argument. If the chosen 
 
 ![The same first jet has a straight lift with scalar stabilizer F and a curved lift with zero stabilizer; the uniform domain excludes zero second derivative.](../figures/lie-tresse-homothety-stabilizers.svg)
 
-*Figure 4.3.* At the origin, $u=0$ and $u=x^2/2$ have the same horizontal tangent. Their second derivatives are respectively zero and one. Scaling by $\lambda=2$ fixes the line but sends the parabola to $U=X^2/4$, whose second derivative is $1/2$. The displayed curves and derivative images are the exact objects used in Example 4.8; the figure is not a claim about the general theorem. Diagram and proof: GPT-6 Astra (OpenAI). CC0 1.0.
+*Figure 4.3.* At the origin, $u=0$ and $u=x^2/2$ have the same horizontal tangent. Their second derivatives are respectively zero and one. Scaling by $\lambda=2$ fixes the line but sends the parabola to $U=X^2/4$, whose second derivative is $1/2$. The displayed curves and derivative images are the exact objects used in Example 4.8; the figure is not a claim about the general theorem. Diagram and proof: GPT-6 Astra (OpenAI) at reasoning effort ultra. CC0 1.0.
 
 **Proposition 4.9 (a uniform domain proved directly).** For this action the invariant nonempty Zariski open subset
 
@@ -742,7 +742,7 @@ This does **not** show that no good representative exists: $X_0$ is one. Nor doe
 
 ![Two fields with the same fourth-order orbit symbol give different third-order bracket values, one retaining a second-order component.](../figures/lie-tresse-bracket-obstruction.svg)
 
-*Figure 4.4.* The case $k=4$ of Example 4.10. Both fields represent $24\partial_{u_4}$ and have zero first jet. Only one of the displayed bracket values lies in $\varpi_3$. The lower panel is the exact sequence of Lemma 4.11, not an identification of its last term with a derivative image. Diagram and proofs: GPT-6 Astra (OpenAI). CC0 1.0.
+*Figure 4.4.* The case $k=4$ of Example 4.10. Both fields represent $24\partial_{u_4}$ and have zero first jet. Only one of the displayed bracket values lies in $\varpi_3$. The lower panel is the exact sequence of Lemma 4.11, not an identification of its last term with a derivative image. Diagram and proofs: GPT-6 Astra (OpenAI) at reasoning effort ultra. CC0 1.0.
 
 **Lemma 4.11 (the exact obstruction to a pure transformation-symbol representative).** Let $L_k,L_{k-1}$ be finite-dimensional spaces of admissible infinitesimal transformation jets at a fixed base point, with surjective truncation $p:L_k\to L_{k-1}$. Suppose their action maps at compatible equation jets are
 
@@ -965,7 +965,7 @@ The prolonged coefficient formula in Example 4.10 subtracts $-2j u_j$ at each po
 
 ![A local kernel section is differentiated and its ordinary index shift subtracted; their difference is admissible and acts as minus the inserted orbit symbol.](../figures/lie-tresse-spencer-contraction.svg)
 
-*Figure 4.5.* The maps and hypotheses of Lemma 4.13. The two terms in the difference need not separately be admissible. Equations (4.18) and (4.20) establish admissibility and the action of their difference. Diagram and Section 4.11: GPT-6.1 Sol (OpenAI). CC0 1.0.
+*Figure 4.5.* The maps and hypotheses of Lemma 4.13. The two terms in the difference need not separately be admissible. Equations (4.18) and (4.20) establish admissibility and the action of their difference. Diagram and Section 4.11: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.
 
 **Scope of the contraction result.** Lemma 4.13 gives the Spencer representative construction under its finite-order regularity and tangent-derivative normalization hypotheses. Corollary 4.14 obtains that normalization from adjacent first-derivative stabilizer-image equality. For the point actions specified in Section 4.16, Theorem 4.28 supplies these hypotheses on the entire higher inverse image of one invariant finite-level open. Examples 4.6 and 4.8 distinguish the argument from an inference based only on total images. Theorems 4.30 and 4.38 give the quotient-symbol cohomology and finite-generation consequences in that setting.
 
@@ -1072,7 +1072,7 @@ Finally apply Lemma 4.7 to the relation submodule $J\subset\operatorname{Sym}_{R
 
 ![One finite monic elimination computation gives a relation module on D(f); its specialization identifies every pure-action symbol annihilator, in every degree.](../figures/lie-tresse-pure-symbol-specialization.svg)
 
-*Figure 4.6.* Lemma 4.16 and Proposition 4.17. The ring variables $t$ describe the tangent directions; the eliminated variables describe the complementary ambient directions. The single parameter denominator $f$ is independent of symbol degree. Diagram and Section 4.12: GPT-6.1 Sol (OpenAI). CC0 1.0.
+*Figure 4.6.* Lemma 4.16 and Proposition 4.17. The ring variables $t$ describe the tangent directions; the eliminated variables describe the complementary ambient directions. The single parameter denominator $f$ is independent of symbol degree. Diagram and Section 4.12: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.
 
 **Example 4.18 (a genuine tangent-plane exceptional set).** For Euclidean plane motions, use the infinitesimal fields $\partial_x,\partial_u,x\partial_u-u\partial_x$ and the tangent line $\tau=F(1,p)$. Their first ordinary symbol is spanned by the rotation matrix, and all ordinary symbols of degree at least two are zero, because all three fields are affine. The normal coordinate of a vector $(v_x,v_u)$ is $v_u-pv_x$. Applying the rotation matrix to $(1,p)$ gives $(-p,1)$, whose normal coordinate is $1+p^2$. Thus
 
@@ -1214,7 +1214,7 @@ The orbit-basis construction and coefficient rewriting are treated in Evelyne Hu
 
 ![Vertical nonzero-x lines are group orbits, while every point on x=0 is fixed; the quotient and the two different orbit ideals are displayed.](../figures/finite-level-orbit-quotient.svg)
 
-*Figure 4.7.* The exact additive action of Exercise 8. The nonzero-$x$ vertical lines are fibres of its orbit quotient. Points marked on the excluded line represent different fixed-point orbits. Diagram: GPT-6.1 Sol (OpenAI). CC0 1.0.
+*Figure 4.7.* The exact additive action of Exercise 8. The nonzero-$x$ vertical lines are fibres of its orbit quotient. Points marked on the excluded line represent different fixed-point orbits. Diagram: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.
 
 ### 4.14. Horizontal rank and derivations modulo the common annihilator
 
@@ -1324,7 +1324,7 @@ represent $d/dI$. Neither field is invariant under all the translations. Their d
 
 ![At (1,0), two distinct horizontal representatives change I=x+y by one; their difference lies along the level line I=1.](../figures/horizontal-quotient-derivations.svg)
 
-*Figure 4.8.* The vectors $H_x=(2,-1)$ and $H_y=(1,0)$ at $(1,0)$ have the same class modulo $L=\operatorname{span}(1,-1)$. Both endpoints lie on $I=2$. The drawn arrows are values at this point, rather than global constant fields. Diagram: GPT-6.1 Sol (OpenAI). CC0 1.0.
+*Figure 4.8.* The vectors $H_x=(2,-1)$ and $H_y=(1,0)$ at $(1,0)$ have the same class modulo $L=\operatorname{span}(1,-1)$. Both endpoints lie on $I=2$. The drawn arrows are values at this point, rather than global constant fields. Diagram: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.
 
 Horizontal differentials, the quotient by their common annihilator and invariant derivations are treated in [Kruglikov–Lychagin, arXiv:1111.5480v3](https://arxiv.org/abs/1111.5480v3), §§1.3–1.4 and 2.3. The proofs above supply the finite-domain rank argument, coefficient covariance, quotient independence, commutator and function-class arguments used here. They do not establish the common-domain orbit-symbol/stabilizer comparison of Sections 4.11–4.12, affine orbit bundles, symbol cohomology or the generation of all higher invariants.
 
@@ -1564,7 +1564,7 @@ To see the error geometrically, the line $(x,u,v)=(t,pt,qt)$ is preserved by the
 
 The distinction between ordinary coefficient specialization and differential specialization is also relevant to the common-domain problem in Kruglikov–Lychagin, [*Global Lie–Tresse theorem*, arXiv version 3, Section 2.2](https://arxiv.org/abs/1111.5480v3). Theorem 4.24 proves its stated coefficient-module assertion directly. Applying it to all higher jets on one invariant finite-level domain still requires the actual coefficient algebra, raw determining comparison and transport of the resulting domain.
 
-*Theorem 4.24, Example 4.25 and Figure 4.9: GPT-6.1 Sol (OpenAI). Independently authored text and diagram, CC0 1.0.*
+*Theorem 4.24, Example 4.25 and Figure 4.9: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Independently authored text and diagram, CC0 1.0.*
 
 ### 4.16. One domain for the full symbols of a point action
 
@@ -1775,7 +1775,7 @@ For this example the determining equations are $\xi_x=\xi_u=\beta_x=0$ and $\bet
 
 Theorem 4.28 establishes the common-domain and full-symbol assertions for the point actions specified in this section. Theorem 4.30 proves uniform quotient-symbol cohomology on a further common invariant domain. Theorem 4.38 gives the geometric affine quotient tower and low-rational/high-polynomial generation. The geometric-orbit convention remains in force; individual real orbits inside a complex orbit need not be separated by rational invariants.
 
-*Section 4.16 and Figure 4.10: GPT-6.1 Sol (OpenAI). CC0 1.0.*
+*Section 4.16 and Figure 4.10: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.*
 
 ### 4.17. Uniform quotient-symbol cohomology
 
@@ -1959,7 +1959,7 @@ The nonzero classes are represented by $1$ in $H_0$, $t_1e_1$ and $t_2^2e_2$ in 
 
 Theorem 4.30 concerns quotient symbols on the common domain. It does not by itself identify the finite orbit quotients as affine bundles or prove polynomial generation of invariant functions. Those assertions also require actual invariant coordinates and control of their coefficient class.
 
-*Section 4.17 and Figure 4.11: GPT-6.1 Sol (OpenAI). CC0 1.0.*
+*Section 4.17 and Figure 4.11: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.*
 
 ### 4.18. Polynomial coordinates above one finite level
 
@@ -2097,7 +2097,7 @@ Both highest linear coefficients have order one. The free coordinates are $u_{xy
 
 These charts concern the equation fibres. To obtain invariant polynomial coordinates one must also split the quotient symbols, realize them by invariant functions and identify their level spaces with full geometric orbits.
 
-*Section 4.18 and Figure 4.12: GPT-6.1 Sol (OpenAI). CC0 1.0.*
+*Section 4.18 and Figure 4.12: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.*
 
 ### 4.19. Differentials and geometric quotients at finite order
 
@@ -2182,7 +2182,7 @@ The orbit map $G\to O$ has surjective differential everywhere by the rank calcul
 
 *Figure 4.12a.* The generic-fibre argument in Theorem 4.35. Here $F=k(Y)$, $K=k(X)$, $m=\operatorname{trdeg}_kK$, $d=\operatorname{trdeg}_kF$ and $r=m-d$. The field $\Omega$ is an algebraic closure of $K$, and $x_\Omega$ is induced by the generic point of $X$. Equality with the orbit concerns the reduced fibre; no assertion of reducedness or integrality after extension is needed. The normalization and integral-dimension proofs are at the exact earlier programme links in the argument. Noether normalization is also treated in the [Stacks Project, Lemma 10.115.4, Tag 00OW](https://stacks.math.columbia.edu/tag/00OW).
 
-*Figure 4.12a: GPT-6.1 Sol (OpenAI). CC0 1.0.*
+*Figure 4.12a: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.*
 
 **Theorem 4.36 (flat geometric descent).** Let $p:X\to Y$ be a surjective invariant morphism of integral finite-type varieties over an algebraically closed characteristic-zero field. Suppose its geometric fibres are full orbits of an algebraic group acting regularly on $X$. Then its invariant field is $k(Y)=k(X)^G$, and after restriction to one nonempty target open, $p$ is flat and open and satisfies
 
@@ -2259,7 +2259,7 @@ For the middle relation expand $t^3-s^3=3s^2\epsilon+3s\epsilon^2+\epsilon^3$ an
 
 Theorems 4.35–4.36 provide finite-level differential and geometric quotient properties. Their field-independent flat descent and the actual invariant affine coordinates give the complete higher quotient tower in Theorem 4.38.
 
-*Section 4.19 and Figure 4.13: GPT-6.1 Sol (OpenAI). CC0 1.0.*
+*Section 4.19 and Figure 4.13: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.*
 
 ### 4.20. Finite differential generation for point actions
 
@@ -2520,7 +2520,7 @@ All higher generators are algebraically independent over $B$, by these actual po
 
 Theorem 4.38 has the induced point-action hypotheses of Section 4.16. Theorem 4.45 proves the finite Cartan comparison that gives the Lie–Tresse conclusion for a regular differential jet action specified only on the equation. Proposition 4.46 treats its specified intrinsic finite presentations at their own base.
 
-*Section 4.20 and Figures 4.14–4.15: GPT-6.1 Sol (OpenAI). CC0 1.0.*
+*Section 4.20 and Figures 4.14–4.15: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.*
 
 ### 4.21. Cartan actions and intrinsic coefficient classes
 
@@ -2748,7 +2748,7 @@ By Lemma 4.42, $e^{-p}$ is not rational in the original derivative $p$: its nonz
 
 Theorem 4.40 supplies the characteristic dictionary for a Cartan action covering a point map. Theorem 4.45 proves the corresponding actual finite-action identification and Lie–Tresse theorem from the finite Cartan identity. Proposition 4.46 treats specified intrinsic finite presentations. The regularity and coefficient hypotheses are part of those data; Proposition 4.43 prevents their transfer by an arbitrary change of base.
 
-*Section 4.21 and Figures 4.16–4.17: GPT-6.1 Sol (OpenAI). CC0 1.0.*
+*Section 4.21 and Figures 4.16–4.17: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.*
 
 ### 4.22. Differential jet actions and finite intrinsic presentations
 
@@ -2940,7 +2940,7 @@ These identities follow by applying $a^{-1}D_x$ first to $P=-x$ and then to $-a^
 
 Theorem 4.45 proves the global Lie–Tresse conclusion for the specified regular Cartan jet action. The action may be given only on the equation; the finite Cartan identity determines its point-jet formulas. Proposition 4.46 treats intrinsic finite presentations at their own base. A finite differential substitution that lacks such finite-jet action data is a different object, and Proposition 4.43 prevents identification of coefficient classes under an arbitrary change of base.
 
-*Section 4.22 and Figures 4.18–4.19: GPT-6.1 Sol (OpenAI). CC0 1.0.*
+*Section 4.22 and Figures 4.18–4.19: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.*
 
 ### 4.23. Contact prolongations and their domains
 

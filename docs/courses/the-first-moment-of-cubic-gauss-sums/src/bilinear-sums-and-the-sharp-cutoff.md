@@ -1,6 +1,6 @@
 # Bilinear sums and the sharp cutoff
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson assembles the proof of the first moment. The sharp condition \(X<N(\pi)\le2X\) is replaced by a smooth envelope times a Fourier integral over heights \(|t|\le X^{1/6+\rho}\), at a cost of \(X^{5/6-\rho+\epsilon}\). At low heights, \(|t|\le L^{C_t}\), the difference between the Gauss sums and the model is decomposed and estimated piece by piece. The bilinear pieces are bounded with the corrected dispersion of the lesson on corrected dispersion, and the three-prime transition with its uncorrected form. At large heights the model is removed before decomposition by a mean value estimate. The Gauss sums alone are then decomposed, and the bilinear pieces are bounded by localizing both norm variables in cells. Near the product boundary the localized diagonal is small. Away from it, integration by parts in the height gives the saving.
 

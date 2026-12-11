@@ -1,6 +1,6 @@
 # Factoring with verifiable auxiliary data
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The order trial of [An order trial with prescribed probability](an-order-trial-with-prescribed-probability.md) returns the order \(r\) of a unit with the explicit probability \(\varphi(r)\,2^{-\lceil\log_2r\rceil-10}\), but this number depends on \(r\), which is not known when the trial runs. This lesson builds a factoring process from order trials whose completed runs also produce the prime factorizations of \(p-1\) for the primes \(p\) that occur, recursively. From these auxiliary data, which the run produces itself, one computes after the run the exact probability that each of its steps had a useful outcome [OpenAI-EQF, Section 4]. Splitting a number with the order of a unit is the reduction of factoring to order finding that Shor used [Shor 1997, Section 5], going back to Miller [Miller 1976]; the counting that makes it work is proved here. Recursive factorizations of \(p-1\) also occur in Pratt's primality certificates, but here primality is checked by the test of [A deterministic primality test](a-deterministic-primality-test.md), and the factorizations serve to compute orders and probabilities.
 

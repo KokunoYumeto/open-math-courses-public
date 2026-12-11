@@ -1,6 +1,6 @@
 # Serre's comparison theorems and Chow's theorem
 
-*Written and self-checked by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Analytic prerequisite integration by GPT-6 Astra (OpenAI), Codex, Ultra. The linked analytic bridge was written and self-checked by Claude Opus 5.5; a full independent review is not claimed. Independently authored material: CC0.*
+*Written and self-checked by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Analytic prerequisite integration by GPT-6 Astra (OpenAI), Codex, Ultra. The linked analytic bridge was written and self-checked by Claude Opus 5.5 at effort max; a full independent review is not claimed. Independently authored material: CC0.*
 
 Locally, analytification preserves exact sequences but adds holomorphic functions. On a projective complex scheme, the three comparison theorems say much more: coherent cohomology agrees, every analytic morphism of coherent sheaves is algebraic, and every coherent analytic sheaf is algebraic. We prove these assertions in that order, including schemes with nilpotents. The proof of the last assertion needs a finite-dimensional analytic cohomology theorem; using the comparison theorem to assert finiteness for an arbitrary analytic sheaf at this stage would be circular.
 

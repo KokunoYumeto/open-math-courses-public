@@ -1,6 +1,6 @@
 # A common modular action
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The previous lesson produced, for a prepared pair \(M,N\) and every time \(t\), a unitary \(n_t\) normalizing \(M\) and close to \(\Delta_N^{it}\Delta_M^{-it}\). These unitaries are chosen one time at a time: they need not be measurable in \(t\), and they need not multiply correctly. This lesson corrects their multiplication law inside the normalizer group of \(M\) (Lemma 2.1), by an averaging iteration with an invariant mean on the real numbers as a discrete group. An intertwining argument then gives a single unitary \(q\) near the identity such that the modular group of \(N\) leaves \(qMq^*\) invariant (Theorem 3.1). The modular group of \(N\) itself is unchanged, and this is what makes the crossed products of the next lesson comparable [OpenAI-289, Section 7].
 

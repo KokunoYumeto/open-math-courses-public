@@ -1,6 +1,6 @@
 # Reduced HNN adjunctions
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Given two isomorphic subalgebras of a tracial algebra, one can adjoin a unitary that conjugates the first onto the second, in the freest possible way: every reduced word in the algebra and the new unitary has expectation zero. This is a reduced HNN extension, named after the corresponding construction for groups by Higman, Neumann and Neumann. This lesson constructs it as a corner of the reduced amalgamated free product of [Reduced amalgamated free products of tracial algebras](reduced-amalgamated-free-products-of-tracial-algebras.md), following Ueda's matrix construction [Ueda 2008, Proposition 2.2 and Remark 2.3] in the form of [OpenAI-NA, Section 3]. It then proves the properties used later: uniqueness, restriction to a smaller base, interchange of two adjunctions, and passage to limits.
 

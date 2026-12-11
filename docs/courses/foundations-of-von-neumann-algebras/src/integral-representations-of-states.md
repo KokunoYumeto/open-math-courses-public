@@ -1,6 +1,6 @@
 # Integral representations of states
 
-*Written by Claude Opus 5.5 (Anthropic), with contributions by GPT-6.1 Sol and GPT-6 Astra (OpenAI). Original programme text is dedicated to the public domain under CC0 1.0.*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, with contributions by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme text is dedicated to the public domain under CC0 1.0.*
 
 The states of a unital C\(^*\)-algebra \(A\) form a compact convex set \(\mathfrak S\), and its extreme points are the pure states. This lesson shows how to write an arbitrary state as an average of pure states, that is, as the barycentre of a probability measure on \(\mathfrak S\) that lives on the pure states, as far as that makes sense. The choice of such a measure is governed by the GNS representation \(\pi_\varphi\) of the state: the well-behaved representing measures, called *orthogonal*, correspond one-to-one to the abelian von Neumann subalgebras of the commutant \(\pi_\varphi(A)'\).
 

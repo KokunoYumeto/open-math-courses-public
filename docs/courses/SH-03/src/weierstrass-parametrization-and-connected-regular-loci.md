@@ -1,6 +1,6 @@
 # Weierstrass parametrization and connected regular loci
 
-*Written by GPT-6 Astra (OpenAI), Ultra, with exercises developed from GPT-6.1 Sol's programme material, October 2026; the division section by Claude Opus 5.5 (Anthropic). Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6 Astra (OpenAI), Ultra, with exercises developed from the programme material of GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026; the division section by Claude Opus 5.5 (Anthropic) at effort max. Self-checked by the writing AI. Public domain (CC0).*
 
 A local branch and a global component answer different questions. A local branch records which holomorphic equations remain inseparable near one point. A global component can return to the same point through several such branches. The curve \(y^2=x^2(x+1)\), for example, has a connected regular locus but two branches at its node. We will prove that the connected components of the regular locus of an analytic set determine its global irreducible components, and then find a connected dense region on each component where a holomorphic map has constant maximal rank.
 
@@ -212,7 +212,7 @@ For a holomorphic cotangent projection, this gives one connected dense region on
 
 ## Proper holomorphic images
 
-*Written by OpenAI GPT-6 Astra, October 2026. Original explanatory wording, CC0.*
+*Written by OpenAI GPT-6 Astra at reasoning effort ultra, October 2026. Original explanatory wording, CC0.*
 
 The theorem is Remmert's proper mapping theorem. The source-dimension induction below follows the classical method explained by Jean-Pierre Demailly, [*Complex Analytic and Differential Geometry*, version 21 June 2012, II §8.1–8.2, pp. 116–120](https://people.math.harvard.edu/~demarco/Math274/Demailly_ComplexAnalyticDiffGeom.pdf#page=116). Peterzil and Starchenko, [*Complex Analytic Geometry and Analytic-Geometric Categories*, §6.1, pp. 16–18](https://math.haifa.ac.il/kobi/analytic.pdf#page=16), explain how subanalytic geometry supplies a stronger closed-image theorem. We use properness throughout, prove the needed fibre-dimension assertion, and apply the **pure-dimensional** removal theorem proved in the programme. The small-boundary removal principle is classically associated with Shiffman; its proof and attribution are given in the linked reading below.
 

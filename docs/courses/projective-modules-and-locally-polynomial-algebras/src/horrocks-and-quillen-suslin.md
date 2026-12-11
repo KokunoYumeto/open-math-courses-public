@@ -1,6 +1,6 @@
 # Horrocks' theorem and the Quillen–Suslin theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Serre asked in 1955 whether every finitely generated projective module over a polynomial ring \(k[x_1,\ldots,x_r]\) over a field is free. Quillen and Suslin proved in 1976 that the answer is yes. This lesson gives a complete proof. The local ingredient is Horrocks' theorem: over a local ring \(A\), a projective \(A[X]\)-module which becomes free after inverting all monic polynomials is free. Its proof here is elementary: the rank is lowered one step at a time by a well-chosen element, and the rank-one case reduces to a characteristic polynomial. With Quillen's patching theorem of the previous lesson this gives Horrocks' theorem over every ring, and an induction on the number of variables, passing through the field \(k(y)\), proves the Quillen–Suslin theorem.
 

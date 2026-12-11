@@ -1,6 +1,6 @@
 # Trace-preserving polynomial flows
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Throughout this lesson, \((A_1,\ldots,A_n,C)\) is a freely generating Haar \((n+1)\)-tuple in a von Neumann algebra \(M\) with faithful normal tracial state \(\tau\), \(n\ge1\), and the notation of Section 3 of [Free independence and Haar tuples](free-independence-and-haar-tuples.md) is in force: \(\Gamma=\mathbb F_n\), \(A_g\) is the value of \(g\in\Gamma\) at \(A=(A_1,\ldots,A_n)\), \(S=\arg(C)\), \(S_g=A_gSA_g^*\), and \(s(k)=\sum_gk(g)S_g\). Write \(\mathbb R^{(\Gamma)}\) for the finitely supported real functions on \(\Gamma\), with the left translation \((\lambda(g)k)(b)=k(g^{-1}b)\), and \(\delta_e\) for the indicator function of \(e\).
 

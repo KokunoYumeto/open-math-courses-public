@@ -1,6 +1,6 @@
 # Two inequalities for polynomial multiplication
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Fix a character \(\lambda\). This lesson measures the polynomial multiplication tensors \(C(a,b)\) by a symmetrized profile \(P(a,b)\) of the values of \(\lambda\) and its leg permutations, and proves two inequalities for it: discrete concavity in each argument (Lemma 4.3) and shifted tripling (Lemma 4.4). Both come from degenerations of \(C(a,b)\), or of \(C(a,b)\otimes B_X(2)\), into sums with a shared \(X\)-leg and matched sectors, to which the entropy inequality of [Separating a shared leg](separating-a-shared-leg.md) applies. The constructions are OpenAI's [OpenAI-MM, Section 4].
 

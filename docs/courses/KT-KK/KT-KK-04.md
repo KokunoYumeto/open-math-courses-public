@@ -1,6 +1,6 @@
 # The index pairing between K-theory and K-homology
 
-*Written by GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 A Fredholm module supplies an operator that almost intertwines the algebra action. A projection selects two subspaces on which that operator is Fredholm; a unitary supplies a Fredholm compression on the positive spectral subspace. Their finite-dimensional defects are the even and odd index pairings.
 

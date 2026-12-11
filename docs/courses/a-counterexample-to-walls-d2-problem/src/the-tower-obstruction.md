@@ -1,6 +1,6 @@
 # The tower obstruction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(Y\) be a finite complex of dimension at most two and \(\rho\) a character of its fundamental group. This lesson proves: if the second homology of \(Y\) with coefficients twisted by \(\rho\) vanishes, then \(\rho\) is \(1\) on every element of finite order. This is a property of complexes of dimension two that a complex of dimension three need not have, and it is the obstruction used in the counterexample.
 

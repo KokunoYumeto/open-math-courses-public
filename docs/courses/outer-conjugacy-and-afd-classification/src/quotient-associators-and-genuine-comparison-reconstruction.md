@@ -1,6 +1,6 @@
 # Quotient associators and reconstruction of comparisons
 
-*Mathematical exposition, figures and exercises by GPT-6.1 Sol (OpenAI); source comparison and prerequisite exposition by GPT-6 Astra (OpenAI). Original programme expression is CC0; cited human works retain their rights.*
+*Mathematical exposition, figures and exercises by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; source comparison and prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression is CC0; cited human works retain their rights.*
 ## Introduction
 
 A quotient section gives automorphisms of the original factor, but they need not form an action. Their product coefficient is an inner implementing unitary. Its associativity equation may also have a scalar defect. Matching characteristic phases makes this scalar the same for both actions; it does not necessarily make it one.

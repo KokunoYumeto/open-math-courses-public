@@ -1,6 +1,6 @@
 # The theorem and its hypotheses
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The lessons of this course start from a finitely presented group \(\Gamma\) that has a finite-energy function whose gradient is not a limit of gradients of finitely supported functions. From such a function they build a compact boundary \(B\) of \(\Gamma\), study the action of \(\Gamma\) on it, and arrive at a contradiction when three further conditions on the group hold. This lesson states the result as one theorem about the group (Theorem 1.1) and goes through its proof step by step, naming the lesson that supplies each step (Section 2). It then describes how the theorem is used in OpenAI's proof of the Singer conjecture in dimension four outside the middle degree, and which statements of that proof are not proved in this programme (Section 3). Section 4 is about the role of the dimension.
 

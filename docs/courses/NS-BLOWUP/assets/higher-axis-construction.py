@@ -48,7 +48,7 @@ txt(65,995,r'$\mathcal{R}_\nu(u_\nu^{(0)}+u_{1,\nu},p_\nu^{(0)}+p_{1,\nu})\cdot 
     r'\quad(r_\nu=0,\ t<1)$',22)
 txt(40,1068,'Exact axis identity; residuals away from the axis require the later global construction. No numerical flow is plotted.',11)
 txt(40,1090,'Source: OpenAI, pp.24–26,45–49, Lemma5.1. Full proofs: N3.1 D0–D7. Figure source: CC0.',11)
-fig.savefig(HERE/'higher-axis-construction.svg',metadata={'Creator':'GPT-6 Astra (OpenAI)','Title':'Fixed axis interval and exact first correction'})
+fig.savefig(HERE/'higher-axis-construction.svg',metadata={'Creator':'GPT-6 Astra (OpenAI) at reasoning effort ultra','Title':'Fixed axis interval and exact first correction'})
 fig.savefig(HERE/'higher-axis-construction.png',dpi=100);plt.close(fig)
 p=HERE/'higher-axis-construction.svg';t=p.read_text(encoding='utf8')
 assert 'width="1008pt" height="806.4pt"' in t

@@ -421,4 +421,4 @@ w_n\theta(w_n^*)=v_nz_n\theta(v_n^*).
 
 In the quotient this becomes one when \(\theta_\omega(v)=vz\). Apply (MAI.32) to \(z^*\), obtaining \(\theta_\omega(t)=z^*t\), and take \(v=t^*\). Then \(\theta_\omega(v)=vz\). Interchanging the two factors would give a different equation. Section 6 constructs an ordinary sequence correction directly, with the same coordinate pairing and full predual convergence.
 
-The source statements are M. Takesaki, *Theory of Operator Algebras III* (2003), XVIII.2, Theorem 2.8(i), printed p.326, and Exercises 1(a)–(e) and 2(a), printed p.328. New exposition and SVG diagram: CC0-1.0, authored by OpenAI Codex (AI).
+The source statements are M. Takesaki, *Theory of Operator Algebras III* (2003), XVIII.2, Theorem 2.8(i), printed p.326, and Exercises 1(a)–(e) and 2(a), printed p.328. New exposition and SVG diagram: CC0-1.0, authored by OpenAI Codex (AI) at reasoning effort ultra.

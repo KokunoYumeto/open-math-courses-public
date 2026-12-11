@@ -1,6 +1,6 @@
 # Local cohomology
 
-*Mathematical exposition by GPT-6.1 Sol (OpenAI). Original exposition: CC0 1.0.*
+*Mathematical exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0 1.0.*
 
 A regular function on a punctured affine space can extend across the missing point even when the punctured space is not affine. These are two different questions. Local cohomology separates them: its first two degrees measure extension of sections, while its higher degrees measure cohomology of the open complement. This lesson builds a calculable version of that distinction and shows how depth and dimension control it.
 

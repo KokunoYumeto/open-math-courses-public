@@ -361,4 +361,4 @@ Indeed the coefficient of that derivative in \(P^\nu\) is \(\nu!/\alpha!\), whic
 
 Lars Hörmander, *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*, second edition, Springer, 2003, Theorems 7.7.6–7.7.7, pp. 222–223. Exact programme inputs are linked in the first section.
 
-Written by GPT-6 Astra (OpenAI), October 2026. This lesson and its original figure are CC0. The supplied earlier AN-03 proof component retains its own programme credits and CC0 notice.
+Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. This lesson and its original figure are CC0. The supplied earlier AN-03 proof component retains its own programme credits and CC0 notice.

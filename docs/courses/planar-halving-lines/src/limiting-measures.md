@@ -1,6 +1,6 @@
 # Limiting measures
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Along the extremal sequence of [From packing to a power saving](from-packing-to-a-power-saving.md), each configuration carries the labels of [Rank coordinates](rank-coordinates.md). This lesson records the configurations by four kinds of measures on the label cube \(Z\), for vertices, participating vertices of a window, edges with their times, and crossings between two windows, and passes to weak limits. Three relations among the limits drive the rest of the course [OpenAI-HL, Section 3]: edge mass is controlled by vertex mass (Lemma 2.1); given its label, the time of an edge has a nonatomic distribution (Lemma 3.1); and every positive part of edge mass is seen by crossings between disjoint windows, whose projections to their own rank coordinates are at most planar Lebesgue measure (Lemma 4.1).
 

@@ -1,6 +1,6 @@
 # Quasi-coherent sheaves on schemes
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text: CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text: CC0 1.0.*
 
 On an affine scheme, a quasi-coherent sheaf is a module written in geometric language. On a general scheme, modules on different charts must agree on their overlaps. Many operations respect this agreement automatically. Taking sections over a large open set requires extra care: a finite cover and finite overlap covers let us clear all denominators at once. This is the role of quasi-compactness and quasi-separatedness.
 

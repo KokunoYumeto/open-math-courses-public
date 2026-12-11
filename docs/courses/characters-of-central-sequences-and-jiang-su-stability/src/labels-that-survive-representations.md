@@ -1,6 +1,6 @@
 # Labels that survive representations
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An irreducible representation of a maximal tensor product need not be a tensor product of representations of the factors. This lesson shows that, nevertheless, a finite tensor power of an algebra without characters contains *labels*: finitely many self-adjoint elements whose images stay linearly independent in every irreducible representation of every larger tensor power (Corollary 5.1). The next lesson uses labels to combine finitely many witnesses into a single element without losing any of them.
 

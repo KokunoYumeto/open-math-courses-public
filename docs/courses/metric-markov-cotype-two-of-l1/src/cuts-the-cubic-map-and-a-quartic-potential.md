@@ -1,6 +1,6 @@
 # Cuts, the cubic map and a quartic potential
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson prepares the two tools of the proof that \(\ell_1\) has metric Markov cotype two. The first tool replaces finitely many points of \(\ell_1\) by vertices of a cube \([0,1]^{\mathcal B}\) with weighted coordinates, in such a way that the distance in \(\ell_1\) becomes the *square* of a Hilbert distance, and gives a map from the whole cube back into \(\ell_1\) that does not increase distances. The second tool is an inequality for the map \(\Phi\) of the cube that applies the cubic \(\phi(r)=3r^2-2r^3\) to every coordinate. The squared change of \(\Phi\) between two points of the cube is bounded by the change of the fourth power of the Hilbert distance to a vertex, up to a term that is linear in the displacement. For a random displacement with mean zero the linear term disappears.
 

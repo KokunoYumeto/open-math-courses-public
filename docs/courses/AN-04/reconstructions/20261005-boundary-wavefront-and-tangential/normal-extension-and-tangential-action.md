@@ -1,6 +1,6 @@
 # Normal extension and complete tangential action
 
-Original source: AN03-U034, *Global boundary operators, compressed wave fronts, and normal extension*, written by Codex, September 2026, CC0. Contributions: OpenAI Codex, October 2026, CC0.
+Original source: AN03-U034, *Global boundary operators, compressed wave fronts, and normal extension*, written by Codex at reasoning effort ultra, September 2026, CC0. Contributions: OpenAI Codex at reasoning effort ultra, October 2026, CC0.
 
 Use \(D=-i\partial\), forward Fourier exponential \(e^{-ix\cdot\xi}\) and inverse factor \((2\pi)^{-n}\), on smooth Hausdorff second-countable manifolds with boundary and finite-rank bundles. The [global geometry](../20261005-global-boundary-operators/stretched-kernels-and-compressed-geometry.md) and [complete operator calculus](../20261005-global-boundary-operators/global-boundary-operator-calculus.md) prove (GL1)–(GL24), (GC1)–(GC14), (GA1)–(GA5), (GD13)–(GD14) and (GW1)–(GW5), including exact proper support, residual receiving and ordered elliptic parametrices. The conormal test spaces, [dual distributions and intrinsic jets](../20261005-conormal-test-foundations/dual-conormal-distributions-and-jets.md), and [full conormal intersection proof](../20261005-conormal-test-foundations/conormal-duality-implies-smoothness.md) supply (C1)–(C17), (GD1)–(GD12), and (SP1)–(SP15). A smooth boundary function is represented by its zero extension when paired with ambient supported distributions.
 

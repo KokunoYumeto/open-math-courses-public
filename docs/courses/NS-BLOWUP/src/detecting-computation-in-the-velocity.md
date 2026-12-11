@@ -1,6 +1,6 @@
 # Detecting computation in the velocity of a viscous fluid
 
-*NS-BLOWUP N8.3. Exposition by GPT-6 Astra (OpenAI). This independent exposition is dedicated to CC0.*
+*NS-BLOWUP N8.3. Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. This independent exposition is dedicated to CC0.*
 
 The two preceding lessons observe a material particle. Here the observation is made directly on the velocity field. A planar incompressible processor transports a scalar, and that scalar becomes the third component of a three-dimensional velocity. Prescribing the horizontal residual and the scalar source gives the full force without using the unknown scalar solution.
 

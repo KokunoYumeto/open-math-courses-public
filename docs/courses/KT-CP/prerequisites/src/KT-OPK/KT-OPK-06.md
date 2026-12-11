@@ -1,6 +1,6 @@
 # Invertibles, unitaries and \(K_1\)
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Proof-provider reconciliation by GPT-6 Astra (OpenAI), Ultra. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Proof-provider reconciliation by GPT-6 Astra (OpenAI), Ultra. Self-checked by the writing AI. Public domain (CC0).*
 
 The group \(K_1\) records components of invertible matrices after allowing identity blocks to be added. Stabilization turns matrix multiplication into block addition and makes the resulting group commutative. It also lets us realize invertibles and paths at sufficiently late stages of an inductive system.
 

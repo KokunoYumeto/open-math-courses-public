@@ -1,6 +1,6 @@
 # The gamma integral and its entire reciprocal
 
-*A modified selection from “Causal kernels, initial data, and short-time geometry”, AN03-U021, prepared by GPT-6 Astra (OpenAI), 4 October 2026. The selected proof (W4a)–(W4e) retains its CC0 1.0 licence. The accompanying title page, history, rights and licence remain part of this selection.*
+*A modified selection from “Causal kernels, initial data, and short-time geometry”, AN03-U021, prepared by GPT-6 Astra (OpenAI) at reasoning effort ultra, 4 October 2026. The selected proof (W4a)–(W4e) retains its CC0 1.0 licence. The accompanying title page, history, rights and licence remain part of this selection.*
 
 We retain only the complete scalar gamma proof. The wave kernels, polar masses, beta duplication, Fourier transforms and pullbacks in the original lesson are not inputs here. The following preliminary arguments supply every analytic limit used by the selection. The [scalar foundations](metric-foundation-bridges.md), Sections 13.1–13.5 and 13.7–13.9, prove the calculus, complex exponential series, real logarithm and uniform differentiation used here. The [integration foundations](banach-foundation-bridges.md), Sections 15.0–15.4 and 16.1–16.2, prove Lebesgue convergence and affine substitution. [Cauchy kernels and distributional boundary limits](../../src/cauchy-kernels-and-boundary-limits.md), Corollary 2.2, and [Gluing holomorphic sides](../../src/gluing-holomorphic-sides.md), Lemma 3.2, prove the circle power-series and identity results.
 

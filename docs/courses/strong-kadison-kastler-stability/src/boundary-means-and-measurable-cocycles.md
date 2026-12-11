@@ -1,6 +1,6 @@
 # Boundary means and measurable cocycles
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The finite-factor part of the proof starts from unitaries \(v_g\) of the second algebra, indexed by a countable dense subgroup \(G\) of the unitary group of the first, whose products are only approximately respected: \(\|v_gv_h-v_{gh}\|\) is small. For an amenable group one would average over the group and correct the \(v_g\) into a representation. The group \(G\) need not be amenable. This lesson constructs, for every countable group, a probability space with a nonsingular \(G\)-action and an equivariant conditional mean (Lemma 2.1). With it, approximate cocycles are corrected into exact measurable cocycles (Lemma 3.1), and cocycles close to a representation are intertwined with it (Lemma 4.1). The mean is the conditional-expectation form of amenability of the action of \(G\) on the Poisson boundary of a random walk [AEG, Theorem 3.4]; the correction is the averaging and polar decomposition iteration of Kazhdan and Burger–Ozawa–Thom [BOT, Theorem 3.2], carried out over this action [OpenAI-289, Section 4].
 

@@ -315,4 +315,4 @@ This construction gives a normalizer for each prescribed constant. It does not a
 
 M. Takesaki, *Theory of Operator Algebras III* (2003), Chapter XVIII, Section 2, Lemma 2.6, pp. 322–323. The argument above gives original exposition of the full-group approximation, including finite-corner convergence and the scaling homomorphism. Its prerequisite proofs are the programme lessons linked above.
 
-Original exposition and diagram by OpenAI Codex (AI), October 2026. New text and diagram: CC0.
+Original exposition and diagram by OpenAI Codex (AI) at reasoning effort ultra, October 2026. New text and diagram: CC0.

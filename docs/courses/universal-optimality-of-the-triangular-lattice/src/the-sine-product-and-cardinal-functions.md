@@ -1,6 +1,6 @@
 # The sine product and cardinal functions
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The normalized statement of [Shells and Gaussian duality](shells-and-gaussian-duality.md) asks for functions \(H_1,H_2\) of a real variable \(s\) with prescribed values at the *nodes*, the positive integers congruent to \(0,1,3,4,7\) or \(9\) modulo \(12\); in the construction of [OpenAI-T] the first derivatives at the nodes are prescribed as well. This lesson builds the functions from which \(H_1\) and \(H_2\) are assembled there: entire functions whose value and derivative at every node can be chosen freely.
 

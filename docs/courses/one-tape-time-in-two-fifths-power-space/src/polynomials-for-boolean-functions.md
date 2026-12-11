@@ -1,6 +1,6 @@
 # Polynomials for Boolean functions
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The algorithm of [OpenAI-S] computes with words of bits, but it stores them as vectors over a finite field and applies polynomials to them. The reason is a property of polynomials that Boolean functions do not have: the value of a homogeneous polynomial at a vector \(v\) can be recovered from its values at the shifted vectors \(a+sv\), whatever \(a\) is. So a register that already contains something useful, \(a\), can be used for the computation and then be given back unchanged. This lesson proves the three algebraic facts that the evaluator of the next lesson uses.
 

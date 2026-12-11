@@ -1,6 +1,6 @@
 # The coefficient test and the theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson finishes the proof of the theorem of [OpenAI-I]: for every \(\delta>0\) it is NP-hard to tell graphs with a proper coloring by three colors from graphs in which every independent set has fewer than \(\delta\,|V|\) vertices. What is left is a bound for one chain and one set \(B\) of layers that are aligned: the vertex of the experiment then lies in a given independent set only with a small probability. The proof adds one auxiliary phase for every layer of \(B\) and studies the influence of these phases. A layer with the coefficient \(0\) has a small influence because of the alignment; a layer with a positive coefficient rarely has a large influence because the law of the coefficients falls geometrically; and a function without a coordinate of large influence has a small mean square.
 

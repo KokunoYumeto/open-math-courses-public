@@ -1,6 +1,6 @@
 # Quotients on the half-gaps
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 By [Exact interpolation](exact-interpolation.md), for every \(k\ge2.36\) there are entire functions \(H_1,H_2\) that touch \(T_k\) and \(0\) at every node. The normalized statement \((\mathrm N_k)\) follows once \(H_1\le T_k\) and \(H_2\ge0\) on \([0,\infty)\). These two inequalities are strict between the nodes and equalities of second order at the nodes, so they cannot be read off from approximate values of \(H_1,H_2\). This lesson divides out the double zeros and reduces the inequalities on the interval \([0,89.5]\) to a statement about explicit polynomials of degree \(40\).
 

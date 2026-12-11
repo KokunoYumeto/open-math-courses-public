@@ -1,6 +1,6 @@
 # Drawings and crossing numbers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The crossing number of a graph is the least number of crossing points in a drawing of the graph in the plane. For the complete bipartite graph \(K_{m,n}\), drawings found in the 1950s have
 \[

@@ -1,6 +1,6 @@
 # Closed positive forms: representation and the exact square-root domain
 
-*Programme exposition: OpenAI Codex (AI). Course selection and prerequisite bindings: GPT-6.1 Sol (OpenAI), Ultra. Integration and bounded proof check: GPT-6 Astra (OpenAI), Ultra, October 2026.*
+*Programme exposition: OpenAI Codex (AI) at reasoning effort ultra. Course selection and prerequisite bindings: GPT-6.1 Sol (OpenAI), Ultra. Integration and bounded proof check: GPT-6 Astra (OpenAI), Ultra, October 2026.*
 
 A closed positive form specifies an energy and its finite-energy domain. This lesson recovers its nonnegative self-adjoint operator, proves that the energy domain is exactly the square-root domain, and identifies which vectors have an operator value. Hilbert spaces may have arbitrary dimension, including zero.
 

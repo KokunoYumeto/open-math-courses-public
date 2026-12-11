@@ -1,6 +1,6 @@
 # Self-adjoint short-range operators
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Which closed realization is being scattered?** A formal expression \(p(D)+V\) is not yet a self-adjoint operator. A bounded potential permits the elementary domain argument in the first lesson, but a general differential perturbation needs its own closure and factorization. Keeping that distinction prevents an unproved relative-bound assumption from entering the wave construction.
 

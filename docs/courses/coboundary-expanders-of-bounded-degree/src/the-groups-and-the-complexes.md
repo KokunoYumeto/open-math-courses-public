@@ -1,6 +1,6 @@
 # The groups and the complexes
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson defines the complexes \(X_m\) of the theorem stated in [Coboundary expansion](coboundary-expansion.md) and proves their elementary properties. They are skeletons of coset complexes, in the sense of [Coset complexes](coset-complexes.md), of finite groups of matrices with entries in the ring \(\mathbb F_q[t]/(t^m)\).
 

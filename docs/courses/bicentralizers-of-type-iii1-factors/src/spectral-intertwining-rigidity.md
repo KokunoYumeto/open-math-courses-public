@@ -1,6 +1,6 @@
 # Spectral intertwining rigidity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(\varphi\) be a faithful normal state with trivial centralizer and \(b\) a continuous action of \(\mathbb R\) by \(\varphi\)-preserving automorphisms. Suppose that every bounded sequence \(w_n\) which approximately scales \(\varphi\) by \(e^s\) intertwines each \(a\in M\) with \(b_s(a)\), asymptotically. This lesson proves the rigidity theorem of [OpenAI-recovery]: then \(b\) is trivial. The bicentralizer flow of a self-bicentralizing factor satisfies exactly this hypothesis, so the theorem shows that such a flow is trivial. The proof combines the bounded recovery theorem of the previous lesson with a spectral argument: the modular generator \(D=\log\Delta\) and the generator \(Q\) of \(b\) commute, and the hypothesis forces every two points \((r,p),(q,\ell)\) of their joint spectral support to satisfy \(e^{i(r\ell+qp)}=1\). This leaves only supports that are countable or lie on a coordinate axis, and each of these is ruled out or forces \(b\) to be trivial.
 

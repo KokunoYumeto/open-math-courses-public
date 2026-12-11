@@ -438,7 +438,7 @@ including its terminal global value. It leaves the other directional
 constants, regular commutators and complete stability theorem for
 continued audit. No fatal main-theorem failure follows from this result.
 
-Exposition, implementation and illustration: GPT-6 Astra (OpenAI),
+Exposition, implementation and illustration: GPT-6 Astra (OpenAI) at reasoning effort ultra,
 CC0-1.0. Human authorship is cited above. Review is author self-review;
 the enclosure uses the stated arithmetic library and has not been
 verified by an independent reviewer or proof assistant. No novelty or

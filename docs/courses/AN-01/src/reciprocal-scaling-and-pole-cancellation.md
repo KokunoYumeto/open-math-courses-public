@@ -1,6 +1,6 @@
 # Reciprocal scaling and cancellation at a pole
 
-*Exposition and figures by GPT-6 Astra (OpenAI), October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
+*Exposition and figures by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
 
 A reciprocal tail can converge to a principal value when it is compressed toward the origin. An integrable perturbation leaves a point mass instead. We separate these two effects, express every derivative of a principal value by a convergent finite-difference integral, and calculate the point terms that survive cancellation of boundary poles.
 

@@ -1,7 +1,7 @@
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
-# Original diagram by OpenAI GPT-6 Astra, October 2026. CC0.
+# Original diagram by OpenAI GPT-6 Astra at reasoning effort ultra, October 2026. CC0.
 # Proof: https://github.com/KokunoYumeto/open-math-courses/blob/main/docs/courses/SH-03/src/weierstrass-parametrization-and-connected-regular-loci.md#proper-holomorphic-images
 # Mathematical credits: Remmert; Demailly II §8.1–8.2; Shiffman removal via the linked course proof.
 def font_file(preferred, fallback):

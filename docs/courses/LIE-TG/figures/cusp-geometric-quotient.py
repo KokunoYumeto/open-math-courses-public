@@ -1,6 +1,6 @@
 """Plot the cusp and exact descent identities of Example 4.37.
 
-GPT-6.1 Sol (OpenAI), CC0 1.0.
+GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, CC0 1.0.
 """
 from pathlib import Path
 from html import escape

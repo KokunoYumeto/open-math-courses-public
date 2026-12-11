@@ -1,6 +1,6 @@
 # Theorems A and B on Stein manifolds
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves H. Cartan's Theorems A and B for Stein manifolds: on a complex manifold with a smooth strictly plurisubharmonic exhaustion, every coherent analytic sheaf has vanishing cohomology in positive degrees (Theorem B) and is generated at every point by its global sections (Theorem A). The proof follows A. Andreotti and H. Grauert. A sublevel set of the exhaustion is enlarged to a bigger one through finitely many small bumps, each inside a coordinate ball, where the local results of the previous lessons apply. The Mayer–Vietoris sequence shows that cohomology in positive degrees does not change along the way. Since the smallest sublevel sets are empty, all these groups vanish, and an abstract Mittag-Leffler argument passes to the whole manifold. Schwartz's finiteness theorem enters once, to make the relevant groups Hausdorff.
 

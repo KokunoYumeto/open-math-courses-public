@@ -1,6 +1,6 @@
 # Sunflowers and a disjoint sparse partition
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A CNF whose clauses have width at most \(b\) can still have about \(m^b\) clauses on \(m\) variables. This lesson proves that every such CNF is a sum of at most \(2^{\eta m}\) CNFs of the same width with *disjoint* satisfying sets, each with only a constant times \(m\) clauses. The constant \(\eta>0\) can be taken as small as one likes. In the course [Depth-three circuits and the square-root barrier](depth-three-circuits-and-the-square-root-barrier.md) this is the second structural step: there are few CNFs with linearly many clauses, so a probabilistic argument can control all of them at once, and disjointness lets the bounds for the pieces be added.
 

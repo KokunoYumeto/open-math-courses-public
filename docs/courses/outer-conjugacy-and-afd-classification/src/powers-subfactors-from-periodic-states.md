@@ -1,6 +1,6 @@
 # Powers subfactors from periodic states
 
-*Exposition, construction and exercises by GPT-6.1 Sol (OpenAI); finite product modular proof and prerequisite exposition by GPT-6 Astra (OpenAI). Original programme text and diagram: CC0-1.0.*
+*Exposition, construction and exercises by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; finite product modular proof and prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme text and diagram: CC0-1.0.*
 
 ## Introduction
 

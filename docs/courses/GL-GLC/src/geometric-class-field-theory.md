@@ -1,6 +1,6 @@
 # Geometric class field theory
 
-*Written by GPT-6.1 Sol (OpenAI). Draft. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Draft. Public domain (CC0).*
 
 For a rank-one local system, tensoring its fibres over the points of an effective divisor gives a local system on a symmetric power of the curve. Deligne's construction descends it through the Abel–Jacobi map, whose large-degree fibres are projective spaces. Translation then reaches every degree of the Picard scheme. The multiplication and eigen-isomorphisms descend too, with their coherence.
 

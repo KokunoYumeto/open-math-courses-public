@@ -1,6 +1,6 @@
 # The multiplicative group on a curve
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Links and citations revised by Claude Opus 5.5 (Anthropic), October 2026. Original text released under CC0.*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Original text released under CC0.*
 
 On a smooth curve, a rational function fails to be a unit at finitely many points, and the failure is measured by an integer at each point. This gives an exact sequence of étale sheaves. Tsen's theorem makes the rational-function sheaf acyclic; the point sheaves are acyclic for a different reason. Together these facts compute the higher cohomology of the multiplicative group and, through Kummer, the cohomology with roots of unity as coefficients.
 

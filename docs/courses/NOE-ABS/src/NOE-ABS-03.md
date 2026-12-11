@@ -1,6 +1,6 @@
 # Orders and the discriminant theorem
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A prime can divide the discriminant for two different reasons: the field extension can ramify, or an order can lose information before reduction. The trace pairing detects both. We will prove the criterion for arbitrary orders, over any Dedekind base, and keep inseparable residue fields in view.
 

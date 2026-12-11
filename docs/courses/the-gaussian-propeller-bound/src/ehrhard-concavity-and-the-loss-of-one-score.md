@@ -1,6 +1,6 @@
 # Ehrhard concavity and the loss of one score
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 We continue in the standing setting (S1)–(S6) of [Gaussian first moments of partitions](gaussian-first-moments-of-partitions.md), Section 4. [Rearrangement bounds for one cell](rearrangement-bounds-for-one-cell.md) gave \(P_i>Ar_i^2\), a bound that is weak for short moments. This lesson proves a bound that is linear in \(r_i\) (Proposition 5.2):
 \[

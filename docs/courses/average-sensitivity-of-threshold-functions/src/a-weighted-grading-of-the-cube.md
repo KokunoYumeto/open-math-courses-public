@@ -1,6 +1,6 @@
 # A weighted grading of the cube
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson builds, for an arbitrary positive weight \(w\) on the cube \(\Omega=\{-1,1\}^n\), a self-adjoint operator \(M\) on the functions on \(\Omega\) [OpenAI-G, Sections 3 and 4]. Its eigenvalues are \(k-\frac n2\) with multiplicity \(\binom nk\), whatever \(w\) is; for \(w\equiv1\) it is \(-\frac12\) times the adjacency matrix of the cube, and in general its matrix entries depend on \(w\). Two properties survive for every weight: the total squared size of the entries is fixed, and multiplication by a coordinate connects only equal or adjacent eigenspaces. From these, Lemma 3.1 shows that the anticommutator of \(M\) with multiplication by a sign function \(h\) detects the edges of the cube on which \(h\) is constant. In [The Gotsman–Linial bound](the-gotsman-linial-bound.md), \(w=|p|\) for a polynomial \(p\), and these edges are the sensitive edges of \(\operatorname{sgn}p\).
 

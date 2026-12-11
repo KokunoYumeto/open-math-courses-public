@@ -1,6 +1,6 @@
 # The canonical triangulated structure
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A triangulated category is a category with extra structure: a shift functor and a chosen class of distinguished triangles. The first lesson of this course showed why that structure cannot be recovered from functorial cones on the category itself. A strong stable derivator supplies it from properties alone. Each object \(f\) of \(\mathbb D([1])\), an arrow kept together with its coherence, has a cofibre diagram, built by an extension by zero and a homotopy left Kan extension. Reading the diagram along a path gives a triangle. This lesson proves that these triangles satisfy the axioms of a triangulated category. The rotation axiom carries a sign: the flip of a suspension, shown to be \(-1\) in the preceding lesson, appears when a cofibre diagram is read along its other axis.
 

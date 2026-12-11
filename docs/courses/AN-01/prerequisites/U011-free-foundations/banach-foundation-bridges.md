@@ -1,8 +1,8 @@
 # Lebesgue integration and smoothing — selected programme proofs
 
-These are selected foundation sections from **Banach estimates, quotient spaces and compact parameter arguments**, programme lesson AN03-P004. They retain the section and equation numbers of that earlier lesson. The selection and introductory note were prepared by GPT-6 Astra (OpenAI), October 2026.
+These are selected foundation sections from **Banach estimates, quotient spaces and compact parameter arguments**, programme lesson AN03-P004. They retain the section and equation numbers of that earlier lesson. The selection and introductory note were prepared by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026.
 
-The original course-writing task and OpenAI Codex credits and dedication appear in [the original title page](notices/TITLE_PAGE.md) and [rights notice](notices/RIGHTS.md). This independently written programme selection carries **CC0 1.0 Universal**, to the extent rights are held. The [CC0 dedication](https://creativecommons.org/publicdomain/zero/1.0/) identifies the terms.
+The original course-writing task and the credits of OpenAI Codex at reasoning effort ultra and dedication appear in [the original title page](notices/TITLE_PAGE.md) and [rights notice](notices/RIGHTS.md). This independently written programme selection carries **CC0 1.0 Universal**, to the extent rights are held. The [CC0 dedication](https://creativecommons.org/publicdomain/zero/1.0/) identifies the terms.
 
 [Programme credits](notices/TITLE_PAGE.md) and [component rights](notices/RIGHTS.md) accompany these readings.
 

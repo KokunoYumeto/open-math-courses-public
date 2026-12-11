@@ -1,6 +1,6 @@
 # Torsion-freeness
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The group \(\Gamma\) defined by the voltage cover must be torsion-free, since the conjecture concerns torsion-free groups. The proof attaches to the Cayley graph a cone over every indexed copy. The resulting two-dimensional complex is acyclic, by the direct decomposition of the cycle space into the cycle spaces of the copies, and every finite cyclic subgroup of \(\Gamma\) would act freely on its cells, because the stabilizer of a copy embeds into the torsion-free group \(F\). A finite cyclic group of prime order cannot act freely on an acyclic complex of dimension two: the cellular chains would be a free resolution of length two, while the periodic resolution shows that the trivial module has nonzero homology in every degree [OpenAI-KK, Section 7.5].
 

@@ -1,6 +1,6 @@
 # Extracting a vertex cover
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves part (b) of the graph-to-packing reduction: from any packing of the constructed instance into at most \(B+c\) bins one can read off a vertex cover of size at most \(k+\rho n\). With the earlier lessons this completes the proof that the configuration gap is unbounded (Theorem 3.1 of [Bin packing and the configuration program](bin-packing-and-the-configuration-program.md)). The last section derives the hardness of additive approximation from one imported theorem on satisfiability gaps.
 

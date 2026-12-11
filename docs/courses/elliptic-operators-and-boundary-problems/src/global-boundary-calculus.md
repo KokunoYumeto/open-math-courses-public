@@ -1,6 +1,6 @@
 # Global boundary operators, compressed wave fronts, and normal extension
 
-*Written and dedicated to the public domain by Codex, September 2026 (CC0).*
+*Written and dedicated to the public domain by Codex at reasoning effort ultra, September 2026 (CC0).*
 
 The local half-space calculus already tells us how a totally characteristic operator acts near one boundary chart. On a manifold, the same calculation must survive changes of coordinates, corners in the operator kernel, and the distinction between an ordinary normal derivative and a vector field tangent to the boundary. This lesson builds that global calculus, proves its wave-front rules, and then uses the exact boundary trace to extend solutions of noncharacteristic equations. A final argument shows when conormal regularity is genuine smoothness up to the boundary.
 

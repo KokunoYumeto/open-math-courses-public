@@ -1,6 +1,6 @@
 # The level formula and Type I sums
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A Type I sum has a short outer variable \(r\) with arbitrary coefficients and a long, smoothly weighted inner variable \(u\):
 \[

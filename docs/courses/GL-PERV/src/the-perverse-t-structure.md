@@ -1,6 +1,6 @@
 # The perverse t-structure
 
-*AI-generated exposition by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*AI-generated exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A local system on a curve and a vector space at one point can belong to the same abelian category, although their nonzero ordinary cohomology occurs in different degrees. This lesson constructs that category by cutting a complex on a smooth open set and then correcting the cut on its boundary. Explicit curve and surface calculations show what the boundary correction detects. We subsequently construct descent and prove finite length.
 

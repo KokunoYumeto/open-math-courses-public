@@ -1,6 +1,6 @@
 # Infinitesimal normalizers of type III factors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A unitary \(v\) *normalizes* a von Neumann algebra \(P\subseteq B(H)\) when \(vPv^*=P\). Products \(ab'\) of unitaries \(a\in P\) and \(b'\in P'\) are normalizers of a simple kind. This lesson proves three rigidity statements about normalizers of a type III factor, each with constants that do not depend on the factor. A self-adjoint operator whose commutators with \(P\) lie close to \(P\) is close to \(P+P'\) (Lemma 2.1, the uniform infinitesimal estimate). A norm-continuous path of unitaries that nearly normalize \(P\) stays close to the products \(ab'\) (Lemma 3.1). An exact normalizer close to the identity is such a product (Lemma 4.1). The first statement is proved by contradiction in a norm ultraproduct of factors, where Sakai's theorem on derivations of simple C\*-algebras provides an implementing element. These statements are used to align the modular actions of a prepared pair [OpenAI-289, Section 7].
 

@@ -1,6 +1,6 @@
 # Tangent support and analytic directions
 
-*Exposition, proofs and exercises: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Exposition, proofs and exercises: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 There are two different geometries at a singular point. The support has directions in physical space along which it approaches the point. The analytic wavefront has a closed set of directions in the cotangent fiber. A normal to this latter set must point along the physical tangent cone, with both signs. This relation propagates analytic regularity through convex regions of a fiber and explains why analytic Cauchy data control all normal frequencies near a noncharacteristic boundary. An explicit smooth counterexample shows the force of the analytic hypothesis.
 

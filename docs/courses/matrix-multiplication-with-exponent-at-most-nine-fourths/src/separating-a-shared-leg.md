@@ -1,6 +1,6 @@
 # Separating a shared leg
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A full direct sum requires disjoint variables on all three legs. Often the useful pieces of a tensor have disjoint variables on two legs but share the third. This lesson separates \(M\) such pieces, at the cost of \(5M\) copies of the tensor, by a Fourier projection followed by a degeneration whose weight is the square of a label mismatch (Proposition 3.2); each separated piece carries a dot product of length \(M\). Counting words of a given composition then turns the construction into an entropy inequality for characters (Corollary 3.4). The construction is OpenAI's [OpenAI-MM, Section 3]. Notation from [Tensors, rank and the exponent](tensors-rank-and-the-exponent.md) and [Characters and degenerations](characters-and-degenerations.md) is used throughout.
 

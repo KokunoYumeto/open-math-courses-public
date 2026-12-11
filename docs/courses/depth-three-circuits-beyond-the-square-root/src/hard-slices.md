@@ -1,6 +1,6 @@
 # Hard slices
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The language of [An explicit language](an-explicit-language.md) has, at each length, many *slices*: the functions of the data bits obtained by fixing the parameter bits. This lesson shows that some slice is *hard* in the following sense: after a random restriction that leaves about \(\sqrt d\) of the \(d\) data bits live, its sign has correlation at most \(2^{-|T|/8}\) with *every* CNF of a fixed width \(b\), with high probability over the restriction. The proof chooses the parameter bits at random and combines three facts: the limited independence of a random slice on a small subcube, the sparse partition of [Sunflowers and a disjoint sparse partition](sunflowers-and-a-disjoint-sparse-partition.md), and a moment bound.
 

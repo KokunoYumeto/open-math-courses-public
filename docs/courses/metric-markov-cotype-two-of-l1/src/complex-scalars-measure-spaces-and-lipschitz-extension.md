@@ -1,6 +1,6 @@
 # Complex scalars, measure spaces and Lipschitz extension
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The real space \(\ell_1\) has metric Markov cotype two with the constant \(12\sqrt{21}\). This lesson draws consequences. The complex space \(\ell_1\) has the property with the constant \(12\sqrt{42}\). The space \(L_1(\mu)\) of every measure space has it with the constant \(12\sqrt{21}\), by the same proof. The main consequence concerns the extension of Lipschitz maps: by a theorem of Mendel and Naor, which is stated here as a hypothesis and not proved, every Lipschitz map from a subset of a Hilbert space into \(\ell_1\) extends to the whole Hilbert space, and its Lipschitz constant grows at most by a universal factor. The two conditions of that theorem that concern the Hilbert space and the space \(\ell_1\) are proved here: a Hilbert space has Markov type two with the constant \(1\), and \(\ell_1\) is the dual of the space \(c_0\).
 

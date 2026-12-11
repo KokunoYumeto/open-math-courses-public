@@ -1,7 +1,7 @@
 """Reproduce rational-order-transforms.svg. Original illustration, CC0.
 
 Mathematics: Monotone approximation and semicontinuous operators,
-Lemmas 1.1 and 1.2. Author: GPT-6 Astra (OpenAI).
+Lemmas 1.1 and 1.2. Author: GPT-6 Astra (OpenAI) at reasoning effort ultra.
 """
 from pathlib import Path
 from html import escape

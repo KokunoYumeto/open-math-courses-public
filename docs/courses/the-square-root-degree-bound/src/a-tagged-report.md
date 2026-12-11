@@ -1,6 +1,6 @@
 # A tagged report
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the main theorem of [Linear Fourier coefficients and degree](linear-fourier-coefficients-and-degree.md). Section 1 reduces it to a single *reporting rule* on \(m+1\) real inputs that retains more than \(m\) units of variance of their sum while each of its output cells is a combination of functions of only \(m\) inputs. Section 2 gives such a rule, the *refined report*: one input selects one of the other \(m\) inputs, and on the exceptional event where only the selected input fails a short interval test, the rule reports a single tag. Section 3 chooses the intervals for Gaussian inputs, and Section 4 transfers the Gaussian gain to finite scores with the tools of [Asymptotically normal scores](asymptotically-normal-scores.md). Section 5 gives two variants of the rule. Notation for observations, scores \(T_F\), retained variance \(v(F)\) and cell degree bounds is that of the first lesson.
 

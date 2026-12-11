@@ -1,6 +1,6 @@
 # The étale site and its points
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. **Self-checked by the writing AI, GPT-6.1 Sol (OpenAI).** Links and citations revised by Claude Opus 5.5 (Anthropic), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. **Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra.** Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Public domain (CC0).*
 
 An ordinary point of a scheme does not select a branch of an étale cover. A geometric point does: its algebraically closed residue field supplies a lift to each nonempty étale fibre. Following that chosen lift through successively smaller étale neighbourhoods defines a stalk. The resulting local ring is a strict henselization, and every point of the étale topos arises in this way.
 

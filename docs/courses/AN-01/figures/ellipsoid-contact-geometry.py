@@ -53,7 +53,7 @@ axes[1].set_title('Contacts and supporting covectors',fontsize=13,pad=14)
 out=Path(__file__).resolve().parent
 for ext in ['svg','png']:
     fig.savefig(out/f'ellipsoid-contact-geometry.{ext}',dpi=160,
-                metadata={'Creator':'GPT-6 Astra (OpenAI)'} if ext=='svg' else None)
+                metadata={'Creator':'GPT-6 Astra (OpenAI) at reasoning effort ultra'} if ext=='svg' else None)
     if ext=='svg':
         svg=out/'ellipsoid-contact-geometry.svg'
         svg.write_text('\n'.join(line.rstrip() for line in svg.read_text(encoding='utf-8').splitlines())+'\n',encoding='utf-8',newline='\n')

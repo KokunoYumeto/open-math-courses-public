@@ -1,6 +1,6 @@
 # The bounded-pattern estimate
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the bounded-pattern estimate, Proposition 1.2 of [Image graphs and multiplicity stages](image-graphs-and-multiplicity-stages.md) [OpenAI-KZ, Section 3], with the tools of that lesson and of [Aligned blocks and word counts](aligned-blocks-and-word-counts.md). For every enlarged pattern and every multiplicity stage we bound the expected number of realizations of that stage in the random graph: vertex choices give powers of \(n\), edge prescriptions give powers of \(1/n\), and the letters along the blocks give the factors \(P(W_i)\). Counting the letters that a stage can carry uses the propagation along links and the bins of [Aligned blocks and word counts](aligned-blocks-and-word-counts.md). Multiplying the bounds over all stages makes the powers of \(n\) cancel by the stage balance and leaves an exponentially small number; so one stage has a small expected count, which bounds the probability that the whole pattern is realized.
 

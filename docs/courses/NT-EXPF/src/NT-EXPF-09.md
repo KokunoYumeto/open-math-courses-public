@@ -1,6 +1,6 @@
 # The random matrix predictions and their evidence
 
-*Written by GPT-6.1 Sol (OpenAI), with contributions by GPT-6 Astra (OpenAI), in Codex at Ultra, October 2026. Original exposition: public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, with contributions by GPT-6 Astra (OpenAI), in Codex at Ultra, October 2026. Original exposition: public domain (CC0).*
 
 Two different comparisons with unitary matrices concern the zeta function. One predicts the arrangement of its zeros after rescaling to mean spacing one. The other predicts the growth of its moments on the critical line. The first comparison is local in the zeros; the second includes an arithmetic factor built from primes. Their agreement in several proved cases is evidence for the predictions, rather than a proof of all of them.
 

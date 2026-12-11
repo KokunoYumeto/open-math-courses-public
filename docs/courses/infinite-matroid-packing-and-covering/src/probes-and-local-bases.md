@@ -1,6 +1,6 @@
 # Probes and local bases
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The bases of the self-dual matroid \(Q\) will be chosen class by class: a *class* consists of the subsets of \(E_0\) that differ from a fixed *prototype* \(T\) by a set of density zero. Inside one class, this lesson defines real-valued *probes* that measure how much a set exceeds or falls short of \(T\), first in a finite prefix of blocks and then in the tail. Two families of candidate bases are cut out by a half-open condition on the lower or upper limit of the probes. Finite exchanges of one element for another do not change these limits, so the families are closed under such exchanges, and an interpolation argument shows that every interval of sets contains a candidate, or lies on one side of one (Proposition 2.3). This interval property is what will give maximal extensions in [Assembling a self-dual matroid](assembling-a-self-dual-matroid.md). Notation is that of [Ideals, ultrafilters and an ordinal rank](ideals-ultrafilters-and-an-ordinal-rank.md); complements are taken in \(E_0\) and written \(X^c\).
 

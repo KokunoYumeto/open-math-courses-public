@@ -3,7 +3,7 @@
 
 The standard coefficient-Hilbert-algebra proof computes the commutant of a standard regular crossed product. Its decisive input is the closed polar decomposition of the coefficient Hilbert algebra and the general Hilbert-algebra commutant theorem. We apply that theorem directly, retain the separate identification of the associated weight, and then turn the commutant itself into a regular crossed product. Two elementary unitaries make the passage explicit: inversion exchanges the right and left regular actions, and pointwise canonical implementation untwists the coefficient algebra.
 
-*Written in Codex (OpenAI), September 2026. This lesson is dedicated under CC0.*
+*Written in Codex at reasoning effort ultra (OpenAI), September 2026. This lesson is dedicated under CC0.*
 
 <span id="binding-the-modular-correspondence-contract"></span>
 ## Transporting the closed modular involution

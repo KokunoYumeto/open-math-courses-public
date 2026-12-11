@@ -1,6 +1,6 @@
 # Alignment of lists: patterns, minimax and Ramsey's theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The third lesson of this course gave, for a chain, a short list of answers for every small set of layers, such that the lists of two sets of layers are disjoint if one set lies entirely before the other. This lesson and the next prove a statement about such families of lists that has nothing to do with graphs: one can choose a random set \(B\) of \(s\) layers, with a law that does not depend on the lists, such that with high probability every answer can be given a layer of \(B\) that belongs to all sets inside \(B\) on whose lists the answer stands. This is the alignment theorem of [OpenAI-I].
 

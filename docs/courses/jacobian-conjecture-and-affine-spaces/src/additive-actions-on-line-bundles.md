@@ -1,6 +1,6 @@
 # Additive actions on line bundles
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(X\) be a smooth affine variety with an action of the additive group, and let \(L\) be a line bundle on \(X\). This lesson proves that the action lifts in exactly one way to an action on \(L\) that is linear on the fibres. In algebraic terms: if \(T\) is the coordinate ring of \(L\) with its zero section removed, graded by the weight of fibre scaling, then every locally nilpotent derivation of the coordinate ring of \(X\) extends uniquely to a locally nilpotent derivation of \(T\) that preserves the weights. The next lessons use this to move a hypothetical additive action from a variety to a line bundle over it, where an ideal with two generators becomes principal. The proof rests on two facts: adjoining a variable does not change the Picard group of a regular ring, and a polynomial ring over a domain has no new units.
 

@@ -1,6 +1,6 @@
 # Couplings and supporting potentials
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In the limit of strong interaction, density functional theory leads to a transport problem: \(N\) electrons with a prescribed one-particle density \(\rho\) are placed so as to minimize their total Coulomb repulsion, and the joint law of their positions is a coupling of \(N\) copies of \(\rho\) [SGS, FGG]. The *Monge*, or co-motion, ansatz asserts that an optimal configuration is described by maps: the position of the first electron determines the positions of all the others. For two electrons, Cotar, Friesecke and Klüppelberg proved that an optimal map exists and is unique for every absolutely continuous density [CFK, Theorem 3.6]; on the line, Colombo, De Pascale and Di Marino constructed optimal maps for any number of particles; and Colombo and Di Marino proved that the smallest cost over maps equals the smallest cost over all couplings for every density without atoms [CDM]. Whether an optimal map must exist for three particles in space remained open [Friesecke, Section 3.2]. This course presents OpenAI's answer [OpenAI-CM]:
 

@@ -1,6 +1,6 @@
 # Gaussian damping and Fourier pairs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [The sine product and cardinal functions](the-sine-product-and-cardinal-functions.md) constructs entire functions \(p\) with prescribed values and derivatives at the nodes. The normalized statement \((\mathrm N_k)\) of [Shells and Gaussian duality](shells-and-gaussian-duality.md) is about a radial function \(e^{-\pi hs}H_1(s)\) on the plane, with \(s=b|x|^2\), and its Fourier transform \(e^{-\pi hs}H_2(s)\). This lesson computes the Fourier transform of \(e^{-\pi hs}p(s)\) for a cardinal function \(p\), and writes down the equations that the construction has to solve.
 

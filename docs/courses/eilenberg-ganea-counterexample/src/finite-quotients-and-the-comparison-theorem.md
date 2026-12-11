@@ -1,6 +1,6 @@
 # Finite quotients and the comparison theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the first of the two statements of [Cohomological and geometric dimension](cohomological-and-geometric-dimension.md), Section 4: a two-dimensional classifying space would force every labelling of the edges by unit quaternions close to \(1\) that has product \(1\) around the chosen cycle basis to have product \(1\) around every closed path [OpenAI-EG, Theorem 3.1].
 

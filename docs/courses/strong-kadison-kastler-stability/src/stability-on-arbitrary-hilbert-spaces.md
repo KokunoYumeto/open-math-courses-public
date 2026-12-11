@@ -1,6 +1,6 @@
 # Stability on arbitrary Hilbert spaces
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves strong Kadison–Kastler stability, Theorem 2.1 of [Close operator algebras](close-operator-algebras.md), on Hilbert spaces of every dimension. Finite sets of operators and vectors lie in separable restrictions of the two algebras that are still close (Lemma 1.1). On each restriction the separable theorem gives a small unitary, extended by the identity. These unitaries are not chosen compatibly, but their conjugation maps have a pointwise weak limit, a UCP map into the second algebra. The completely positive criterion turns it into one unitary on the whole space (Theorem 2.1). The lesson ends with the consequences for matrix distances and commutants (Corollary 3.1) and a summary of the quantifiers [OpenAI-289, Sections 9 and 10].
 

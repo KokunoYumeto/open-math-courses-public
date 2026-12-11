@@ -1,6 +1,6 @@
 # An expanding parity system
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Put a bit on each end of each edge of a graph, and prescribe at each vertex the parity of its bits. If the prescribed parities have an odd sum, some edge must carry different bits at its two ends: the number of such edges is odd. This lesson constructs, on an expanding graph, a linear functional that assigns the value zero to the number of disagreeing edges, and is nevertheless nonnegative on all squares of functions of low degree [OpenAI-PSD, Section 5]. So the positive function "number of disagreements minus \(\varepsilon\)" is far from every sum of such squares. The construction is a block version of Grigoriev's low-degree functionals for parity and Tseitin contradictions [Grigoriev 2001].
 

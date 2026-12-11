@@ -1,6 +1,6 @@
 # Splitting a graph at a scale
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The proof of the cycle decomposition theorem looks at a graph at a sequence of decreasing *scales* \(D\). At one scale, a graph of average degree at most \(D\) is treated in two operations. First, a few long cycles are removed, and the remaining edges are distributed over *boxes*: vertex sets of order at most \(D^{1.02}\) that may overlap, but whose orders add up to only slightly more than the order of the graph. Second, inside every box, vertex-disjoint *pieces* of cut expansion \(D^{0.90}\) are extracted; what remains in the box has average degree at most \(D^{0.95}\) and is passed to the next scale. This lesson proves that both operations are possible. The overlapping split adapts the expander splitting of Bucić and Montgomery [BM, Section 3], and the extraction of pieces uses the small-side charging of Conlon, Fox and Sudakov [CFS, Section 3].
 

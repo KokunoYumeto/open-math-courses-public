@@ -1,6 +1,6 @@
 # Gauss sums and the correction characters
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The coefficients of the cubic theta series of Lesson 6 are normalized quadratic-twisted cubic Gauss sums \(\gamma_2(\mathfrak c)\). Their phases are not values of a multiplicative function of \(\mathfrak c\), but at a prime they are tied to Hecke characters: the cube \(\gamma_2(\mathfrak p)^3\) is minus the value of a unitary Hecke character \(\Lambda\) of infinite order, and the product \(\gamma_1(\mathfrak p)\gamma_2(\mathfrak p)\) is minus \(\Lambda(\mathfrak p)\) times the value of a finite-order character \(G\). This lesson proves these identities. The ingredients are Gauss and Jacobi sums over finite fields, the lifting theorem of Davenport and Hasse (proved here), the normalization of cubic Jacobi sums over the Eisenstein integers, and Weil's index of quadratic characters, which controls the signs of quadratic Gauss sums. The lesson ends with the character \(\vartheta=\overline\Lambda\,\overline G\,\eta\) that appears in every later lesson.
 

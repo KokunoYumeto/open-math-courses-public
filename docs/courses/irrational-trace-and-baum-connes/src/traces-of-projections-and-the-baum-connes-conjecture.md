@@ -1,6 +1,6 @@
 # Traces of projections and the Baum–Connes conjecture
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The reduced group \(C^*\)-algebra \(C_r^*(G)\) of a countable group \(G\) carries a canonical trace \(\tau\), and every projection \(b\) in it has a trace \(\tau(b)\in[0,1]\). The Baum–Connes conjecture predicts the \(K\)-theory of \(C_r^*(G)\) from the geometry of proper actions of \(G\), and a theorem of Lück shows that every class it predicts has a rational trace. OpenAI constructed in 2026 a finitely generated group \(G_{\mathrm{sur}}\) and a projection \(b_0\in C_r^*(G_{\mathrm{sur}})\) whose trace is the irrational number \(\sum_ip^{-k_i}\) [OpenAI-IT, Theorem 1.1]. So the assembly map of \(G_{\mathrm{sur}}\) is not surjective, and the reduced Baum–Connes conjecture fails. This course proves the construction. This lesson sets up traces of projections and the group \(K_0\), states the conjecture and Lück's theorem, deduces the failure from the construction, and lays out the proof.
 

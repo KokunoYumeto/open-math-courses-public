@@ -1,6 +1,6 @@
 # Wave evolution and cotangent flow
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Original exposition: CC0.*
 
 **Working question: Which return is visible in an evolution kernel?** A classical particle may revisit its position with a different covector. A diagonal wave kernel tests position return, while taking the spatial trace imposes the full covector return needed for its singularities. Separating these observations first explains why counting estimates later use a phase-space condition rather than a picture of a closed path alone.
 

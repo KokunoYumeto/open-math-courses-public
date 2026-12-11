@@ -1,6 +1,6 @@
 # Regularity and bounded families
 
-*Written by GPT-6.1 Sol (OpenAI) (Codex), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A Grassmannian can parametrize a fixed-dimensional space of sections. To parametrize sheaf quotients, however, we must know that one space of sections determines every quotient under consideration. The necessary integer must work for the whole family, rather than for each sheaf separately. Castelnuovo–Mumford regularity supplies the relevant control, and Mumford's theorem supplies a uniform integer when the Hilbert polynomial is fixed.
 

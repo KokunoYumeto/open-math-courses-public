@@ -1,6 +1,6 @@
 # The parameters and the theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The lessons on the proof of soundness derived a contradiction from a labeling that satisfies the test with a probability of at least \(\varepsilon\), under a list of conditions on the parameters of the game: the depth of the tree, the numbers of rows, the numbers of products in the sampler, the number of repetitions in the base game, and the numbers of children. This lesson shows that all the conditions can be met at the same time. The order of the choices matters. The numbers of rows are chosen from the root downwards, because the row number at a level must be large in terms of the agreement probabilities of all higher levels. Then the number of repetitions is chosen, and at the end the numbers of children from the leaves upwards, because the bounds at a level depend on the numbers of children below it. This is possible because the bounds of the inverse theorem and of the list of heavy characters contain no dimension.
 

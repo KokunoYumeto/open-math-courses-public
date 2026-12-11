@@ -1,6 +1,6 @@
 # The planar boundary theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves Theorem 2.1 of [Disks, bands and boundary words](disks-bands-and-boundary-words.md): on a connected disk-and-band surface for a unimodular word, one boundary word cannot be the only nontrivial one [OpenAI-K, Section 4]. Travel along the boundary circles is encoded by an operator \(S\Theta\) on \(\mathbb C^D\otimes\ell^2(A)\), where \(D\) is the set of slots: \(\Theta\) crosses the bands and \(S\) follows the corners, multiplying by the inverse corner labels in the left regular representation. Its spectral phase \(\ell(S\Theta)\), from [The regular trace and spectral phase](the-regular-trace-and-spectral-phase.md), is computed in two ways. Splitting \(S\Theta=(SJ)(J\Theta)\) with an involution \(J\) that mixes the positive and the negative disks gives an upper bound, by subadditivity and the fixed-space lemma. Computing the phase one boundary circle at a time gives the same number plus the phase of the exceptional boundary word, which must therefore vanish.
 

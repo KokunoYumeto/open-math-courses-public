@@ -377,4 +377,4 @@ These quotients have no finite limits. Both outputs are continuous, so equality 
 
 The first panel is the multiplier of \(B_0\). The second shows the two multipliers of \(S_+\) and \(S_-\), both zero at the origin and on their opposite half intervals. The curves sample the exact functions in (NT31); failure of differentiability is proved by (NT35). The plotted endpoint values do not impose boundary conditions on \(L^2(X)\).
 
-The mathematical antecedent is Hörmander IV, §26.8, printed 136, on the distinction between abstract sign roots and pseudodifferential operators. Independent argument and original figure: GPT-6.1 Sol (OpenAI), CC0-1.0. [Editable figure source](figures/build_sign_root_figure.py).
+The mathematical antecedent is Hörmander IV, §26.8, printed 136, on the distinction between abstract sign roots and pseudodifferential operators. Independent argument and original figure: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, CC0-1.0. [Editable figure source](figures/build_sign_root_figure.py).

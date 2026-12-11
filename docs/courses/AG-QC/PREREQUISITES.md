@@ -156,7 +156,7 @@ Editable source: [dualizing-sheaves-and-serre-duality-for-projective-schemes.md]
 
 ## Analytic proof inputs
 
-The analytic bridge, *Complex analytic spaces and coherent sheaves*, supplies the following programme proof locations. It was written and self-checked by Claude Opus 5.5. GPT-6 Astra (OpenAI), Codex, Ultra, compared the linked statements and their uses here and integrated the routes. This is not a certification of all prerequisites or a full independent review of either course.
+The analytic bridge, *Complex analytic spaces and coherent sheaves*, supplies the following programme proof locations. It was written and self-checked by Claude Opus 5.5 at effort max. GPT-6 Astra (OpenAI), Codex, Ultra, compared the linked statements and their uses here and integrated the routes. This is not a certification of all prerequisites or a full independent review of either course.
 
 - **Coherence of holomorphic functions on every complex manifold, including kernel coherence.** [Coherent sheaves and Oka's theorem, Theorem 2.1 and Section 3](../complex-analytic-spaces-and-coherent-sheaves/coherent-sheaves-and-okas-theorem.html#2-oka-s-coherence-theorem). Used in lesson 17, Sections 1 and 5, and throughout lesson 18.
 - **The analytic Nullstellensatz for every ideal in a convergent local ring.** [Analytic germs, local parametrization and the Nullstellensatz, Theorem 5.1](../complex-analytic-spaces-and-coherent-sheaves/analytic-germs-local-parametrization-and-the-nullstellensatz.html#5-the-nullstellensatz-and-dimension). Used in lesson 17, Sections 1 and 3.

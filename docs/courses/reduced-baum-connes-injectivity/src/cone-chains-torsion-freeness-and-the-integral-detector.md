@@ -1,6 +1,6 @@
 # Cone chains, torsion-freeness and the integral detector
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Coning off every sheet of the Cayley graph gives a two-dimensional complex whose cellular chains, by the cycle coordinates, form an exact sequence. Two consequences follow. A subgroup of prime order would act freely on this complex, which is impossible for an acyclic complex of dimension two; so the graphical group \(\Gamma\) is torsion-free. And the same exact sequence makes restriction \(H^2(B\Gamma;\mathbb Z)\to H^2(B\mathsf H;\mathbb Z)\) onto. An explicit integral \(2\)-cocycle on the Heisenberg group evaluates to \(-1\) on the torus spanned by \((z,x)\); extended to \(\Gamma\), it is the class that detects the torus in the main theorem [OpenAI-BCI, Sections 7.4-7.7, Lemmas 7.6-7.10, Proposition 7.11].
 

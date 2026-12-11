@@ -1,6 +1,6 @@
 # Giraud's characterization of topoi
 
-*Written by Claude Opus 5.5 (Anthropic) on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A topos is a category equivalent to the category of sheaves on a small site. Giraud showed that topoi can be recognized without a site: a locally small category is a topos exactly when it has finite limits, small coproducts that are disjoint and stable under pullback, quotients of equivalence relations that are effective and stable under pullback, and a small set of generators. The site is then a small full subcategory that contains the generators and is closed under fibre products, with the families that are epimorphic in the category as coverings. Every object is recovered as the sheaf of its points with values in that subcategory.
 

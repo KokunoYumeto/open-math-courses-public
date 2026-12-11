@@ -1,6 +1,6 @@
 # A wedge of bounded blocks
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For every integer \(p\ge1\) there is a bounded metric space \(M_p\) with distances at least \(1\) whose free space is not approximated, at finitely many points, by operators of finite rank and norm at most \(p\). This is Theorem 5.1 of the first lesson; it is proved in the last three lessons. This lesson glues the spaces \(M_p\) at their base points. The free space of the resulting space \(M\) has the approximation property, because the free space of each block has the bounded one and because the blocks can be cut off one after the other by projections of norm \(1\). It does not have the bounded approximation property, because a bound for \(M\) would be a bound for every block. This proves Theorem 5.2 of the first lesson from Theorem 5.1.
 

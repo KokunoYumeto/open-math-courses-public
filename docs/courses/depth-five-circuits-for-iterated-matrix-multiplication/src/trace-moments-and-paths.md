@@ -1,6 +1,6 @@
 # Trace moments and paths
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson begins the proof that the measure \(R\) of \(f=\operatorname{IMM}_{n,n}\) is almost as large as it can be: \(R(f)\ge D\,e^{-6\sqrt n}\). The rank of the map \(F_f\) is estimated from below by two traces, \(T=\operatorname{tr}(F_f^*F_f)\) and \(T_2=\operatorname{tr}((F_f^*F_f)^2)\). In a suitable basis the matrix of \(F_f\) is described by the paths of the polynomial. The first trace is a sum over paths, and the second is a sum over certain quadruples of paths. The lesson computes the first and reduces the second to a sum over words in two letters, which the last lesson estimates.
 

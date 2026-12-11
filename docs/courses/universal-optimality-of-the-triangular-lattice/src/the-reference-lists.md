@@ -1,6 +1,6 @@
 # The reference lists
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The interpolation system of [Gaussian damping and Fourier pairs](gaussian-damping-and-fourier-pairs.md) is a linear system with infinitely many unknowns, the entries of two coefficient lists. This lesson constructs, for every parameter \(k\), two explicit lists with finitely many nonzero entries that solve the system up to a very small error: the *reference lists*. They are obtained from a matrix with \(168\) rows by finitely many matrix operations. A later step of the proof corrects them to an exact solution.
 

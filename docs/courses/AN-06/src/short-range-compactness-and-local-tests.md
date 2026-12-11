@@ -1,6 +1,6 @@
 # Short-range compactness and local tests
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Is compact support enough to make a differential perturbation compact?** A coefficient supported in a ball still acts on arbitrarily rapid oscillations there. The localized second-derivative example in the guide shows why full-order terms can defeat compactness. A bounded multiplication coefficient with an integrable decreasing radial envelope is compact on a positive-order elliptic graph, by the local regularity and tail estimates proved below. Invariant directions give a second, independent obstruction.
 

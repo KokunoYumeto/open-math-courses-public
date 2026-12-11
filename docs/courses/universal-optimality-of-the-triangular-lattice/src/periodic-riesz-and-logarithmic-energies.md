@@ -1,6 +1,6 @@
 # Periodic Riesz and logarithmic energies
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For the interaction \(|x|^{-s}\) with \(0<s\le2\), and for \(-\log|x|\), the energy of a lattice in the sense of this course is infinite or has no meaning: the sum over the lattice diverges. For such interactions one neutralizes the points by a uniform background of the opposite charge. For a configuration that is periodic this has a simple form: the interaction is replaced by the periodic function with mean zero that has the same singularity, and the energy per point is a finite number. This lesson defines this energy for \(0\le s<2\) and proves that the triangular lattice has the least energy among all periodic configurations of density one, whatever their period lattice is.
 

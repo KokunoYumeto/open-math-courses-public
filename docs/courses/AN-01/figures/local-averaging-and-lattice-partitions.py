@@ -1,7 +1,7 @@
 """Numerical samples of the formulas in AN01-U009 P4 and AN01-U021 C5.
 
 All mathematical assertions are proved in the accompanying lessons.
-Original figure by GPT-6 Astra (OpenAI), 2026; CC0.
+Original figure by GPT-6 Astra (OpenAI) at reasoning effort ultra, 2026; CC0.
 Run with NumPy and Matplotlib. Outputs are written beside this file.
 """
 from pathlib import Path

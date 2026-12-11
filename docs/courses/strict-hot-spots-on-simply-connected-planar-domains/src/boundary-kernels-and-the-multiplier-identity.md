@@ -1,6 +1,6 @@
 # Boundary kernels and the multiplier identity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Through the conformal map \(\Phi\colon\mathbb D\to\Omega\), the nonnegative energy of [A variational principle for tangent vector fields](a-variational-principle-for-tangent-vector-fields.md) becomes a quadratic form \(E\) on vector data on the circle. This lesson writes \(E\) with two boundary kernels, built from the Green function of the disc and a nonnegative potential, and proves the multiplier identity: if \(g\) is the boundary gradient of a Neumann eigenfunction, then for every real Lipschitz function \(b\) on the circle
 \[

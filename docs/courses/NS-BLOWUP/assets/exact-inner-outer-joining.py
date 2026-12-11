@@ -60,7 +60,7 @@ txt(60,1092,r'$\log\phi-\log\phi_{\rm nat}=\frac{1}{2}\int_0^y e_a(v)p_{1,\rm r}
 txt(60,1150,r'The activated profile is smooth and parameter analytic, but is not radially analytic at $X_0$.',12)
 txt(40,1200,'Radial cards show order, not scale. Support positions follow the exact affine map x=a_0+s(b_0-a_0).',11)
 txt(40,1220,'Source: OpenAI, Appendix B, pp.150–157. Complete proofs: N2.4 Q0–Q10. Editable figure: CC0.',11)
-fig.savefig(HERE/'exact-inner-outer-joining.svg',metadata={'Creator':'GPT-6 Astra (OpenAI)','Title':'Exact inner-outer joining and moment correction'})
+fig.savefig(HERE/'exact-inner-outer-joining.svg',metadata={'Creator':'GPT-6 Astra (OpenAI) at reasoning effort ultra','Title':'Exact inner-outer joining and moment correction'})
 fig.savefig(HERE/'exact-inner-outer-joining.png',dpi=100);plt.close(fig)
 p=HERE/'exact-inner-outer-joining.svg';t=p.read_text(encoding='utf8')
 assert 'width="1008pt" height="892.8pt"' in t

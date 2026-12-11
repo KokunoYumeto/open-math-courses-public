@@ -1,6 +1,6 @@
 # Histories, checkpoints and the theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the theorem of [OpenAI-S]: the outcome of \(T\) steps of a machine with one writable tape can be computed in space \(\widetilde O(T^{2/5})\). The computation is cut into *epochs* of \(b\) visits, and each epoch into *rounds* of \(k=\sqrt b\) visits. The list of the controllers of an epoch grows round by round, and the content of every block is recorded at the start of every epoch. These lists and blocks are the words of a system as in the previous lesson. A round is a history rule: the \(k\) new controllers are guessed, and the guess is tested against every block separately, by the replay of the first lesson. The evaluator then gives the space bound.
 

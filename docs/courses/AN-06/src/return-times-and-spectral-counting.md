@@ -1,6 +1,6 @@
 # Return times and spectral counting
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: How much information is lost by smoothing a counting staircase?** A smoothed count cannot directly see a jump at an eigenvalue. Positivity bounds what can lie in the short interval that smoothing averages. A longer interval without full returns permits a narrower spectral average. This gives a reason for the geometric hypothesis and for the order in which time localization and energy limits are taken.
 

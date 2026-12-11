@@ -1,6 +1,6 @@
 # Finite composition and adjoints with spatial weights
 
-*Written by GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 This reading proves the finite calculus for the metrics actually used in the weighted Sobolev and resolvent lessons. The general quantization and product formulas are presented in Nicolas Lerner's freely accessible [author Chapter 2, Lemma 2.3.12 and Theorems 2.3.18–2.3.19](https://webusers.imj-prg.fr/~nicolas.lerner/ch2booklerner.pdf). Here the needed symbol estimates, finite remainders and operator identities are proved directly. No general admissible-metric composition theorem is assumed.
 

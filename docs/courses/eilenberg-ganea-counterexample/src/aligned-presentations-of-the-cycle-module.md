@@ -1,6 +1,6 @@
 # Aligned presentations of the cycle module
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The comparison theorem of [Finite quotients and the comparison theorem](finite-quotients-and-the-comparison-theorem.md) starts from a group \(\Gamma\) with a finite generating alphabet \(S\) and a finite list \(\mathcal D\) of words whose chains form a basis of the cycle module of the generator graph. Such a list need not be a presentation of \(\Gamma\): the chain of a word forgets the order of its letters. If \(\Gamma\) has a classifying space of dimension two, this lesson produces an actual presentation of \(\Gamma\), with any number of generators and relators, whose relators include, for each word of \(\mathcal D\), a relator with exactly the same chain, and whose remaining relators are controlled by additional letters of value \(1\) [OpenAI-EG, Section 3.1]. The construction is linear algebra over the group ring, realized by words: adjoining letters, changing free generators, and three shears.
 

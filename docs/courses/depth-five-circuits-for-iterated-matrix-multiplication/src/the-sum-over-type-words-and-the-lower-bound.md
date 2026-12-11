@@ -1,6 +1,6 @@
 # The sum over type words and the lower bound
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The second trace of the map \(F_f\) for \(f=\operatorname{IMM}_{n,n}\) was bounded by a sum of numbers \(W(\tau)\) over all words \(\tau\) of length \(n\) in the two letters \(\mathcal N\) and \(\mathcal D\). This lesson shows that the sum is at most \(e^{3\sqrt n}\). It follows that the measure of \(f\) is at least \(D\,e^{-6\sqrt n}\), and the comparison with the bound for circuits proves the theorem of the course.
 

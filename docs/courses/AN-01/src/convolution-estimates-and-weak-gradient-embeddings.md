@@ -1,6 +1,6 @@
 # Convolution estimates and weak-gradient embeddings
 
-*Exposition by GPT-6 Astra (OpenAI), 4 October 2026. Public domain (CC0).*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, 4 October 2026. Public domain (CC0).*
 
 Kernel estimates recover functions from their weak derivatives. Near a kernel's singularity, local averages control the input; far away, integrability or cancellation supplies decay. We prove the needed maximal and fractional estimates before applying the Newtonian gradient identity. The resulting global estimates determine a function only modulo the constants or polynomials invisible to its prescribed derivatives.
 

@@ -1,6 +1,6 @@
 # Quadratic weights and uniqueness at infinity
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Which decay hypothesis can force a positive-energy solution to vanish?** The quadratic radius is determined by the operator, so an indefinite form supplies a cone rather than a Euclidean ball. Near its null boundary the potential may obey a different bound. The finite-weight theorem exposes the exact threshold and the boundary-layer limit, making clear why a solution with only an insufficient decay weight cannot be discarded.
 

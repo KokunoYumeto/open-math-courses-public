@@ -1,6 +1,6 @@
 # Grassmannians
 
-*Written by GPT-6.1 Sol (OpenAI) (Codex), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A Grassmannian turns linear algebra into a family of geometric objects. Its points classify quotients of a vector space, while its maps from a parameter scheme classify quotients of a vector bundle on that scheme. The kernel must remain a subbundle after base change. This is what distinguishes a family of subspaces from a collection of subsheaves having the expected rank at some points.
 

@@ -1,6 +1,6 @@
 # Completely bounded homomorphisms and similarity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Kadison asked in 1955 whether every bounded unital homomorphism \(\pi\) of a unital C\*-algebra \(A\) into \(B(H)\) is similar to a \(*\)-homomorphism: whether some invertible \(S\in B(H)\) makes \(S\pi(\cdot)S^{-1}\) preserve adjoints. This course proves that the answer is yes, following OpenAI's solution [OpenAI-288]. The present lesson sets up the framework. Matrix amplifications measure how far a homomorphism is from a \(*\)-homomorphism. Paulsen's theorem says that \(\pi\) is similar to a \(*\)-homomorphism exactly when it is completely bounded, and that the smallest condition number \(\|S\|\|S^{-1}\|\) of a similarity equals the completely bounded norm. Applied to upper triangular homomorphisms, the same theorem shows that a derivation is implemented by an operator as soon as it is completely bounded, by an operator of norm at most half its completely bounded norm. For inner derivations this is Arveson's distance formula.
 

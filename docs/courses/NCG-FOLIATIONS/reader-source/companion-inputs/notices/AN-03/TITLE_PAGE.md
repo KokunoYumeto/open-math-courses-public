@@ -4,7 +4,7 @@ Inherited collection title: *Elliptic Operators & Boundary Problems: Renewed 202
 
 This is a modified version of the earlier course draft *Elliptic Operators & Boundary Problems*.
 
-**Entities responsible for the 2026 modifications:** AN-03 course-writing task and OpenAI Codex.
+**Entities responsible for the 2026 modifications:** AN-03 course-writing task and OpenAI Codex at reasoning effort ultra.
 
 **Principal author entity of the earlier draft:** AN-03 course-writing task.
 
@@ -14,7 +14,7 @@ Original text: CC0.
 
 ## NCG companion modification
 
-**Authors of this companion modification:** GPT-6.1 Sol (OpenAI) and OpenAI Codex. All inherited principal-author and contributor credits above are retained.
+**Authors of this companion modification:** GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and OpenAI Codex at reasoning effort ultra. All inherited principal-author and contributor credits above are retained.
 
 **Publisher of this companion edition:** Open Mathematics Courses collection.
 

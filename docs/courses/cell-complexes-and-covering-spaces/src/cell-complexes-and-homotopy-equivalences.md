@@ -1,6 +1,6 @@
 # Cell complexes and homotopy equivalences
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A cell complex is built from a discrete set of points by attaching disks of increasing dimension. This lesson fixes the conventions of the course and proves the facts about cell complexes that the following lessons use: complexes built by attaching cells are Hausdorff, so that the results on CW complexes proved in the course on characteristic classes apply to them; collapsing a contractible subcomplex and changing attaching maps by homotopies do not change the homotopy type; trees are contractible, and every connected graph contains a spanning tree; and a finite two-dimensional complex whose cells are attached along closed walks can be triangulated, so that simplicial approximation applies to maps into it.
 

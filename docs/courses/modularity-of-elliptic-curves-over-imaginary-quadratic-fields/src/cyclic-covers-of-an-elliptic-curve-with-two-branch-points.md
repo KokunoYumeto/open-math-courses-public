@@ -1,6 +1,6 @@
 # Cyclic covers of an elliptic curve with two branch points
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson constructs the curves that carry the congruences of the course. Starting from an elliptic curve \(E\colon y^2=h(x)\), a parameter \(t\) gives a quadratic twist \(B_t\) of \(E\) with a rational point \(R_t\). A rational function on \(B_t\) with zeros and poles at \(\pm R_t\) and \(\pm[n]R_t\) defines cyclic covers \(C_{m,t}\to B_t\) of every degree \(m\mid n\). They have genus \(m\), they are branched at exactly two points, and they carry an involution that inverts the deck transformations. As \(t\) varies, the covers form a smooth proper family over an open subset of the affine line, and the same family can be written with the fixed curve \(E\) and a moving point \(R\in E\).
 

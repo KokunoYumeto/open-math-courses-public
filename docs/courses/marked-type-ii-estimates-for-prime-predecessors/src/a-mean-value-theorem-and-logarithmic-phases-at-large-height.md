@@ -1,6 +1,6 @@
 # A mean value theorem and logarithmic phases at large height
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The zero-free region of [*A zero-free strip at large height*](a-zero-free-strip-at-large-height.md) needs cancellation in \(\sum n^{iv}\) over progressions of length about \(\exp(L/(\log L)^2)\) at heights \(|v|\) up to \(x^3\). Then \(\log|v|/\log(\text{length})\) is of order \((\log L)^2\), and repeated differencing (Lesson 3) gives no useful saving. Vinogradov's method expands the phase into a polynomial of degree \(k\approx4\log|v|/\log(\text{length})\) and controls the resulting polynomial sums on average by a mean value theorem. What matters here is that every constant depends on \(k\) only through a factor \(\exp(Ck^{C})\). This lesson proves such a mean value theorem by Linnik's \(p\)-adic iteration and deduces the required cancellation.
 

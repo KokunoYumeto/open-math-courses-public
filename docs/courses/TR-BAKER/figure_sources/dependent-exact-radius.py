@@ -1,4 +1,4 @@
-"""The exact dependent radius, CC0, GPT-6 Astra (OpenAI)."""
+"""The exact dependent radius, CC0, GPT-6 Astra (OpenAI) at reasoning effort ultra."""
 from pathlib import Path
 import numpy as np
 import matplotlib

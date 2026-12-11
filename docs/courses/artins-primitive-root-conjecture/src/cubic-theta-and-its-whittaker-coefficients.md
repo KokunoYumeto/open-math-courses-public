@@ -1,6 +1,6 @@
 # Cubic theta and its Whittaker coefficients
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The coefficients \(\gamma_2(\mathfrak c)/(q_{\mathfrak c}^{1/2}q_{\mathfrak n})\) of the sums \(B_m(Z)\) of [*The coefficient family and the plan of the zero-free argument*](the-coefficient-family-and-the-plan-of-the-zero-free-argument.md) are Fourier coefficients of a cubic theta function: an automorphic form on a threefold cover of \(\mathrm{PGL}_2\) over \(F\), constructed by Kubota, Patterson, and Kazhdan and Patterson as a residue of Eisenstein series. Its Fourier coefficients are supported on ideals of the form \(\mathfrak c\mathfrak n^3\); this is why cubes appear in (3.1) of that lesson. This lesson states the properties of the cubic theta representation that the course uses, as a named result, and proves what is computed from them: the spherical Whittaker function at every prime outside \(S\), by an explicit Jacquet integral; the normalized product formula for the global Whittaker function; and the cocycle of the cover at \(S\).
 

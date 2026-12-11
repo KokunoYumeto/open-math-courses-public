@@ -1,6 +1,6 @@
 # Half an order from the full boundary form defect
 
-*AN04-U059. Receiving exposition by GPT-6.1 Sol (OpenAI); original eligible new expression is CC0-1.0. *
+*AN04-U059. Receiving exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; original eligible new expression is CC0-1.0. *
 
 The [form-domain lesson](../20261007-restored-boundary-form/boundary-form-localization.md) gave an exact localization defect. Its first estimate used the full energy of the localized solution. We now bound that defect by information half an order below the target. The mechanism is to distribute pseudodifferential orders while keeping ordinary normal derivatives at most once on each factor. We move actual pseudodifferential adjoints across the pairing; we never move an ordinary normal derivative across the boundary.
 
@@ -334,4 +334,4 @@ A uniform estimate must obtain compensated bounds for the actual shrinking glanc
 
 The primary route is [András Vasy, Propagation of singularities for the wave equation on manifolds with corners](https://math.stanford.edu/~andras/psmcrrb.pdf), Section 4, especially PDF pages 24–25 within the full Lemmas 4.2 and 4.4 on pages 23–26.  Its argument distributes normal derivatives between two factors. This lesson gives an independent full form-domain argument using only coefficient adjoints, for both form spaces and the fixed complex matrix coefficients with scalar componentwise localizers. The paper's further propagation statements are not used as substitute programme proofs.
 
-The local and global AN-03 components retain their CC0 terms and Claude Opus 5.5 (Anthropic) and Codex credits. Their mathematical antecedent is Hörmander III, 2007 eBook, Section 18.3. The receiving proof, three solutions and order diagram are by GPT-6.1 Sol (OpenAI). Proof connections, distribution/support conventions, the normal commutator argument and finite-system identity calculation are by GPT-6 Astra (OpenAI), October 2026. Independent exposition and diagram: CC0-1.0; linked components retain their terms.
+The local and global AN-03 components retain their CC0 terms and their credits to Claude Opus 5.5 (Anthropic) at effort max and to Codex at reasoning effort ultra. Their mathematical antecedent is Hörmander III, 2007 eBook, Section 18.3. The receiving proof, three solutions and order diagram are by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Proof connections, distribution/support conventions, the normal commutator argument and finite-system identity calculation are by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Independent exposition and diagram: CC0-1.0; linked components retain their terms.

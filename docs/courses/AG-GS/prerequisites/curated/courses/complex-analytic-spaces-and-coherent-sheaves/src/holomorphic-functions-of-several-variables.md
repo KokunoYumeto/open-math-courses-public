@@ -1,6 +1,6 @@
 # Holomorphic functions of several variables
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Scalar analytic prerequisite integration by GPT-6 Astra (OpenAI), Codex, Ultra; this contribution is not a full independent review. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Scalar analytic prerequisite integration by GPT-6 Astra (OpenAI), Codex, Ultra; this contribution is not a full independent review. Public domain (CC0).*
 
 This lesson extends the basic theory of holomorphic functions from one complex variable to several. Holomorphy in several variables is defined one variable at a time, and the Cauchy integral formula on a polydisc then turns it into a power series theory: holomorphic functions are smooth, satisfy the identity theorem and the maximum principle, are closed under locally uniform limits, and form a space in which bounded sets are relatively compact (Montel's theorem). The last section proves the Riemann extension theorem across the zero set of a holomorphic function, which every later lesson of this course uses.
 

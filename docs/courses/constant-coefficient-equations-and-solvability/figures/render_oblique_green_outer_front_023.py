@@ -105,9 +105,9 @@ fig.text(.5,.079,"Left: analytic outer fronts, with sampled circle arcs and exac
 fig.text(.5,.038,"Right: the jump in the regular integral creates a Dirac pulse in G. A Dirac mass has no function height.",
     ha="center",fontsize=11,color="#3b4551")
 fig.savefig(STEM.with_suffix(".svg"),metadata={"Date":"2026-10-02",
-    "Creator":"GPT-6.1 Sol (OpenAI)","Title":"Exact oblique-wave point-source outer fronts",
+    "Creator":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra","Title":"Exact oblique-wave point-source outer fronts",
     "Description":"Analytic integer-time front geometry and a nonzero faster pulse followed by an open zero region. Original CC0."})
-fig.savefig(STEM.with_suffix(".png"),dpi=160,metadata={"Author":"GPT-6.1 Sol (OpenAI)",
+fig.savefig(STEM.with_suffix(".png"),dpi=160,metadata={"Author":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra",
     "Title":"Exact oblique-wave point-source outer fronts"})
 plt.close(fig)
 STEM.with_suffix(".json").write_text(json.dumps({"schema":"oblique-wave-front-geometry/v1",

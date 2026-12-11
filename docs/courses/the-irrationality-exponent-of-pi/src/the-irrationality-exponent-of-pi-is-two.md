@@ -1,6 +1,6 @@
 # The irrationality exponent of π is two
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson completes the proof that \(\mu(\pi)=2\). The determinant comparison of [An interpolation determinant for π](an-interpolation-determinant-for-pi.md) produces a contradiction once five error terms are smaller than an approximation gain \(g\), and once a collision saving \(c\mathcal L\) exceeds \(1\). Here the parameters are chosen in the order that makes this possible: first the shape constants \(\theta,A,B,C,\eta\) from \(\nu\), then the dimension \(m\), and only then the approximations \(p_i/q_i\), whose denominators define the weights. The degree \(H\) tends to infinity last. The lesson ends with the Flint–Hills series and the exact convergence region of \(\sum n^{-a}|\sin n|^{-b}\).
 

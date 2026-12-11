@@ -1,6 +1,6 @@
 # A finite lattice identity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 From this lesson to the eighth, the tensor condition of [Ramsey sets and the tensor criterion](ramsey-sets-and-the-tensor-criterion.md) is assumed, and the aim is to show that the set is Ramsey. The first step turns the tensor equations, which live in the enormous space \(\mathbb R\otimes_{\mathbb Q}\mathbb R\), into a finite combinatorial object: rational weights on finitely many points of a lattice, whose sums vanish on every fibre of every evaluation, and whose second moment is a prescribed matrix. The proof passes through formal power series and uses one theorem of commutative algebra, the flatness of completion.
 

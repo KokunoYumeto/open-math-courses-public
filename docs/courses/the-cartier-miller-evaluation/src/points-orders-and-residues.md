@@ -1,6 +1,6 @@
 # Points, orders and residues
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A function on the curve \(v^2=f(w)\) has zeros and poles at points of the curve, and a differential has poles and residues. This lesson makes these notions precise for a polynomial \(f\) of degree three or four without repeated root, over an algebraically closed field of odd characteristic, by expanding functions in a parameter at each point. Three results are proved.
 

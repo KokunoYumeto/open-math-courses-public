@@ -1,6 +1,6 @@
 # Additive characters and Frobenius detection
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Two continuous homomorphisms into the prosolvable group \(P\) will be compared through additive \(\ell\)-adic characters: homomorphisms from Galois groups to the additive group \(\mathbb Q_\ell\). Such a character is unramified away from \(\ell\), so it has a value at each Frobenius element. This lesson proves that a character vanishing at the Frobenius elements of infinitely many primes of absolute residue degree one is zero, together with versions for Frobenius averages and corestrictions that allow primes of any degree. The proof combines class field theory with the logarithm rank theorem of [A logarithm rank lemma](a-logarithm-rank-lemma.md). The lesson ends with a representation of the Galois group inside the character space, which supplies enough characters for the later comparisons.
 

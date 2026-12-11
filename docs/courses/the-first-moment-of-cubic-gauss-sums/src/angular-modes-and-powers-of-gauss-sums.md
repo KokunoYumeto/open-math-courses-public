@@ -1,6 +1,6 @@
 # Angular modes and powers of Gauss sums
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A primary prime \(\pi\) has an angle, the argument of \(\pi/|\pi|\), and its Gauss sum has an angle, the argument of \(G(\pi)\). By Theorem 3.3 of the first lesson, three times the second angle is the first angle plus \(\pi\). The first moment of the course concerns only the trivial Fourier mode in the angle of \(\pi\). This lesson shows that every fixed nontrivial mode cancels at the scale \(X^{5/6}/\log X\). Combined with the cube identity, this settles the moments of all fixed powers \(G(\pi)^k\) with \(3\nmid k\): Patterson's complementary conjecture for these powers.
 

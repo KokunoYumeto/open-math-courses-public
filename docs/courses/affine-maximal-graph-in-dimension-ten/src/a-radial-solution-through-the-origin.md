@@ -1,6 +1,6 @@
 # A radial solution through the origin
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [Graphs over a convex profile](graphs-over-a-convex-profile.md) reduced the affine maximal equation for \(\sqrt{F(x)^2+t^2}\) to the radial system
 \[

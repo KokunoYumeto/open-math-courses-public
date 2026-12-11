@@ -1,6 +1,6 @@
 # Regularity on a cap
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An admissible height on the model square is a solution of the height equation with a few bounds. This lesson proves that such a solution is as regular as the metric allows, with bounds that depend only on a few low-order bounds, in the lower and in the upper part of the square: bounds for the derivatives of the solution up to order eight, and bounds for all derivatives of the metric, give bounds for all derivatives of the solution. The regions in question, the *caps*, contain the curve where the curvature changes its sign, and their edge towards the centre of the square is a free edge. The proof is an induction over the order of the derivatives. Each step applies the estimate at the free edge to the differentiated height equation.
 

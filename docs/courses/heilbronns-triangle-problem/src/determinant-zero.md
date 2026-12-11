@@ -1,6 +1,6 @@
 # Determinant zero
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Three sampled points are collinear exactly when their integer columns have determinant zero. This case escapes the lattice count of [Counting lattice matrices](counting-lattice-matrices.md), which needs a nonzero determinant; three rows can lie in one integral plane. Here we count weighted singular matrices by their *null vector*, the primitive integer relation \(x\) with \(Ax=0\). The rows of \(A\) are then lattice vectors orthogonal to \(x\), and a plane lattice count applies. The weights of [A cap at an auxiliary prime](a-cap-at-an-auxiliary-prime.md) do the rest: if the residues modulo \(q\) are affinely independent, short relations are excluded, so \(x\) is long; if two residues coincide, either the rows satisfy an extra congruence modulo \(q\), or the relation \(x\) is very special and rare. This proves the remaining case of Proposition 3.1 of [Sampling integer columns](sampling-integer-columns.md).
 

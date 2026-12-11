@@ -1,6 +1,6 @@
 # Physical states and good positions
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The minor sum \(\mathcal Q_Y^{\rm min}\) of [*Cauchy's inequality and the determinant equation*](cauchys-inequality-and-the-determinant-equation.md) counts solutions of \(bmn-ars=b-a\) with a signed weight. This lesson writes it as a matrix coefficient \(\langle f,\mathcal Tg\rangle\) of an operator \(\mathcal T\) acting on functions of *states*: a primitive lattice point \(P\) together with ordered lists of marks dividing its first coordinate. The integer \(bmn-ars\) becomes the determinant of the lattice points \(P=(Dbm,s)\) and \(Q=(Dar,n)\), divided by a product \(D\) of auxiliary marks shared by both, the *pads*. The pads serve two purposes. Shared marks force the two lattice points into a common sublattice, which later produces cancellation on a balanced box; and averaging over pads costs nothing, because their harmonic weights add up to one. The lesson also defines the good positions, at which two Diophantine conditions hold that the later lessons need, and proves that the pads can be removed from the pairing at negligible cost.
 

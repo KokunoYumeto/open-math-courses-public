@@ -1,6 +1,6 @@
 # The root space decomposition of a semisimple Lie algebra
 
-*Written by GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 Commuting diagonalizable adjoint operators separate a Lie algebra into simultaneous eigenspaces. The bracket adds their eigenvalues. Each pair of opposite nonzero eigenspaces then supplies a copy of \(\mathfrak{sl}_2\). Its finite-dimensional representation theory forces the eigenspaces to be lines, arranges them in strings and supplies reflections. Finally, a trace calculation turns the resulting finite set of eigenvalues into a Euclidean root system.
 

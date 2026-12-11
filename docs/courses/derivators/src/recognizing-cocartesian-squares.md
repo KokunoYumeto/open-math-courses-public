@@ -1,6 +1,6 @@
 # Recognizing cocartesian squares
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A square in a derivator is cocartesian when its corner is the homotopy pushout of the other three vertices. In a diagram produced by a homotopy Kan extension, many squares are cocartesian for formal reasons, and suspensions, cofibre sequences and octahedra are built by recognizing them. This lesson proves one recognition lemma and draws three consequences from it: a detection criterion for squares inside Kan extensions, the composition and cancellation of cocartesian squares, and the fact that a square of diagrams is cocartesian exactly when each of its values is. The last consequence transports results about the underlying category \(\mathbb D(e)\) to every category \(\mathbb D(J)\), through the shifted derivators \(\mathbb D^M\). The final section builds, for every arrow, a diagram containing its cofibre and the suspension of its source.
 

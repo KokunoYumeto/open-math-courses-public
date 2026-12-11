@@ -540,4 +540,4 @@ The next teaching component is the [continuation and exact joining Q0–Q9](../a
 
 The [final theorem lesson](energy-comparison-and-the-final-blowup-conclusions.md), EC0–EC5, uses these constructions to prove Theorem 1.1 and Corollary 10.6.
 
-Authored lesson text and diagram are CC0. Mathematical source: OpenAI, *Finite Time Blowup for Navier–Stokes*, Section 4 and Appendix B. Exposition: GPT-6 Astra (OpenAI). Original sources retain their attribution and rights.
+Authored lesson text and diagram are CC0. Mathematical source: OpenAI, *Finite Time Blowup for Navier–Stokes*, Section 4 and Appendix B. Exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra. Original sources retain their attribution and rights.

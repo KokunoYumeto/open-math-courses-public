@@ -1,6 +1,6 @@
 # Coordinates, cells and items
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson and the next construct the instance of the graph-to-packing reduction (Theorem 4.1 of [Bin packing and the configuration program](bin-packing-and-the-configuration-program.md)). Here we choose the constants, place two trees of nested intervals and a row of job intervals on the real line for every vertex of the graph, and list every item with its role and a real *coordinate*. The next lesson turns roles, labels and coordinates into rational item sizes. Every item will have size close to \(1/5\), so a bin holds at most five items; the sizes are designed so that a five-item bin of one of four prescribed *patterns* fits exactly when a simple inequality between coordinates holds.
 

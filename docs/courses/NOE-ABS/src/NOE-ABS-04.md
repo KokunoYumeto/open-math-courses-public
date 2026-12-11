@@ -1,6 +1,6 @@
 # Three differents
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 The discriminant detects a bad fibre in the base. A different is an ideal upstairs, so it can distinguish the primes of the extension. There are three constructions: annihilate the diagonal, differentiate the relations, or dualize the trace. Their agreement for Dedekind extensions is a theorem, not part of their definitions.
 

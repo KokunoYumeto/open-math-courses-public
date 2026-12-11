@@ -1,6 +1,6 @@
 # Multiplicative states and the proof of Theorem A
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The set \(\mathcal K_{d,k}\) of states satisfying \(\mu(T_dU)\ge k\mu(U)\) is nonempty, compact and convex when \(k<d^\nu\) ([States and a catalytic comparison](states-and-a-catalytic-comparison.md), Lemma 6.3 and Proposition 6.7). This lesson finds a character in it. The inequalities defining \(\mathcal K_{d,k}\) are preserved by the normalized products \(\mu\mapsto\mu(z\,\cdot\,)/\mu(z)\); a fixed point of one of these maps, given by Schauder's theorem, is multiplicative with respect to \(z\), and a nested sequence of compact sets yields a state that is multiplicative with respect to all \(z\) at once (Lemma 7.2). Together with Theorem 5.2 this proves \(\nu\le9/4\) and Theorem A. The argument is OpenAI's [OpenAI-MM, Appendix A]; working over the countable field \(F\) lets Schauder's theorem for normed spaces replace the Schauder–Tychonoff theorem for locally convex spaces used there.
 

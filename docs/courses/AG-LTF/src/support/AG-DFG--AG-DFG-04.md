@@ -1,6 +1,6 @@
 # Galois categories
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 A finite cover can be studied through its finite fibre. The fibre forgets the geometry, but its symmetries remember how different fibres fit together. A Galois category packages the operations on finite covers that make this recovery possible. Its group is recovered from natural automorphisms of the fibre functor, with a topology that records all finite observations.
 

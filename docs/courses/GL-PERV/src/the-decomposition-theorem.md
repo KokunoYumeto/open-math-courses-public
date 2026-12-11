@@ -1,6 +1,6 @@
 # The decomposition theorem
 
-*AI-generated exposition by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*AI-generated exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 The stalk of a proper direct image is the cohomology of a fibre. The decomposition problem asks how those stalks assemble: which local systems occur, on which closed supports, and in which perverse degrees? There are two distinct assertions to establish. The complex must split into its shifted perverse cohomology objects, and those objects must themselves be sums of simple perverse sheaves. We begin with a finite map where the splitting can be constructed by projectors. We then separate the categorical splitting argument from the weight and hyperplane arguments that supply the general theorem.
 

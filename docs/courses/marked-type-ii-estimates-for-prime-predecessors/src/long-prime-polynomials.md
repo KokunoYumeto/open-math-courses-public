@@ -1,6 +1,6 @@
 # Long prime polynomials
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves cancellation in \(\sum_{p\in I}\chi(p)p^{-1+it}\) for primes in an interval of length comparable to a fixed power of \(x\), at every height \(L^{B_0}\le|t|\le x^2\), and for characters of modulus up to a power of \(L\). The proof smooths the interval, writes the smoothed sum as a Mellin integral of \(-D'/D\), and moves the contour into the zero-free strip of [*A zero-free strip at large height*](a-zero-free-strip-at-large-height.md). The second part of the lesson combines this estimate with the results of Lessons 2 and 3 to show that the prime-minus-rough coefficient of [*The marked Type II estimate*](the-marked-type-ii-estimate.md) has twisted cancellation. This reduces Theorem 2.3 of that lesson to Theorem 2.2.
 

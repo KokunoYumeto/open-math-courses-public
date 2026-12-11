@@ -1,6 +1,6 @@
 # States and a catalytic comparison
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Theorem 5.2 bounds every character on matrix multiplication. To turn this into a bound on the exponent \(\nu\), one needs characters that are large on \(T_d\): for every integer \(k<d^\nu\), a character with \(\lambda(T_d)\ge k\). This is a special case of Strassen's spectral theorem; see [CVZ] for the general theory. The proof given here, OpenAI's [OpenAI-MM, Appendix A], has two parts. This lesson shows that the *states* (additive, monotone, normalized maps on \(S\)) satisfying \(\mu(T_dU)\ge k\mu(U)\) for all \(U\) form a nonempty compact convex set (Proposition 6.7): if the set were empty, a separation argument would produce a *catalytic comparison* \(E+kU\ge E+m+T_dU\), and repeating it would contradict \(k<d^\nu\). The next lesson, [Multiplicative states and the proof of Theorem A](multiplicative-states-and-the-proof-of-theorem-a.md), finds a multiplicative state in this set.
 

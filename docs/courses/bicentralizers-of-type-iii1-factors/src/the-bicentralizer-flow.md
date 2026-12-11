@@ -1,6 +1,6 @@
 # The bicentralizer flow
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(M\) be a type III₁ factor with separable predual. Connes observed that the bicentralizers of two faithful normal states \(\varphi,\psi\) are canonically isomorphic: conjugating by unitaries \(u_n\) that move \(\varphi\) closer and closer to \(\psi\) carries \(\mathrm B(M,\varphi)\) onto \(\mathrm B(M,\psi)\). Haagerup, and independently Marrakchi, found that the same idea, with partial isometries that scale \(\varphi\) by a factor \(\lambda\) instead of unitaries, gives a canonical action \(\beta^\varphi\) of the multiplicative group \(\mathbb R_+^*\) on \(\mathrm B(M,\varphi)\), the *bicentralizer flow* of Ando, Haagerup, Houdayer and Marrakchi [AHHM]. This lesson constructs both. Every element of \(\mathrm B(M,\varphi)\) commutes in the ultrapower with the asymptotic centralizer, and the conjugating unitaries or partial isometries are unique up to elements of the asymptotic centralizer; the remaining point, that the result lies in \(M\) itself, follows from a reparametrization argument.
 

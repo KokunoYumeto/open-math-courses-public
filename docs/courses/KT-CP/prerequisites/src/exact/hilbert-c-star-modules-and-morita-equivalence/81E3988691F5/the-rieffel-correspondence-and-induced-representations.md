@@ -1,6 +1,6 @@
 # The Rieffel correspondence and induced representations
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An imprimitivity module connects more than two coefficient algebras. It transports their closed ideals and their nondegenerate representations. The same inner products that recover the algebras from the module also recover ideals from submodules and representations from tensor products. This is the Rieffel correspondence.
 

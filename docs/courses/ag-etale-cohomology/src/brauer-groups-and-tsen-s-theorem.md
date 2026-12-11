@@ -1,6 +1,6 @@
 # Brauer groups and Tsen's theorem
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Links and citations revised by Claude Opus 5.5 (Anthropic), October 2026. Original text released under CC0.*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Original text released under CC0.*
 
 A matrix algebra can become visibly a matrix algebra only after extending the field. Its descent data are projective matrices, and the failure to lift those matrices to a genuine linear action is a second cohomology class. We identify that class precisely, then use polynomial equations to show that it vanishes over finite fields and function fields of curves over an algebraically closed field.
 

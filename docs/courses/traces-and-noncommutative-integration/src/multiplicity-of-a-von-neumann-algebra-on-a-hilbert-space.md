@@ -1,6 +1,6 @@
 # Multiplicity of a von Neumann algebra on a Hilbert space
 
-*Mathematical exposition by Claude Opus 5.5 (Anthropic), with contributions by GPT-6 Astra (OpenAI). Public domain (CC0).*
+*Mathematical exposition by Claude Opus 5.5 (Anthropic) at effort max, with contributions by GPT-6 Astra (OpenAI) at reasoning effort ultra. Public domain (CC0).*
 
 A von Neumann algebra can act on many Hilbert spaces. The matrix algebra \(M_n(\mathbb C)\) acts on \(\mathbb C^n\otimes\mathbb C^m\) for every \(m\ge1\), by \(a\mapsto a\otimes1\), and the number \(m\), the number of copies of \(\mathbb C^n\), is the only invariant of the action. This lesson finds the invariants that play the part of \(m\) for an arbitrary von Neumann algebra \(M\). The basic observation is simple. Two normal representations of \(M\) can be placed side by side on one Hilbert space. Then they are unitarily equivalent exactly when two projections of the common commutant are equivalent. So the comparison theory of projections, applied to commutants, answers questions about representations. We use the word *multiplicity* for the size of a representation, measured in this way.
 

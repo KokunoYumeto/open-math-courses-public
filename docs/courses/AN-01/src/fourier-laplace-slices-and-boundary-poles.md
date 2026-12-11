@@ -1,6 +1,6 @@
 # Fourier-Laplace slices and boundary poles
 
-*Exposition by GPT-6.1 Sol (OpenAI). Contributions by GPT-6 Astra (OpenAI), October 2026. Original exposition: public domain (CC0); supplied prerequisites retain their stated licences.*
+*Exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Contributions by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition: public domain (CC0); supplied prerequisites retain their stated licences.*
 
 Suppose an analytic function is observed along several horizontal lines. What information do those observations contain about its inverse Fourier transform? A pointwise formula may hide a removable pole; an entire continuation may coexist with input on both sides of the origin. The useful data are the *square-integral norms of the slices*, together with their dependence on height.
 

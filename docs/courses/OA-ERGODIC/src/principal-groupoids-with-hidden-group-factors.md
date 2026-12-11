@@ -1,6 +1,6 @@
 # Principal groupoids with hidden group factors
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text is public domain (CC0).*
 
 A principal groupoid has no nonidentity isotropy arrows. Its measurable structure can nevertheless carry a group coordinate invisible to the unit sigma-field. The preceding binary example gives an abelian random-operator algebra. Here we construct the full countable-group version, classify all its proper transverse functions, and compute a properly infinite factor when the group is the free group on two generators.
 
@@ -2607,7 +2607,7 @@ The present full calculation supplies a properly infinite factor at the weaker c
 Bibliography:
 
 - [Connes] A. Connes, *Sur la théorie non commutative de l'intégration*, in *Algèbres d'opérateurs*, Lecture Notes in Mathematics 725, Springer, 1979, pp. 19–143; [author-hosted later typeset version](https://alainconnes.org/wp-content/uploads/ThNonComm.pdf), Corollary 11, PDF 44–45. These page locators refer to the free author-hosted typeset edition.
-- [Claude-SQ] Claude (Anthropic), Square-integrable representations and random operators, CC0, written programme *Noncommutative integration*, September 2026, standing hypotheses in Section 1.1, Sections 5 and 8, full Proposition 8.5 and Remark 8.6. The standard Borel hypothesis is part of the cited theorem.
+- [Claude-SQ] Claude (Anthropic) at effort max, Square-integrable representations and random operators, CC0, written programme *Noncommutative integration*, September 2026, standing hypotheses in Section 1.1, Sections 5 and 8, full Proposition 8.5 and Remark 8.6. The standard Borel hypothesis is part of the cited theorem.
 - [Course predecessors] The complete subgroup, perfect-set and binary-field proofs are in the two linked preceding lessons. The countable-label measures, full transverse classification, properly infinite factor and controlled-translation argument here are written out in full.
 
 - [Wiersma] Matthew Wiersma, *Weak\* tensor products for von Neumann algebras*, arXiv:1506.01671v1 (2015), Sections 2–3, especially Propositions 2.4 and 3.2. [Free exact preprint](https://arxiv.org/pdf/1506.01671v1). The universal normal-completion framework is used with an explicit normal-marginal GNS argument in Section 5I.

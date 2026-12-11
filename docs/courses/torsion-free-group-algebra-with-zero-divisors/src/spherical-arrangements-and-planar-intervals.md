@@ -1,6 +1,6 @@
 # Spherical arrangements and planar intervals
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In [Cone pictures and asphericity](cone-pictures-and-asphericity.md), a failure of asphericity or of root separation will be turned into a configuration on a sphere: disjoint disks whose boundaries carry paths in the random graph \(\Gamma\), with all letter occurrences paired by disjoint arcs between the disks. This lesson defines these reduced spherical arrangements and proves two deterministic tools for them [OpenAI-KZ, Section 4]. Every segment of a path can be closed up by appending a short path, without cancellation (Section 2). And the pairing of an arrangement whose boundary paths are cut into \(N'\) pieces is described by at most \(6N'\) comparisons of intervals (Section 4); the proof counts the regions of the sphere by their Euler characteristics. [Planar separation and the absence of arrangements](planar-separation-and-the-absence-of-arrangements.md) uses both tools to extract from every arrangement, however large, a bounded system as in the bounded-pattern estimate.
 

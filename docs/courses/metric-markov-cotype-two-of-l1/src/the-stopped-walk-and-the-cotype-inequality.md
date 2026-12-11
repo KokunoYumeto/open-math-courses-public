@@ -1,6 +1,6 @@
 # The stopped walk and the cotype inequality
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves that \(\ell_1\) has metric Markov cotype two with the constant \(12\sqrt{21}\). Given points \(x_1,\dots,x_n\) of \(\ell_1\) on the states of a chain and a number \(t\), the new points are built in three moves. The points are replaced by vertices \(z_i\) of a cube (the cut representation). The vertex \(z_i\) is replaced by the mean \(h_i\) of the vertices at which a walk from \(i\) arrives if it stops after every step with the probability \(1/(t+1)\). Then the cubic map is applied and the result is mapped back into \(\ell_1\). The same points have a second description: \(y_i\) is the mean of the coordinatewise median of three independent copies of the place where the walk from \(i\) stops.
 

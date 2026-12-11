@@ -1,6 +1,6 @@
 # Polygons and plane graphs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The next lesson fills a nullhomotopic closed path by a planar diagram, and the lessons after it count angles in such diagrams. Both need a few facts about polygons and graphs drawn in the plane with straight edges: a simple closed polygon bounds a disk that can be triangulated by diagonals (Theorem 2.4); an arc across a polygonal disk cuts it into two such disks (Lemma 2.2); a connected plane graph satisfies Euler's formula (Proposition 3.1); and each face of a connected plane graph inside a convex polygon is a disk, bounded by a closed walk of the graph and modelled by a convex polygon (Proposition 3.3). The separation of the plane by a simple closed polygon, with the index that distinguishes its two sides, is taken from the lesson [Polygonal regions and the directions on a circle](course:constant-coefficient-equations-and-solvability/AN02-L047).
 

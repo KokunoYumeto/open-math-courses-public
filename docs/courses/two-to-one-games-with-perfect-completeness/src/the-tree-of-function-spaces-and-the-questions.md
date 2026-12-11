@@ -1,6 +1,6 @@
 # The tree of function spaces and the questions
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The reduction of [OpenAI-G] turns the base game into a new game. A question of the new game shows lists of Boolean functions of many independent answers to base questions; the lists sit at the nodes of a tree. More exactly, the question is the partition of all possible answers according to the values of all these functions, and a label is one part of the partition. A constraint forgets one bit of the values, so it merges at most two parts into one. This lesson defines the function spaces, the questions and the constraints, and proves two things: every constraint has at most two preimages of every label, and a satisfiable formula gives a labeling that satisfies all constraints.
 

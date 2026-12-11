@@ -6,7 +6,7 @@ Completion turns compatible approximations into actual elements. A coefficient r
 
 Read [Completion](completion.md), §§1–4 and Solution 7.1, first, along with [Formally smooth, unramified and étale ring maps](formally-smooth-unramified-and-etale-ring-maps.md), Theorem 3.1, on the split conormal criterion. We also use the polynomial/localization and directed-colimit flatness proofs in [Tor and flat modules](tor-and-flat-modules.md), Proposition 3.1, and its ideal criterion in Theorem 2.1. The field-lifting and residue-extension constructions needed here are proved below, including their infinite cases. No Noetherian hypothesis is imposed on the coefficient-ring existence theorem.
 
-The proof follows the Stacks Project's argument in the Cohen section of its algebra chapter, together with GPT-6 Astra's supplementary proof 65 to it. It adds a direct prime-field lifting argument, states all intermediate maps, and proves the regular complete-local specialization. Sources are listed at the end.
+The proof follows the Stacks Project's argument in the Cohen section of its algebra chapter, together with the supplementary proof 65 to it by GPT-6 Astra (OpenAI) at reasoning effort ultra. It adds a direct prime-field lifting argument, states all intermediate maps, and proves the regular complete-local specialization. Sources are listed at the end.
 
 ## 1. Lifting maps from the prime field
 

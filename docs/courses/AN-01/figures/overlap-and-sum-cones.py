@@ -1,4 +1,4 @@
-"""Exact planar conic geometry for AN01-U100; GPT-6 Astra (OpenAI), CC0."""
+"""Exact planar conic geometry for AN01-U100; GPT-6 Astra (OpenAI) at reasoning effort ultra, CC0."""
 from pathlib import Path
 import numpy as np
 import matplotlib
@@ -45,7 +45,7 @@ ax.set_xlabel(r'$y_1$');ax.set_ylabel(r'$y_2$')
 ax.text(.5,-.19,'Open duals: (−15°,15°), (105°,135°)\nSum: (−15°,135°); dashed rays excluded',transform=ax.transAxes,ha='center',va='top')
 fig.suptitle('An overlap of singular directions gives a larger holomorphic approach cone',fontsize=15,y=.98)
 fig.subplots_adjust(left=.065,right=.98,top=.88,bottom=.24,wspace=.30)
-fig.savefig(D/'overlap-and-sum-cones.png',dpi=150,facecolor='white',metadata={'Software':'GPT-6 Astra (OpenAI); reproducible CC0 figure'})
-fig.savefig(D/'overlap-and-sum-cones.svg',facecolor='white',metadata={'Date':None,'Creator':'GPT-6 Astra (OpenAI); CC0'})
+fig.savefig(D/'overlap-and-sum-cones.png',dpi=150,facecolor='white',metadata={'Software':'GPT-6 Astra (OpenAI) at reasoning effort ultra; reproducible CC0 figure'})
+fig.savefig(D/'overlap-and-sum-cones.svg',facecolor='white',metadata={'Date':None,'Creator':'GPT-6 Astra (OpenAI) at reasoning effort ultra; CC0'})
 p=D/'overlap-and-sum-cones.svg';p.write_text('\n'.join(x.rstrip() for x in p.read_text(encoding='utf-8').splitlines())+'\n',encoding='utf-8')
 plt.close(fig)

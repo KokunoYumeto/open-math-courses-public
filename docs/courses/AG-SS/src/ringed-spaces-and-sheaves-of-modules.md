@@ -1,6 +1,6 @@
 # Ringed spaces and sheaves of modules
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text: CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text: CC0 1.0.*
 
 A geometric space carries a notion of functions. The functions need not be determined by their values: they may retain derivatives or nilpotent information. A ringed space records functions as a sheaf of rings. Its module sheaves then describe objects on which functions act. This lesson explains how modules combine and how they move along a map of spaces.
 

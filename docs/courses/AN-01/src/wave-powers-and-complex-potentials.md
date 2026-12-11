@@ -1,6 +1,6 @@
 # Wave powers and complex potentials
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Contributions: GPT-6.1 Sol (OpenAI). Original exposition: CC0. Supplied foundations retain their stated licences.*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Contributions: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0. Supplied foundations retain their stated licences.*
 
 The forward cone bounds every summand contributing to a compact output region. This makes convolution an algebra in which a normalized wave kernel is an inverse. Higher wave powers, complex constant potentials and complex drifts can then be treated on the whole space, including the point source at the vertex.
 
@@ -649,4 +649,4 @@ where an empty sum is zero. Substituting either expression into (T20) shifts the
 - [U027](causal-point-sources-and-characteristic-cones.md), Lemma 4.0 and formulas (4.0a)–(4.0h), proves the global family, all constants, origin delta and linear substitution. [U022](causal-integration-of-complex-order.md), §1, formulas (1.3)–(1.6), and Theorems 2.1–2.2, proves the scalar causal family and Beta input. [U021](convolution-as-addition-of-supports.md), Theorems 1.1, 3.1–3.2 and Corollary 3.4, proves the used convolution and continuity statements.
 - The nonvertex cone coordinates, exact supports, uniform potential series, all parameter derivatives, resolvent and higher-power identities, exponential conjugation and all eleven solutions are proved here. No external citation replaces these proofs.
 - Lars Hörmander, *The Analysis of Linear Partial Differential Operators I*, second edition, §6.2, Theorems 6.2.3–6.2.4 and formulas (6.2.7)–(6.2.9), for the causal wave kernel and smooth Cauchy problem.
-- Programme proof contributions in Lemmas 4.1–4.2: AN-03 course-writing task and OpenAI Codex, *Causal kernels, initial data, and short-time geometry*, Sections 2, 2.1 and 4 (CC0); GPT-6.1 Sol (OpenAI), *The wave Cauchy problem and Kirchhoff’s formula*, Theorem 1 (CC0). The needed arguments and exact earlier proof inputs are supplied above.
+- Programme proof contributions in Lemmas 4.1–4.2: AN-03 course-writing task and OpenAI Codex at reasoning effort ultra, *Causal kernels, initial data, and short-time geometry*, Sections 2, 2.1 and 4 (CC0); GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, *The wave Cauchy problem and Kirchhoff’s formula*, Theorem 1 (CC0). The needed arguments and exact earlier proof inputs are supplied above.

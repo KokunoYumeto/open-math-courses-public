@@ -1,6 +1,6 @@
 # Smooth long-range phases from Hamilton trajectories
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Which action produces the phase required by the wave modifier?** The frequency gradient of a phase records the ray position. Integrating the Hamilton action supplies that gradient with the correct sign, even when the phase correction is unbounded in time. The needed bounds concern every frequency derivative on compact regular-velocity sets; smallness of the potential alone would not control those derivatives.
 

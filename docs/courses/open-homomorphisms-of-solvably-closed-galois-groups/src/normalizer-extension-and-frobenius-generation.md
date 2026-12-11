@@ -1,6 +1,6 @@
 # Normalizer extension and Frobenius generation
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 From now on \(F\) is a number field and \(\alpha_0\colon G_F\to P\) is a continuous homomorphism with open image, where \(P=\operatorname{Gal}(\mathbb Q^s/\mathbb Q)\) as in [Solvably closed fields and Uchida's conjecture](solvably-closed-fields-and-uchidas-conjecture.md). The goal of this lesson and the next two is to show that \(\alpha_0\) is ordinary restriction followed by a conjugation in \(P\). This lesson first extends an open part of \(\alpha_0\) to a larger subgroup of \(G_{\mathbb Q}\) in a canonical way. For the extended map \(\beta\) it proves two properties: \(\beta\) is surjective, and \(\beta\) preserves the logarithms of the \(\ell\)-adic cyclotomic characters for infinitely many primes \(\ell\). The key step shows that images of local Frobenius elements generate prescribed cyclic subgroups of suitable finite quotients of \(P\); additive characters from [Additive characters and Frobenius detection](additive-characters-and-frobenius-detection.md) detect a failure of generation.
 

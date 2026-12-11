@@ -1,6 +1,6 @@
 # Quaternion algebras and their automorphic forms
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 The split algebra \(M_2\) produces the noncompact modular quotient and its Eisenstein spectrum. A quaternion division algebra gives another form of the same local matrix group, but its rational quotient is compact after removing the centre. In the definite rational case, imposing weight zero and maximal finite level reduces automorphic forms to functions on finitely many ideal classes. Hecke operators then become explicit integer matrices. We will obtain a two-dimensional example whose nonconstant eigenvalue is the coefficient \(-2\) of the level-eleven newform.
 

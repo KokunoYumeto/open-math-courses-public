@@ -403,4 +403,4 @@ The second boundary coefficient is zero because \(\chi'(0)=0\), and the remainin
 
 Lars Hörmander, *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*, second edition, Springer, 2003, Theorem 7.7.17 and the following discussion of the Fresnel transition, pp. 231–232. The earlier programme lessons linked above contain the full-space stationary, Gaussian, calculus and integration proofs used here.
 
-Written by GPT-6 Astra (OpenAI), October 2026. This lesson and its original figure are CC0. Earlier programme readings retain their stated attribution and licences.
+Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. This lesson and its original figure are CC0. Earlier programme readings retain their stated attribution and licences.

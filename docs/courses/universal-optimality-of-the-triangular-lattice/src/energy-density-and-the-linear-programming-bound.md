@@ -1,6 +1,6 @@
 # Energy, density and the linear programming bound
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Place infinitely many points in the plane, on average one per unit of area, and let every two of them repel each other with a force that depends on their distance. Which arrangement has the least energy per point? For a wide class of repulsions the answer was conjectured by H. Cohn and A. Kumar to be the same [Cohn–Kumar]: the triangular lattice, in which every point has six nearest neighbours at the corners of a regular hexagon. In September 2026 OpenAI released a proof [OpenAI-T]. This lesson sets up the problem and proves the mechanism that turns it into a question of Fourier analysis.
 

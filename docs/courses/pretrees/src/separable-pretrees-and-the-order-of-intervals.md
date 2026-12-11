@@ -1,6 +1,6 @@
 # Separable pretrees and the order of intervals
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In a complete dense median pretree every interval \([a,b]\) is an ordered set in which between any two points there is a third and every nonempty subset has a least upper bound ([Dense, complete and median pretrees](dense-complete-and-median-pretrees.md), Corollary 4.4). The real interval \([0,1]\) has these two properties and one more: a countable subset, the rational numbers, that meets every open interval. This lesson shows that the third property is what is missing: if the pretree is *separable*, every interval \([a,b]\) with \(a\ne b\) is ordered like \([0,1]\) (Theorem 4.1).
 

@@ -1,6 +1,6 @@
 # Traces and direction vectors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The last lesson labels the edges of the level complex by unit quaternions that are close to \(1\), multiply to \(1\) around every triangle, and have a nontrivial product around some closed path. The labels come from a map of the level graph into the complex \(L\) that moves very little along each edge but still runs around chosen loops of \(L\). This lesson provides the slowly varying ingredient: a *direction vector* \(b(g)\in|L|\) for every element \(g\ne1\) of the right-angled Artin group \(P=A_L\), which changes by at most \(2/n\) in the \(\ell^1\) norm when \(g\) of word length about \(n\) is multiplied by a generator [OpenAI-EG, Section 5.1]. It is read off from the normal form of \(g\) as a *trace*, a word up to exchanges of adjacent commuting letters, in the sense of Cartier and Foata [Cartier–Foata, Chapter I].
 

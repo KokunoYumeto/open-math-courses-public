@@ -1,6 +1,6 @@
 # Lipschitz-free spaces and approximation properties
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A metric space \(M\) with a chosen base point has a Banach space \(\mathcal F(M)\) attached to it, its *Lipschitz-free space*. The space \(M\) sits in \(\mathcal F(M)\) with its distances, and every Lipschitz map between metric spaces becomes a bounded linear operator between their free spaces. A Banach space has the *approximation property* if the identity can be approximated, on every compact set, by operators of finite rank; it has the *bounded* approximation property if this can be done with operators of bounded norm. If all distances in \(M\) are at least \(1\), then \(\mathcal F(M)\) has the approximation property, by a theorem of Kalton [K04, Proposition 4.4]; this course proves it for the spaces that it constructs and does not use the general theorem. Kalton asked whether \(\mathcal F(M)\) then also has the bounded approximation property [K04, remarks after Proposition 4.4]. [OpenAI-LF] constructs a countable metric space with all distances at least \(1\) for which it does not. This course gives the construction and the proof.
 

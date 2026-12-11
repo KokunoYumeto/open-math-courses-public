@@ -1,6 +1,6 @@
 # Relations of diagrams and the associativity of an action
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 When the generating arrows of a diagram of schemes have been lifted to deformations of its schemes, the lifted diagram may still fail to satisfy the relations among the arrows: two composites that agree in the diagram may differ after lifting, by a derivation. For diagrams indexed by categories of height two, in which every relation identifies two composites of two generators, this lesson proves that the obstruction to deforming the diagram is the image of the family of these relation defects under a double connecting map. The proof puts the deformations of the levels in a normal form, as graph boundaries inside one trivial extension by an injective module, in which lifts of arrows become derivations and relation defects become differences of composed derivations.
 

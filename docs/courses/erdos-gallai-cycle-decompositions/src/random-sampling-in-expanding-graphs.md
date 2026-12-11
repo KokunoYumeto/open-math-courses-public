@@ -1,6 +1,6 @@
 # Random sampling in expanding graphs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The pieces produced in [Splitting a graph at a scale](splitting-a-graph-at-a-scale.md) have order between \(D^{0.90}\) and \(D^{1.02}\) and cut expansion of order \(D^{0.90}\). Two random operations on such a piece are needed later: dividing its edges into a few classes that each keep a fixed fraction of the cut expansion, and choosing a random set of vertices that still induces a graph with good cut expansion. This lesson proves both. The second is the delicate one: a sampled set has far too many subsets to control each cut separately, and the proof approximates every possible bad cut by a cut from a small family fixed in advance.
 

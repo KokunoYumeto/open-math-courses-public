@@ -1148,4 +1148,4 @@ The further-study note about the \(\bar\partial\)-Neumann problem states a furth
 
 The compact-cylinder calculation, full block products and radial bundle maps above are independent teaching derivations. The freely accessible comparison is Melo, Schick and Schrohe, *A K-Theoretic Proof of Boutet de Monvel's Index Theorem for Boundary Value Problems*, arXiv:math/0403059v3, Introduction, equation (1), with its transmission condition and separate order/class convention. The complete current course proofs establish the reference parametrix used here. [Bandara, Goffeng and Saratchandran, *Realisations of elliptic operators on compact manifolds with boundary*](https://arxiv.org/abs/2104.01919v2), §3.1, gives a modern Calderón comparison at arbitrary differential order; its maximal graph trace space is a further construction, not an identification with the value-trace spaces in this lesson. No external source expression is imported.
 
-Written and dedicated to the public domain by Codex under CC0 1.0.
+Written and dedicated to the public domain by Codex at reasoning effort ultra under CC0 1.0.

@@ -1,6 +1,6 @@
 # Causal point sources and characteristic cones
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Contributions by GPT-6.1 Sol (OpenAI). Original exposition: CC0. *
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Contributions by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0. *
 
 An inverse with prescribed support can turn a point source into an ordinary function, a measure on a cone, or a locally finite train of differentiated pulses. In each case we must check the equation at the corner or cone vertex. Calculations on its complement would leave the source undetermined.
 

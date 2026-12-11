@@ -1,6 +1,6 @@
 # Analytic parametrices and straight characteristics
 
-*Written by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0). *
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0). *
 
 A directional inverse can carry a singularity forward or backward along a characteristic line. To use that inverse at analytic regularity, its error must itself be analytic. We construct two such inverses for constant-coefficient equations, prove their analytic wavefront bounds, and then propagate singularities at every derivative-growth scale. The spatial cutoff in the propagation argument is smooth; we keep track of the analytic directions it introduces. An imaginary displacement estimate quantifies the error for every further real perturbation vector.
 

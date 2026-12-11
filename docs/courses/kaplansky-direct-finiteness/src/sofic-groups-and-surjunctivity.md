@@ -1,6 +1,6 @@
 # Sofic groups and surjunctivity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A cellular automaton over a group \(G\) changes every coordinate of a configuration \(x:G\to A\) by one finite rule that looks at finitely many neighbours. For a finite group, an injective map of the finite set \(A^G\) to itself is surjective. Gottschalk conjectured that the same holds for every group, and Gromov and Weiss proved it for sofic groups, the groups whose multiplication can be imitated by maps of finite sets. This lesson proves the Gromov–Weiss theorem in full, and shows that elements \(a,b\) of a group algebra over a finite field with \(ab=1\ne ba\) give an injective automaton that is not surjective. Such a pair can therefore exist only over a group that is not sofic.
 

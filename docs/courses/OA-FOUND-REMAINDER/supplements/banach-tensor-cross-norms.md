@@ -1,6 +1,6 @@
 # Banach tensor cross norms: complete finite-rank and extremal-norm proofs
 
-*Original text by Claude Opus 5.5 (Anthropic), September 2026; public domain (CC0). Scoped selection by GPT-6.1 Sol (OpenAI), Ultra, October 2026; original contributions CC0.*
+*Original text by Claude Opus 5.5 (Anthropic) at effort max, September 2026; public domain (CC0). Scoped selection by GPT-6.1 Sol (OpenAI), Ultra, October 2026; original contributions CC0.*
 
 This supplement proves finite-rank separation, the injective and projective norm formulas, the cross-norm identities and their extremal bounds. Its proof inputs are the algebraic tensor universal property, finite-dimensional linear algebra, Banach completeness and Hahn–Banach. Hilbert tensor notation in the conventions is supplied by Sections 1–2 of the companion spatial supplement and is not used in the Banach cross-norm proof.
 

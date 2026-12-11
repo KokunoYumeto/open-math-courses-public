@@ -1,6 +1,6 @@
 # A Lipschitz map of the Hilbert ball that moves every point
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 By Brouwer's fixed-point theorem, every continuous map of the closed unit ball of \(\mathbb R^n\) into itself has a fixed point. In an infinite-dimensional Hilbert space this fails: Kakutani gave a continuous map of the closed unit ball of \(\ell^2\) into itself without fixed points [Ka] (Exercise 7.1). His map still has points that it moves arbitrarily little. Benyamini and Sternfeld proved much more: the closed unit ball of every infinite-dimensional normed space carries a Lipschitz map into itself that moves every point by at least a fixed positive distance [BS]. This lesson constructs such a map on a concrete Hilbert space, following the explicit construction in [OpenAI-F, Appendix A]. The lesson [Thompson's group F is not amenable](thompsons-group-f-is-not-amenable.md) uses it.
 

@@ -1,6 +1,6 @@
 """Exact fractional-energy constants and the weighted L2 embedding region.
 
-Original illustration by GPT-6 Astra (OpenAI), CC0 1.0.
+Original illustration by GPT-6 Astra (OpenAI) at reasoning effort ultra, CC0 1.0.
 Theorem 2, Corollary 3 and Theorem 5 of the accompanying lesson prove
 the formulas. Samples illustrate those proofs; they are not numerical evidence.
 """

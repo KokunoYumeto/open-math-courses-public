@@ -1,6 +1,6 @@
 # Matching residue characteristics
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Uchida's partial local correspondence pairs primes of the domain field with primes of the target field, but the auxiliary prime \(\ell\) that makes a pair active may vary, and the correspondence itself does not say that paired primes have the same residue characteristic. This lesson proves that almost every prime of \(\mathbb Q(i)\) above a split rational prime \(q\) has a partner above the same \(q\). Two finiteness statements make this possible: almost every such target prime has only finitely many possible partners, over all auxiliary primes together; and the number of target primes missed at one auxiliary prime is bounded independently of that prime. A choice of \(\ell\) by simultaneous power-residue conditions then forces a contradiction.
 

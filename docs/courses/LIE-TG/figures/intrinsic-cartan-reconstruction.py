@@ -36,7 +36,7 @@ parts=['<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="895" viewBo
     text(45,690,'θ′ pulls back to θ+s dp,  θ=du−p dx.  For s≠0 there is no map on (x,u).',20),
     text(45,725,'In (x,b=u−px,p) these are translations of x.  Example 4.41; set a=h=c=d=0.',20),
     text(30,778,'Theorem 4.40; Example 4.41.  The bottom panel is the scalar u projection.',17),
-    text(30,803,'Scope context: Kruglikov–Lychagin, arXiv:1111.5480v3 §0.1.  GPT-6.1 Sol (OpenAI). CC0 1.0.',15),
+    text(30,803,'Scope context: Kruglikov–Lychagin, arXiv:1111.5480v3 §0.1.  GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.',15),
     '</g></svg>']
 svg='\n'.join(parts)+'\n'
 if __name__=='__main__':

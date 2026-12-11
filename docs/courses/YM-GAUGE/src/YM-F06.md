@@ -1631,7 +1631,7 @@ and used as comparisons:
   context; the matrix-specific series and estimates needed here
   are fully proved in Section 6 of this lesson.
 
-The selected components credit GPT-6 Astra (OpenAI), October 2026,
+The selected components credit GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026,
 as the author of their original CC0 exposition. Their own human
 source credits remain identifiable at the pinned sources.
 This lesson does not claim direct reading of all those additional

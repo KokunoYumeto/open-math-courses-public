@@ -1,6 +1,6 @@
 # The extremal argument and its consequences
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 By Corollary 3.2 of [Blowing up by transitive tournaments](blowing-up-by-transitive-tournaments.md), a counterexample to the second neighborhood conjecture would produce a nonempty finite oriented graph \(G\) in which every vertex has an in-neighbor and
 \[

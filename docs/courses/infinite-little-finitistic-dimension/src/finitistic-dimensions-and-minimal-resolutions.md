@@ -1,6 +1,6 @@
 # Finitistic dimensions and minimal resolutions
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(k\) be a field and \(A\) a finite-dimensional \(k\)-algebra. A finitely generated \(A\)-module may have a projective resolution that stops, or one that goes on forever. Bass asked how long the resolutions that stop can be [Bass]. The *little finitistic dimension* of \(A\) is
 \[

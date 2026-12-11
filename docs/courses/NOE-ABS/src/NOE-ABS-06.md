@@ -1,6 +1,6 @@
 # Algebraic functions of one variable: conductors and adjoints
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A singular plane curve can put several branches at one point or omit functions that are regular on its normalization. The conductor measures that omission. Trace duality relates it to the different; at an ordinary multiple point it gives precisely the vanishing conditions of an adjoint curve.
 

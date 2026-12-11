@@ -1,6 +1,6 @@
 # Nested predicates on a labelled tournament
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson builds the Boolean functions of OpenAI's separation of block sensitivity from the square of sensitivity [OpenAI-S, Section 2]. They come in levels \(0,1,\dots,d\), and each level is a nested family of predicates: \(P_{\ell,1}\ge P_{\ell,2}\ge\dots\), so a predicate with a larger index accepts fewer inputs. Level \(0\) consists of indicators of unions of Hamming balls of radii \(d,d-1,\dots,0\) around well separated centres. At level \(\ell\), the input is cut into \(kr\) children arranged in \(k\) rows of \(r\). A *clause* for row \(i\) asks the strongest child predicate to accept every child in row \(i\), and a weaker child predicate to reject one selected child in each row \(j\) that \(i\) points to in a tournament on the rows; the selected position is a label \(a(i,j)\). The parent predicate accepts when some clause holds, and varying the weaker predicate gives the nested family.
 

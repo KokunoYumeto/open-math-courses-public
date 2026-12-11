@@ -1,6 +1,6 @@
 # Lifespans and the memory space
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In the model of [*Independent residue lines*](independent-residue-lines.md), every group prime \(p\) has its own random kernel line \(\ell_p\), uniformly distributed in \(\mathbb P^1(\mathbb F_p)\), and the moment factors into one expectation per prime. A prime in a list must have \(\ell_p\) equal to the line of the current position; a prime outside the lists is damped whenever \(\ell_p\) happens to equal that line. If a prime is in the lists, leaves them, and returns later, the probability \(1/(p+1)\) that \(\ell_p\) takes the required value is paid only once, while a naive step-by-step bound would pay it at every return. This lesson computes each prime's expectation exactly as a sum over *lifespans*, and then builds a Hilbert space with a *memory* of pending primes and their lines, on which the moment becomes a product of one operator per step. The memory carries a prime across the gap between two of its uses, so that the operator product reproduces the exact expectation.
 

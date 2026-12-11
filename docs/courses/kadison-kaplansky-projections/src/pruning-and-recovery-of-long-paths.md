@@ -1,6 +1,6 @@
 # Pruning and recovery of long paths
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The two towers serve different purposes: \(Y^0\) has expanding incidences, and \(Y^\#\) has one family-wide labelling rule, from which the labels of a long path determine the path. This lesson deletes a small fraction of the vertices of every layer so that the two induced graphs coincide, so that layers of the same family can be told apart, and so that no short cycles remain. The surviving graph \(Y\) has all the properties needed later: expanding incidences, folded labels from a finite alphabet, recovery of long paths from their words, and large girth [OpenAI-KK, Section 6].
 

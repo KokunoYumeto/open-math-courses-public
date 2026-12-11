@@ -1,6 +1,6 @@
 # The zero-free strip
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson contains the last part of the proof of the zero-free strip. [*The Poisson probe*](the-poisson-probe.md) wrote the probe as a triple Mellin integral over the frequency classes \(u\), and [*The Euler product of the probe*](the-euler-product-of-the-probe.md) factored each Dirichlet series. Here the contours are moved. For \(u=1\) the numerator \(\zeta_F^S(6z)\zeta_F^S(w)\) has poles at \(z=\frac16\) and \(w=1\), and their double residue is the main term \(c_0f_\eta(Z)\) of statement (P2). For \(u\ne1\) the numerator is entire, and the contours can be moved left until the power of \(Z\) falls below the main term: directly for small frequencies, with the zero detection of [*Zero detection for the frequency characters*](zero-detection.md) for intermediate ones, and by a far rightward shift for large ones. Together with (P1) and (H), this proves Theorem 5.3 of [*Artin's conjecture and the index of a prime*](artins-conjecture-and-the-index-of-a-prime.md).
 

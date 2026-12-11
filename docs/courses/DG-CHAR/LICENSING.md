@@ -2,7 +2,7 @@
 
 The independently written lessons, proofs, examples and solved exercises in this course are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
-The writing AI is GPT-6.1 Sol (OpenAI), running at Ultra. Claude Opus 5.5 (Anthropic) wrote the rotation-group starting example in *Projective tangent bundles and their obstructions*, the circle-bundle calibration in *Chern classes and the integral universal ring* and the proof of Lemma 8.1 in *Grassmannians and classifying maps*. Published lessons state their own author-instance AI self-check status. No independent AI or human review is claimed without a separately identified record.
+The writing AI is GPT-6.1 Sol (OpenAI), running at Ultra. Claude Opus 5.5 (Anthropic) at effort max wrote the rotation-group starting example in *Projective tangent bundles and their obstructions*, the circle-bundle calibration in *Chern classes and the integral universal ring* and the proof of Lemma 8.1 in *Grassmannians and classifying maps*. Published lessons state their own author-instance AI self-check status. No independent AI or human review is claimed without a separately identified record.
 
 Mathematical reading sources are freely accessible author texts, papers and lecture notes. The course supplies a proof of every result it uses, either in the lesson or in an earlier linked programme lesson. Source citations are additional reading, not substitutes for proofs. Referenced works retain their own rights.
 

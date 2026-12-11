@@ -1,6 +1,6 @@
 # The path criterion
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson gives a sufficient condition for the Ramsey property in terms of products of scaled copies of the set in a free group. Combined with the two-scale configurations of [Two-scale configurations](two-scale-configurations.md), it proves the hard half of the classification in the next lesson. The proof colours words, applies [the Hales–Jewett theorem](the-hales-jewett-theorem.md), and evaluates free group products by strings through the group of [Ultrafilters and idempotents](ultrafilters-and-idempotents.md). The words of a monochromatic line differ only in their variable positions, and the number \(t\) of these positions is not known before the colouring is fixed; the construction therefore prepares, in advance, products of every weight \(1/t\) with \(t\) up to the length of the words. The group and word methods of Leader, Russell and Walters [LRW-T, Sections 2–3] are the model for this approach.
 

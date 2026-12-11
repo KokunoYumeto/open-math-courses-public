@@ -1,6 +1,6 @@
 # Equal endpoints
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The two configurations of [Two-scale configurations](two-scale-configurations.md) give paths in the free group \(K\) of [The path criterion](the-path-criterion.md) with weights in a small ratio, but their endpoints differ. This lesson corrects the endpoints at a cost that is small compared with the larger weight and deduces the classification theorem. The corrections are paths of unit copies; a description of the group elements that such corrections can produce, through the derived series of a subgroup of \(K\), together with an averaging over coordinate permutations, makes their cost small.
 

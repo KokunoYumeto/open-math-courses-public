@@ -1,5 +1,5 @@
 """Exact polynomial phase and integer jet region in P10 and P24-P25.
-Original figure by GPT-6 Astra (OpenAI), CC0.
+Original figure by GPT-6 Astra (OpenAI) at reasoning effort ultra, CC0.
 Requires NumPy and Matplotlib; writes PNG and SVG beside this source.
 """
 from pathlib import Path

@@ -1,6 +1,6 @@
 # The gerbe of local deformations of a locally free module
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 in two further sessions. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 at effort max in two further sessions. Public domain (CC0).*
 
 Let \(B\to R\) be a surjection of rings of a topos \(T\) whose kernel \(I\) has square zero, and \(M\) an \(R\)-module. Put \(N=I\otimes_RM\).
 
@@ -268,4 +268,4 @@ The second agrees with the fact that \(L_1\otimes L_2\cong\mathcal O_Y(1)\) exte
 
 ## Sources
 
-The canonical class and the question of comparing it with the class of the gerbe of local deformations are due to Illusie, in his work on the cotangent complex. Gerbes and their classes are due to Giraud. A comparison of obstruction gerbes for modules is studied by L. Herr, *Deformations of modules through butterflies and gerbes*, [arXiv:1712.01384](https://arxiv.org/abs/1712.01384). The main argument follows a solution produced with ChatGPT (OpenAI) in October 2026, completed here. The homological algebra is that of the Stacks project.
+The canonical class and the question of comparing it with the class of the gerbe of local deformations are due to Illusie, in his work on the cotangent complex. Gerbes and their classes are due to Giraud. A comparison of obstruction gerbes for modules is studied by L. Herr, *Deformations of modules through butterflies and gerbes*, [arXiv:1712.01384](https://arxiv.org/abs/1712.01384). The main argument follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026, completed here. The homological algebra is that of the Stacks project.

@@ -1,6 +1,6 @@
 # Tensor products of C\*-algebras and the minimal norm
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The algebraic tensor product \(A\odot B\) of two C\*-algebras is a \(*\)-algebra. Represent \(A\) and \(B\) faithfully on Hilbert spaces \(H\) and \(K\), let \(A\odot B\) act on \(H\otimes K\), and take the operator norm. This lesson proves four facts about this norm. It does not depend on the representations (Theorem 2.2); it is the *minimal* norm, written \(\|\cdot\|_{\min}\). It is the smallest C\*-norm on \(A\odot B\), and every C\*-norm on \(A\odot B\) satisfies \(\gamma(a\otimes b)=\|a\|\|b\|\) (Theorem 4.4). For a factor \(M\) on \(H\), the product map \(M\odot M'\to B(H)\), \(a\otimes b\mapsto ab\), is injective (Theorem 5.1). And the completion \(A\otimes_{\min}B\) of two simple C\*-algebras is simple (Theorem 5.2).
 

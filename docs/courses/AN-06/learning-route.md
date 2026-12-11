@@ -1,6 +1,6 @@
 # Spectra, resolvents and scattering: a route through five questions
 
-*Written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 A spectrum can be observed in several ways. A resolvent probes an energy with a small imaginary part. A wave records the same spectrum as a time evolution. A counting function measures how many states lie below a threshold. A scattering amplitude records what remains of a travelling state far from the region where the coefficients differ from the free operator. These observations share spectral calculus, but they require different limits and different norms.
 

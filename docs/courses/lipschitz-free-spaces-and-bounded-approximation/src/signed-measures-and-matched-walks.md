@@ -1,6 +1,6 @@
 # Signed measures and matched walks
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson begins the proof of the theorem on blocks: no operator of finite rank and norm at most \(p\) on the free space of the block \(M_p\) is close to the identity at all anchors. Suppose there is such an operator. After a small change its range is spanned by the evaluations at finitely many points, the *support* \(S\). Then the operator assigns to every point \(x\) of the block a signed measure \(\mu_x\) on \(S\), of total mass \(1\) and of bounded total variation. Because the operator is close to the identity at the anchors, the measure \(\mu_x\) of a graph vertex \(x\) is concentrated, in a weak sense, on the points of \(S\) whose labels are close to the label of \(x\).
 

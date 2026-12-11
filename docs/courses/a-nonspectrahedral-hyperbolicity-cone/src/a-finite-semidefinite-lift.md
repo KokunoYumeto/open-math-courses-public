@@ -1,6 +1,6 @@
 # A finite semidefinite lift
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [Angular slices of the cone](angular-slices-of-the-cone.md) describes each slice of the cone \(K\) by the matrix inequality \(L_\theta\succeq0\) of size \(20\), whose coefficients are trigonometric polynomials in the angle \(\theta\). This lesson removes the angle. A linear functional on trigonometric polynomials, constrained by one positive semidefinite matrix of size \(100\), plays the part of an unknown angle: evaluation at an angle is always feasible, and a matching identity of degree two shows that every feasible functional certifies membership in \(K\). The \(307\) coordinates of the functional that are not fixed by the point give the auxiliary variables of Theorem C. The proof follows OpenAI [OpenAI-LIFT, Sections 3 and 4]; the use of a finite matrix to encode positivity against a space of test functions is the idea of moment relaxations in polynomial optimization.
 

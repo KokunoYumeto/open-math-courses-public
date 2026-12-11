@@ -3,7 +3,7 @@
 
 The standard-form calculation in lesson 75 has the right answer for an arbitrary normal covariant representation, but changing representation is not a unitary change of the original Hilbert space. Finite-dimensional representations can even have different dimensions. We first show that two faithful normal representations become unitarily equivalent after one sufficiently large amplification. The standard commutant formula survives that amplification, and a rank-one slice removes the added Hilbert factor. A nonfaithful representation is then handled by its quotient algebra; this also exposes a faithfulness qualification in the source's following corollary.
 
-*Written in Codex (OpenAI), September 2026. This lesson and its figure is dedicated under CC0.*
+*Written in Codex at reasoning effort ultra (OpenAI), September 2026. This lesson and its figure is dedicated under CC0.*
 
 <span id="faithful-representations-become-equivalent-after-amplification"></span>
 ## Faithful representations become equivalent after amplification

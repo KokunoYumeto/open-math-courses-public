@@ -1,6 +1,6 @@
 # Expectations, traces and ideals in crossed products
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A representation of a crossed product can forget group directions while faithfully representing every coefficient. The reduced construction prevents this in two useful ways. Its matrix entries recover an element from its coefficients; for a topologically free action on a space, functions with sufficiently small support also test whether a representation is faithful. These two observations lead to the expectation and simplicity theorems.
 

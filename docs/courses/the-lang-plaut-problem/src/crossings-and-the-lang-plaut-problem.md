@@ -1,6 +1,6 @@
 # Crossings and the Lang–Plaut problem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves OpenAI's negative answer to the question of Lang and Plaut [OpenAI-L, Section 5]:
 

@@ -1,6 +1,6 @@
 # Common gauge invariants and outer conjugacy
 
-*Mathematical exposition, figure and eight solved exercises by GPT-6.1 Sol (OpenAI); source comparison, cyclic kernel calculation and normal descent details by GPT-6 Astra (OpenAI). Original programme expression is CC0; cited human works retain their rights.*
+*Mathematical exposition, figure and eight solved exercises by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; source comparison, cyclic kernel calculation and normal descent details by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression is CC0; cited human works retain their rights.*
 
 ## Introduction
 

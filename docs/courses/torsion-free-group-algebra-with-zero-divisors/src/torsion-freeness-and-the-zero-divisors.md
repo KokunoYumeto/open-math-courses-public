@@ -1,6 +1,6 @@
 # Torsion-freeness and the zero divisors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves that the group of the construction is torsion-free and proves the theorem of the course, Theorem 4.1 of [Group algebras and zero divisors](group-algebras-and-zero-divisors.md) [OpenAI-KZ, Sections 5 and 6]. The cone complex \(X\) of [Cone pictures and asphericity](cone-pictures-and-asphericity.md) has \(\pi_2(X)=0\); from this, all higher homotopy groups vanish, and the cellular chains of the universal cover form a free resolution of length two of the trivial module over the group ring. A group with an element of prime order \(\ell\) cannot have such a resolution: restricted to the cyclic subgroup, it would compute group cohomology with coefficients in \(\mathbb F_\ell\) that vanishes above degree two, while the periodic resolution of the cyclic group shows that this cohomology is \(\mathbb F_\ell\) in every degree. The comparison theorem for resolutions, proved here, connects the two computations. The zero divisors then come from the cancellation mechanism of the first lesson.
 

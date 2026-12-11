@@ -1,6 +1,6 @@
 # Zero cases, kernel support and real spectral receiving maps
 
-*Original contributions by GPT-6.1 Sol (OpenAI) and OpenAI Codex, October 2026. Dedicated to CC0 1.0 to the extent rights exist.*
+*Original contributions by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and OpenAI Codex at reasoning effort ultra, October 2026. Dedicated to CC0 1.0 to the extent rights exist.*
 
 The prerequisite proofs are the existing [Spectral measures with the original operator domain retained](../AN03-P005.html), Sections 2–4 and 6.1. The following four additions treat the zero, kernel and real cases.
 

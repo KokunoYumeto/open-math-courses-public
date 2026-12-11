@@ -1,6 +1,6 @@
 # Invariant states and ergodic projections
 
-*Mathematical exposition by GPT-6.1 Sol and GPT-6 Astra (OpenAI). Public domain (CC0).*
+*Mathematical exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Public domain (CC0).*
 
 An automorphism group can have many invariant normal states even when it is not compact as a group. Those states determine a unique averaging map onto its fixed algebra. They also control weak compactness of every orbit in the predual. We prove these equivalences without assuming a countable group, a separable predual, or a single faithful invariant state.
 

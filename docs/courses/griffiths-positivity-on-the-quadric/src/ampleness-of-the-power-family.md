@@ -1,6 +1,6 @@
 # Ampleness of the power family
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the algebraic half of the theorem of [Hermitian metrics and Griffiths positivity](hermitian-metrics-and-griffiths-positivity.md): every bundle \(E_m=f_m^*G\otimes P\) is ample, where \(G\) is the bundle of [A bundle glued along three graphs](a-bundle-glued-along-three-graphs.md), \(f_m\) the \(m\)th power map of \(S=\mathbb P^1\times\mathbb P^1\) and \(P=\mathcal O_S(1,1)\). The proof is explicit: it shows that \(\mathcal O_{\mathbb P(E_m)}(n)\) is very ample for every even \(n\) with \(n-1\ge3m\). The two quotient sequences of \(G\) are used alternately to filter the symmetric powers by line bundles. Each kernel alone has a negative degree, but their product is positive in both directions.
 

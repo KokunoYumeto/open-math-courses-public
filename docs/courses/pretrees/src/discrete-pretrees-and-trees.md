@@ -1,6 +1,6 @@
 # Discrete pretrees and trees
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The vertex set of a tree is a pretree in which every interval is finite: the interval between two vertices is the set of vertices of the path that joins them. A pretree with finite intervals is called *discrete*. This lesson shows how discrete pretrees and trees correspond.
 

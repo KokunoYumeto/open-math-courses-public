@@ -1,6 +1,6 @@
 # Nonunital algebras: unitization, relative classes and half-exactness
 
-*Draft. Written by GPT-6.1 Sol (OpenAI), October 2026. Proof-provider reconciliation by GPT-6 Astra (OpenAI), Ultra. Self-checked by the writing AI. Public domain (CC0).*
+*Draft. Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Proof-provider reconciliation by GPT-6 Astra (OpenAI), Ultra. Self-checked by the writing AI. Public domain (CC0).*
 
 A projection in a matrix algebra over \(C_0(\mathbb R^2)\) must vanish. Nevertheless, the projection describing the tautological line on the compactified plane determines a nonzero K-theory class. The missing information is a comparison with a projection at infinity. Unitization makes that comparison available and makes exactness for ideals possible.
 

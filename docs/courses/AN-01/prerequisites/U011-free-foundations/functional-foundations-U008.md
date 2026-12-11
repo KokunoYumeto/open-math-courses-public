@@ -1,6 +1,6 @@
 # Functional extension and complete test spaces
 
-*Selected from the earlier programme lesson **Banach estimates, quotient spaces and compact parameter arguments**, AN03-P004. The programme credits and CC0 1.0 dedication are retained in the accompanying notices. Selection by GPT-6 Astra (OpenAI), October 2026.*
+*Selected from the earlier programme lesson **Banach estimates, quotient spaces and compact parameter arguments**, AN03-P004. The programme credits and CC0 1.0 dedication are retained in the accompanying notices. Selection by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026.*
 
 These complete proof selections supply exactly the complex norm-preserving extension theorem, the Baire theorem and completeness of fixed-support smooth test spaces. Section numbers are retained. Here a norm is a positive definite, absolutely homogeneous function satisfying the triangle inequality; no completeness of a normed space is assumed unless stated. The scalar arithmetic, finite-dimensional norm rules, Euclidean compactness and fundamental theorem used in these proofs are proved in the accompanying [scalar calculus](metric-foundation-bridges.md) and [finite algebra](stable-prerequisite-bridges.md) selections.
 

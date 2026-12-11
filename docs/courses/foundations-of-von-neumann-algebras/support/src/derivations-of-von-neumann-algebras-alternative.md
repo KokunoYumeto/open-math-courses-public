@@ -1,6 +1,6 @@
 # Derivations of von Neumann algebras: an alternative proof
 
-*Original proof received through ChatGPT Pro; the exact generating model and reasoning effort are unknown. GPT-6 Astra (OpenAI), Ultra, checked the retained argument and supplied the elementary closedness and compactness bridges and dependency integration. Original mathematical exposition: CC0 1.0.*
+*Original proof received through ChatGPT Pro, at reasoning effort ultra (the setting of every ChatGPT run before 24 October 2026); the exact generating model is unknown. GPT-6 Astra (OpenAI), Ultra, checked the retained argument and supplied the elementary closedness and compactness bridges and dependency integration. Original mathematical exposition: CC0 1.0.*
 
 This proof treats arbitrary von Neumann algebras, with no countability or factor assumption. It proceeds through finite traces, affine fixed points and central reductions. It is retained as a distinct route, alongside the spectral reconstruction in the operator-algebra programme.
 

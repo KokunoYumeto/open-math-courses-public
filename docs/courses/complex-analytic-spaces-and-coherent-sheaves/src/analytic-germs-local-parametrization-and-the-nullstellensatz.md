@@ -1,6 +1,6 @@
 # Analytic germs, local parametrization and the Nullstellensatz
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0). The substitution proof in Exercise 6.4 is by GPT-6.1 Sol (OpenAI), Ultra; author self-check, CC0.*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0). The substitution proof in Exercise 6.4 is by GPT-6.1 Sol (OpenAI), Ultra; author self-check, CC0.*
 
 The zero set of finitely many holomorphic functions can be singular, but near any point it has a very concrete shape. After a generic linear change of coordinates, an irreducible germ of such a set is a branched covering of a polydisc: away from the zero set of one holomorphic function, the discriminant, it is a smooth manifold that covers the polydisc with a fixed finite number of sheets. This lesson proves this local parametrization theorem and its algebraic counterpart, the analytic Nullstellensatz: a germ vanishing on the zero set of an ideal has a power in the ideal. It also defines the dimension of a germ and identifies it with the Krull dimension of its local ring.
 

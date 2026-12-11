@@ -1,6 +1,6 @@
 # Biased Fourier analysis and hypercontractivity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(\mathcal P\) be a property of graphs on the vertex set \([n]=\{1,\dots,n\}\): a set of graphs, closed under relabelling the vertices. Let \(\mu_p(\mathcal P)\) be the probability that the random graph \(G(n,p)\), in which each of the \(\binom n2\) possible edges is present independently with probability \(p\), has the property. If \(\mathcal P\) is *increasing* (adding edges keeps it) and nontrivial, \(\mu_p(\mathcal P)\) increases from \(0\) to \(1\) as \(p\) runs from \(0\) to \(1\), and the *threshold width* \(p_{1-\varepsilon}-p_\varepsilon\) measures how fast, where \(p_a\) is the value of \(p\) at which \(\mu_p=a\). Friedgut and Kalai proved in 1996 that the width is \(O(\log(1/\varepsilon)/\log n)\) for every such property and conjectured the bound \(O(\log(1/\varepsilon)/(\log n)^2)\), which would be optimal [FK]. Bourgain and Kalai came within any power \((\log n)^{\eta}\) of it. OpenAI proved the conjecture in 2026, together with its analogue for \(r\)-uniform hypergraphs with exponent \(r/(r-1)\) [OpenAI-T1, OpenAI-T2].
 

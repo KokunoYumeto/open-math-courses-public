@@ -1,6 +1,6 @@
 # Core commutants
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The identity \(R=LD\) of the previous lesson determines how \(N\) and the relative bicentralizer \(\mathrm B\) sit together. On \(L^2(\mathrm B\vee N)\cong L^2(N)\otimes L^2(\mathrm B)\), the algebra \(\mathrm B\) acts on the second factor, and \(N\) acts on the first factor after conjugation by \(D=\exp(iX\otimes Y)\) (Proposition 1.1). In the continuous core \(c(M)=M\rtimes_{\sigma}\mathbb R\) the same coordinates separate \(N\) from the crossed product \(\mathrm B\rtimes_\sigma\mathbb R\), which carries a flow \(\gamma^c\) extending the relative bicentralizer flow. The fixed points of \(\gamma^c\) commute with \(N\) (Theorem 4.1) [OAI, Proposition 7.2].
 

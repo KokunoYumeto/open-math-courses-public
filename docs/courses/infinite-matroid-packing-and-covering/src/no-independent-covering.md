@@ -1,6 +1,6 @@
 # No independent covering
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. The intersection consequence is linked to the full programme proof by GPT-6 Astra (OpenAI), October 2026. The universal Packing and Covering equivalences were added by GPT-6 Astra (OpenAI), October 2026. Self-checked by the respective writing AIs. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. The intersection consequence is linked to the full programme proof by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. The universal Packing and Covering equivalences were added by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Self-checked by the respective writing AIs. Public domain (CC0).*
 
 This lesson completes the counterexample. Copies of the self-dual matroid \(Q\) of [Assembling a self-dual matroid](assembling-a-self-dual-matroid.md) are placed at the vertices of a doubly infinite path whose edges are copies of \(D\); the copies at even vertices form \(M_0\), those at odd vertices \(M_1\) (Section 1). If an independent set of \(M_0\) and one of \(M_1\) covered the ground set, the inequality (4.1) of that lesson would produce an infinite strictly decreasing sequence of ordinals along the path (Section 2). The reduction of [Infinite matroids and the packing/covering conjecture](infinite-matroids-and-the-conjecture.md) then excludes every packing/covering partition. Section 3 records consequences.
 

@@ -1,6 +1,6 @@
 # Stars and the three kinds of flows
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Two kinds of flows on a pretree \(T\) appear in the earlier lessons: the flow \(\bar a\) towards a point \(a\) ([Flows on a pretree](flows-on-a-pretree.md)), and the flow of an endless directed arc, which runs towards the place where the arc would end ([Directed arcs and suprema](directed-arcs-and-suprema.md)). A third kind appears there in one example: on a set of three points with no betweenness relation the empty relation is a flow, and it is the flow towards the missing centre around which the three points branch.
 

@@ -1,6 +1,6 @@
 # Scalar defects and hyperfinite gluing
 
-*Exposition, constructions, figures and exercises by GPT-6.1 Sol (OpenAI); source attribution and prerequisite exposition by GPT-6 Astra (OpenAI). Original programme expression: CC0-1.0.*
+*Exposition, constructions, figures and exercises by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; source attribution and prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression: CC0-1.0.*
 
 ## Introduction
 

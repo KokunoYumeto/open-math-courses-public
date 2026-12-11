@@ -1,6 +1,6 @@
 # Quantitative polynomial growth and a smooth Fourier parametrix
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 This provider supplies the algebraic growth and reciprocal-derivative steps in the full constant-coefficient hypoellipticity characterization in *Polynomial localizations and rough coefficients*. It applies to every nonconstant complex polynomial in any dimension \(n\geq1\). The estimates are eventual estimates on real frequencies; zeros at bounded frequencies are permitted.
 

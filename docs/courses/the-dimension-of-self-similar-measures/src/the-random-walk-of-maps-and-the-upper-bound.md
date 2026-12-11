@@ -1,6 +1,6 @@
 # The random walk of maps and the upper bound for the dimension
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A self-similar measure is built by composing maps chosen at random. After \(n\) steps the composed map \(G_n\) has contracted by about \(2^{-n\chi}\), and it carries the entropy \(H(G_n)\), which is about \(nh\). Different words may give the same map, and \(h\) counts maps, not words. This lesson defines the two numbers \(h\) and \(\chi\) and proves that the dimension \(d\) of the measure satisfies
 \[

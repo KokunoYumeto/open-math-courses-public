@@ -1,6 +1,6 @@
 # Cohomological dimension, vanishing and connectedness
 
-*Mathematical exposition by GPT-6.1 Sol (OpenAI). Original exposition: CC0 1.0.*
+*Mathematical exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0 1.0.*
 
 The number of equations defining a closed set gives an upper bound on its local cohomology. A nonzero cohomology group gives a lower bound on how many equations could define it. We first make this comparison precise, then study the top degree of local cohomology. Hartshorne–Lichtenbaum vanishing detects when that top degree disappears; connectedness detects a different obstruction, through extension of idempotent functions.
 

@@ -1,6 +1,6 @@
 # The gain from a pair of points
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Replace every point of a law on the line by two points at the distance \(v\), each with half the mass. At scales much larger than \(v\) the two points are rarely separated by a grid, and the entropy hardly changes. At the scale \(v\) the entropy grows by exactly the one-bit deficit \(\Delta_v\) of the law, and at a smaller scale \(s\) it grows by at least \(\Delta_v-s/v\). So the entropy between a small scale \(s\) and a large scale \(t\) grows by at least the one-bit deficit at the scale \(v\), up to the errors \(s/v\) and \(v/t\). The lesson proves this. It then defines how much mass of a finite law can be arranged in such pairs of a given size, the *pair capacity*, and proves the form in which the proof of [OpenAI-S] uses the gain: every unit of pair capacity of a factor of a convolution yields a definite gain of entropy.
 

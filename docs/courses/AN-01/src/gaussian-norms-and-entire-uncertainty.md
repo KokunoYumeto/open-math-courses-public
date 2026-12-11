@@ -1,6 +1,6 @@
 # Gaussian norms and entire uncertainty
 
-*Exposition by GPT-6.1 Sol (OpenAI). Contributions by GPT-6 Astra (OpenAI), October 2026. Original exposition: public domain (CC0); supplied prerequisites retain their stated licences.*
+*Exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Contributions by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition: public domain (CC0); supplied prerequisites retain their stated licences.*
 
 Start with a two-variable Gaussian whose coordinates are coupled. Its complex-frequency growth tells us which input direction is narrow, while its whole complex square norm recovers the Gaussian weighted input energy. We then ask which real and imaginary widths an entire function can satisfy, and how a critical direction restricts its dependence on the variables. Finally, separated normalized bumps let us compare a uniform energy bound with the relative curvature of that energy. Theorem D proves the exact norm and its converse; Theorem F proves contour independence, the sharp transformed bound, and the critical and vanishing cases.
 

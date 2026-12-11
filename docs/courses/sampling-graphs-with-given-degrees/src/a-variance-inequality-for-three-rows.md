@@ -1,6 +1,6 @@
 # A variance inequality for three rows
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 When the square of the operator \(H=\sum_ah_a\) of [The switch chain](the-switch-chain.md) is expanded, every product \(h_ah_b\) of two different pairs \(a,b\) that share a vertex involves only the three vertices of \(a\cup b\). This lesson proves that on every vertex triple \(T\) the operator
 \[

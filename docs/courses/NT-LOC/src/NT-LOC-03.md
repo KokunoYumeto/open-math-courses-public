@@ -1,6 +1,6 @@
 # Hensel's lemma, squares and roots of unity in p-adic fields
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; Lemma 4.0 by Claude Opus 5.5 (Anthropic). Self-checked by the writing AI. Original text: CC0.*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; Lemma 4.0 by Claude Opus 5.5 (Anthropic) at effort max. Self-checked by the writing AI. Original text: CC0.*
 
 An approximate solution of a polynomial equation need not have a nearby exact solution. The derivative measures whether the error can be removed. In a complete nonarchimedean field, a sufficiently small error can be corrected repeatedly, with the new error bounded by the square of the old one. This gives a useful test for roots, and a parallel argument lifts polynomial factorizations.
 

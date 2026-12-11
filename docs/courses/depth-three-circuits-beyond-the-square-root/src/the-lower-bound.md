@@ -1,6 +1,6 @@
 # The lower bound
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the theorem of [Depth-three circuits and the square-root barrier](depth-three-circuits-and-the-square-root-barrier.md): the language \(L\) of [An explicit language](an-explicit-language.md) needs depth-three circuits with more than \(2^{A\sqrt n}\) gates, for every constant \(A\) and every large \(n\). The restriction bound and the hard slices are combined first: a hard slice has small correlation with every CNF of width about \(\sqrt d\). Then a small circuit is shown to accept too few inputs.
 

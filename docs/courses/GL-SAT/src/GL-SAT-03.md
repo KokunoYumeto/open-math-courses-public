@@ -1,6 +1,6 @@
 # Beauville–Laszlo gluing and the moduli interpretation
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A lattice describes a bundle near a point together with an identification away from that point. Gluing turns this local description into a bundle on a curve. With two moving points, it also explains why two independent modifications merge into one modification when the points collide. This is the geometry on which fusion will operate.
 

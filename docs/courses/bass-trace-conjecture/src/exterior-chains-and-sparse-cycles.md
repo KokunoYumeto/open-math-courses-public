@@ -1,6 +1,6 @@
 # Exterior chains and sparse cycles
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The path sums of [Path sums of an idempotent](path-sums-of-an-idempotent.md) are weighted lists of group elements. Projecting every entry to the coset space \(Y=\langle g\rangle\backslash G\) turns them into chains of the full simplex on \(Y\), taken modulo the action of the group \(H=C_G(g)/\langle g\rangle\). In every even dimension these chains are cycles, and their simplices have connected vertex sets in the graph \(Y\). This lesson sets up the exterior algebra on a set, the chain complex of the full simplex and its coinvariants, constructs the cycles, and states the vanishing theorem for sparse cycles on which the proof of the trace theorem rests [OpenAI-BT, Sections 2 and 7].
 

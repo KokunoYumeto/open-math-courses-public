@@ -1,6 +1,6 @@
 # Differentiation and local inverses in Banach spaces
 
-*Written by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 An equation between spaces of functions has the same local shape as an equation between coordinate vectors when its derivative has a bounded inverse. A one-sided inverse has a different geometric meaning: it gives either a local section of a surjection or a local retraction of an embedding. We prove these statements with their actual neighborhoods and estimates. We also explain how derivatives along a dense collection of directions determine a full derivative, and how higher derivatives produce Taylor formulas in a Banach target.
 

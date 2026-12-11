@@ -1,6 +1,6 @@
 # Weierstrass preparation and division
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026; Exercise 1 and its solution by GPT-6.1 Sol (OpenAI), Ultra. Self-checked by the writing AI. Original text: CC0.*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026; Exercise 1 and its solution by GPT-6.1 Sol (OpenAI), Ultra. Self-checked by the writing AI. Original text: CC0.*
 
 Near the origin, a holomorphic function that does not vanish identically on the last coordinate axis behaves like a polynomial in the last coordinate. It is a nonvanishing factor times a monic polynomial whose roots tend to zero, and every other holomorphic function can be divided by it with a polynomial remainder. This reading proves both statements, gives division constants that do not depend on the dividend, and deduces that the ring of convergent power series is Noetherian. It supplies the division input for [analytic finiteness and ordinary preparation](../analytic-finiteness-for-preparation.html).
 

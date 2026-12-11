@@ -1,6 +1,6 @@
 # Double ergodicity and diagonal comparison
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The boundary space \((D,\nu)\) of [Boundary means and measurable cocycles](boundary-means-and-measurable-cocycles.md) carries two actions of \(G\) on \(D\times D\). The separate action of \(G\times G\) has an equivariant mean, so cocycles can be averaged over it. The diagonal action \(g(x,y)=(gx,gy)\) has no mean at our disposal, but it is rigid: a bounded measurable vector field on \(D\times D\) that transforms under a unitary representation of \(G\) is constant (Lemma 2.1, double ergodicity with unitary coefficients). This lesson proves that rigidity, and a substitute for averaging along the diagonal when the cocycle takes values in a finite von Neumann algebra: the vector of least norm in a convex hull computed in the trace Hilbert space (Lemma 1.1). In the next lessons the two facts combine with the averaged intertwiner to produce an isomorphism between close finite factors. Double ergodicity of Poisson boundaries is due to Kaimanovich; the unitary-coefficient form proved here, by bilateral random walks, is also in [Björklund, Theorem 2.1 and Remark 2.2] [OpenAI-289, Section 4].
 

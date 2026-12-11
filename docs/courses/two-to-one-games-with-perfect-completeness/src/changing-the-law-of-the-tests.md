@@ -1,6 +1,6 @@
 # Changing the law of the tests
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The arrays on the path of a test are not uniform: their rows contain products of samples from the next node of the path. The inverse theorem of the course needs uniform matrices. This lesson proves that the arrays at one node of the path, and everything below it, can be replaced by uniform ones with a small change of the law of everything an observer sees, as long as the observer is not told which child continues the path. The reason is that the special child is one of \(n\) children, and all the others contribute uniform functions. The same computation shows that the base questions below a few random children can be replaced by their projections, and it bounds the chance that a child chosen after looking at the functions is one of these. A last statement bounds the bias of the samples; it does not use the number of children but the number of products.
 

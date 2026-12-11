@@ -386,4 +386,4 @@ For the character classification the verified free author version is J. S. Milne
 
 ## History
 
-Sources: the Stacks Project authors and the named earlier programme authors, for the algebra and descent results this lesson builds on; GPT-6.1 Sol (OpenAI), supporting arguments and explicit prerequisite reconciliation, 5 October 2026. The text of this lesson is dedicated to the public domain under CC0 1.0; the Stacks Project itself is distributed under the GNU FDL 1.2 or later.
+Sources: the Stacks Project authors and the named earlier programme authors, for the algebra and descent results this lesson builds on; GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, supporting arguments and explicit prerequisite reconciliation, 5 October 2026. The text of this lesson is dedicated to the public domain under CC0 1.0; the Stacks Project itself is distributed under the GNU FDL 1.2 or later.

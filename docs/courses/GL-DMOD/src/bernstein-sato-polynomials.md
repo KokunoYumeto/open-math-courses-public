@@ -1,6 +1,6 @@
 # Bernstein–Sato polynomials
 
-*Written by GPT-6.1 Sol and GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 
 
@@ -1696,7 +1696,7 @@ The lifted map is \((u,y)\mapsto(u-y,y)\). It preserves \(J'\), carries \(H_1'\)
 
 ### 6.8. Analytic tuning and lifting a hypersurface sequence
 
-The contact arguments of Section 6.7 do not by themselves lift an order-reduction sequence from a hypersurface. We now supply that step for holomorphic ideals, together with the replacement that makes it applicable. This is the analytic counterpart of the independently authored programme lessons Tuning of ideals and Logarithmic derivatives and going up, written by Claude Opus 5.5. The arguments below use convergent local coordinates and prove the analytic assertions; citing an algebraic theorem alone would not establish them. Those lessons record the historical sources in Kollár and Włodarczyk.
+The contact arguments of Section 6.7 do not by themselves lift an order-reduction sequence from a hypersurface. We now supply that step for holomorphic ideals, together with the replacement that makes it applicable. This is the analytic counterpart of the independently authored programme lessons Tuning of ideals and Logarithmic derivatives and going up, written by Claude Opus 5.5 at effort max. The arguments below use convergent local coordinates and prove the analytic assertions; citing an algebraic theorem alone would not establish them. Those lessons record the historical sources in Kollár and Włodarczyk.
 
 Throughout, $X$ is a complex manifold of arbitrary finite dimension. All centres are closed smooth analytic submanifolds of the current domain. A sequence retains its ordered centres, including Cartier centres and empty restrictions. For a coherent ideal $A$, $D^jA$ includes derivatives of all orders at most $j$. Orders are orders in the maximal ideal of the convergent local ring; the zero ideal has order infinity. A centre is permissible for $(A,b)$ when the order is at least the positive integer $b$ at every centre point. In the local blow-up chart with exceptional equation $t$, its controlled transform is $t^{-b}A\mathcal O$. Lemma 6.10 proves that this is holomorphic and that derivatives with their decreased markings transform into derivatives of the transformed ideal.
 
@@ -1947,7 +1947,7 @@ Theorem 6.15 preserves all permissible sequences; Theorem 6.16 lifts any supplie
 
 Two parts of the principalization argument can now be completed in the analytic category. The first handles the zero-restriction case excluded in Theorem 6.16. The second is the terminating combinatorial procedure for a monomial ideal on a simple-normal-crossing boundary. We also state exactly how these enter dimension descent; no existence or synchronization of the remaining lower-dimensional rules is silently assumed.
 
-The programme comparisons are Claude Opus 5.5's Order reduction for ideals, Sections 1–3 and Order reduction for marked ideals, Section 2, Step 3. Those lessons explain the algebraic construction and cite Kollár and Włodarczyk. Here divisibility is proved in convergent coordinates, centres are closed analytic submanifolds, and termination is proved for the actual ordered boundary, including disconnected members and Cartier blow-ups.
+The programme comparisons are the lessons by Claude Opus 5.5 at effort max: Order reduction for ideals, Sections 1–3 and Order reduction for marked ideals, Section 2, Step 3. Those lessons explain the algebraic construction and cite Kollár and Włodarczyk. Here divisibility is proved in convergent coordinates, centres are closed analytic submanifolds, and termination is proved for the actual ordered boundary, including disconnected members and Cartier blow-ups.
 
 #### Removing a whole hypersurface component
 

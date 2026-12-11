@@ -1,6 +1,6 @@
 # Adjacent points of the completion
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The completion \(\Phi(T)\) of a pretree \(T\), constructed in [The completion of a pretree](the-completion-of-a-pretree.md), is complete and median, but it is in general not dense: on the real line, the flow that runs up towards a number \(x\) without arriving is a point of the completion next to \(x\), with nothing between them. This lesson determines all pairs of adjacent points of \(\Phi(T)\).
 

@@ -1,6 +1,6 @@
 # The Sobolev domain of an elliptic operator
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: When does the closure have exactly the expected Sobolev domain?** A graph estimate controls derivatives by the equation, but it must be proved for the actual rough expression before it identifies a closed domain. Approximation then has to preserve symmetry and common constants. Otherwise a smooth approximant can have a correct domain while the limiting operator has not yet been identified.
 

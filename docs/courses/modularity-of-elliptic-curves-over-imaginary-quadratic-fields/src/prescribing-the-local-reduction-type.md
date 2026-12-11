@@ -1,6 +1,6 @@
 # Prescribing the local reduction type
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The lifting theorem of Lesson 1 asks, at every place above the coefficient prime, that the two Galois representations in a congruence have the same kind of local behaviour: both potentially crystalline and ordinary, both potentially crystalline and not ordinary, or both not potentially crystalline. This lesson arranges this for all character pieces \(V_\theta\) at once. The degeneration of Lesson 3 makes the Jacobian of \(C_n\) specialize to \(E^n\) at the origin of the parameter curve. Finite torsion is locally constant in a \(p\)-adic family, and a sufficiently deep torsion module determines the reduction type of a semistable abelian variety, because only finitely many Frobenius polynomials are possible. Consequently, for parameters \(p\)-adically close to the origin, the Jacobian has the same potential reduction type as \(E^n\): good ordinary, good with all slopes \(\frac12\), or totally toric. These are open conditions on the parameter \(t\), which Lesson 7 combines with Hilbert irreducibility.
 

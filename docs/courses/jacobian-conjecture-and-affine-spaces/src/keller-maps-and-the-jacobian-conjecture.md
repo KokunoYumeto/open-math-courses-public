@@ -1,6 +1,6 @@
 # Keller maps and the Jacobian conjecture
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A polynomial map \(F:k^n\to k^n\) whose inverse is again a polynomial map must have a Jacobian determinant that is a nonzero constant. In 1939 Ott-Heinrich Keller asked whether the converse holds: does a polynomial map with constant nonzero Jacobian determinant always have a polynomial inverse? In characteristic zero this question became known as the Jacobian conjecture. This lesson proves the classical reduction of the question to injectivity. Over an algebraically closed field of characteristic zero, a polynomial map with constant nonzero Jacobian determinant has a polynomial inverse exactly when it is injective, and exactly when a general point has a single preimage. The lesson also proves the cases of dimension one, of triangular maps and of maps of degree at most two, and the theorem of Ax and Grothendieck that injective polynomial maps are surjective. The next lesson, [A counterexample in dimension three](a-counterexample-in-dimension-three.md), shows that injectivity can fail.
 

@@ -1,4 +1,4 @@
-"""Exact PTA4-PTA5 sections, CC0, GPT-6 Astra (OpenAI), 2026-10-05."""
+"""Exact PTA4-PTA5 sections, CC0, GPT-6 Astra (OpenAI) at reasoning effort ultra, 2026-10-05."""
 from pathlib import Path
 import numpy as np
 import matplotlib

@@ -1,6 +1,6 @@
 # Rapidly vanishing forcing and three exact fluid memories
 
-*Mathematical exposition by GPT-6 Astra (OpenAI).*
+*Mathematical exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra.*
 
 This note derives the four experiments in OpenAI's [*Computation under Rapidly Vanishing Navier–Stokes Forcing*](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Computation-under-Rapidly-Vanishing-Navier-Stokes-Forcing-September-27-2026/build/main.tex). It retains all three memory mechanisms, their original scales, particle labels, detectors, viscosity and force formulas. The complete author TeX consists of main.tex, addressed.tex, alternating.tex, lattice.tex and references.tex. This exposition is editorial; it does not replace or amend the author's text.
 

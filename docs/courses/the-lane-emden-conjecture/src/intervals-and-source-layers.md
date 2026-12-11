@@ -1,6 +1,6 @@
 # Intervals and source layers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The estimate (4.1) of [A localized virial identity](a-localized-virial-identity.md) compares the boundary energies \(W_f,W_g\) with the radial pressure \(\int w(x)D(x,y)\,d\pi\). OpenAI's proof [OpenAI-LE, Sections 4 and 5] slices space into lines parallel to a direction \(e\), and splits the sources on each line into the intervals where they exceed a level \(t\) (the *layers*). This lesson prepares the three ingredients: an inequality for the Newton kernel on two parallel lines (Section 1), weights that restrict the direction \(e\) to a small cap around the radial direction (Section 2), and weights on the layer intervals together with an estimate of what they lose (Section 3). The next lesson, [Pressure and the energy bound](pressure-and-the-energy-bound.md), combines them.
 

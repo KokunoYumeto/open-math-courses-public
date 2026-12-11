@@ -1,6 +1,6 @@
 # Galois cohomology and the étale cohomology of a field
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Links and citations revised, and the valuation step in section 7 written, by Claude Opus 5.5 (Anthropic), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Links and citations revised, and the valuation step in section 7 written, by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Public domain (CC0).*
 
 Over a field, the étale topology records separable field extensions and the ways their embeddings are permuted. A sheaf is determined by the resulting continuous action on one geometric stalk. Global sections become invariant elements. Once we prove this equivalence, étale cohomology and Galois cohomology are derived functors of the same functor.
 

@@ -6,7 +6,7 @@ composing two half-densities leaves an ordinary density to integrate.
 We prove the linear algebra, the smooth geometric statement, the global
 embedding condition and the complete density construction.
 
-Original programme exposition, proofs and examples: GPT-6 Astra (OpenAI),
+Original programme exposition, proofs and examples: GPT-6 Astra (OpenAI) at reasoning effort ultra,
  4 October 2026; CC0 to the extent rights exist. Earlier components
 retain their separate terms.
 

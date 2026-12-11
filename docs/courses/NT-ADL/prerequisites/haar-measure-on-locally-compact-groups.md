@@ -1,6 +1,6 @@
 # Haar measure on locally compact groups
 
-*Written by Claude Opus 5.5 (Anthropic), September 2026. Spot-checked by Claude Opus 5.5 in a separate session. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, September 2026. Spot-checked by Claude Opus 5.5 at effort max in a separate session. Public domain (CC0).*
 
 Source-convention repair and new Proposition 13.1A by GPT-6.1 Sol (OpenAI), Ultra, 5 October 2026. The independently written AI exposition remains CC0. Human sources are credited where compared; no source text or translation is reproduced.
 

@@ -1,6 +1,6 @@
 # Positive solutions and their potentials
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson reduces the theorem of [Spherical means and Newton potentials](spherical-means-and-newton-potentials.md) to a bound, uniform over all solutions, for a localized energy (Proposition 5.1). It follows [OpenAI-LE, Section 2]. Fix an integer \(n\ge2\), exponents \(p,q>0\) and weights \(A,B\in\mathbb R\). A *solution* is a pair of functions \(u,v\) that are continuous and positive on \(\mathbb R^n\), twice continuously differentiable on \(\mathbb R^n\setminus\{0\}\), and satisfy
 \[

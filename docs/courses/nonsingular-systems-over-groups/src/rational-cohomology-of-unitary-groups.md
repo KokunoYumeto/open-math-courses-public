@@ -1,6 +1,6 @@
 # Rational cohomology of unitary groups
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The fixed-space theorem of the next lesson is a statement about unitary matrices proved with cohomology: a class that detects matrices with a large fixed space is pulled back along block-diagonal maps, and its top-degree part is computed from the exponent sums. This lesson collects what is needed. The rational cohomology of the unitary group \(\mathrm U(d)\) is an exterior algebra on generators of degrees \(1,3,\ldots,2d-1\), and the generators can be chosen to restrict correctly to smaller blocks, to add under matrix multiplication and to change sign under inversion. The underlying facts of algebraic topology are stated with free references; the properties of the generators are proved here [OpenAI-NS, Section 2].
 

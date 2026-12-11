@@ -1,6 +1,6 @@
 # Random sign frames and masked operators
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson converts the sparse assignment of [Contracting averages and sparse assignments](contracting-averages-and-sparse-assignments.md) into operators on \(\ell^2(G;\mathbb C^k)\) [OpenAI-U, Section 4]. Each edge \((x,i)\) from the row \(x\) to the column \(xs_i\) is weighted by the rank-one projection \(P_i\) onto a unit vector \(v_i\in\mathbb C^k\). The vectors are chosen so that every family of at most \(p\approx2r\) of them has a synthesis operator of norm at most \(10\) (Proposition 1.5), although there are \(n\) of them in a space of dimension \(k\approx2r\log(2n)\), much smaller than \(n\). An operator built from such weighted edges factors through a Hilbert space with one coordinate per edge, and the factorization bounds its norm by \(100\) as soon as every row and every column carries at most \(p\) of its edges (Lemma 2.1). Applied to the assignment, this bounds the block rows, the block columns and all conjugation differences of the operators used in the last lesson by \(100\) (Corollary 3.1 and Proposition 3.2), while the translation-invariant operator \(A\) has a kernel of Hilbert–Schmidt energy at least \(n\) (Lemma 3.3).
 

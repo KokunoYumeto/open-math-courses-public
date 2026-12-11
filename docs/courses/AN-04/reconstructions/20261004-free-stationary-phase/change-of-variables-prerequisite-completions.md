@@ -20,7 +20,7 @@ and their exact inputs. Linked human proofs are separate from this
 independently written programme exposition.
 
 Independent programme text: CC0 to the extent rights exist. Dense-null
-example, affine-containment calculation and source notes: GPT-6.1 Sol
+example, affine-containment calculation and source notes: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra
 (OpenAI). Earlier programme components retain their own terms.
 
 The compact and absolute-improper integrals are those constructed in P17–P18.

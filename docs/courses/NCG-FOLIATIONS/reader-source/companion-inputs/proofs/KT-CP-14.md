@@ -1,6 +1,6 @@
 # Groupoid C*-algebras: full and reduced
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 The Haar system integrates composable arrows. The reduced norm then measures the resulting operators on individual source fibres; the full norm allows all continuous representations. Their comparison is the groupoid counterpart of the crossed-product comparison in Lessons 1–4. We construct the measurable disintegration of dense-domain representations, then prove the amenable norm equality by Haar smoothing and compression into amplified regular representations, and construct the cutoff that applies it to proper Hausdorff groupoids. A finite-quotient group bundle supplies explicit counterexamples to the converse and to reduced restriction exactness.
 

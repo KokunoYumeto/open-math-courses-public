@@ -1,6 +1,6 @@
 # Elliptic curves over imaginary quadratic fields and their automorphy
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An elliptic curve \(E\) over \(\mathbb Q\) is modular: there is a weight-two newform whose Hecke eigenvalue at each prime \(\ell\) of good reduction is \(\ell+1-\#E(\mathbb F_\ell)\). Wiles and Taylor–Wiles proved this for semistable curves in 1995, and Breuil, Conrad, Diamond and Taylor extended it to all curves in 2001. Over an imaginary quadratic field \(K\) the corresponding objects are automorphic representations of \(\mathrm{GL}_2(\mathbb A_K)\) that occur in the cohomology of arithmetic groups such as \(\mathrm{SL}_2(\mathcal O_K)\) acting on hyperbolic three-space. This course proves that every elliptic curve over every imaginary quadratic field is modular in this sense, with the expected local behaviour at every place.
 

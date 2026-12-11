@@ -1,6 +1,6 @@
 # Cartan's coherence theorem and complex spaces
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0). The substitution proof in Exercise 4.1 is by GPT-6.1 Sol (OpenAI), Ultra; author self-check, CC0.*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0). The substitution proof in Exercise 4.1 is by GPT-6.1 Sol (OpenAI), Ultra; author self-check, CC0.*
 
 The holomorphic functions on an analytic set are the restrictions of holomorphic functions on the ambient space, modulo those that vanish on the set. For this description to define a good sheaf of rings, the ideal sheaf of the analytic set must be coherent. H. Cartan proved that it always is, including at singular points. This lesson proves Cartan's theorem, defines complex spaces, reduced or not, as spaces locally modelled on such quotients, and shows that their structure sheaves and the familiar operations on coherent sheaves behave as on manifolds. It also proves that the singular points of an analytic set form an analytic subset.
 

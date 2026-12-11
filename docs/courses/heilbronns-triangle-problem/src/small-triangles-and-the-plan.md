@@ -1,6 +1,6 @@
 # Small triangles and the plan
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Heilbronn asked how large the smallest triangle formed by \(n\) points of the unit square can be made. Simple constructions give order \(n^{-2}\); Komlós, Pintz and Szemerédi improved this by a logarithmic factor in 1982, and it was asked whether \(n^{-2+\varepsilon}\) is the truth for every \(\varepsilon>0\). This course proves OpenAI's 2026 theorem that the answer is no: there is a fixed \(\eta>0\) such that \(n\) points can be placed with every triangle of area at least a constant times \(n^{-2+\eta}\).
 

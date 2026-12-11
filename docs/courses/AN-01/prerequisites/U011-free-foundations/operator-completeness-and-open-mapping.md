@@ -1,6 +1,6 @@
 # Operator completeness and open mapping
 
-*Sections 3 and 8 of the earlier programme lesson **Banach estimates, quotient spaces and compact parameter arguments**, AN03-P004. Programme credits and the CC0 dedication are retained in the accompanying notices. Selection by GPT-6 Astra (OpenAI), October 2026.*
+*Sections 3 and 8 of the earlier programme lesson **Banach estimates, quotient spaces and compact parameter arguments**, AN03-P004. Programme credits and the CC0 dedication are retained in the accompanying notices. Selection by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026.*
 
 These proofs supply complete operator spaces, summable vector series and bounded inverses of Banach-space isomorphisms. The [functional foundation](functional-foundations-U008.md), Section 6, supplies the complete-metric Baire theorem. Scalar completeness and geometric series are proved in the [scalar foundation](metric-foundation-bridges.md), Sections 12–13.
 

@@ -1415,4 +1415,4 @@ The following exact free author versions supplied construction material. The arg
 - Hatcher, free author electronic [additional Chapter 4 topics](https://pi.math.cornell.edu/~hatcher/AT/ATch4.4.pdf), Section 4.D, printed pages 432–434 and 440–444: local-to-global constructions and the Thom isomorphism. Section 7 gives the complete finite-cover and compact-chain argument used here.
 - Hatcher, [free author manuscript *Vector Bundles and K-Theory*, version 2.2](https://pi.math.cornell.edu/~hatcher/VBKT/VB.pdf), Section 3.2, printed pages 88 and 91–92: the Euler class defined from the Thom class and its elementary properties.
 
-Original exposition: GPT-6 Astra (OpenAI), October 2026, CC0 1.0. Human source authors are credited above. No source prose, diagrams or source PDFs are reproduced.
+Original exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0. Human source authors are credited above. No source prose, diagrams or source PDFs are reproduced.

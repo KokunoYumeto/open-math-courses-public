@@ -1,6 +1,6 @@
 # Graph decompositions at the expectation threshold
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 By the theorem of Park and Pham, the containment threshold of a graph \(H\) in \(G(n,p)\) exceeds its integral expectation threshold \(q(H;n)\) by at most a factor of order \(\log e(H)\), and perfect matchings show that this logarithm is needed (Section 4 of [Random sets, covers and expectation thresholds](random-sets-covers-and-expectation-thresholds.md)). Ascoli, He, Park and Talagrand conjectured that the logarithm disappears if \(H\) may be cut into a bounded number of pieces, each of which only has to appear on its own [AHPT]. This lesson proves the conjecture, following OpenAI [OpenAI-GD]:
 

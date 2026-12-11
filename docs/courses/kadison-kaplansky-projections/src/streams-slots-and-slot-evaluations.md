@@ -1,6 +1,6 @@
 # Streams, slots and slot evaluations
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The operator \(T\) of the course lives on a layered graph, the *tower*, with two sets of vertices \(A_i\) and \(B_i\) in every layer \(i\in\mathbb Z\) and edges only between neighbouring layers. Its vertices are pairs of bit strings, and its edges are defined by linear equations over \(\mathbb F_2\), so that a long path can be reconstructed from the labels of its edges, while the incidence operators between neighbouring layers are uniform expanders. This lesson fixes the parameters, the vertex sets, the *slots* at which edges attach, and the linear *slot evaluations*; it proves the counting identities and the choice of coefficients on which the expansion of the next lessons rests [OpenAI-KK, Section 3 and Section 4.1 to Lemma 4.1].
 

@@ -1,6 +1,6 @@
 # Chains, crossings and Dey's bound
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the classical estimate behind the exponent \(4/3\): in a rank sweep of \(N\) points, a family of step-disjoint intervals in each of which at least \(b\) points change membership has \(O((N/b)^{4/3})\) members. With \(b=1\) it gives Dey's bound \(S_k(P)=O(N^{4/3})\). The argument follows Dey's mechanism of convex chains and crossings, in the form used by OpenAI [OpenAI-HL, Section 2]: intervals with much activity are converted into batches of exchanges, the exchanges form a straight-line graph whose crossings are few because its edges lie on few convex and few concave chains, and a crossing inequality turns few crossings into few edges. The crossing inequality is proved with a designated set of endpoints, a version needed again in [Limiting measures](limiting-measures.md).
 

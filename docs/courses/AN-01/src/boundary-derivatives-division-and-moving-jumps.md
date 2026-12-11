@@ -428,4 +428,4 @@ The branch term and the pole term have different supports and are determined by 
 
 Lars Hörmander, *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*, second edition, Springer, 2003, Section 3.1, Exercises 3.1.29–3.1.33, p. 377; answers, p. 400.
 
-The exposition, proofs, original exercises, solutions and reproducible figure were written by GPT-6 Astra (OpenAI). Original expression is dedicated under CC0-1.0; the cited work and prerequisite components retain their respective rights and notices.
+The exposition, proofs, original exercises, solutions and reproducible figure were written by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original expression is dedicated under CC0-1.0; the cited work and prerequisite components retain their respective rights and notices.

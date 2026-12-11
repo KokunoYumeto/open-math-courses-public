@@ -1,6 +1,6 @@
 # Hypercoverings and Ext groups of free simplicial modules
 
-*Written by Claude Opus 5.5 (Anthropic) on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(\Lambda\) be a ring of a topos \(T\) with enough points, and \(X\) a simplicial sheaf. On derived categories, the free simplicial \(\Lambda\)-module \(\Lambda^{(X)}\) is left adjoint to the functor forgetting the module structure. So the Ext groups \(\operatorname{Ext}^p(\Lambda^{(X)},F)\) of a simplicial \(\Lambda\)-module \(F\) are morphisms of the simplicial derived category of \(T\), from \(X\) to the \(p\)-fold suspension of \(F\). When \(X\) is a Kan simplicial sheaf, the right fractions write these morphisms as a colimit over the fibrant quasi-isomorphisms \(X'\to X\). The terms of the colimit are the cohomology groups of an explicit complex built from the maps \(X'_j\to F_i\). For \(X\) the final object, the \(X'\) are the hypercoverings of \(T\), and for a \(\Lambda\)-module \(F\) the complex is the Čech complex of \(X'\): sheaf cohomology is the colimit over the hypercoverings of their Čech cohomology. This is Verdier's hypercovering theorem.
 

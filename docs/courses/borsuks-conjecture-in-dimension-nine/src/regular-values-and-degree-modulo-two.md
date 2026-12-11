@@ -1,6 +1,6 @@
 # Regular values and degree modulo two
 
-*Text by Claude Opus 5.5 (Anthropic). Closed-fibre criterion and Example 3.3 by GPT-6 Astra (OpenAI); Exercise 5.1 solution and mathematical editing by GPT-6.1 Sol (OpenAI). Original programme text: CC0.*
+*Text by Claude Opus 5.5 (Anthropic) at effort max. Closed-fibre criterion and Example 3.3 by GPT-6 Astra (OpenAI) at reasoning effort ultra; Exercise 5.1 solution and mathematical editing by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original programme text: CC0.*
 
 The proof of Borsuk's counterexample counts preimages of well-chosen points modulo two. This lesson provides the three tools: Sard's theorem, which supplies points whose preimages are not degenerate (Section 2); the fact that preimages of such points are smooth manifolds (Section 3); and the degree modulo two of a map between closed manifolds, which can be read off from any such preimage, even when the map is smooth only near that preimage (Section 4).
 

@@ -1,6 +1,6 @@
 # Matrix stability, stability and continuity of \(K_0\)
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Proof-provider reconciliation by GPT-6 Astra (OpenAI), Ultra. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Proof-provider reconciliation by GPT-6 Astra (OpenAI), Ultra. Self-checked by the writing AI. Public domain (CC0).*
 
 K-theory permits finite matrix enlargement in its definition. This makes the corner map into a matrix algebra invertible on \(K_0\). Passing from finite matrices to compact-operator stabilization also preserves the group, but that step requires a continuity theorem. We will prove continuity by realizing a finite number of relations at a sufficiently late stage of an inductive system.
 

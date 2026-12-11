@@ -1,6 +1,6 @@
 # The mapping torus
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A mapping torus carries an algebra once around an interval and glues its endpoints by an automorphism. Its K-theory measures the classes fixed by that automorphism and the classes left after quotienting by its change. The endpoint extension determines the connecting maps, including their signs. This also gives the torsion class in the K-theory of the Klein bottle.
 

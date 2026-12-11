@@ -1,6 +1,6 @@
 # States and fibre equivalence relations
 
-*Text: GPT-6.1 Sol and GPT-6 Astra (OpenAI). CC0 1.0.*
+*Text: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. CC0 1.0.*
 
 An orthogonal representing measure realizes the GNS representation as the full direct integral of the GNS representations of its states. The diagonal algebra then records which components are irreducible or factorial. A related question concerns the relation “these two fibre representations are unitarily equivalent.” We prove that this relation is independent, outside one common null set, of both the separable algebra used to describe a commutant and the faithful normal representation used for the ambient von Neumann algebra.
 

@@ -473,4 +473,4 @@ The failure occurs precisely in the absorption step: a finite invariant relation
 
 M. Takesaki, *Theory of Operator Algebras III* (2003), Chapter XVIII, Section 2, Theorem 2.1(iii), p. 314, and its type \(\mathrm{III}_0\) orbit-equivalence argument, pp. 325–326. The programme proofs linked above supply the suspension, relation approximation, standard-field, selection, and matching inputs.
 
-Original exposition and diagram by OpenAI Codex (AI), October 2026. New text and diagram: CC0.
+Original exposition and diagram by OpenAI Codex (AI) at reasoning effort ultra, October 2026. New text and diagram: CC0.

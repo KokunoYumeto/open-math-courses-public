@@ -1,6 +1,6 @@
 # Local spectral density and the subprincipal correction
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Original exposition: CC0.*
 
 **Working question: What does the next local density coefficient measure?** Scaling a cotangent sublevel set determines the leading density. Moving its boundary differentiates that volume and introduces the lower-order symbol contribution. Before integrating over space, the order of the two inserted operators also matters. The trace cancels some local terms, so a traced formula should not be read backwards as a pointwise identity.
 

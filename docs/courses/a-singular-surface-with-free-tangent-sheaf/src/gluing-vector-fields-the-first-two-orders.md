@@ -1,6 +1,6 @@
 # Gluing vector fields: the first two orders
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The singular surface is obtained by contracting the curve \(C\) of genus 21 in a surface \(Y\) that contains it with self-intersection \(-10\). The surface \(Y\) is built from the total space of the line bundle \(L^{-1}\) by changing how a neighbourhood of each marked point \(q_j\) is glued to the rest. The aim is to make room for two vector fields \(v_1,v_2\) tangent to \(C\), vanishing along it, whose wedge vanishes to order exactly five along \(C\). This lesson sets up the coordinates, the vector fields and the gluing changes, and carries out the construction through the first two orders in the distance to \(C\). The second order contains the one genuine obstruction; the residue data of the preceding lesson make it vanish. The next lesson continues to all orders needed.
 

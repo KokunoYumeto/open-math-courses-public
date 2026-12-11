@@ -1,6 +1,6 @@
 # Matching the transports
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Each of the two media has its own transport equation for the leading pair of displacement and divergence. In suitable variables both equations have the form \(D_\theta(p,s)=M_{j,\theta}(p,s)\) on the same three-dimensional space \(\mathcal E_\theta\), and their upper rows coincide. This lesson compares them [OpenAI-EL, Section 5]. Exact solutions for the first medium, from [Exact solutions with prescribed leading terms](exact-solutions-with-prescribed-leading-terms.md), are transferred to the second medium by [Boundary jets and the transfer of solutions](boundary-jets-and-the-transfer-of-solutions.md). The Carleman estimate keeps the transferred leading pairs bounded as \(\tau\to\infty\), and their weak limits are solutions of the second transport equation that agree with the first ones outside \(\Omega\). The result is a field \(G(x,[\theta])\) of endomorphisms of \(\mathcal E_\theta\) carrying solutions of the first equation to solutions of the second, equal to the identity outside a ball and holomorphic in the direction \([\theta]\). Cekić used complex parallel transport and holomorphic dependence on the direction in the same way for connection Laplacians on a trivial vector bundle, where the full Dirichlet-to-Neumann map of the system is given [Cekić 2025].
 

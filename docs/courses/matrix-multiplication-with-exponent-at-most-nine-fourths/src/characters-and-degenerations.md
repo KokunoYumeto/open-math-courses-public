@@ -1,6 +1,6 @@
 # Characters and degenerations
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A *character* is a numerical invariant of tensors that adds on direct sums, multiplies on tensor products and decreases under restriction. Strassen introduced these invariants as the points of the *asymptotic spectrum* of tensors; the paper [CVZ] gives an account and constructs a large family of them. The ranks of the three flattenings are the simplest examples. This lesson proves the properties of characters that the course uses: their values on dot products and on matrix multiplication (Section 2), their monotonicity under degenerations (Section 3), and the effect of permuting legs (Section 4). Notation from [Tensors, rank and the exponent](tensors-rank-and-the-exponent.md) is used throughout: the semiring \(S\), the rank \(R\), the flattening ranks, \(T_n\), \(C(a,b)\) and the dot products \(B_X(m)\), \(B_Y(m)\), \(B_Z(m)\).
 

@@ -1,6 +1,6 @@
 # Reduced planar fillings
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A closed edge path that is nullhomotopic in a triangle complex bounds a map of a disk. For counting angles one needs more: a planar complex of triangles, mapped cell by cell to the complex, whose boundary walk is the given path and which has no cancelling pair of adjacent triangles. This lesson constructs such *reduced fillings* (Theorem 2.3). The construction approximates a filling disk simplicially, records where the largest barycentric coordinate changes as a labelled planar *picture*, removes cancelling pairs from the picture, and takes the planar dual.
 

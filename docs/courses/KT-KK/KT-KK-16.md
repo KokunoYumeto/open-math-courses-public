@@ -1,6 +1,6 @@
 # Wrong-way maps for K-oriented maps
 
-*Written by GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 A smooth map transports compactly supported K-theory in the direction of the map when it has a K-orientation. It need not be proper. The extra orientation supplies a Clifford symbol near its graph; the symbol, rather than pullback of functions, supplies the transfer. We construct that symbol, prove its composition rule, and identify the familiar Thom and Dirac descriptions as its special cases.
 

@@ -1,6 +1,6 @@
 # A positive quadrature rule
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A cardinal function \(p\) and its transformed function \(K_p\) are given by integrals over the frequencies \(t\in[-1,1]\) ([The sine product and cardinal functions](the-sine-product-and-cardinal-functions.md), [Gaussian damping and Fourier pairs](gaussian-damping-and-fourier-pairs.md)). The construction of the functions \(H_1,H_2\) of the normalized statement needs explicit numbers: values and derivatives of \(p\) and \(K_p\) at many points, for many coefficient lists. This lesson replaces the integrals by finite sums with \(2304\) terms and proves that every quantity that is needed changes by less than \(10^{-31}\).
 

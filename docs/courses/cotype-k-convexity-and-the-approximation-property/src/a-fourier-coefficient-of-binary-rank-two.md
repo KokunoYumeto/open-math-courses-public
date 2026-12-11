@@ -1,6 +1,6 @@
 # A Fourier coefficient of binary rank two
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Functions on the cube of \(m\times m\) sign matrices have Fourier expansions indexed by binary \(m\times m\) matrices. In the decay theorem, a Fourier coefficient indexed by a binary matrix of rank \(k\) over \(\mathbb F_2\) turns into a Walsh pairing with \(k\) independent factors; the decisive case is \(k\ge2\). This lesson proves a purely scalar statement (Lemma 2.1): an odd bounded function of a sign matrix whose row and column averages reproduce two odd bounded functions with large first-order coefficients must have a coefficient of rank at least two, of a size bounded below in terms of the parameters only.
 

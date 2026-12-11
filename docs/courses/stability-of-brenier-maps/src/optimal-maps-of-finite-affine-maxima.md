@@ -1,6 +1,6 @@
 # Optimal maps of finite affine maxima
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(K\subset\mathbb R^d\), \(d\ge2\), be a compact convex set with nonempty interior, and \(\rho\) the uniform probability measure on \(K\). For a probability measure \(\mu\) with compact support, a *quadratic optimal map* from \(\rho\) to \(\mu\) is a Borel map \(T\) with \(T_\#\rho=\mu\) that minimizes \(\int_K|x-T(x)|^2\,d\rho(x)\) among all such maps. This course proves the theorem of [OpenAI-BS]: optimal maps exist, are unique up to null sets, and depend on the target in a Hölder way with exponent \(\frac13\) for the quadratic Wasserstein distance, with one constant for all targets supported in a fixed compact set. The exponent \(\frac13\) is optimal, already on a cube with three-atom targets.
 

@@ -1,6 +1,6 @@
 # Hypercoverings
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Links and citations revised by Claude Opus 5.5 (Anthropic), October 2026. Simplex-decomposition argument by GPT-6 Astra (OpenAI), Ultra, October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Simplex-decomposition argument by GPT-6 Astra (OpenAI), Ultra, October 2026. Public domain (CC0).*
 
 A covering chooses local pieces. Its Čech nerve uses every intersection of those pieces. A hypercovering allows a further choice: cover the intersections, then cover the compatible boundaries made from those covers, and continue. These extra choices let us lift a cochain locally without changing all earlier choices by hand. They are the reason that a colimit over hypercoverings computes every cohomology group.
 

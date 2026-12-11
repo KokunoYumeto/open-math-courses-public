@@ -1,6 +1,6 @@
 # Colored graphs with a tree limit
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson constructs, for a given integer \(p\ge1\), the bounded metric space \(M_p\) and its finite set of anchors \(A_p\) of the theorem on blocks. The points of \(M_p\) are the vertices of a sequence of finite graphs of a fixed large degree, with colored vertices, and finitely many further points, the anchors. The graphs are chosen so that small neighbourhoods of most vertices look like the neighbourhoods in a regular tree whose vertices are colored independently and uniformly. Each vertex gets a *label*: the list of its distances to the color classes, cut off at a fixed height. Vertices with the same label are joined to the same anchor by a long edge. This makes the space bounded, while small balls stay inside one graph.
 

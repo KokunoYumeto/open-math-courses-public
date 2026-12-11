@@ -1,6 +1,6 @@
 # Three transverse foliations
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A bijection of the plane that maps lines of three fixed directions onto lines of the same directions is affine, up to the way the three families are matched; affine maps are rigid in this sense, a classical theme revisited in [AS]. This lesson proves the compactness version that the halving-line argument needs [OpenAI-HL, Section 5]: homeomorphisms \(F_j\) that are monotone along three families of parallel lines and whose limits map those lines into lines of the same directions converge, after normalization, to \(\pm\) the identity, together with their inverses. No limit map is assumed to exist in advance, and collapse is ruled out at the scale where the maps are normalized. In [The zoom at a rank point](the-zoom-at-a-rank-point.md) the maps \(F_j\) are rank coordinates seen through a zoom.
 

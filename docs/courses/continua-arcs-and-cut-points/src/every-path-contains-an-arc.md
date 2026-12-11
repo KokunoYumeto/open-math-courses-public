@@ -1,6 +1,6 @@
 # Every path contains an arc
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A path may pass through the same point many times. An *arc*, a homeomorphic image of the interval \([0,1]\), does not. This lesson proves that nothing is lost by asking for arcs: if two distinct points of a metric space are joined by a path, the image of the path contains an arc joining them (Theorem 4.1). With the theorem of [Paths in locally connected spaces](paths-in-locally-connected-spaces.md) it follows that any two points of a connected open subset of a Peano continuum are the endpoints of an arc inside that subset (Corollary 4.2).
 

@@ -13,7 +13,7 @@ comparison subsequently specializes to
 \(\mathcal C=D_\infty(k)\), for a commutative unital ring \(k\).
 The [coefficient comparison](../derived-module-coefficients.html) and [bounded section recognition](../bounded-section-recognition.html) give the separate algebraic and sheaf-theoretic proofs at that second level.
 
-*Written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. CC0 1.0.*
 
 The exposition is independently written and dedicated to CC0. Its mathematical
 sources are Jacob Lurie's *Higher Topos Theory*, Theorem 7.3.4.9; *Higher

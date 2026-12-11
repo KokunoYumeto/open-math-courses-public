@@ -1,4 +1,4 @@
-"""Tangent and cotangent shear, with both conormal signs. GPT-6 Astra; CC0."""
+"""Tangent and cotangent shear, with both conormal signs. GPT-6 Astra at reasoning effort ultra; CC0."""
 from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')

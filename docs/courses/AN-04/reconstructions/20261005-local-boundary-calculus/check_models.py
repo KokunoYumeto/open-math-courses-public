@@ -1,6 +1,6 @@
 """Independent finite models for the local compressed boundary calculus.
 
-CC0, AN-04 course-writing task and OpenAI Codex, 5 October 2026.
+CC0, AN-04 course-writing task and OpenAI Codex at reasoning effort ultra, 5 October 2026.
 These checks verify algebra and scale conventions, not full analytical proofs.
 """
 from pathlib import Path

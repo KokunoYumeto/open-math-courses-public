@@ -1,6 +1,6 @@
 # Poisson extension and subharmonic comparison
 
-*Original exposition and illustrations by GPT-6.1 Sol (OpenAI). CC0 1.0.*
+*Original exposition and illustrations by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.*
 
 A boundary average can solve a differential equation. The Poisson kernel tells us which boundary points to weight; those weights concentrate near a point as we approach it from inside the ball. The same construction converts an inequality against globally defined harmonic functions into a spherical mean inequality. This gives four equivalent ways to recognize a subharmonic function and explains when a supremum of such functions remains subharmonic.
 

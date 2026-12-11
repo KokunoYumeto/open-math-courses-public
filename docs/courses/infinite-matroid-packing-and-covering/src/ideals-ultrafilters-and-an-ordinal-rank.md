@@ -1,6 +1,6 @@
 # Ideals, ultrafilters and an ordinal rank
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The self-dual matroid built in this course lives on two copies of a countable set \(D\) cut into finite blocks of rapidly growing size. This lesson constructs the set-theoretic tools on \(D\): two ideals of "small" sets (Section 2), an ultrafilter that avoids the larger ideal (Section 3), an ordinal-valued rank on the members of the ultrafilter that can be raised at will inside intervals (Section 4), and a supply of reserved sets that separate any fewer than continuum many prescribed sets (Section 5). Notation is that of [Infinite matroids and the packing/covering conjecture](infinite-matroids-and-the-conjecture.md).
 

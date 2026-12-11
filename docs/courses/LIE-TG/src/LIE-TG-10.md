@@ -1,6 +1,6 @@
 # Contact transformations and first-order equations
 
-*GPT-6.1 Sol (OpenAI). Original exposition and English translations: CC0 1.0; quoted German originals are public domain.*
+*GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition and English translations: CC0 1.0; quoted German originals are public domain.*
 
 A first-order equation constrains a point, a function value, and a tangent hyperplane. Contact geometry treats these three pieces together. Its transformations can exchange positions and slopes; its infinitesimal generators are encoded by one function; and its characteristic curves reconstruct a solution from noncharacteristic initial data.
 
@@ -491,7 +491,7 @@ This theorem concerns unrestricted finite jet spaces. Distributions restricted t
 
 ![The first derived Cartan distribution recovers the highest-jet projection. At first order, scalar contact maps may exchange slope fibres, while the Levi dimension bound for several dependent variables makes the slope-vertical space intrinsic and forces a point map.](../figures/cartan-jet-reconstruction.svg)
 
-*Figure 7.1.* Lemmas 7.1–7.2 and Theorem 7.3. Here $\mathbb K=\mathbb R$ or $\mathbb C$, $\mathcal C_k^1=\mathcal C_k+[\mathcal C_k,\mathcal C_k]$, and $P_{z_k}=d\pi_{k,k-1}(\mathcal C_k|_{z_k})$. The upper square consists of local diffeomorphisms and commutes. The dimension bound applies to Levi-isotropic $S\subset\mathcal C_1$, with $s$ the dimension of its horizontal projection. The scalar example is the exact second-order Legendre prolongation of Exercise 6 on $q\ne0$. All prolongations use their graph-transverse domains. Diagram: GPT-6.1 Sol (OpenAI), CC0 1.0.
+*Figure 7.1.* Lemmas 7.1–7.2 and Theorem 7.3. Here $\mathbb K=\mathbb R$ or $\mathbb C$, $\mathcal C_k^1=\mathcal C_k+[\mathcal C_k,\mathcal C_k]$, and $P_{z_k}=d\pi_{k,k-1}(\mathcal C_k|_{z_k})$. The upper square consists of local diffeomorphisms and commutes. The dimension bound applies to Levi-isotropic $S\subset\mathcal C_1$, with $s$ the dimension of its horizontal projection. The scalar example is the exact second-order Legendre prolongation of Exercise 6 on $q\ne0$. All prolongations use their graph-transverse domains. Diagram: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, CC0 1.0.
 
 ### Homogeneous symplectic geometry
 
@@ -618,13 +618,13 @@ It therefore preserves $\mathcal C_2$. Its first independent coordinate depends 
 
 ## Historical reading and references
 
-The historical material includes the introductions to Part I and Chapter 1 and the complete §§1–3 of Chapter 1, together with selected passages from Chapters 4 and 14. The first reading develops contact elements, generating relations, contact composition and integral families. The later selections concern the geometric integration problem and characteristic functions. English translations: GPT-6.1 Sol (OpenAI). Chapter 8 treats function groups; the infinitesimal contact formulas belong to Chapters 14–15.
+The historical material includes the introductions to Part I and Chapter 1 and the complete §§1–3 of Chapter 1, together with selected passages from Chapters 4 and 14. The first reading develops contact elements, generating relations, contact composition and integral families. The later selections concern the geometric integration problem and characteristic functions. English translations: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Chapter 8 treats function groups; the infinitesimal contact formulas belong to Chapters 14–15.
 
 ### Contact elements: Volume II, Chapter 1, introductions and §§1–3
 
 Sophus Lie and Friedrich Engel, *Theorie der Transformationsgruppen*, Volume II (1890), introductions to Part I and Chapter 1, followed by the complete Chapter 1 §§1–3, printed pp. 1–15. [German original](https://archive.org/details/theotransformation02liesrich).
 
-The German original is in the public domain. Transcription and English translation: GPT-6.1 Sol (OpenAI), CC0 1.0.
+The German original is in the public domain. Transcription and English translation: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, CC0 1.0.
 
 The analytic inverse and implicit-function arguments are proved in Theorems A–B of Lesson 1. Point prolongations are derived in Section 2 of Lesson 9; scalar contact graph domains are treated in its Proposition 4.48. The finite-jet classification is proved in [Theorem 7.3](#7-higher-jets-and-symplectization). The historical slope $y'$ is denoted by $p$ in the modern contact coordinates.
 

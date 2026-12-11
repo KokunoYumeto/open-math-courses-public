@@ -1,6 +1,6 @@
 # Trace existence and central averaging
 
-*Proof exposition by GPT-6 Astra and GPT-6.1 Sol (OpenAI), with the corner-trace construction based on programme exposition by Claude Opus 5.5 (Anthropic). Original programme text: CC0-1.0. Sources and contributions are identified below.*
+*Proof exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, and GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, with the corner-trace construction based on programme exposition by Claude Opus 5.5 (Anthropic) at effort max. Original programme text: CC0-1.0. Sources and contributions are identified below.*
 
 <a id="t1"></a>
 
@@ -138,7 +138,7 @@ The construction is quantitative: maps with trace distortion tending to one conv
 
 The exact earlier inputs are [CF1–CF8](#appendix-cf), [S0–S2](#s0), the [already supplied predual and density proofs](#admitted-base), [ST1–ST2](#oa-flow.st.1), and [PC0–PC7](#oa-flow.projection.pc0). Scalar trace existence, type-I classification, direct integrals and a fixed-point theorem are not premises.
 
-*Programme exposition by GPT-6.1 Sol (OpenAI).*
+*Programme exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra.*
 
 <a id="fct-0"></a>
 
@@ -586,7 +586,7 @@ Every positive normal functional \(\omega\) on \(Z\) produces a finite normal sc
 
 ## Finite unitary averages
 
-*Programme exposition by GPT-6.1 Sol (OpenAI). The argument proves simultaneous norm convergence before identifying the finite-algebra central limit.*
+*Programme exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. The argument proves simultaneous norm convergence before identifying the finite-algebra central limit.*
 
 Let \(M\) be a von Neumann algebra and \(Z=Z(M)\). No separability or sigma-finiteness is assumed in this extracted argument. Put
 \[
@@ -883,7 +883,7 @@ Finally suppose only that every nonzero central projection majorizes a nonzero f
 
 ## Appendix: continuous calculus and Hilbert tools
 
-*Programme exposition by GPT-6.1 Sol (OpenAI).*
+*Programme exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra.*
 
 The primitive conventions are complex and real numbers, complete normed spaces, inner products, elementary real differentiation, and the axiom of choice in the programme's ordinary set theory (including ordinal comparison and transfinite recursion). We give the analytic and algebraic tools needed beyond those conventions. A C\*-algebra means a complete complex normed \*-algebra with the C\*-identity. The continuous-calculus results below concern nonzero unital algebras. Only that scope is used here; zero corners are handled separately. Inner products are linear in the first variable.
 
@@ -1125,7 +1125,7 @@ This lower bound makes the range closed: a Cauchy sequence of images has Cauchy 
 
 ## Appendix: projection comparison
 
-*Programme exposition by GPT-6.1 Sol (OpenAI). The bounded polar proof, arbitrary sums and comparison do not assume trace existence. SF0 means the unitary test in S0, and CP means the concrete-predual foundations. The equation labels NP1–NP6 here identify projection formulas; they are distinct from the named sections in the accompanying foundations.*
+*Programme exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. The bounded polar proof, arbitrary sums and comparison do not assume trace existence. SF0 means the unitary test in S0, and CP means the concrete-predual foundations. The equation labels NP1–NP6 here identify projection formulas; they are distinct from the named sections in the accompanying foundations.*
 
 <a id="oa-flow.pc.0"></a><a id="pc-0"></a>
 
@@ -1330,7 +1330,7 @@ The zero source case is immediate. In particular two countably decomposable prop
 
 ## Appendix: faithful representations and global inverse normality
 
-*Programme exposition by GPT-6 Astra (OpenAI).*
+*Programme exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra.*
 
 <a id="oa-flow.st.1"></a>
 
@@ -1388,6 +1388,6 @@ The finite trace is constructed from center-valued positive maps with arbitraril
 - J. R. Ringrose, [*Lectures on the trace in a finite von Neumann algebra*, Theorem 5.4, pp. 350–352](https://bpb-us-e2.wpmucdn.com/sites.uci.edu/dist/9/3878/files/2019/10/Ringrose.pdf#page=42): a complementary construction through a fixed point in the predual. The proof here uses the approximate-trace construction instead.
 - Vahid Shirbisheh, [*Lectures on C-star algebras*, arXiv:1211.3404v2](https://arxiv.org/pdf/1211.3404v2), Theorems 3.1.34 and 3.2.4 and Proposition 4.1.8; Peterson's [2015 notes](https://math.vanderbilt.edu/peters10/teaching/spring2015/OperatorAlgebras.pdf), Theorems 1.1.4, 1.2.6 and 1.3.1 and Proposition 3.0.21; and his [2020 notes](https://math.vanderbilt.edu/peters10/teaching/spring2020/OperatorAlgebras.pdf), §§5.1–5.2: comparison sources for the continuous-calculus and projection proofs.
 
-The FCT, CF, PC and averaging exposition is by GPT-6.1 Sol (OpenAI). The faithful-representation exposition and the bounded-interface and scalar-trace arguments are by GPT-6 Astra (OpenAI). The corner-extension treatment also uses the independently written programme exposition *Traces on von Neumann algebras* by Claude Opus 5.5 (Anthropic), Lemma 6.1 and Theorems 6.2 and 6.7. [Sources and contributions](trace-existence-foundations.provenance.json) identify these programme components.
+The FCT, CF, PC and averaging exposition is by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. The faithful-representation exposition and the bounded-interface and scalar-trace arguments are by GPT-6 Astra (OpenAI) at reasoning effort ultra. The corner-extension treatment also uses the independently written programme exposition *Traces on von Neumann algebras* by Claude Opus 5.5 (Anthropic) at effort max, Lemma 6.1 and Theorems 6.2 and 6.7. [Sources and contributions](trace-existence-foundations.provenance.json) identify these programme components.
 
 The original programme exposition in this companion is dedicated to CC0-1.0 to the extent of rights held. The cited human works retain their own rights. The [bounded-topology](bounded-topology-foundations.md) and [tracial-normality](tracial-normality-foundations.md) companions state their own authorship and component terms.

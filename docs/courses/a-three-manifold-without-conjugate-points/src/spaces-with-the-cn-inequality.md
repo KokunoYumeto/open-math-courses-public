@@ -1,6 +1,6 @@
 # Spaces with the CN inequality
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The obstruction to nonpositive curvature takes place in the space on which the fundamental group acts: the universal cover of a nonpositively curved manifold, or more generally a CAT(0) space. This lesson develops, from a single inequality, the part of the geometry of such spaces that the obstruction needs. The inequality, a quadratic comparison with the Euclidean plane for a point and a geodesic segment, goes back to Bruhat and Tits [BT, (3.2.1)]; it holds in every CAT(0) space and in every Hadamard manifold. From it we derive uniqueness and convexity of geodesics, a four-point inequality, nearest-point projections onto convex sets, and an exact Pythagorean identity for parallel lines, together with the shifts between parallel lines measured by Busemann functions.
 

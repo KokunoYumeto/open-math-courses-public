@@ -1,6 +1,6 @@
 # A uniform estimate for cell moments
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the central estimate of the course. Fix distinct sites and intercepts whose Laguerre cells, as in [Laguerre cells and prescribed masses](laguerre-cells-and-prescribed-masses.md), all have positive mass. When the intercepts move in a direction \(q\) and the sites stay fixed, the first moments of the cells change by at most a constant multiple of the change of their masses, in the weighted quadratic norm:
 \[

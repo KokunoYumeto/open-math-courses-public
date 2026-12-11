@@ -1,6 +1,6 @@
 # Type, cotype and K-convexity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A Banach space is *\(K\)-convex* when the projection onto first-order Rademacher terms is bounded on vector-valued square-integrable functions on sign cubes. This course proves the theorem of [OpenAI-CC]: a nonzero real Banach space with the approximation property is \(K\)-convex if and only if both the space and its dual have finite Rademacher cotype, possibly with different exponents. Without the approximation property the statement is false.
 

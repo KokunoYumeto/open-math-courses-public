@@ -1,6 +1,6 @@
 # The two relative products
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(N\subset M\) be an inclusion with expectation, \(N\) a factor of type III₁, and \(\mathrm B\) the relative bicentralizer of a faithful normal state \(\varphi\) of \(N\). Elements of \(N\) and of \(\mathrm B\) can be multiplied in two orders, and on vectors both products are isometric: \(\|xa\Omega\|=\|ax\Omega\|=\|x\Omega\|\,\|a\Omega\|\) (Proposition 2.2). This gives two isometries \(R\) and \(L\) from \(L^2(N)\otimes L^2(\mathrm B)\) into \(L^2(M)\), and a contraction \(U=L^*R\) comparing them. On an element \(x\) of \(N\) that is a modular eigenoperator of frequency \(h\), one has \(xa=\gamma_h(a)x\), and \(U\) acts as the flow \(\gamma_h\) on the second factor (Proposition 2.3). The following lessons prove that in general \(U\) equals the unitary \(D=\exp(iX\otimes Y)\), where \(X\) generates the modular group of \(\varphi\) and \(Y\) the relative bicentralizer flow. This is the central identity of OpenAI's proof that expected inclusions have amenable subalgebras preserving core commutants [OAI, Section 4 and Theorem 6.2].
 

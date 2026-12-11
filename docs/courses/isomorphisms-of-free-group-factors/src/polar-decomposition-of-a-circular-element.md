@@ -1,6 +1,6 @@
 # Polar decomposition of a circular element
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A circular element \(\gamma\) has a polar decomposition \(\gamma=v|\gamma|\) with a unitary \(v\) ([Matrices with semicircular and circular entries](matrices-with-semicircular-and-circular-entries.md), Proposition 3.1). This lesson proves Voiculescu's theorem that \(v\) is a Haar unitary and that \(v\) and \(|\gamma|\) are free (Theorem 3.1). The proof compares \(\gamma\) with \(\gamma w^*\), where \(w\) is a Haar unitary free from \(\gamma\): the two have the same \(*\)-distribution, because the semicircular matrix containing \(\gamma\) is free from \(2\times2\) matrices over the algebra of \(w\); and the polar parts of \(\gamma w^*\) are visibly a free Haar unitary times a conjugate of \(|\gamma|\).
 

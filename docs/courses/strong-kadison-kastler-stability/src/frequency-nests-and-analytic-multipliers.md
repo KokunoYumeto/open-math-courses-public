@@ -1,6 +1,6 @@
 # Frequency nests and analytic multipliers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The next lesson turns the separated modular cuts of [Rescaled Tomita graphs](rescaled-tomita-graphs.md) into exact normalizers. Its analytic engine is collected here. A *nest* is a totally ordered family of projections, and its *nest algebra* consists of the operators leaving every range invariant. Arveson's distance formula computes the distance of an operator to a nest algebra from the norms of its lower-left corners (Theorem 2.1); we prove it from Parrott's completion lemma. On \(L^2(\mathbb R,H)\), the spectral projections of the frequency define a nest, and a multiplication operator that leaves the positive-frequency subspace invariant is the boundary value of a bounded holomorphic function on the upper half-plane (Lemma 3.1). Averaging over characters then shows that a multiplication operator with a small lower-left corner is close to such an analytic multiplier (Proposition 4.2) [OpenAI-289, Section 7].
 

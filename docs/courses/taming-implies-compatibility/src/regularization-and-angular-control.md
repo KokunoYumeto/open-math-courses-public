@@ -1,6 +1,6 @@
 # Regularization and angular control
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(P\), \(Q\), \(T=P+Q\), \(\lambda\) and \(\mu\) be as in Proposition 5.1 of [Taming, compatibility and a separating current](taming-compatibility-and-a-separating-current.md). This lesson proves that the correction \(Q\) is square integrable, and that nearby complex lines of \(P\) are close on average: the *angular integral*
 \[

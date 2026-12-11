@@ -1,6 +1,6 @@
 # Hyperfunctions from local analytic sources
 
-*Original exposition and proofs: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Original exposition and proofs: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 An analytic functional has a compact real carrier. A local generalized function should not need a preferred compact carrier or a chosen boundary. We obtain such objects by ignoring the part of a representative supported on the boundary of an open set. Carrier splitting makes restriction possible; completeness modulo smaller carriers makes countably many compatible pieces fit together. The resulting objects can extend across a boundary even when no distributional extension exists.
 

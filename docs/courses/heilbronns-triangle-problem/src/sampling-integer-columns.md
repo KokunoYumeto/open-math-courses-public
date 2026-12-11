@@ -1,6 +1,6 @@
 # Sampling integer columns
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson combines the two residue constructions, [A determinant obstruction from field norms](a-determinant-obstruction-from-field-norms.md) with [Residue matrices and their orbits](residue-matrices-and-their-orbits.md) at the main modulus \(h\), and [A cap at an auxiliary prime](a-cap-at-an-auxiliary-prime.md) at \(q\). By the Chinese remainder theorem it lifts them to integer columns in a large box. The result is an exact formula: the probability that three samples form a given integer matrix is a weight times an explicit factor. With it, the probability of a *bad* triple, three distinct projected points with a determinant of absolute value at most \(\tau\), becomes a weighted lattice count. For nonzero determinants [Counting lattice matrices](counting-lattice-matrices.md) bounds that count; determinant zero is treated in the next lesson. The outcome is a bound of order \((\log N)^2h/(N^3r^d)\): the factor \(r^{-d}\) comes from the coincidence of labels that a small determinant requires.
 

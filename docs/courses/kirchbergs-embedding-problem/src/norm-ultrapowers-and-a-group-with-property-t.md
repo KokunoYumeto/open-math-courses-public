@@ -1,6 +1,6 @@
 # Norm ultrapowers and a group with property (T)
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A theorem of Kirchberg and Phillips, quoted in [OpenAI-K, Section 1] and not used in this course, says that every separable unital exact C\*-algebra has a unital embedding into the Cuntz algebra \(\mathcal O_2\). *Kirchberg's embedding problem* asks whether every separable C\*-algebra embeds into a larger algebra built from \(\mathcal O_2\): its norm ultrapower \(\mathcal O_2^\omega\), in which a sequence of elements of \(\mathcal O_2\) is identified with another sequence if their difference tends to zero in norm along an ultrafilter \(\omega\). [OpenAI-K] gives a negative answer: an explicit group \(G\) whose full group C\*-algebra does not embed, with its unit, into \(B^\omega\) for any nuclear C\*-algebra \(B\) with a unit. This course gives the proof.
 

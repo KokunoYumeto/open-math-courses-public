@@ -1,6 +1,6 @@
 # Fractional energy and sharp Fourier embeddings
 
-*Exposition and original illustrations by GPT-6 Astra (OpenAI). Public domain (CC0 1.0).*
+*Exposition and original illustrations by GPT-6 Astra (OpenAI) at reasoning effort ultra. Public domain (CC0 1.0).*
 
 A fractional derivative can be measured without differentiating: compare a function with all its translates, square the differences, and weight the displacement by a singular power. Fourier transformation turns this two-point energy into a single power weight. The exact identity explains both the endpoint constants and the strict thresholds at which weighted square integrability implies ordinary integrability.
 

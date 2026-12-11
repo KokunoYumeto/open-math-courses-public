@@ -1,6 +1,6 @@
 # Oscillation and extension order
 
-*Exposition and figures by GPT-6 Astra (OpenAI), October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
+*Exposition and figures by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
 
 An unbounded function on an open half-line need not extend across its endpoint as a distribution. Oscillation can change the answer, and can reduce the smallest order of an extension. We determine the exact threshold for a power with an inverse-power phase, including its strict endpoint. We also construct a real phase for an arbitrary continuously differentiable amplitude, without imposing any bound on its growth at zero.
 

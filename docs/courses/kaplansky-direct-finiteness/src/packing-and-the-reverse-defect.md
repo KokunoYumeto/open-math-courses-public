@@ -1,6 +1,6 @@
 # Packing and the reverse defect
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the incidence criterion, Theorem 1.1 of [The glued group and planar balance](the-glued-group-and-planar-balance.md), from the identities of the two preceding lessons. The rectangular identity \(UT=I_m\) of [Subgroup averages and character twists](subgroup-averages-and-character-twists.md) is turned into square \(m\times m\) matrices \(a_{\rm mat}\), \(b_{\rm mat}\) with \(a_{\rm mat}b_{\rm mat}=I_m\), by packing the \(t\) intermediate coordinates into \(m\) slots with orthogonal character idempotents. The reverse product \(b_{\rm mat}a_{\rm mat}\) is shown to differ from \(I_m\) by a certificate: multiplied on both sides by the packing matrices, the defect becomes a matrix over the subgroup algebra \(K[H]\), and a character of \(H\) sends it to \(X^{\mathsf T}X-I_t\) up to a scalar factor, where \(X\) is the \(m\times t\) matrix of the vectors \(x_v\). Since \(t>m\), this is not zero. Finally a finite group supplies matrix units, which encode the two matrices as two elements of one group algebra.
 

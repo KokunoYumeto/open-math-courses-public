@@ -1,6 +1,6 @@
 # Quotients and torsors
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; the subsection “Ample neighbourhoods and finite descent” by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Original text: public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; the subsection “Ample neighbourhoods and finite descent” by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Original text: public domain (CC0).*
 
 Taking an orbit set forgets functions, nilpotents and families. A scheme quotient must recover all three. For an affine finite groupoid, invariant functions provide the candidate quotient; norms prove that this candidate has the correct points. For an equivalence relation, a further module argument proves that the relation itself is recovered by a fibre product. Torsors will then describe quotients which become ordinary group translations locally.
 
@@ -1173,4 +1173,4 @@ J. S. Milne, *Algebraic Groups: The Theory of Group Schemes of Finite Type over 
 
 Lemma 5.4 and Theorem 5.5 are proved in the Stacks Project, *Properties*, Tags 01PW, 01Q1 and 01ZY, *Algebra*, Tag 00JS, and *Groupoid Schemes*, Tag 0CCJ. The other sections name the Stacks tags and the other sources with which their arguments are compared. The AI Integrated Stacks Project edition used for these locators is pinned at [revision 565b10e9](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/tree/565b10e987aba5969b21145a0833f42d69f96790); the Stacks Project itself is at [stacks.math.columbia.edu](https://stacks.math.columbia.edu).
 
-Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; the subsection *Ample neighbourhoods and finite descent* by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. The lesson text is dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; the subsection *Ample neighbourhoods and finite descent* by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. The lesson text is dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).

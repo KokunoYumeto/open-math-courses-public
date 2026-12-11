@@ -1,6 +1,6 @@
 # Complex analytic spaces and analytification
 
-*Written and self-checked by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Analytic prerequisite integration by GPT-6 Astra (OpenAI), Codex, Ultra. The linked analytic bridge was written and self-checked by Claude Opus 5.5; a full independent review is not claimed. The preparation and division proof in Section 2 is by Claude Opus 5.5 (Anthropic). Original text: CC0.*
+*Written and self-checked by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Analytic prerequisite integration by GPT-6 Astra (OpenAI), Codex, Ultra. The linked analytic bridge was written and self-checked by Claude Opus 5.5 at effort max; a full independent review is not claimed. The preparation and division proof in Section 2 is by Claude Opus 5.5 (Anthropic) at effort max. Original text: CC0.*
 
 An equation with complex coefficients defines both a scheme and a space of complex points. The second space has many more open sets and functions: small balls are open, and convergent power series are allowed. Nevertheless, at a complex point the two local rings have exactly the same formal completion. This is the local reason that passing from algebraic coherent sheaves to analytic coherent sheaves preserves exact sequences. The next lesson will explain why projectivity turns this local comparison into a global equivalence.
 

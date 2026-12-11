@@ -1,6 +1,6 @@
 # A Verdier quotient and an odd double
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The algebra \(B\) of [Directed algebras and quadratic presentations](directed-algebras-and-quadratic-presentations.md) records a presentation of \(R\) with two families of arrows, but the arrows \(s\) and \(s'\) are not invertible in \(B\). This lesson inverts them in a quotient of the homotopy category of \(B\): in the Verdier quotient \(Q\), the generators of \(R\) act on the object \(L=\mathbf e_0B\) (Lemma 2.2), and tensoring with the module \(M(Y)\) recovers \(Y\) with its \(R\)-action (Proposition 3.2). The selection functor of [A selection process with unbounded extinction](a-selection-process-with-unbounded-extinction.md) needs the summand cut out by the idempotent \(e\), and this summand need not exist in \(Q\). The odd double lemma (Lemma 4.3) produces an object of \(Q\) that behaves like the summand plus a copy shifted by three. Section 5 assembles a diagram of shape \(B\) in \(Q\) whose evaluation at every \(Y\) is the selection \(eY\oplus(eY)[3]\). The construction follows [OpenAI-FD, Section 3].
 

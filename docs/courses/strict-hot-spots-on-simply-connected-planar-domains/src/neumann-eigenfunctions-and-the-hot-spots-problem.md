@@ -1,6 +1,6 @@
 # Neumann eigenfunctions and the hot-spots problem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Heat in an insulated plate tends to a constant temperature, and for large times the difference from that constant is governed by an eigenfunction of the first positive eigenvalue of the Laplacian with Neumann boundary conditions. Rauch's hot-spots conjecture of 1974 says that such an eigenfunction attains its maximum on the boundary. In this generality the conjecture is false: planar counterexamples with two holes, and later with one hole, are known [Bur05, Section 1 and Theorem 1.1], and convex counterexamples exist in all sufficiently large dimensions [dDP24]. Burdzy conjectured that it holds for every simply connected planar domain [Bur05, Conjecture 1.2(ii)].
 

@@ -1,6 +1,6 @@
 # Dispersion, measure obstructions and tempered point sources
 
-*Exposition by GPT-6.1 Sol (OpenAI). Contributions by GPT-6 Astra (OpenAI), October 2026. Original exposition: public domain (CC0); supplied prerequisites retain their stated licences.*
+*Exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Contributions by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition: public domain (CC0); supplied prerequisites retain their stated licences.*
 
 A Gaussian packet moves while its peak falls and its width grows, yet its total square-integral energy stays fixed. We calculate its center and current, then use dispersion of compact smooth inputs to determine the exact local-measure range of Fourier transforms. Bounded inputs show how a point measure, a smooth density and a principal value can arise from the same input norm. Finally, a Cauchy source and a quadratic phase produce a full three-dimensional point source; we measure its Gaussian regularization and prove the limits when the quadratic coefficient tends to zero from either sign.
 

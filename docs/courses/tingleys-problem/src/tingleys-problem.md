@@ -1,6 +1,6 @@
 # Tingley's problem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson shows that the aligned chords of [Aligned chords](aligned-chords.md) cannot exist (Proposition 4.1) and deduces OpenAI's solution of Tingley's problem [OpenAI-T, Sections 5 and 6]:
 

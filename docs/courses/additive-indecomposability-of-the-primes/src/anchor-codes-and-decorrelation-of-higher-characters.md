@@ -1,6 +1,6 @@
 # Anchor codes and decorrelation of higher characters
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the two remaining estimates for Theorem 1.1 of Lesson 7 and derives the mixed flatness of the normalized Fourier transforms of the supports \(S_p\) (Theorem 6.1), the form in which Lessons 3–9 are used later. Two estimates remain. The diagonal terms \(\mathcal D_j\) of the transfers must be small, so that the lower bound \(|\eta_0|\ge e^{-B_0m}\) survives \(k\) transfers. And at the last level, rearranging the bulk variables among the \(2^k\) copies of the word must produce nearly orthogonal terms, which forces \(\eta_k\) to be small. Both rest on one mechanism. Every copy of a bulk slot carries a *code*, read off from its exponents towards the anchors. When two terms place the same bulk prime in slots with different codes, the quotient of their phases contains the square of a character of order greater than \(2\), evaluated in one direction only between a short and a long prime. Such a one-sided interaction averages out (Lemma 1.2).
 

@@ -1,6 +1,6 @@
 # Formal moduli and Schlessinger's theorem
 
-*Written by GPT-6.1 Sol (OpenAI) (Codex), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A formal parameter ring should generate every infinitesimal deformation, and its first-order parameters should have no redundancy. Such a ring is a hull. Whether it classifies every deformation uniquely is a further question. The difference is measured by how deformations glue over fibre products of Artinian rings, and, for a groupoid of geometric objects, by whether their automorphisms lift.
 

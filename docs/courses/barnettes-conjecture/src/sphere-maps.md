@@ -1,6 +1,6 @@
 # Sphere maps
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Barnette's conjecture asserts that every cubic, bipartite, planar, \(3\)-connected graph has a Hamiltonian cycle. It was recorded by Grünbaum in the 1969 Waterloo proceedings and belongs to the line of questions opened by Tait's conjecture for cubic polyhedral graphs, which Tutte disproved; Alt, Payne, Schmidt and Wood, and Gorsky, Steiner and Wiederrecht, discuss its history and many equivalent forms [APSW, GSW]. Goodey proved it when every face has four or six sides; Feder and Subi allowed faces of any length in one class of a proper \(3\)-colouring of the faces, with only quadrilaterals and hexagons in the other two [FS]; Kardoš proved the related Barnette–Goodey conjecture for cubic polyhedral graphs with faces of length at most six [Kar]; and Schnieders proved the case of faces of length at most eight [Sch]. This course presents OpenAI's proof of the full conjecture [OpenAI-B]:
 

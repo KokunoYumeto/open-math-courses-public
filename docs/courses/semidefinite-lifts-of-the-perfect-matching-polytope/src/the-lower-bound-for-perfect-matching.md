@@ -1,6 +1,6 @@
 # The lower bound for perfect matching
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves Theorem 4.3 and Corollary 4.4 of [PSD factorizations and semidefinite lifts](psd-factorizations-and-semidefinite-lifts.md): the shifted matching matrices \(A_n(\rho)\), \(0<\rho<1\), have PSD rank \(2^{\Omega(n)}\), and every semidefinite lift of the perfect matching polytope has size \(2^{\Omega(n)}\) [OpenAI-PSD, Section 6]. The three ingredients are the local averaging theorem of [Averaging within a cell](averaging-within-a-cell.md), the Fourier smoothing theorem of [Fourier smoothing of matrix squares](fourier-smoothing-of-matrix-squares.md), and the separating functional of [An expanding parity system](an-expanding-parity-system.md). The vertices of the expanding graph become cells of vertices of \(K_n\), and averaging a row factor within the cells realizes the parity disagreement function exactly.
 

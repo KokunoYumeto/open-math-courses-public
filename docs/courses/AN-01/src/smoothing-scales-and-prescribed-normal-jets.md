@@ -1,6 +1,6 @@
 # Smoothing scales and prescribed normal jets
 
-*Written by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 Smoothing at a scale proportional to the distance from a plane can supply derivatives that the boundary data do not have. Multiplication by a suitable normal monomial compensates for the derivatives of that changing scale. This gives extensions of finite jets with exactly the necessary tangential regularity. For an infinite smooth jet, a different construction uses successively thinner cutoff layers; no convergence of the formal Taylor series is required.
 

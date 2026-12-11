@@ -1,6 +1,6 @@
 # Admissible differential perturbations
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: How can a rough full-order perturbation be split without losing symmetry?** The differential order of a coefficient and its decay at infinity play different roles. A full-order term needs controlled derivatives, while lower-order coefficients can be measured by local integral norms. Smoothing individual coefficients without respecting the formal adjoint can change the operator's symmetry, so the split is made at the expression level.
 

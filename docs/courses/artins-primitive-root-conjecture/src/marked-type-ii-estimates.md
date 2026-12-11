@@ -1,6 +1,6 @@
 # Marked Type II estimates and rough factors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The construction of Lessons 18 and 19 counts integers \(d\) whose predecessor \(d-1\) has a prescribed shape, and then removes the composite \(d\). Both steps require bilinear sums \(\sum_{m,n}\alpha_m\beta_n\,F(mn-1)\mathcal W(mn-1)\) to be small, where \(\mathcal W\) is a weight that marks prime factors of \(mn-1\) from fixed groups of primes. A theorem of OpenAI's companion paper on the Poisson–Dirichlet law for prime predecessors gives this when \(\alpha_m\) is the indicator of primes minus its average over \(W\)-rough numbers. Its proof uses \(\alpha\) only through cancellation against Dirichlet characters of small modulus twisted by \(m^{it}\). Both facts are theorems of [*The marked Type II estimate*](course:marked-type-ii-estimates-for-prime-predecessors/the-marked-type-ii-estimate), the first lesson of the course *Marked Type II estimates for prime predecessors*, which proves them. This lesson states them in the form used here and proves the corresponding cancellation for the coefficient that replaces the indicator of \(x^\gamma\)-rough numbers by its density \(D_\gamma(\log m/L)/L\) of [*A block sieve and rough-number densities*](a-block-sieve-and-rough-number-densities.md).
 

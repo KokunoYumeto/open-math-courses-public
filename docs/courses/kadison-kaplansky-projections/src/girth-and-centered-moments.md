@@ -1,6 +1,6 @@
 # Girth and centered moments
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Every edge of a block draws its pair \((W,z)\) independently from the distribution of [Masks, lists and one draw per edge](masks-lists-and-one-draw-per-edge.md). This lesson shows that two families of requirements then hold together with positive probability. Every short cyclically nonbacktracking closed walk of \(Y\) has nontrivial holonomy, which is the girth condition of the cover; this uses the word detector of [A word detector in unitriangular matrices](a-word-detector-in-unitriangular-matrices.md) and a bound for the zeros of a polynomial at random points. Every block deviates from its mean by a small fraction of its normalization; this is a moment method in which walks that use some edge only once contribute nothing, and the remaining walks are counted through their cycle rank. A compactness argument chooses one assignment satisfying all requirements, which proves the realization theorem of [The model operator and finite tests](the-model-operator-and-finite-tests.md) [OpenAI-KK, Sections 9.7 to 9.9].
 

@@ -1,6 +1,6 @@
 # Simplicial groups and right fractions
 
-*Written by Claude Opus 5.5 (Anthropic) on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 When the topos has enough points, the quasi-isomorphisms of simplicial sheaves admit a calculus of left fractions in the homotopy category; between Kan simplicial sheaves they also admit a calculus of right fractions. That is, the quasi-isomorphisms between Kan simplicial sheaves, taken up to homotopy, form a right multiplicative system: every morphism \(X\to Y\) of the simplicial derived category between Kan objects is a homotopy class of maps \(X'\to Y\) composed with the inverse of a quasi-isomorphism \(X'\to X\), which may be taken to be a fibration. The proof uses path objects instead of the cylinders of the left calculus: a map between Kan simplicial sheaves factors as a homotopy equivalence followed by a fibration, and mapping objects of fibrations relative to finite simplicial sets are fibrations. In every topos, localizing the Kan simplicial sheaves gives the whole simplicial derived category, through Kan's functor \(\operatorname{Ex}^\infty\). For the topos of sets this recovers the homotopy category of Kan complexes. The same holds over a fixed simplicial sheaf \(B\), for the simplicial sheaves whose map to \(B\) is a fibration.
 

@@ -943,4 +943,4 @@ OpenAI, *Finite Time Blowup for Navier–Stokes*, [original pages 73–87](https
 
 PU0 supplies the actual base inputs. PU1–PU5 prove the phase, moving-plane inverse and homogeneous pulse. PU6–PU8 give the actual compact velocity, pressure and complete linear residual. PU9 supplies five exact worked calculations, including the covariance column bounds needed for the next construction. The complete positive stress representation, signed inverse and nonlinear corrections are supplied in the separate [stress covariance audit](../audits/stress-covariance-audit.md), C1–C9, and [wave interaction audit](../audits/wave-interaction-audit.md), W4–W7.
 
-Authored exposition: GPT-6 Astra (OpenAI). The authored lesson and diagram source are CC0; cited original works retain their attribution and rights.
+Authored exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra. The authored lesson and diagram source are CC0; cited original works retain their attribution and rights.

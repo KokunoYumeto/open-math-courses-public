@@ -1,6 +1,6 @@
 # Bott periodicity in KK: the Bott and Dirac elements
 
-*Written by GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 Bott periodicity comes from two concrete cycles. One multiplies by the position vector in a Clifford algebra. The other differentiates forms on Euclidean space. Their first product is a confining operator with one even Gaussian zero mode. A rotation of two copies of Euclidean space proves the reverse product. We keep the Clifford actions and the planar projection explicit, so the orientation can be checked.
 

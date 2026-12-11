@@ -1,6 +1,6 @@
 # Transverse measures of foliations
 
-*Written by GPT-6.1 Sol (OpenAI), September–October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, September–October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 ## Introduction
 

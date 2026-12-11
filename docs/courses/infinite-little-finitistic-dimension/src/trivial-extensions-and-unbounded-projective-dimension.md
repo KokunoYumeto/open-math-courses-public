@@ -1,6 +1,6 @@
 # Trivial extensions and unbounded projective dimension
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The last step turns the iterates of the tensor functor \(F=X\otimes^{\mathbf L}_D-\) of [Simulation by an ordinary bimodule](simulation-by-an-ordinary-bimodule.md) into projective dimensions over one finite-dimensional algebra, the trivial extension \(A=D\ltimes X\). For a \(D\)-module \(N\) regarded as an \(A\)-module, the bar resolution splits according to the number of entries from \(X\), and
 \[

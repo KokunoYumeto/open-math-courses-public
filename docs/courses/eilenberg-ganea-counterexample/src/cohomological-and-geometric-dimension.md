@@ -1,6 +1,6 @@
 # Cohomological and geometric dimension
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A group has two natural dimensions. Its cohomological dimension is the length of the shortest projective resolution of the integers over its group ring; its geometric dimension is the least dimension of a classifying space, a CW complex with the group as fundamental group and contractible universal cover. The cellular chains of a classifying space give a resolution, so the first dimension never exceeds the second. Eilenberg and Ganea proved in 1957 that the two agree when the cohomological dimension is at least three, and Stallings and Swan proved that groups of cohomological dimension one are free. Whether every group of cohomological dimension two has a two-dimensional classifying space remained open. OpenAI answered this question negatively in 2026 [OpenAI-EG]: there is a finitely generated residually finite group of cohomological dimension two and geometric dimension three. This course proves the theorem. This lesson defines the two dimensions, proves the comparison theorem for projective resolutions and the inequality between the dimensions, computes the dimension of the plane group \(\mathbb Z^2\), and lays out the proof.
 

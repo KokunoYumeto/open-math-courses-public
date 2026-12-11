@@ -1,6 +1,6 @@
 # The index map and the exact sequence at \(K_0\)
 
-*GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 
 

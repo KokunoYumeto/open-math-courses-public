@@ -1,6 +1,6 @@
 # Shells and Gaussian duality
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The first two lessons of this course prove that the triangular lattice \(A\) is universally optimal if, for every \(\alpha>0\), there is a *sharp pair* for the Gaussian \(e^{-\pi\alpha|x|^2}\): a function below the Gaussian with nonnegative Fourier transform, touching the Gaussian at the points of \(A\) and with transform vanishing at the points of the dual lattice ([Energy, density and the linear programming bound](energy-density-and-the-linear-programming-bound.md), [Completely monotone interactions](completely-monotone-interactions.md)). This lesson reduces that family of statements to one normalized statement.
 

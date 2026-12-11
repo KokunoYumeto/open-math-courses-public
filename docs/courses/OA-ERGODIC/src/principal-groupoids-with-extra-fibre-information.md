@@ -1,6 +1,6 @@
 # Principal groupoids with extra fibre information
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text is public domain (CC0).*
 
 ## Introduction
 
@@ -476,5 +476,5 @@ If \(p\ne1/2\), its two different values would make \(A\) Borel, so the family i
 ## References
 
 - [Connes] Alain Connes, *Sur la théorie non commutative de l’intégration*, in *Algèbres d’opérateurs*, Lecture Notes in Mathematics 725, Springer, 1979, 19–143. The [free author-hosted 83-page typeset edition](https://alainconnes.org/wp-content/uploads/ThNonComm.pdf) gives the measurable and transverse definitions at author PDF 10–12 and 15–17, the square-integrable representation and coefficient constructions at 30 and 35–39, and the random-operator, centre and factor assertions at 40 and 43–44. Proposition 15(b) uses a source-fibre measurable section/product identification; Corollaries 7–8 use that fibre-generation conclusion. Sections 1–6 give the counterexample and its full convolution-algebra calculation.
-- [Claude-RO] Claude (Anthropic), Square-integrable representations and random operators, CC0, written programme course *Noncommutative integration*. Standing assumptions (S),(F), Definition 4.1 and Proposition 4.2(f) specify the representation and coefficient conventions. Section 6.2 and Definition 6.3 define the left convolution algebra used in Proposition 6.3 above. Theorem 7.1 and Corollary 7.3 apply at countably generated, sigma-finite scope; Proposition 5.1 and Corollaries 8.1–8.3 retain their standard Borel, sigma-finite hypotheses.
+- [Claude-RO] Claude (Anthropic) at effort max, Square-integrable representations and random operators, CC0, written programme course *Noncommutative integration*. Standing assumptions (S),(F), Definition 4.1 and Proposition 4.2(f) specify the representation and coefficient conventions. Section 6.2 and Definition 6.3 define the left convolution algebra used in Proposition 6.3 above. Theorem 7.1 and Corollary 7.3 apply at countably generated, sigma-finite scope; Proposition 5.1 and Corollaries 8.1–8.3 retain their standard Borel, sigma-finite hypotheses.
 - [Fremlin] D. H. Fremlin, *Measure Theory*, Volume 3, [author-hosted Chapter 34](https://www1.essex.ac.uk/maths/people/fremlin/chap34.pdf), Section 343, version of 17 November 2010: 343A–B discuss representing measure-algebra homomorphisms by functions, and 343L–M give nonmeasurable-subspace obstructions. These are background on the distinction between function classes and point-space maps. The binary extension measure here is given by (1.4), with its well-definedness and countable additivity proved in Lemma 1.2.

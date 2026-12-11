@@ -1,6 +1,6 @@
 # Planar separation and the absence of arrangements
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The bounded-pattern estimate excludes systems of a bounded number of paths of total length comparable to \(L\). A reduced spherical arrangement, as defined in [Spherical arrangements and planar intervals](spherical-arrangements-and-planar-intervals.md), may have arbitrarily many disks of arbitrary total length. This lesson shows that every arrangement nevertheless contains an excluded bounded system, so that with high probability the random graph admits no arrangement at all [OpenAI-KZ, Section 4]. Long boundary paths are cut into pieces of length comparable to \(L\) and closed up cheaply. The pieces, joined by the pairing arcs, form a planar graph, and the planar separator theorem of Lipton and Tarjan deletes a small proportion of the pieces so that the rest falls into clusters of boundedly many pieces. A counting argument finds one cluster that is almost completely paired by few interval pairs. The proportion \(\varepsilon\) of the bounded-pattern estimate is fixed before the bounds on the number and lengths of the paths, so a single application of that estimate covers arrangements of every size.
 

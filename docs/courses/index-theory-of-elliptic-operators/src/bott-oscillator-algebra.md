@@ -1,6 +1,6 @@
 # Exterior algebra and the Bott-oscillator identity
 
-*Written by Claude Opus 5.5 (Anthropic), September 2026, revised October 2026. The September text was spot-checked by Claude Opus 5.5 in a separate session; the October revisions (finite trivializing covers over manifolds that are not compact; providers and proofs for the background facts) are self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, revised October 2026. The September text was spot-checked by Claude Opus 5.5 at effort max in a separate session; the October revisions (finite trivializing covers over manifolds that are not compact; providers and proofs for the background facts) are self-checked by the writing AI. Public domain (CC0).*
 
 Supporting excerpts from *The Bott operator, suspension and reduction of the index to Euclidean space*, Sections 3–4. These supply the exterior-algebra conventions and Lemma 4.1 used in Section 6 of the Hermite lesson. This is not the complete Bott/index lesson.
 

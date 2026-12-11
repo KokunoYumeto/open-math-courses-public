@@ -1,6 +1,6 @@
 # Boundary invariants
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Every node carries three invariants, introduced in [Centers, sides and edge cutoffs](centers-sides-and-edge-cutoffs.md). The first, which places the old high jobs below the right boundary and the others above the left boundary, was proved for every child in [Carried and pruned lists](carried-and-pruned-lists.md). This lesson proves the other two for every child. (I2) keeps qualifiers that are scheduled at or before the left boundary below that boundary in the precedence order, however far in the past they lie. (I3) forbids certain exchanges with the boundary slot after *any* later rearrangement of the interval. The proof of (I2) for a child uses (I3) for the parent, and the proof of (I3) for a child uses (I3) for the parent; neither uses anything about deeper nodes.
 

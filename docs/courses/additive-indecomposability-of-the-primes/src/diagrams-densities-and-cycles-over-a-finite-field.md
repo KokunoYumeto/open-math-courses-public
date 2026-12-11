@@ -1,6 +1,6 @@
 # Diagrams, densities and cycles over a finite field
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The final argument of the course (Lessons 14–18) repeats the transfer scheme of Lessons 7–9, with one essential difference. The functions to be compared are the exact Fourier transforms \(g_p\) of the residue supports, which carry no multiplicative-character phase, so anchor primes cannot separate the copies. Instead, a common list of auxiliary *spectator* primes is attached to every leaf of the binary tree of transfers, and at each spectator prime \(q\) the leaves contribute values \(g_q(y)\) at arguments \(y\in\mathbb F_q\) that are rational functions of the leaf variables. This lesson and the next prove the finite-field estimate needed there (Lemma 1.2). For two such *diagrams* whose leaf variables are coupled only through products over a few blocks, the correlation \(\mathbb E\,W_1\overline{W_2}\) tends to zero as \(q\to\infty\). The only hypotheses on \(g\) are \(g(0)=0\), \(\mathbb E|g|^2\le1\), and smallness of all mixed character correlations, which is the mixed flatness of Lesson 9. No pointwise bound on \(g\) is assumed.
 

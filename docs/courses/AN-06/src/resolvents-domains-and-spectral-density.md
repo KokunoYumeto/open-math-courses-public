@@ -1,6 +1,6 @@
 # Resolvents, domains and spectral density
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: What does a measured resolvent actually determine?** For a scalar spectral value \(t\), the imaginary part of \((t-\lambda-i\varepsilon)^{-1}\) is \(\varepsilon/((t-\lambda)^2+\varepsilon^2)\). Its height diverges while its integral stays bounded. This separates an operator-norm question from a scalar-measure question before either is used in scattering.
 

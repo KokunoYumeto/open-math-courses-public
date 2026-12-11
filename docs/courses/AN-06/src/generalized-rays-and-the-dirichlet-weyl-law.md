@@ -1,6 +1,6 @@
 # Generalized rays and the Dirichlet Weyl law
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 
 **Working question: Does a reflecting ray's position return imply a wave-trace return?** On the flat cylinder a reflected ray can revisit its position with reversed normal momentum. A full return requires the same position and covector. We use this distinction to prove a general Dirichlet remainder bound, then compare it with a direct cylinder count that subtracts the exact zero-normal row before dividing by two.

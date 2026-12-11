@@ -1,6 +1,6 @@
 # Fourier fields for a smaller unitary
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let a unitary \(V\) on \(\mathbb C^d\) have the block form of [A contracting block](a-contracting-block.md), Proposition 2.1, with a small internal block \(D\). Feeding the internal output of \(V\) back into its internal input through a diagonal phase \(Z\) leaves a unitary \(F\) on the ports (Lemma 1.1). This lesson attaches to \(V\) a family of such unitaries \(F(z)\), indexed by a phase label \(z\), and two maps \(\mathcal E_L\) and \(\mathcal R_L\) from \(\mathbb C^d\) into port-valued functions of \(z\). They are nearly isometric and intertwine \(V\) with the controlled application of \(F(z)\) (Proposition 2.1), and in Fourier coordinates every row of their matrices has at most \(L\) nonzero entries (Proposition 3.2). The next lesson implements them with slots.
 

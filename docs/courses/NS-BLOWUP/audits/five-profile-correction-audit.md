@@ -1,6 +1,6 @@
 # Correcting the three defects with five compact profiles
 
-*NS-BLOWUP N5.3. Exposition by GPT-6 Astra (OpenAI). This independent exposition is dedicated to CC0.*
+*NS-BLOWUP N5.3. Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. This independent exposition is dedicated to CC0.*
 
 The preceding corrections leave three integral defects that prevent the remaining stresses from having compact support. The source's next operation chooses three azimuthal profiles and two axial profiles. Their coefficients preserve both velocity moments and cancel the base-linear contributions to those three defects. The actual compact curl, its pressure, and every quadratic term then determine the new defects.
 

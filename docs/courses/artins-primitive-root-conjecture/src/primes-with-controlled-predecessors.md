@@ -1,6 +1,6 @@
 # Primes with controlled predecessors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves Proposition 5.1 of [*Artin's conjecture and the index of a prime*](artins-conjecture-and-the-index-of-a-prime.md) with the weights \(w(d)\) of [*Weights, mass and distribution in a progression*](weights-mass-and-distribution-in-a-progression.md). A lower block sieve shows that the integers \(d\) with \(P^-(d)>x^b\) carry weight about \(\mathfrak S_Me^{-\gamma_E}X_0/(bL)\). The composite ones among them are removed in two steps. Those whose least prime factor lies below \(x^{1/2-\kappa}\) are grouped by the size of that factor; in each group the marked Type II estimate replaces the roughness condition on the cofactor by its density, and Buchstab's identity shows that all groups together carry at most the weight of the rough numbers minus the weight that Buchstab's identity assigns to the primes. Composites \(d=pq\) with both factors near \(\sqrt x\) are bounded by an upper sieve for pairs, at a cost proportional to \(\kappa\). Choosing \(\kappa\), \(b\) and the number \(K\) of prime groups in this order leaves a positive proportion of the weight on primes.
 

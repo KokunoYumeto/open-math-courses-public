@@ -1,6 +1,6 @@
 # Path weights and backward counting
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [A finite expansion of a restricted CNF](a-finite-expansion-of-a-restricted-cnf.md) wrote a restricted CNF of width \(k\) as \(K\) plus a signed sum over paths of wide clauses. This lesson finishes the proof of the restriction bound (Lemma 1.1 of that lesson). Each path term is a positive weight times an *average* of CNFs of width at most \(b\); this gives the correlation inequality with the total weight \(W\). The expected total weight is then bounded by counting the paths *backwards* from a full random assignment. At each backward step the count is divided by the number of candidate clauses, which is why the number of clauses never enters.
 

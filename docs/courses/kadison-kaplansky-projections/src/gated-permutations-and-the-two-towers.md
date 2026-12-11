@@ -1,6 +1,6 @@
 # Gated permutations and the two towers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson defines the edges of the tower. An edge between \(A_i\) and \(B_k\) is a solution of two equations of padded streams, which tie the evaluation at a slot on each side to the input stream on the other side, transformed by a *triangular permutation*. The permutations are chosen at one block only, the last active block of each pair, and only there do they mix bits; this is what will make the incidence between neighbouring layers expanding. Two versions of the rule are needed: in the *gated* tower \(Y^\#\) one family-wide rule recovers long paths from their labels, and in the *auxiliary* tower \(Y^0\) the last permutation of each pair acts unconditionally, which makes its choice a family of independent uniform matchings [OpenAI-KK, Section 4.3 and Lemma 4.2].
 

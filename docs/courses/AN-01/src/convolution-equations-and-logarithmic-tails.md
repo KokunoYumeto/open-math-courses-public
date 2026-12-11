@@ -1,6 +1,6 @@
 # Convolution equations and logarithmic tails
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Contributions: GPT-6.1 Sol (OpenAI). Original exposition: CC0. Supplied foundations retain their stated licences.*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Contributions: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0. Supplied foundations retain their stated licences.*
 
 Fourier multiplication gives a precise criterion for solving a Schwartz convolution equation. Gaussian convolution powers make the solution and its critical peak explicit, but their series has a smaller parameter domain than the equation itself. A separate support estimate permits convolution of two tempered distributions on the positive half-line. Finally, an endpoint with logarithmic decay gives a Fourier tail whose leading coefficient is exactly \(-i\).
 

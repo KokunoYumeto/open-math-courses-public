@@ -1,6 +1,6 @@
 # Perverse sheaves, D-modules and the function-sheaf dictionary
 
-*AI-generated exposition by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*AI-generated exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 There are several ways to extract numbers from a perverse sheaf. A Frobenius operator gives a trace. A normal slice gives an Euler characteristic. A resolution replaces a singular stalk by the cohomology of a fibre. We will calculate what each procedure preserves, and what it loses, before relating differential equations and Hecke correspondences to the same objects.
 

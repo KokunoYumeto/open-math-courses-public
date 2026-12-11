@@ -1,6 +1,6 @@
 # Extensions of complete valued fields
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; Proposition 0.1 by Claude Opus 5.5 (Anthropic). Self-checked by the writing AI. Original text: CC0.*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; Proposition 0.1 by Claude Opus 5.5 (Anthropic) at effort max. Self-checked by the writing AI. Original text: CC0.*
 
 A polynomial equation enlarges a field. Over a complete valued field, it also determines the distance on that enlargement: there is no choice of absolute value left to make. This rigidity has two useful consequences. Conjugate roots have equal absolute value, and a sufficiently small change of a separable defining equation preserves the field it defines.
 

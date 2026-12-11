@@ -1,6 +1,6 @@
 # Exact circuits and dyadic probabilities
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Shor's quantum algorithm factors an integer \(N\) in time polynomial in its bit length, with a probability of success bounded away from zero [Shor 1997]. A proposed factorization can be checked, so repetition makes failure unlikely; but a procedure that repeats until it succeeds has no polynomial bound on its worst-case running time, and the probabilities in the algorithm involve rotations by angles that a fixed finite set of gates can only approximate. This course presents OpenAI's construction of a polynomial-time uniform family of quantum circuits over one fixed finite gate set that outputs the complete prime factorization of every \(N\ge2\) with probability one [OpenAI-EQF]. Earlier exact quantum algorithms used gates whose parameters are computed during the computation, as in the exact Fourier transforms and discrete-logarithm algorithms of Mosca and Zalka [Mosca–Zalka 2004], or an exact order-finding algorithm that receives a multiple of the unknown order [Imran 2022]; Brassard and Høyer gave an exact algorithm for Simon's problem [Brassard–Høyer 1997].
 

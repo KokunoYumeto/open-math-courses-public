@@ -1,6 +1,6 @@
 # Signed Poisson sums and exponents below two
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the upper bound of Theorem 5.1 of [Finite subsets of L_p](finite-subsets-of-lp.md) for \(1<p<2\), following [OpenAI-LP, Sections 5 and 6]. It introduces a measure \(\nu\) under which every normalized increment of the points has the same distribution of sizes (Section 1), random sums over its points with random signs (Section 2), and, for \(p<2\), a random normalized gradient \(Y\) whose coordinates all have one heavy-tailed law (Section 3). Clipping \(Y\) and projecting back onto \(V\) with the projection of [Electrical flows and a weighted projection](electrical-flows-and-a-weighted-projection.md) gives the random gradient required by Lemma 3.1 of [Weighted moments and sampling](weighted-moments-and-sampling.md) (Section 4). Symmetric \(p\)-stable laws and their projections have earlier uses in geometry and algorithms (Indyk); here everything needed is proved.
 

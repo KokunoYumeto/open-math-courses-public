@@ -1,6 +1,6 @@
 # Aligned chords
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson turns an attained positive defect into a rigid configuration: a line through the point \(ty\) inside the unit ball of \(X\) whose chord is mapped by \(f\) to a chord of the unit sphere of \(Y\) through \(t f(y)\), with the lengths of the four half-chords related by the defect (Proposition 5.1). The configuration is a fixed point of a *return map* on directions [OpenAI-T, Section 4]. Starting from a direction \(v\) at \(ty\), go to the sphere, apply \(f\), take the opposite end of the chord through \(tf(y)\) in \(Y\), pull it back by \(f^{-1}\), and read off the direction from that point back to \(ty\). Extremality of the defect propagates along common supports and produces a closed convex set of directions that the return map preserves. On this set the return map contracts the measure of noncompactness, and Darbo's theorem gives a fixed direction.
 

@@ -1,6 +1,6 @@
 # Counting lattice matrices
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The probability that three sampled columns have a small determinant will be expressed (sixth lesson) as a count of integer \(3\times3\) matrices whose rows lie in a given lattice \(\Lambda\subseteq\mathbb Z^3\), whose rows are not too long, and whose determinant is a prescribed number. This lesson proves the count for a nonzero determinant: at most a constant times \((\log X)^2X^6/I^2\), where \(X\) bounds the row lengths and \(I\) is the index of \(\Lambda\). The lattice may be very elongated, so the proof keeps three different scales apart. The tools are elementary facts about lattices, proved here: covolume equals index, a product bound for successive lengths, and point counts in plane lattices.
 

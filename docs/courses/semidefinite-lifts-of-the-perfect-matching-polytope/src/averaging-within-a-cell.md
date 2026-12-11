@@ -1,6 +1,6 @@
 # Averaging within a cell
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In the proof of the main theorem of [PSD factorizations and semidefinite lifts](psd-factorizations-and-semidefinite-lifts.md), the vertices of \(K_n\) are grouped into cells of a fixed even size \(k\). An odd cut of \(K_n\) is then restricted to each cell: its values at \(d\) chosen vertices of the cell, the terminals, are prescribed, and it takes equal values at the two ends of each edge of a perfect matching of the other vertices. This lesson studies the average of a function over such restrictions, when the terminals and the matching are chosen at random. The average has the uniform distribution as its marginal, and its variance over the random choice tends to zero as \(k\) grows, by a factor that does not depend on the function or, for matrix-valued functions, on their dimensions [OpenAI-PSD, Section 2].
 

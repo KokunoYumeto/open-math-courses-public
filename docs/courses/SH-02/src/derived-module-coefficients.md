@@ -1,6 +1,6 @@
 # Derived module coefficients and their spectrum model
 
-*Written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. CC0 1.0.*
 
 The coefficient category in the modern sheaf construction is the category of complexes with quasi-isomorphisms inverted. To compare it with module spectra, one must identify the actual tensor product as well as the objects. We prove that comparison for every commutative unital ring, including rings of infinite global dimension.
 

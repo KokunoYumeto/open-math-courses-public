@@ -1,6 +1,6 @@
 # Block types and pairs at fine scales
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let a self-similar measure have a dimension \(d\) with \(d\chi<h\): smaller than the entropy rate of the walk of maps allows. Then the maps composed from \(n\) blocks of symbols carry more entropy than the measure can show at the scale that corresponds to them. This lesson proves that this entropy sits in pairs of translations that are very close to each other: the finite laws of these translations have a total pair capacity of the order \(n\) at scales finer than \(2^{-An}\), for a suitable number \(A\).
 

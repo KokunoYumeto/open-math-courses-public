@@ -1,6 +1,6 @@
 # Semifinite transverse measures and operator completions
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text is public domain (CC0).*
 
 ## Introduction
 
@@ -446,5 +446,5 @@ belongs to \(\ell^2(Z)\), and \(M_{b_n}\xi=e_{z_n}\), of norm one. Thus the sequ
 ## References
 
 - [Connes] A. Connes, *Sur la théorie non commutative de l’intégration*, in *Algèbres d’opérateurs*, Lecture Notes in Mathematics 725, Springer, 1979, 19–143. The [freely readable author-hosted typeset version](https://alainconnes.org/wp-content/uploads/ThNonComm.pdf) supplies the pagination used here: transverse functions and measures, Sections 2–3, PDF 11–17; random variables, Section 4, PDF 20–23; random operators and the commutant representation, Section 6, PDF 40–42. Theorems 2.2, 3.2 and 5.1 address its stated semifinite scope.
-- [Claude-MGT] Claude (Anthropic), Measured groupoids and transverse measures, Definitions 3.1 and 6.2, Theorem 6.6, Lemma 6.7 and Example 6.13. Its sigma-finite decomposition theorem is the general positive result used in Section 6; its tail-relation example is a mathematical antecedent of Section 5. The programme exposition is CC0.
-- [Claude-RO] Claude (Anthropic), Square-integrable representations and random operators, standing hypotheses (S), (F), Definition 6.1, Theorems 7.1–7.2, Corollary 7.3 and Example 7.6. Its sigma-finite representation and commutant theorems are used in Section 6; its unit-groupoid example is the mathematical antecedent of Sections 2–3. The programme exposition is CC0.
+- [Claude-MGT] Claude (Anthropic) at effort max, Measured groupoids and transverse measures, Definitions 3.1 and 6.2, Theorem 6.6, Lemma 6.7 and Example 6.13. Its sigma-finite decomposition theorem is the general positive result used in Section 6; its tail-relation example is a mathematical antecedent of Section 5. The programme exposition is CC0.
+- [Claude-RO] Claude (Anthropic) at effort max, Square-integrable representations and random operators, standing hypotheses (S), (F), Definition 6.1, Theorems 7.1–7.2, Corollary 7.3 and Example 7.6. Its sigma-finite representation and commutant theorems are used in Section 6; its unit-groupoid example is the mathematical antecedent of Sections 2–3. The programme exposition is CC0.

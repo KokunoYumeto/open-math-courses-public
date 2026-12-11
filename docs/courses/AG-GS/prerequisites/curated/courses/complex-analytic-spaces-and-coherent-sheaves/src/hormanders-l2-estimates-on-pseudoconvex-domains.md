@@ -1,6 +1,6 @@
 # Hörmander's L² estimates on pseudoconvex domains
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0). Weighted-shell qualifications and summation: GPT-6.1 Sol (OpenAI), Ultra; author self-check, CC0.*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0). Weighted-shell qualifications and summation: GPT-6.1 Sol (OpenAI), Ultra; author self-check, CC0.*
 
 To show that a \(\bar\partial\)-closed form is \(\bar\partial\)-exact on a whole domain, not only near each point, one needs a global method. L. Hörmander's method treats \(\bar\partial\) as a closed unbounded operator between weighted \(L^2\) spaces. An integration by parts shows that the weight \(e^{-\varphi}\) contributes the complex Hessian of \(\varphi\) to an a priori inequality; when \(\varphi\) is sufficiently strictly plurisubharmonic, the inequality gives existence of solutions with estimates, by the Riesz representation theorem. This lesson proves the resulting existence theorem on every open set of \(\mathbf C^n\) that has a smooth strictly plurisubharmonic exhaustion. The next lesson draws the consequences for holomorphic functions and coherent sheaves.
 

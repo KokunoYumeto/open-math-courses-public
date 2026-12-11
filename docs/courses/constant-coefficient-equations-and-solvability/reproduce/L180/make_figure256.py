@@ -50,9 +50,9 @@ with tempfile.TemporaryDirectory(prefix='an02-own256-mpl-') as cfg:
     bx.text(0,-1.25,'Two kernels have order at most one',ha='center',fontsize=9)
     fig.tight_layout(w_pad=2.3)
     fig.savefig(out/'multiplier-zeros-and-kernel-carriers.png',dpi=165,
-                metadata={'Author':'GPT-6.1 Sol (OpenAI)'})
+                metadata={'Author':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra'})
     fig.savefig(out/'multiplier-zeros-and-kernel-carriers.svg',
-                metadata={'Creator':'GPT-6.1 Sol (OpenAI)'})
+                metadata={'Creator':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra'})
     plt.close(fig)
 
 geometry=dict(beta='7/8',A='1/16',d=1,R_exact='zeta(8/7)/16',R_decimal=mp.nstr(R,85),

@@ -1,6 +1,6 @@
 # Codes and the lamp module
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The group \(G_{\mathrm{sur}}=V\rtimes\Gamma\) of the construction is a semidirect product of \(\Gamma\) with a module \(V\) over a finite field \(\mathbb F_p\): a "lamp" in every element of \(\Gamma\), with values in \(\mathbb F_p\), subject to linear relations on every copy of every expander \(\Theta_i\). The relations come from a linear code \(C_i\) on the vertices of \(\Theta_i\): the relations on a copy are the dual code \(C_i^\perp\), and the possible patterns of lamp values that a character of \(V\) sees on the copy are then exactly the codewords of \(C_i\). The code contains one designated *prototype pattern*, which encodes the edges of \(\Theta_i\) at every vertex. This lesson chooses the codes, so that both \(C_i\) and \(C_i^\perp\) consist of vectors with large support, builds \(V\) and \(G_{\mathrm{sur}}\), and proves that, under the natural probability measure on the dual of \(V\), the pattern on every copy is uniformly distributed on its code [OpenAI-IT, Section 4]. The key point is that the relations imposed on all the overlapping copies together impose exactly the intended relations on each single copy; this is where the simultaneous overlap bound enters again.
 

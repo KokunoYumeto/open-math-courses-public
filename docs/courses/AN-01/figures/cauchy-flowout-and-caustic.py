@@ -1,5 +1,5 @@
 """Exact characteristic curves for the Hamilton-Jacobi example, CC0.
-Programme figure: GPT-6 Astra (OpenAI). See AN01-U037, Solution 26.
+Programme figure: GPT-6 Astra (OpenAI) at reasoning effort ultra. See AN01-U037, Solution 26.
 """
 from pathlib import Path
 import numpy as np

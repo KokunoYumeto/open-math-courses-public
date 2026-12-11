@@ -1,6 +1,6 @@
 # Stability of separably acting factors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson assembles the previous ones into strong Kadison–Kastler stability for all factors on separable Hilbert spaces, of every type, with one modulus (Theorem 1.1). Finite factors were treated in [Stability of finite factors](stability-of-finite-factors.md). For infinite factors the steps are these. Tensor with the fixed factor \(D\) and prepare the pair; align the modular action; conjugate the two tensor products through their common crossed product; and descend twice, first undoing the preparation and then slicing off the auxiliary tensor factor. Each descent produces a completely positive map, which the completely positive criterion turns into a unitary near the identity [OpenAI-289, Section 8].
 

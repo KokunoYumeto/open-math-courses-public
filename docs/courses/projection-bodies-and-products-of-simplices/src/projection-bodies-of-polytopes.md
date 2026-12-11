@@ -1,6 +1,6 @@
 # Projection bodies of polytopes
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(K\subseteq\mathbb R^d\), \(d\ge2\), be a *convex body*: a compact convex set with nonempty interior. For a unit vector \(u\), project \(K\) orthogonally onto the hyperplane \(u^\perp\) and measure the \((d-1)\)-dimensional volume of the shadow. This function of \(u\) is the support function of a second convex body, the *projection body* \(\Pi K\) (Proposition 3.2). The quantity
 \[

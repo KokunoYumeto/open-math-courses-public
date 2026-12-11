@@ -1,6 +1,6 @@
 # Polar decomposition of functionals and weak compactness in preduals
 
-*Mathematical exposition by Claude Opus 5.5 (Anthropic), GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Public domain (CC0).*
+*Mathematical exposition by Claude Opus 5.5 (Anthropic) at effort max, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Public domain (CC0).*
 
 An integrable complex function \(h\) determines a functional \(x\mapsto\int xh\,d\mu\), whose positive absolute value is \(x\mapsto\int x|h|\,d\mu\); Example 2.6 proves this formula. A matrix \(\rho\) can be written as \(\rho=w|\rho|\), where \(|\rho|=(\rho^*\rho)^{1/2}\) and \(w\) is a partial isometry. Both are cases of one fact about von Neumann algebras: in any such algebra \(M\), every normal functional \(\varphi\) factors as \(\varphi=v|\varphi|\), where \(|\varphi|\) is a positive normal functional with \(\||\varphi|\|=\|\varphi\|\) and \(v\in M\) is a partial isometry. This lesson proves the factorization, identifies \(|\varphi|\) by an inequality that does not mention \(v\), and studies how \(|\varphi|\) depends on \(\varphi\). Then it uses the absolute value to study the predual \(M_*\) as a Banach space.
 

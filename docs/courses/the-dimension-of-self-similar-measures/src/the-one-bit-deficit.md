@@ -1,6 +1,6 @@
 # The one-bit deficit of a self-similar measure
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Halving the scale can add at most one bit to the entropy of a law on the line. The *one-bit deficit* \(\Delta_v=1-(\mathcal H_v-\mathcal H_{2v})\) measures how far the law is from gaining the full bit between the scales \(2v\) and \(v\). For the uniform law on an interval the deficit tends to \(0\) at small scales. This lesson proves that for a self-similar measure of dimension less than one the opposite holds: the deficit is bounded below by a positive constant at all scales at once. The proof of [OpenAI-S] uses this constant to turn every pair of nearby points in the support into a definite gain of entropy.
 

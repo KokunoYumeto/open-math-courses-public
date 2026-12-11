@@ -1,4 +1,4 @@
-"""Full wave characteristic conormals and base motion. GPT-6 Astra; CC0."""
+"""Full wave characteristic conormals and base motion. GPT-6 Astra at reasoning effort ultra; CC0."""
 from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')

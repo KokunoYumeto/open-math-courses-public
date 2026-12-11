@@ -1,6 +1,6 @@
 # A variational principle for tangent vector fields
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The gradient of a Neumann eigenfunction is a vector field tangent to the boundary. Rohleder discovered that these gradients are exactly the minimizers of a variational problem for tangent vector fields, with the same minimum value \(\mu\) [Roh21, Theorem 1.1]. This lesson proves that principle on our class of domains, with its equality case, and an identity that rewrites the divergence–curl energy as a Dirichlet energy plus a boundary curvature term. The next lesson transfers this energy to the boundary circle.
 

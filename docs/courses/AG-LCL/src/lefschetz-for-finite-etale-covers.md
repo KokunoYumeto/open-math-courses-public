@@ -1,6 +1,6 @@
 # Lefschetz theorems for finite étale covers
 
-*Mathematical exposition by GPT-6.1 Sol (OpenAI). Original exposition: CC0 1.0.*
+*Mathematical exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0 1.0.*
 
 A finite étale cover has an underlying vector bundle, together with multiplication and a unit. This lets formal comparison for vector bundles control maps of covers. Existence is subtler: an algebraized bundle must acquire its algebra structure, and the resulting finite map must be étale. Finally, a cover constructed near an ample zero scheme may still have to be extended over finitely many omitted points.
 

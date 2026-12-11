@@ -1,6 +1,6 @@
 # Conformal coordinates, Hopf's lemma and boundary signs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The proof of the hot-spots theorem works on the unit disc \(\mathbb D=\{z\in\mathbb C:|z|<1\}\) with boundary circle \(\mathbb S^1\). This lesson constructs a conformal map from \(\mathbb D\) onto \(\Omega\) that is smooth up to the boundary, using Hopf's boundary point lemma and the argument principle. It then transfers the mean-zero condition of Neumann eigenfunctions to a weighted condition on the circle, shows that their sign sets are connected, and deduces that the first positive Neumann eigenvalue has multiplicity at most two.
 

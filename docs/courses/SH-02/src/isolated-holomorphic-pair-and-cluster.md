@@ -1,6 +1,6 @@
 # The original isolated holomorphic pair, its whole cluster and integer count
 
-*Written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. CC0 1.0.*
 
 An isolated holomorphic critical point can split into several Morse points. The comparison below keeps the original ball and fibre, follows the entire cluster under perturbation, and counts its contributions with their complex orientations. The count is an integer before a coefficient field is chosen.
 

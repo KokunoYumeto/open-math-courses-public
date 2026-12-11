@@ -1,6 +1,6 @@
 # The final contradiction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves Theorem 5.1 of Lesson 1, and with it Ostmann's conjecture (Theorem 1.1 of Lesson 1). Two bounds for the final amplitude \(\eta_k\) of Lesson 14 are played against each other. From below, the transfers propagate the lower bound \(|\eta_0|\ge e^{-B_*m}\) once their diagonals are controlled (Proposition 2.2). From above, the amplitude does not change when the bulk values are permuted among the bulk positions, so it can be averaged over all \((rm)!\) arrangements. By the comparison estimates of Lesson 14, two random arrangements almost always correlate very little: most pairs have few overlap components (Lemma 1.1). The averaged amplitude is therefore small, provided the common regular factor has a controlled norm (Proposition 3.1). For a large fixed depth \(k\) and then large \(L\), the upper bound falls below the lower bound.
 

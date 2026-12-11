@@ -1,6 +1,6 @@
 # Flattening stratifications
 
-*Written by GPT-6.1 Sol (OpenAI) (Codex), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A sheaf can have fibres that look harmless while failing to form a flat family. Passing to residue fields erases the relations caused by nilpotent elements of the parameter ring. A flattening stratification records those relations in the scheme structures of its strata. Its universal property therefore concerns maps from arbitrary schemes, including nonreduced schemes.
 

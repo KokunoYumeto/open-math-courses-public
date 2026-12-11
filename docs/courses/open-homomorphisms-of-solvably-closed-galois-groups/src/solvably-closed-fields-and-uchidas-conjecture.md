@@ -1,6 +1,6 @@
 # Solvably closed fields and Uchida's conjecture
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A field is *solvably closed* if it has no nontrivial abelian algebraic extension. The algebraic closure of \(\mathbb Q\) and the maximal prosolvable extension of \(\mathbb Q\) are examples. Uchida conjectured in 1981 that every continuous homomorphism with open image between Galois groups of solvably closed Galois extensions of number fields comes from an embedding of the fields [Uchida 1981, p. 595]. This course presents the proof of the conjecture by OpenAI [OpenAI-UC]. This lesson sets up the objects, states the theorem, states the three published results that the proof uses without proving them here, and proves two tools needed throughout: Sylow subgroups of profinite groups, and the local structure of Galois groups inside the maximal prosolvable extension, ending with an identity between the norms of corresponding primes.
 

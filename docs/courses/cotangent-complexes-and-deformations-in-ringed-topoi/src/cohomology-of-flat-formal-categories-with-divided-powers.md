@@ -1,6 +1,6 @@
 # Cohomology of flat formal categories with divided powers
 
-*Written by Claude Opus 5.5 (Anthropic) on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The cohomology of a formal category is that of the normalized cochains of its nerve. For a PD-adic formal category whose module of differentials \(\Omega^1_R\) is flat, this cohomology is the de Rham cohomology of \(\Omega^\bullet_R\), and the comparison respects the two natural filtrations: the divided power filtration of the nerve and the Hodge filtration of the de Rham complex. This lesson proves this comparison theorem. Along the way it shows that the graded ring of the nerve is the divided power algebra of the cosimplicial module \(J/J^{[2]}\), which is the Dold–Puppe nerve of \(\Omega^1_R[-1]\), and that the tensor algebra of the augmentation ideal computes the normalized cochains. The key computation is the cobar complex of a divided power algebra in one variable, which in each weight \(m\geq2\) is a contractible Koszul complex.
 

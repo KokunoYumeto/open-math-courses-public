@@ -1,6 +1,6 @@
 # Tori, maximal tori and their conjugacy
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 A diagonal matrix is easy to understand because its eigenspaces separate the action into one-dimensional pieces. A torus is the group-scheme version of this diagonal action. Over a field that is not algebraically closed, or over a scheme, the eigenspaces may appear only after changing the base. We therefore keep track of which conclusions hold on the original base and which hold locally for the étale topology.
 

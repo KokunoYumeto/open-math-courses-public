@@ -1,6 +1,6 @@
 # Compilation into one Boolean oracle
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The programmable circuit of [Encoders and the recursion](encoders-and-the-recursion.md), Proposition 4.1, has polynomially many slots, but each slot may have an exponentially large table of one-qubit unitaries. This lesson stores finite gate words approximating these tables in one Boolean function. Two points need care: the words must approximate the matrices together with their phases, since a slot controlled by other qubits turns scalar phases into relative phases; and the circuit must be generated without finding the words, which are stored in the oracle. The words come from the density of the determinant-one words in \(H\), \(T\), \(T^*\) (Proposition 1.4) and a commutator refinement in the style of Solovay and Kitaev (Lemma 2.1); a controlled application of each looked-up symbol is exact (Lemma 3.1). The compilation of slots (Proposition 4.1) then proves the theorem of the course.
 

@@ -1,6 +1,6 @@
 # The Fourier envelope and the product sampler
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Each edge of the tower will carry a random Heisenberg voltage \(v\) and a bounded matrix weight \(W\), drawn so that the mean \(\mathbb E[W\lambda(v)]\) is a prescribed spread symbol \(T_ifT_k^*\) of [Compact Bott projections and spreading](compact-bott-projections-and-spreading.md). Two features of the law matter later. Its horizontal coordinates \(n,l\) (the exponents of \(x\) and \(y\)) must be independent, with small atoms, so that a fixed short word in the voltages is rarely trivial. And the weights must be bounded independently of the height. Both come from one estimate: the coefficients of \(T_ifT_k^*\) in the normal form \(x^ny^lz^c\) are dominated by a product of a function of \(n\) and a constant in \(l\), whose total mass stays bounded although there are about \(J_i\) values of \(l\). The decisive input is the residual phase \(e(-nj\alpha)\), summed by parts with the golden separation [OpenAI-BCI, Sections 5.4-5.5, Lemmas 5.3-5.4].
 

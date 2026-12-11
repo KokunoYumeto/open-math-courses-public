@@ -1,6 +1,6 @@
 # Reverse exposure and safe samples
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A label of a heavy group can be blocked in its layer by lighter labels. This lesson shows that a constant fraction of the revealed labels of a group are *safe*: born at a valid endpoint and not captured by the density expansion of the layer's base together with all lighter competitors. The guards of [Density expansions and paths of flats](density-expansions-and-paths-of-flats.md) provide the protection. To analyse them, the guard bits are read backwards in auxiliary time. The certificate bound of [Disjoint certificates](disjoint-certificates.md) shows that a label usually leaves its nominal path at a step where its chance of leaving is not small. A second, *hybrid* transition, using the test bits of the departing labels, turns this into safety.
 

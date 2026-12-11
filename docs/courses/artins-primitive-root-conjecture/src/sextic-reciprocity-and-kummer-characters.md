@@ -1,6 +1,6 @@
 # Sextic reciprocity and Kummer characters
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The coefficient sums of Lesson 5 contain sextic residue symbols \(\chi_{\mathfrak A}(m)\), whose modulus \(\mathfrak A\) varies with the summation and whose argument \(m\) varies with the row. Two facts make such sums tractable. First, for allowed generators in the sense of [*S-integers and sixth-power classes*](s-integers-and-sixth-power-classes.md) the sextic reciprocity law holds exactly, with no supplementary factor; this lets the symbol be read in either direction. Second, for a fixed argument \(u\) the symbol \(\mathfrak a\mapsto\chi_{\mathfrak a}(u)\) is a Hecke character of finite order, a Kummer character, whose conductor is bounded by the norm of the radical of \(u\). This lesson proves both, and parametrizes the frequencies \(h\in R\setminus\{0\}\) that will appear after Poisson summation by a Kummer character and a sixth power.
 

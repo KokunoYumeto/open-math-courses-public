@@ -1,6 +1,6 @@
 # Examples on circles
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 With the classification theorem proved in [Equal endpoints](equal-endpoints.md), whether a finite set is Ramsey becomes a question about its coordinate field. This lesson answers it for several families. Subsets of finite transitive sets are Ramsey; so is every set of at most five points on a circle, which includes kites that embed in no finite transitive set, against a conjecture of Leader, Russell and Walters. On the other side, nine points of a circle in general position, and twelve points forming three rotated squares, are not Ramsey, although they lie on a sphere.
 

@@ -1,6 +1,6 @@
 # Paths, cycles and Lovász's decomposition theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Graphs in this course are finite, simple and undirected. A *path* has at least one edge and no repeated vertex; a *cycle* has at least three edges and no repeated vertex. A *cycle-and-edge partition* of a graph \(G\) is a family of subgraphs of \(G\), each a cycle or a single edge, such that every edge of \(G\) lies in exactly one member. Taking every edge singly is always such a partition; the question is how few members suffice.
 

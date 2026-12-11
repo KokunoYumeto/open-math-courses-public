@@ -1,6 +1,6 @@
 # The Euler product of the probe
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [*The Poisson probe*](the-poisson-probe.md) expressed the probe through the Dirichlet series \(\mathcal F_u(\xi,w,z)\), one for each frequency class \(u\). This lesson factors each of them as an Euler product,
 \[

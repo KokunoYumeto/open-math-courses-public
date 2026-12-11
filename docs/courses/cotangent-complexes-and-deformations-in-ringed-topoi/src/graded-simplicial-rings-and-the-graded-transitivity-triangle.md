@@ -1,6 +1,6 @@
 # Graded simplicial rings and the graded transitivity triangle
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A graded simplicial ring is a simplicial object of the category of graded rings of a topos. The cotangent complex of a map of graded simplicial rings is formed, as for simplicial rings, from the graded standard resolutions of its terms, by taking the diagonal. This lesson shows that the result has the properties of its two special cases, maps of graded rings and maps of simplicial rings. Forgetting the grading gives the cotangent complex of the underlying simplicial rings, so it is invariant under quasi-isomorphisms. The graded cotangent complex corepresents graded derivations in the homotopy category of graded simplicial algebras. Maps \(A\to B\to C\) give a graded transitivity triangle, whose part of degree \(0\) is the transitivity triangle of the parts of degree \(0\). For a map of rings \(A\to B\) and a simplicial \(B\)-module \(M\), the part of degree one of the transitivity triangle of \(A\to B\to B\oplus M\) is the triangle of principal parts of \(M\), so the Atiyah class of a simplicial module has a graded description.
 

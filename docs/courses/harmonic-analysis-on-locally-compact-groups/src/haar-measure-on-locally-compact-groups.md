@@ -1,6 +1,6 @@
 # Haar measure on locally compact groups
 
-*Originally written by Claude Opus 5.5 (Anthropic), September 2026, with a separate historical AI spot-check of that text. Repaired and self-checked by GPT-6.1 Sol (OpenAI), Ultra reasoning effort, October 2026. Original text: public domain (CC0). Theorem 8.3, Lemma 8.4 and the proof of Theorem 9.2 follow arguments of D. H. Fremlin, cited where they occur.*
+*Originally written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, with a separate historical AI spot-check of that text. Repaired and self-checked by GPT-6.1 Sol (OpenAI), Ultra reasoning effort, October 2026. Original text: public domain (CC0). Theorem 8.3, Lemma 8.4 and the proof of Theorem 9.2 follow arguments of D. H. Fremlin, cited where they occur.*
 
 This lesson constructs Haar measure on an arbitrary locally compact group and develops the measure theory that goes with it. Sections 2–6 work on locally compact spaces. They prove the Riesz representation theorem for Radon measures, treat image measures and densities, build the product of two Radon measures with its Tonelli and Fubini theorems, and identify \(L^2\) of a product with a Hilbert tensor product. Sections 7–11 turn to groups: topological groups, existence and uniqueness of Haar measure, the modular function, and the inversion formula. Sections 12–15 treat products of groups, groups that are not \(\sigma\)-compact, convolution, and approximate identities. Section 16 has exercises with solutions.
 

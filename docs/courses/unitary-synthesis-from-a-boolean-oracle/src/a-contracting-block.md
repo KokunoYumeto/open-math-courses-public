@@ -1,6 +1,6 @@
 # A contracting block
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The reduction of the next lessons removes a small group of coordinates from the synthesis problem. Its geometric series converge fast only if the corresponding diagonal block of the unitary has norm bounded away from one. This lesson obtains such a block with permutations, diagonal signs and Walsh–Hadamard transforms, all of which take few slots. Random signs make the block small: a moment estimate for sums of matrices with random signs (Lemma 1.2) bounds its norm on average, so some choice of signs works (Proposition 2.1). The removed block is large enough that fewer than \(8M(n+1)\) reductions reach dimension one (Lemma 2.2).
 

@@ -1,6 +1,6 @@
 # The metric and the theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson constructs a smooth metric on the square \((-1,1)^2\) and proves that no neighbourhood of the origin has a smooth isometric immersion into \(\mathbb R^3\), assuming one statement about the height equation on a fixed square, the *patch obstruction* (P). The statement (P) is the analytic part of the proof of [OpenAI-I]; it is stated exactly in Section 1 and proved in the last lesson of the course, [The oscillating perturbation](the-oscillating-perturbation.md), which uses the four lessons before it.
 

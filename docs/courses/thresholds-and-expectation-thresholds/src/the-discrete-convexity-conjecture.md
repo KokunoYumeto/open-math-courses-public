@@ -1,6 +1,6 @@
 # The discrete convexity conjecture
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(\mu_p\) be the product law on subsets of \([N]=\{1,\dots,N\}\) with density \(p\in(0,1)\). If a family \(\mathcal D\subseteq2^{[N]}\) is likely, how much of \(2^{[N]}\) do unions of a few members of \(\mathcal D\) cover? For an integer \(k\ge1\) let \(E_k(\mathcal D)\) be the family of sets \(S\subseteq[N]\) with \(S\not\subseteq D_1\cup\dots\cup D_k\) for all \(D_1,\dots,D_k\in\mathcal D\),
 the sets *not* covered by \(k\) members of \(\mathcal D\); the members may repeat. Talagrand conjectured that for a suitable universal \(k\), the exceptional family \(E_k(\mathcal D)\) is \(p\)-small whenever \(\mu_p(\mathcal D)\) is close enough to \(1\), in analogy with a question about sums of a convex body with itself in Gaussian space [Tal]. Recall from Section 1 of [Integral and fractional expectation thresholds](integral-and-fractional-expectation-thresholds.md) that a family is \(p\)-small if it has a cover \(\mathcal G\) of cost \(c_p(\mathcal G)=\sum_{S\in\mathcal G}p^{|S|}\le\frac12\). This lesson proves the conjecture, following OpenAI [OpenAI-DC]:

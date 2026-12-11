@@ -1,6 +1,6 @@
 # Constructible sheaves and extension by zero
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Links and citations revised by Claude Opus 5.5 (Anthropic), October 2026. Original text released under CC0.*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Original text released under CC0.*
 
 A sheaf can have one finite local system on an open part of a scheme and different data on its boundary. Extension by zero places the open data on the whole scheme. Constructibility means that finitely many such locally constant descriptions suffice. We prove the exactness and permanence statements needed for subsequent base-change theorems, then use a finite étale trace to reduce finite monodromy to an \(\ell\)-group.
 

@@ -1,6 +1,6 @@
 # The trace form and the residue data
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The vector fields of the next lesson are prescribed to first order by a pair \(P=(P_1,P_2)\) of meromorphic sections of the line bundle \(\theta=2L\) on the curve \(C\) of genus 21, with simple poles at the six marked points. Their residues must satisfy a pointwise normalization at each point and one identity summed over all six. This lesson constructs \(P\) (Proposition 3.2). The constraint on the residues comes from a quadratic space \(\mathcal W\) of dimension two, defined by the trace form of the degree-four map \(f:C\to\mathbb P^1\) (Section 1). Section 2 identifies \(\mathcal W\), with its scalar and sign, with the quadratic space \(H^0(\Gamma,\Phi)\) of the elliptic curve, through principal parts at the contact points; the six vectors chosen on the elliptic curve then prescribe the residues.
 

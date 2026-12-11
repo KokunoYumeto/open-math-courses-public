@@ -1,6 +1,6 @@
 # Denominators at the prime two
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Suppose that Catalan's constant \(G\) is rational. Then every determinant \(\Delta_N\) of [Chebyshev rows and mixed moments](chebyshev-rows-and-mixed-moments.md) is a rational number, and for a nonzero rational number the product formula \(\log|x|=\sum_pv_p(x)\log p\) expresses its size through its valuations. A lower bound for every \(v_p(\Delta_N)\) therefore gives a lower bound for \(|\Delta_N|\). This lesson sets up the tools for such bounds (valuations, the Cauchy–Binet formula, binomial coefficients) and proves the bound at the prime \(2\):
 

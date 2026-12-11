@@ -1,6 +1,6 @@
 # Cycle coordinates and disjoint domains
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Peeling has two consequences. The first is algebraic: every finite cycle of the Cayley graph is, uniquely, a sum of cycles of the sheets. The second is analytic: one can remove from every sheet an allowed set (a small ball around an old vertex, a private vertex, or nothing) so that the remaining *domains* of all sheets are pairwise disjoint and the Cayley edges not internal to any domain form a forest. The domains are where the operators of the analytic part act; the forest is the residue whose norm is small. Choosing all removed sets at once, for infinitely many sheets, is a compactness argument, made possible by the finite cycle coordinates [OpenAI-BCI, Sections 7.2-7.3, Lemma 7.3, Proposition 7.4, Lemma 7.5].
 

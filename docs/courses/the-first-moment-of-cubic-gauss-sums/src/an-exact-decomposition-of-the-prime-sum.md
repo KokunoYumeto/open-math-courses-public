@@ -1,6 +1,6 @@
 # An exact decomposition of the prime sum
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The estimates of the previous lessons apply to Type I sums with a short outer variable, and to bilinear sums whose coefficients are either general, when the shorter variable is below \(X^{0.40}\), or convolutions of smoothly weighted prime sequences, when it is above. This lesson writes the sum over primes, with a smooth envelope \(V(N(n)/X)\), as a combination of at most a power of \(\log X\) such sums. The identity is exact, and it uses the same coefficients for the Gauss sums and for the model. Two features are essential. The coefficients of the two variables in a bilinear term must be independent, without a sharp condition coupling them; this is achieved by a stopping rule in norm bins with a binomial weight. And the only configuration that escapes every power saving, a product of three primes of norm close to \(X^{1/3}\), is isolated with bounded weights, so that the sparsity of primes can be used there.
 

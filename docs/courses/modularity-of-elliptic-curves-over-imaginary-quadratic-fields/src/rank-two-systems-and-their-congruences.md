@@ -1,6 +1,6 @@
 # Rank-two systems and their congruences
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The deck group \(\mu_n\) of the cover \(C_n\to B_t\) splits the cohomology of \(C_n\) into pieces indexed by the characters \(\theta\) of \(\mu_n\). This lesson shows that each piece \(V_\theta\) looks like the cohomology of an elliptic curve: it is two-dimensional, with determinant the inverse cyclotomic character and Hodge–Tate weights \(0\) and \(1\), and it forms a compatible system as the coefficient prime varies. The pieces for the trivial character and for a character of order three are the cohomology of genuine elliptic curves, the twist \(B_t\) and an elliptic curve \(A_t\). Finally, because the first cohomology of \(C_n\) is free over the integral group ring, two characters that agree modulo \(\ell\) give the same residual representation at \(\ell\). This produces the chain of congruences along which automorphy is moved in Lesson 8.
 

@@ -1,6 +1,6 @@
 # The dendrite quotient is not a point
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A compact connected metric space \(M\) with a set \(T\) of cut points has a dendrite quotient \(D\), in which two points are identified unless a set of points of \(T\) ordered like the rational numbers separates them ([The dendrite quotient of a continuum](course:pretrees/the-dendrite-quotient-of-a-continuum)). It can be a single point. This lesson proves that it is not, when a suitable group acts: for a minimal convergence action of a group \(\Gamma\) satisfying three conditions, and an invariant set of cut points whose stabilizers are finite or contain loxodromic elements, the group fixes no point of \(D\) (Theorem 1.1). In particular \(D\) has more than one point, and \(M\) has, between suitable points, sets of cut points ordered like the rational numbers. A second statement (Theorem 1.3) covers the opposite case: if the group fixes a point of \(D\), for example because \(D\) is a single point, and fixes no point of the completion \(\Phi(T)\), then it preserves a class of the finite interval relation of \(\Phi(T)\), which is a tree.
 

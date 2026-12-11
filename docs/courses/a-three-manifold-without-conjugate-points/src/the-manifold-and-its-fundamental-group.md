@@ -1,6 +1,6 @@
 # The manifold and its fundamental group
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson builds the closed three-manifold \(M\) of Theorem 3.1 of [Conjugate points and index forms](conjugate-points-and-index-forms.md) and computes the part of its fundamental group that the obstruction uses. The manifold consists of two pieces \(\Sigma\times S^1\), where \(\Sigma\) is a torus with a hole, joined through a collar \([0,1]\times T^2\). In the fundamental group, each circle factor commutes with everything coming from its piece, each surface boundary is a commutator, and the gluing identifies the boundary classes of the two pieces in a twisted way. A normal form theorem for amalgamated products shows that none of these elements collapses.
 

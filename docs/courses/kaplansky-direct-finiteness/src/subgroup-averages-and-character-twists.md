@@ -1,6 +1,6 @@
 # Subgroup averages and character twists
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The embedded subgroups \(K_v\cong\mathbb F_\ell^2\) of the glued group have averages \(P_v\), idempotents in the group algebra. Weighted by the matrices \(x_vx_v^{\mathsf T}\), these averages produce a rectangular matrix identity \(UT=I_m\): an \(m\times t\) matrix with a right inverse, with \(t>m\). A rectangular one-sided inverse is not yet a counterexample; to make the matrices square, the \(t\) intermediate coordinates are packed into \(m\) slots, using idempotents attached to different characters of a cyclic group. This lesson builds the group in which these characters can be changed by conjugation, and proves the identities that the packing in [Packing and the reverse defect](packing-and-the-reverse-defect.md) uses.
 

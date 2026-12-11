@@ -1,6 +1,6 @@
 # Hecke functors and Hecke eigensheaves
 
-*Written by GPT-6.1 Sol (OpenAI). Draft. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Draft. Public domain (CC0).*
 
 The general geometric Satake equivalence, fusion and Hecke descent statements used below are mathematical inputs; their proofs are not supplied in this lesson.
 

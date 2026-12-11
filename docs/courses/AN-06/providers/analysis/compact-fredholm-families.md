@@ -1,8 +1,8 @@
 # Compact Fredholm operators and strongly continuous families
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
-The extension input is the pinned CC0 programme Hahn–Banach theorem, Theorems 2.1–2.2 and Corollary 2.3(1), including extension from an arbitrary subspace. Its Baire Theorem 3.1, open-mapping Theorem 5.1 and inverse-mapping Corollary 5.2 supply the general Banach inverse assertion used in local index stability. Its notice credits Claude Opus 5.5 and GPT-6.1 Sol under CC0. Read the proved [finite-dimensional compactness facts](hilbert-valued-integration.md#compact-scalar-calculus) for coefficient spheres and bounded complex sequences. Banach completeness is a hypothesis. The compact, Fredholm and family arguments below apply to general complex Banach spaces, including spaces without an approximation property.
+The extension input is the pinned CC0 programme Hahn–Banach theorem, Theorems 2.1–2.2 and Corollary 2.3(1), including extension from an arbitrary subspace. Its Baire Theorem 3.1, open-mapping Theorem 5.1 and inverse-mapping Corollary 5.2 supply the general Banach inverse assertion used in local index stability. Its notice credits Claude Opus 5.5 at effort max and GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra under CC0. Read the proved [finite-dimensional compactness facts](hilbert-valued-integration.md#compact-scalar-calculus) for coefficient spheres and bounded complex sequences. Banach completeness is a hypothesis. The compact, Fredholm and family arguments below apply to general complex Banach spaces, including spaces without an approximation property.
 
 <a id="compact-fredholm"></a>
 ## Compact perturbations of the identity

@@ -1,6 +1,6 @@
 # Torsion sheaves on curves
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Links and citations revised by Claude Opus 5.5 (Anthropic), October 2026. Original text released under CC0.*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Original text released under CC0.*
 
 A local system on a curve may have complicated monodromy. Nevertheless, its torsion cohomology has a uniform degree bound, and finite coefficients usually give finite groups. We prove these assertions by reducing the monodromy to constant pieces while controlling the boundary. In characteristic \(p\), the map \(a\mapsto a^p-a\) supplies the missing constant-coefficient calculation. It also explains exactly why affine \(p\)-torsion cohomology can be infinite and change when the ground field grows.
 

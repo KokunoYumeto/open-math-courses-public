@@ -1,6 +1,6 @@
 # Labelled expanders and cycle spaces
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The graphs \(\Theta_i\) of the construction are expanders of large girth, and they are labelled by Osajda's theorem so that the standing hypotheses (H1) to (H5) of [Graphical presentations and coned diagrams](graphical-presentations-and-coned-diagrams.md) hold. This lesson makes these choices, in an order in which no constant depends on a later one, and records the properties used later: a spectral gap and edge expansion, small tree-like balls, and code dimensions \(k_i\) with growing gaps [OpenAI-IT, Proposition 3.1]. It then proves that the space of finite cycles of the Cayley graph \(X\) is the direct sum of the cycle spaces of the copies [OpenAI-IT, Lemma 3.2], the first consequence of the simultaneous overlap bound of [Thin triangles and simultaneous overlaps](thin-triangles-and-simultaneous-overlaps.md).
 

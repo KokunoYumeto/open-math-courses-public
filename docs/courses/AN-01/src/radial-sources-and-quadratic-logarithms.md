@@ -1,6 +1,6 @@
 # Radial sources and quadratic logarithms
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 The equation away from a singular point does not determine the source at that point. We calculate that source by integrating over a small surrounding sphere. This produces complex quadratic logarithms, inverses of the squared Laplacian, entire families of radial exponentials, and the point term in their second derivatives.
 

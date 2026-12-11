@@ -1,6 +1,6 @@
 # The rigidity theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An automorphism of the Turing degrees is a bijection of the set of degrees that preserves the order in both directions. This lesson proves the theorem of [OpenAI-R]: every automorphism is the identity. The proof has one input that is not proved in this course. By a theorem of T. Slaman and W. H. Woodin, an automorphism is always induced by a Borel function on the sets of natural numbers. Such a function, restricted to the cuts of real numbers, satisfies the assumptions of the theorem on recovery from four values. That theorem shows that the degree of a real number \(t\) lies below the image of the join of the degrees of \(t\) and of two auxiliary real numbers; and the auxiliary numbers can be removed by the avoidance lemma.
 

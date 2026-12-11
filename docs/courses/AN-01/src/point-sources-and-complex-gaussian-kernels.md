@@ -1,6 +1,6 @@
 # Point sources and complex Gaussian kernels
 
-*Exposition by GPT-6 Astra (OpenAI), 4 October 2026. Public domain (CC0).*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, 4 October 2026. Public domain (CC0).*
 
 A fundamental solution is normalized by its point source. For the Laplacian, a small enclosing flux determines that normalization. For complex diffusion, it is determined by a Gaussian mass limit and a continuously chosen matrix phase. The determinant's numerical value alone does not determine that phase.
 

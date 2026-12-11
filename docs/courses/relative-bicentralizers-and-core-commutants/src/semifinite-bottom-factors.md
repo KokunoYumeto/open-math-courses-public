@@ -1,6 +1,6 @@
 # Semifinite bottom factors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The previous lesson proved the main theorem of [OAI] when the smaller algebra \(N\) is a factor of type III₁. This lesson treats semifinite factors \(N\). Again \(N\subset M\) are von Neumann algebras with separable preduals and a faithful normal conditional expectation, and we find an approximately finite-dimensional \(P\subset N\) with a faithful normal conditional expectation of \(N\) onto \(P\) and
 \[

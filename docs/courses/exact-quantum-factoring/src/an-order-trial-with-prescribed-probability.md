@@ -1,6 +1,6 @@
 # An order trial with prescribed probability
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In [A transform with a piecewise-linear phase](a-transform-with-a-piecewise-linear-phase.md), order sampling with the transform returns the bin of a fraction \(j/r\) with probability \(\sum_tP(r,j,t)\), an exactly computable but inconvenient function of the bin. This lesson adds classical random choices to the experiment so that, at the true order \(r\), every reduced numerator contributes exactly the explicit amount \(\lambda(r)=2^{-\lceil\log_2r\rceil-10}\), and it does so without knowing \(r\) [OpenAI-EQF, Section 3]. The construction sums each residue class exactly, compares the result with an integral that is a polynomial of bounded degree on a bounded number of pieces, rounds that polynomial upward so that its total over all residues is computable, and spends the remaining mass on two classical correction modes. Mosca and Zalka computed a success probability to arbitrary precision with power sums and then prepared one qubit by a rotation through a computed angle, which brings the success probability to exactly \(\frac14\) [Mosca–Zalka 2004, Sections 4.1–4.2]. Here the polynomial pieces give exact dyadic sums, and no gate with a computed angle is needed.
 

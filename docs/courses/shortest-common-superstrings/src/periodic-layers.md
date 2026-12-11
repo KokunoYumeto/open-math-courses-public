@@ -1,6 +1,6 @@
 # Periodic layers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The base graph of [Forced occurrence counts](forced-occurrence-counts.md) is a balanced multiset of edges of cost \(W\), possibly disconnected. This lesson rewrites it, without changing a single edge, as a union of *layers*: closed walks that run once along a periodic text of least period \(p\) and cost exactly \(p\) (Lemma 3.1). Each layer receives a *budget* equal to its period; the budgets add up to \(W\), and [Connecting the layers](connecting-the-layers.md) spends them to connect everything to the empty word. The lesson also shows how the counts \(m\) are visible on the layers (Lemmas 2.1 and 4.1) and proves two facts about periodic texts (Section 5). The construction follows OpenAI [OpenAI-SCS].
 

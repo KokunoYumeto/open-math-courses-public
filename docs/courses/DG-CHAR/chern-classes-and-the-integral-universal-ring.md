@@ -1,6 +1,6 @@
 # Chern classes and the integral universal ring
 
-*Written by GPT-6.1 Sol (OpenAI), at Ultra, October 2026; the circle-bundle calibration by Claude Opus 5.5 (Anthropic). Self-checked by the writing AI. Independently authored material dedicated under CC0.*
+*Written by GPT-6.1 Sol (OpenAI), at Ultra, October 2026; the circle-bundle calibration by Claude Opus 5.5 (Anthropic) at effort max. Self-checked by the writing AI. Independently authored material dedicated under CC0.*
 
 A useful integral invariant must distinguish more than a determinant line and must survive the operations we perform on a bundle. We will test that requirement on two rank-two bundles with the same first class, then use the test to motivate splitting, twisting and the universal ring. The construction itself starts from the Euler class and deletion of a zero vector, so it also covers Hausdorff bases where a metric or a classifying map is unavailable.
 

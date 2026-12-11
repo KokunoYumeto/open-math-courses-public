@@ -1,6 +1,6 @@
 # Polar bodies and the volume product
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For an origin-symmetric convex body \(K\subset\mathbf R^n\), the *volume product* \(\operatorname{vol}(K)\operatorname{vol}(K^\circ)\) does not change under invertible linear maps. Mahler conjectured that it is at least \(4^n/n!\), the value for the cube. Iriyeh and Shibata proved this for \(n=3\) [IS]. In every dimension the inequality was known up to a factor \(c^n\) (Bourgain and Milman; see [Ku]), and Kuperberg proved it up to the factor \((\pi/4)^n\gamma_n\), where \(\gamma_1=4/\pi\) and \(\gamma_n\to\sqrt2\) [Ku]. Artstein-Avidan, Karasev and Ostrover computed a symplectic capacity of \(K\times K^\circ\) to be \(4\) and observed that Viterbo's volume–capacity conjecture would therefore give the inequality, because symplectic maps preserve volume [AKO]. Viterbo's conjecture fails for some convex domains [HKO]; a ball of capacity close to \(4\) inside \(K\times K^\circ\) still suffices. OpenAI proved that every ball of capacity less than \(4\) embeds symplectically into \(\operatorname{int}K\times\operatorname{int}K^\circ\) [OpenAI-SB]. This course proves that theorem (Theorem B) and the symmetric Mahler inequality (Theorem A).
 

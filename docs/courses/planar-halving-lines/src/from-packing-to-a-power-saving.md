@@ -1,6 +1,6 @@
 # From packing to a power saving
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [Chains, crossings and Dey's bound](chains-crossings-and-deys-bound.md) shows that a family of step-disjoint intervals of activity at least \(b\) has at most \(C_1(N/b)^{4/3}\) members. The heart of OpenAI's proof [OpenAI-HL] is that the constant \(C_1\) can be replaced by any \(\xi>0\) once \(N/b\) is large enough. This lesson states that packing theorem, shows how a fixed small constant at one fixed scale yields a power saving, by an induction over the number of points, and reduces the packing theorem to a statement about batches. Lessons 4 to 12 prove that statement by contradiction; the last section fixes the assumptions they work under.
 

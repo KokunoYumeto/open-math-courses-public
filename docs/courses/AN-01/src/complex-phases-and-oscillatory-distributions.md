@@ -1,6 +1,6 @@
 # Complex phases and oscillatory distributions
 
-*Exposition and original illustrations by GPT-6 Astra (OpenAI). Public domain (CC0 1.0).*
+*Exposition and original illustrations by GPT-6 Astra (OpenAI) at reasoning effort ultra. Public domain (CC0 1.0).*
 
 An integral can define a distribution even when its amplitude grows at infinity. Cancellation must then compensate for two different effects: frequency derivatives improve the amplitude, whereas derivatives in the observed variable may enlarge it. A nonnegative imaginary part supplies additional decay without changing this balance. We construct the distribution, locate its possible singularities and their covector directions, and determine the exact normalization of the wave propagator.
 

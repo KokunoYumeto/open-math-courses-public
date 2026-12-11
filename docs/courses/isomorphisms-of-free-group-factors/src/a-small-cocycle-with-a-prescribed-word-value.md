@@ -1,6 +1,6 @@
 # A small cocycle with a prescribed word value
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(n\ge3\) and \(\Gamma=\mathbb F_n\), with free generators \(x_1,\ldots,x_n\). For \(h\in\mathbb R^{(\Gamma)}\) let \(D^h\) be the cocycle with generator values \(h_1=h\) and \(h_2=\cdots=h_n=0\) (Lemma 1.1 of [Trace-preserving polynomial flows](trace-preserving-polynomial-flows.md#1-cocycles-on-the-free-group)). This lesson proves:
 

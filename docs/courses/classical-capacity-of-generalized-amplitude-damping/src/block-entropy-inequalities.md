@@ -1,6 +1,6 @@
 # Block entropy inequalities
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 When a qubit and a second system are in a joint pure state, one use of the damping channel on the qubit produces a block matrix whose blocks are built from the outputs of the second system's two conditional states. This lesson proves the two entropy inequalities for such block matrices on which the whole course rests. The first concerns a Gram matrix \(MM^*\) of a two-by-two block matrix \(M\) with one zero block: its entropy is at least the weighted entropies of the three blocks plus the entropy of the scalar matrix of their norms (Theorem 1.1). The second extends this to the block matrices that appear for thermal damping, which have no zero block, by writing them as mixtures of two zero-block matrices with the same scalar term (Theorem 2.1).
 

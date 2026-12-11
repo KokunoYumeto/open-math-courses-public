@@ -50,7 +50,7 @@ for ax in axes:
 out=Path(__file__).resolve().parent
 for ext in ['png','svg']:
     fig.savefig(out/f'moving-norm-separation.{ext}',dpi=160,
-                metadata={'Creator':'GPT-6 Astra (OpenAI)'} if ext=='svg' else None)
+                metadata={'Creator':'GPT-6 Astra (OpenAI) at reasoning effort ultra'} if ext=='svg' else None)
     if ext=='svg':
         p=out/'moving-norm-separation.svg'
         p.write_text('\n'.join(s.rstrip() for s in p.read_text(encoding='utf-8').splitlines())+'\n',encoding='utf-8',newline='\n')

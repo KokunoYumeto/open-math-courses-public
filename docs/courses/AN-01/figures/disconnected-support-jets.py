@@ -1,4 +1,4 @@
-"""Exact interval model C7 and a smooth separating test. GPT-6 Astra (OpenAI), CC0."""
+"""Exact interval model C7 and a smooth separating test. GPT-6 Astra (OpenAI) at reasoning effort ultra, CC0."""
 from pathlib import Path
 import numpy as np
 import matplotlib
@@ -49,7 +49,7 @@ axs[1].annotate(r'$0$ and $I_j,\ j\geq5$',xy=(.065,-.15),xytext=(.18,-.36),
                 ha='center',arrowprops={'arrowstyle':'-','color':'#247791'},color='#247791')
 axs[1].text(.88,.42,r'$I_3=[8/9,10/9]$ in $z$',fontsize=12,ha='center',color='#c86a15')
 fig.savefig(OUT/'disconnected-support-jets.png',dpi=160)
-fig.savefig(OUT/'disconnected-support-jets.svg',metadata={'Creator':'GPT-6 Astra (OpenAI); CC0'})
+fig.savefig(OUT/'disconnected-support-jets.svg',metadata={'Creator':'GPT-6 Astra (OpenAI) at reasoning effort ultra; CC0'})
 p=OUT/'disconnected-support-jets.svg'
 p.write_text('\n'.join(line.rstrip() for line in p.read_text(encoding='utf-8').splitlines())+'\n',encoding='utf-8')
 print('Saved exact interval model and its smooth test.')

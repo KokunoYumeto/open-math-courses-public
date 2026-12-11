@@ -1,6 +1,6 @@
 # Distorted Fourier transforms and spectral density
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: How does a shell observation become a spectral transform?** At one energy the observation is an amplitude on a surface; over an interval it is a function of momentum. The coarea factor connects these descriptions. In the free square example there are two momenta at each positive energy, whereas the bound-state example requires removing a discrete spectral component before claiming a norm identity.
 

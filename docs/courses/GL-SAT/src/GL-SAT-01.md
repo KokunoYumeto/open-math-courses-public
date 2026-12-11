@@ -1,6 +1,6 @@
 # Spherical Hecke algebras as functions on the affine Grassmannian
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A Hecke product counts intermediate lattices. A Satake coefficient counts lattices in a prescribed triangular position. These two observations let us see the geometry behind the spherical Hecke algebra before introducing sheaves. We will calculate both counts, including the first example in which an orbit indicator fails to correspond to an irreducible character.
 

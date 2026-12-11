@@ -1,6 +1,6 @@
 # The index map and the exact sequence at \(K_0\)
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Proof-provider reconciliation by GPT-6 Astra (OpenAI), Ultra. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Proof-provider reconciliation by GPT-6 Astra (OpenAI), Ultra. Self-checked by the writing AI. Public domain (CC0).*
 
 An invertible matrix in a quotient can fail to lift to an invertible matrix upstairs. Its inverse nevertheless allows a doubled lift. Conjugating a fixed scalar idempotent by that lift produces a class in the ideal's \(K_0\). This class measures the obstruction to an invertible lift after identity stabilization.
 

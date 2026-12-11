@@ -1,6 +1,6 @@
 # Embedding sparse graphs in random graphs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [Graph decompositions at the expectation threshold](graph-decompositions-at-the-expectation-threshold.md) splits a graph \(H\) into a bounded number of pieces, each of which appears in \(G(n,p)\) once \(p\) is a constant multiple of the integral expectation threshold of \(H\). This lesson proves the three embedding results used there, following OpenAI [OpenAI-GD]:
 

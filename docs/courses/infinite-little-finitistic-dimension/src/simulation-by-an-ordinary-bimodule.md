@@ -1,6 +1,6 @@
 # Simulation by an ordinary bimodule
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The realization theorem of [A bimodule complex that realizes selection](a-bimodule-complex-that-realizes-selection.md) gives a bounded *complex* \(P\) of \(B\)-bimodules. A trivial extension needs an ordinary bimodule. This lesson spreads the terms of \(P\) along a chain of vertices, so that the differential of \(P\) becomes the action of arrows: the result is a bimodule \(X\) over a product algebra \(D\) of finite global dimension whose second derived tensor power, applied to \(B\)-modules, is \(P\otimes^{\mathbf L}_B-\) up to a fixed shift (Proposition 3.1). The construction follows [OpenAI-FD, Section 5].
 

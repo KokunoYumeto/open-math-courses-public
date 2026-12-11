@@ -1,6 +1,6 @@
 # The fixed-point property for groups with one end
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A group has the *fixed-point property for trees with finite edge stabilizers* if each of its actions on a tree, without inversions and with finite edge stabilizers, fixes a point ([Trees and classes of finite intervals](trees-and-classes-of-finite-intervals.md), Definition 1.1). In the lessons on the dendrite quotient and on the tree of cut points this property is a hypothesis on the group. This lesson proves it for a large class of groups:
 

@@ -1,6 +1,6 @@
 # The construction in ZFC
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson completes the construction of a counterexample to Naimark's problem. A bridge iteration of length \(\mathfrak c^+\), the successor cardinal of the continuum, joins the class of every pure state that ever appears to one fixed class. A fixed schedule, chosen before any algebra is built, guarantees that every pure state of every stage is treated at some later stage; countable determination, from [Closed subiterations and countable determination](closed-subiterations-and-countable-determination.md), guarantees that every pure state of the final algebra already appears at some stage. The peaking sequences needed at each step come from a homogeneity theorem of Kishimoto, Ozawa and Sakai, which this course uses without proof. The lesson follows [OpenAI-NA, Section 6].
 

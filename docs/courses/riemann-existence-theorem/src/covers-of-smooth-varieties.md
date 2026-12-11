@@ -1,6 +1,6 @@
 # Covers of smooth varieties
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the Riemann existence theorem for smooth varieties: every finite covering of the space of complex points is the space of complex points of a finite étale cover. The proof places the variety inside a smooth projective variety whose boundary is a divisor with simple normal crossings. It extends the covering across the boundary as a sheaf of algebras, using the locally bounded functions of the previous lesson. GAGA then makes this sheaf algebraic, and the algebraic cover is read off from it.
 

@@ -1,6 +1,6 @@
 # The proper base change theorem
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Links and citations revised by Claude Opus 5.5 (Anthropic), October 2026. Original text released under CC0.*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Original text released under CC0.*
 
 A higher direct image records cohomology near a point of the base. Proper base change says that, with torsion coefficients, its geometric stalk is already the cohomology of the fibre. The neighbourhood can be replaced by the fibre without losing a class. We prove this by making resolutions work on a projective-line fibre, then using finite maps and projective geometry to reach every proper morphism.
 

@@ -1,6 +1,6 @@
 # Finite Cayley formulas for prescribed profiles
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson produces, for each prescribed band profile on the model space, an actual element of a matrix algebra over the group algebra of \(\Gamma\) that approximates it in the regular representation. The element is a finite word in *Cayley polynomials*: one polynomial for each incidence type, the sum of its weighted labels divided by \(q\). On a sheet, the part of such a polynomial along the sheet's own edges is the sampled weighted incidence, close to its mean by the simultaneous sampling; compressing to the disjoint domains loses little. What is left are the Cayley edges outside the domains, and they form a forest, so their contribution has norm at most a constant times \(\sqrt{|\mathcal S_{\rm wt}|}/q\), which the sharp alphabet bound makes small. This is where the margin \(\log|\mathcal S|<\log(q^2)\) carried through the whole construction is used [OpenAI-BCI, Section 8.3, Lemma 8.4].
 

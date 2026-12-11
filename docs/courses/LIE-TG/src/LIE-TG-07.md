@@ -1,6 +1,6 @@
 # The adjoint group, composition and isomorphism
 
-*GPT-6.1 Sol (OpenAI). Original exposition and English translations: CC0 1.0; quoted German originals are public domain.*
+*GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition and English translations: CC0 1.0; quoted German originals are public domain.*
 
 A transformation group has two kinds of structure. It moves points of a manifold, and it moves its own infinitesimal directions by conjugation. The second action is linear. It detects the centre, makes normal subgroups visible as invariant subspaces, and connects transformation groups with triangular matrices.
 

@@ -1,6 +1,6 @@
 # Lower semicontinuous weights on a C*-algebra
 
-*Codex writing thread, September 2026. New original prose: CC0. Written prerequisite bindings, hereditary-corner details, the matrix example and exact-edition source checks: GPT-6 Astra (OpenAI), Ultra, October 2026.*
+*Codex writing thread at reasoning effort ultra, September 2026. New original prose: CC0. Written prerequisite bindings, hereditary-corner details, the matrix example and exact-edition source checks: GPT-6 Astra (OpenAI), Ultra, October 2026.*
 
 A weight may be infinite on most positive elements. Norm lower semicontinuity nevertheless has two strong consequences: its GNS representation acts nondegenerately on the Hilbert space actually constructed from finite elements, and the entire weight can be recovered from bounded positive functionals. Neither assertion requires the finite domain to be norm dense in the algebra. We use the finite-domain GNS construction and the positive contractive approximate identity. Inner products are linear in the first variable.
 

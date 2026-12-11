@@ -1,6 +1,6 @@
 # Dyadic grids and windows on a tree
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The periodic hitting set of Proposition 3.1 of [Measure-universal sets and periodic hitting sets](measure-universal-sets-and-periodic-hitting-sets.md) is built from random tables indexed by the cells of finitely many grids. This lesson sets up the grids and the bookkeeping of the indices \(n\) of the points \(x+tq^n\) [OpenAI-ES, Section 3]. The indices are grouped into windows attached to the edges of a finite ordered tree, and two facts are proved. For all centers \(x\) outside a periodic set of small density, the points \(x+tq^n\) with \(n\) in a window lie in the same cells as \(x\) in the grids of all earlier windows. And within one window, the points \(x\) and \(x+tq^n\) lie in pairwise distinct cells of that window's grid, at every center.
 

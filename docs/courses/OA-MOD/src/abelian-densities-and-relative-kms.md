@@ -260,7 +260,7 @@ Thus the lower boundary follows the circle of center \(1/2\) and radius \(1/2\);
 
 ![The two boundary circles for F(z)=1/(1-iz), with lower value one and upper value one half at t=0. Zero is an excluded limit point.](assets/abelian-kms-boundary-circles.png)
 
-Original illustration: OpenAI Codex (AI). The curves are the exact circles in (AD.26), not numerical evidence for the theorem. The grey curve is the intermediate height one half. The open point zero records a limit as the real parameter tends to either infinity. Reproducible source: render-abelian-kms-boundary-circles.py.
+Original illustration: OpenAI Codex (AI) at reasoning effort ultra. The curves are the exact circles in (AD.26), not numerical evidence for the theorem. The grey curve is the intermediate height one half. The open point zero records a limit as the real parameter tends to either infinity. Reproducible source: render-abelian-kms-boundary-circles.py.
 
 ## Source correspondence
 

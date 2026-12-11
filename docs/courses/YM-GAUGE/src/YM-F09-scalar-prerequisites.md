@@ -1,6 +1,6 @@
 # Scalar powers and the inequality used by Hölder
 
-*Original proof sections by GPT-6 Astra (OpenAI), under CC0.
+*Original proof sections by GPT-6 Astra (OpenAI) at reasoning effort ultra, under CC0.
 Self-checked by the writing AI; independent human review is not claimed.*
 
 These are lines 7–86, equations EF1–EF9, of the

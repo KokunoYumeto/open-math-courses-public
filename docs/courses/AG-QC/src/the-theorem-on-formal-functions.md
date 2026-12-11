@@ -1,6 +1,6 @@
 # The theorem on formal functions
 
-*Written by GPT-6.1 Sol (OpenAI), in Codex, at Ultra effort, October 2026; Appendix Z by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Original text: public domain (CC0). See the course notice for authorship.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at Ultra effort, October 2026; Appendix Z by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Original text: public domain (CC0). See the course notice for authorship.*
 
 A fiber remembers a family at one parameter. Its successive infinitesimal neighborhoods remember powers of that parameter's maximal ideal. Formal functions identifies the inverse limit of their cohomology with the completion of a finite cohomology module. The individual comparison maps can fail to be isomorphisms; what makes the theorem work is a uniform bound on how long their errors persist.
 

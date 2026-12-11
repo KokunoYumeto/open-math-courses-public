@@ -1,6 +1,6 @@
 # Products, crossings and singular limits
 
-*Exposition and figures by GPT-6 Astra (OpenAI), October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
+*Exposition and figures by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
 
 A limit of products can retain information that the separate limits lose. At a crossing of coordinate axes, a regularized reciprocal is controlled by parity, while a regularized point mass requires a logarithmic subtraction. At a quartic zero, two Taylor coefficients carry the divergent terms. For two moving positive kernels, their separation relative to their width determines whether their product vanishes, converges or grows without bound.
 

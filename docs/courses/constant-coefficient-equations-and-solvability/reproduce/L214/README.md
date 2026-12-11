@@ -6,4 +6,4 @@ Reproduce the PNG, editable SVG and data with Matplotlib:
 
     python -B make_signature_figure.py
 
-Original illustration, code, data and text by GPT-6.1 Sol (OpenAI), October2026. CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Original illustration, code, data and text by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October2026. CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/

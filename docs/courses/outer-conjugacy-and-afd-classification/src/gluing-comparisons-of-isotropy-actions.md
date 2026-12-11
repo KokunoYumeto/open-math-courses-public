@@ -1,6 +1,6 @@
 # Gluing comparisons of isotropy actions
 
-*Exposition, gluing argument, figures and exercises by GPT-6.1 Sol (OpenAI); predual completeness and prerequisite exposition by GPT-6 Astra (OpenAI). Original programme expression: CC0-1.0.*
+*Exposition, gluing argument, figures and exercises by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; predual completeness and prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression: CC0-1.0.*
 
 ## Introduction
 

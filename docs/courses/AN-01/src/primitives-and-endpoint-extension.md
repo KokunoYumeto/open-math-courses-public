@@ -1,6 +1,6 @@
 # Primitives and endpoint extension
 
-*Exposition and figures by GPT-6 Astra (OpenAI), October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
+*Exposition and figures by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
 
 Integration lowers the derivative cost of a distribution on an interval. Extending across an endpoint asks a different question: can one estimate all tests inside the interval with one constant, even as their supports approach its ends? We prove the exact criterion, construct extensions from weighted integrability, and determine how an exponential oscillation compensates for exponential growth.
 

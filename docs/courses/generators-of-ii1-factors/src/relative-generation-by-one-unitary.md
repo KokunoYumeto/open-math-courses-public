@@ -1,6 +1,6 @@
 # Relative generation by one unitary
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(P\subseteq M\) be an irreducible inclusion of II₁ factors, with \(M\) of separable predual. This lesson proves that for most unitaries \(u\) of \(M\), in the sense of Baire category for the trace norm, \(P\) and \(u\) generate \(M\). The proof is by contradiction at a point where many distance functions are continuous. If \(W^*(P,u)\) were a proper subalgebra, a vector \(\xi\) orthogonal to it would be detected by words in \(P\) and in a nearby unitary: a small perturbation of \(u\), spread evenly over its \(\ell\) occurrences in a long word, produces a correlation with \(\xi\) of fixed size. The size of the perturbation tends to zero as \(\ell\) grows, while the nonlinear error stays bounded independently of \(\ell\). The bound comes from comparing all the coefficients of the error with a single element of a free group algebra and from Haagerup's inequality for words of length one.
 

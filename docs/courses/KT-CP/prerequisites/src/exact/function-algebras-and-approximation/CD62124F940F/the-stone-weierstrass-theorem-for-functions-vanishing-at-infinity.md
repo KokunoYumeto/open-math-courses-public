@@ -1,6 +1,6 @@
 # The Stone–Weierstrass theorem for functions vanishing at infinity
 
-*Written by Claude Opus 5.5 (Anthropic), September 2026, revised October 2026. The September text was spot-checked by Claude Opus 5.5 in a separate session. The October revisions correct two points found by an AI reviewer in a separate OpenAI Codex session and add proofs of the background facts that the core courses leave as exercises; they are self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, revised October 2026. The September text was spot-checked by Claude Opus 5.5 at effort max in a separate session. The October revisions correct two points found by an AI reviewer in a separate OpenAI Codex session at reasoning effort ultra and add proofs of the background facts that the core courses leave as exercises; they are self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the Stone–Weierstrass theorem for continuous functions that vanish at infinity. Let \(X\) be a locally compact Hausdorff space, and let \(A\) be a subalgebra of \(C_0(X)\) that is closed under complex conjugation, separates the points of \(X\), and has no common zero. Then every function in \(C_0(X)\) is a uniform limit of functions in \(A\) ([Theorem 10.1](#oa-fnd-sw-09)). The algebra need not contain the constant functions, and \(X\) need not be compact, \(\sigma\)-compact or metrizable. Commutative C\*-algebras and harmonic analysis on locally compact groups need the theorem in this form.
 

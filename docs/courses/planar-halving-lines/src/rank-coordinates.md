@@ -1,6 +1,6 @@
 # Rank coordinates
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The packing estimate is proved by contradiction, through limits of configurations. Euclidean positions are a poor tool for such limits: the configurations of the extremal sequence of [From packing to a power saving](from-packing-to-a-power-saving.md) can be distorted arbitrarily. OpenAI's idea [OpenAI-HL, Section 3] is to label each point of the plane by *ranks*: for each time window \(J\) of the sweep, a smoothed fraction \(r_J\) of a family of convex chains of the window lying below the point. These labels take values in \([0,1]\), so limits exist; two windows give a coordinate system of the plane; crossings between two windows sit on a grid of mesh \(1/M\) in the corresponding coordinates; and rank coordinates have small total variation along the edges. This lesson constructs the labels in one configuration and proves these four properties.
 

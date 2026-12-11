@@ -1,6 +1,6 @@
 # The forest as a limit of trees
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An infinite connected graph has no uniform spanning tree in the literal sense, because there are infinitely many spanning trees. This lesson constructs the natural substitute: take the uniform spanning trees of larger and larger finite connected subgraphs, and pass to the limit. The limit exists, does not depend on the subgraphs chosen, and is described by determinants. It is a random set of edges without cycles, the *free uniform spanning forest*.
 

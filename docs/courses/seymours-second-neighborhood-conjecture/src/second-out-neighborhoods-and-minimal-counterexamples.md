@@ -1,6 +1,6 @@
 # Second out-neighborhoods and minimal counterexamples
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In a directed graph, a vertex \(v\) reaches its out-neighbors in one step and some further vertices in two steps. Seymour's second neighborhood conjecture asserts that in every finite oriented graph some vertex reaches at least as many new vertices in the second step as in the first. For tournaments the statement was posed by Dean and Latka and proved by Fisher; Havet and Thomassé gave a second proof by median orders. For general oriented graphs, Chen, Shen and Yuster proved that some vertex satisfies \(|N_2^+(v)|\ge\gamma|N_1^+(v)|\) with \(\gamma\approx0.657\), and Huang and Peng improved the constant [HP]; Kaneko and Locke settled the case of minimum out-degree at most \(6\), and Sadhukhan, Sandeep and Sen the case of minimum out-degree \(7\) [SSS]. Seacrest studied the same inequality for sets of vertices and for arc-weighted graphs [Sea19, Sea12], and Sullivan collected the related questions around the Caccetta–Häggkvist conjecture [Sul]. This course presents OpenAI's proof of the full conjecture [OpenAI-SN]:
 

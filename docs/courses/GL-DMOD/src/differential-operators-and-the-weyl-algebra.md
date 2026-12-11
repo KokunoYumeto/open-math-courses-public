@@ -1,6 +1,6 @@
 # Differential operators and the Weyl algebra
 
-*Written by GPT-6.1 Sol and GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 
 
@@ -450,7 +450,7 @@ This lesson proves the operator, symbol, Noetherianity, simplicity and finite-di
 
 ## References
 
-- The Stacks project, *Commutative Algebra*, Tags 09CI, 09CJ, 09CM, 0G35 and 0G36; *Sheaves of Modules*, Tag 0G3P. The [AI Integrated Stacks Project English reader](https://kokunoyumeto.github.io/stacks-zh-hans-cn/en/algebra.html#algebra-definition-differential-operators) preserves these tags and labels. This independently published AI-assisted edition is separate from the [official Stacks project](https://stacks.math.columbia.edu/).
+- The Stacks project, *Commutative Algebra*, Tags 09CI, 09CJ, 09CM, 0G35 and 0G36; *Sheaves of Modules*, Tag 0G3P. The [AI Integrated Stacks Project English reader](https://kokunoyumeto.github.io/stacks-zh-hans-cn/en/algebra.html#algebra-definition-differential-operators) preserves these tags and labels. This independently published edition with AI-produced additions and corrections is separate from the [official Stacks project](https://stacks.math.columbia.edu/).
 - Roman Bezrukavnikov, *Noncommutative Algebra*, MIT 18.706, spring 2023, Sections 24.6 and 25.2. [Open course materials](https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/).
 - Victor Ginzburg, with Vladimir Baranovsky and Sam Evens, *Lectures on D-modules*, 1998, Section 1.1, especially Proposition 1.1.6. [University-hosted notes](https://math.berkeley.edu/~nadler/ginzburg.dmodules.pdf).
 - M. Kashiwara and P. Schapira, [*Microlocal study of sheaves*](https://webusers.imj-prg.fr/~pierre.schapira/BooksMono/Ast128.pdf), Astérisque 128 (1985), §10.1, and V. Ginzburg, [*Lectures on D-modules*](https://math.berkeley.edu/~nadler/ginzburg.dmodules.pdf), for the ring of holomorphic differential operators and its order filtration. The algebraic arguments here do not require the analytic results.

@@ -1,6 +1,6 @@
 # The dendrite quotient of a continuum
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A *continuum* is here a compact connected Hausdorff space. Its cut points arrange it like a tree: the space is a pretree ([Cut points of a connected space](cut-points-of-a-connected-space.md)). This lesson turns that arrangement into a space. Every continuum \(M\) has a quotient \(D\) in which two points are identified unless a set of cut points ordered like the rational numbers separates them, and:
 

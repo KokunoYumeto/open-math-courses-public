@@ -1,6 +1,6 @@
 # Common tracial position and Jordan maps
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Two close II\(_1\) factors can be moved, after a change of representation, into a position in which one vector is the trace vector of both, and their common hyperfinite subfactor acts in the same way on the left and on the right. This *common tracial position* is a theorem of Cameron, Christensen, Sinclair, Smith, White and Wiggins [CCSSWW, Lemma 4.10], used here without proof (Proposition 1.2). In common position, the two modular conjugations \(J_M\) and \(J_N\) are close in norm, with an explicit constant (Lemma 2.2). The lesson ends with Herstein's lemma: a surjective Jordan homomorphism onto a factor is a homomorphism or an antihomomorphism (Lemma 3.1). The next lesson combines these facts with the boundary of the earlier lessons to build an isomorphism between close finite factors [OpenAI-289, Section 5].
 

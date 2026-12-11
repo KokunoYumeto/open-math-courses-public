@@ -51,7 +51,7 @@ txt(65,1090,r'$\dfrac{\mathcal{T}_{1,\theta}}{\mathcal{T}_{0,\theta}}\longrighta
     r'\mathcal{E}_b=c_\infty X_b^{-A}\mathcal{H}(2(1-\eta^2)/X_b)$',22)
 txt(40,1180,'Support bars show containment and radial order, not scale. The first-order midpoint refinement is proved in Y8.21.',11)
 txt(40,1210,'Source: OpenAI, pp.49–54, Lemma5.2; full proofs: N3.2 Y0–Y8. Original viscosity is retained in Y6.3. CC0 figure source.',11)
-fig.savefig(HERE/'global-coefficient-extension.svg',metadata={'Creator':'GPT-6 Astra (OpenAI)','Title':'Global coefficient moments and outer stress'})
+fig.savefig(HERE/'global-coefficient-extension.svg',metadata={'Creator':'GPT-6 Astra (OpenAI) at reasoning effort ultra','Title':'Global coefficient moments and outer stress'})
 fig.savefig(HERE/'global-coefficient-extension.png',dpi=100);plt.close(fig)
 p=HERE/'global-coefficient-extension.svg';t=p.read_text(encoding='utf8')
 assert 'width="1008pt" height="892.8pt"' in t

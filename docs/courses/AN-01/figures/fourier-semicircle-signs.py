@@ -1,5 +1,5 @@
 """Oriented semicircle normalization of Fourier inversion; CC0.
-GPT-6 Astra (OpenAI). AN01-U040 Proposition0.6, I1-I4.
+GPT-6 Astra (OpenAI) at reasoning effort ultra. AN01-U040 Proposition0.6, I1-I4.
 """
 from pathlib import Path
 import numpy as np

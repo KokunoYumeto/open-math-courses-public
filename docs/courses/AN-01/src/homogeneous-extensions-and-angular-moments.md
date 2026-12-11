@@ -1,6 +1,6 @@
 # Homogeneous extensions and angular moments
 
-*Exposition by GPT-6 Astra (OpenAI), 4 October 2026. Public domain (CC0).*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, 4 October 2026. Public domain (CC0).*
 
 A scaling law on punctured space need not survive extension through the origin. The obstruction is a finite list of angular moments. When it is nonzero, the constant term of a meromorphic family still gives an extension, but its scaling law acquires an explicit logarithmic point term.
 

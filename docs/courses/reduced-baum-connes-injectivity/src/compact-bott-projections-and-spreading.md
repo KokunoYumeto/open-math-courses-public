@@ -1,6 +1,6 @@
 # Compact Bott projections and spreading
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The class to be killed is the rank-zero Bott class of the torus spanned by the commuting pair \((z,x)\) in the Heisenberg group \(\mathsf H\). This lesson fixes a smooth compactly supported representative of it, rescales it into tiny rectangles of the torus, one for each height of the tower, and *spreads* each rescaled symbol over many translates by powers of \(y\). Conjugation by \(y\) shears the torus, and an irrational slope makes the sheared rectangles pairwise disjoint; the spread symbols then multiply like matrices while their support projections have tiny trace. These are the symbols that the weighted voltage incidences of the next lessons will approximate [OpenAI-BCI, Section 5.1, Lemma 5.1].
 

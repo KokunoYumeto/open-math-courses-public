@@ -1,6 +1,6 @@
 # Word maps on unit quaternions and degree
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The obstruction to a two-dimensional classifying space in this course is expressed through labels in the group \(H\) of unit quaternions. Later lessons need to solve systems of equations of the form "a word in unknown unit quaternions, with fixed coefficients, equals \(1\)", and to keep a solution inside a prescribed region while the coefficients move. The tool is the mapping degree. For a word map without coefficients, whose exponent sums form a matrix \(B\) with \(\det B\ne0\), Gerstenhaber and Rothaus computed the global degree on \(H^m\) as \(\det B\). This lesson proves the localized statement that the course needs [OpenAI-EG, Section 2]: on every open set invariant under simultaneous conjugation that contains the identity and has no solution on its boundary, the degree is nonzero. The proof counts solutions with an action of a cyclic group of prime order: the solutions in the maximal torus are fixed and the others come in orbits of \(p\) points.
 

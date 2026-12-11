@@ -1,6 +1,6 @@
 # Completely monotone interactions
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [Energy, density and the linear programming bound](energy-density-and-the-linear-programming-bound.md) shows how the triangular lattice \(A\) can be proved optimal for one Gaussian interaction \(e^{-\pi\alpha t}\) at a time. The interactions of interest are more general: inverse power laws \(t^{-s/2}\), sums of exponentials, and others. This lesson treats all interactions that are *completely monotone* functions of the squared distance, the class for which H. Cohn and A. Kumar conjectured the triangular lattice to be optimal [Cohn–Kumar]. The results:
 

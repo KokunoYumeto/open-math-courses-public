@@ -1,6 +1,6 @@
 # The Weyl reflection
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [*A theta expression for the coefficient sums*](a-theta-expression-for-the-coefficient-sums.md) wrote \(B_m(Z)\) as a Gaussian average of the theta average \(\mathcal T_m(l)\), and noted that \(\mathcal T_m(l)\) can be computed after applying the rational Weyl element \(w\). This lesson carries out that computation. At \(S\), \(w\) inverts the norm variable; a frequency of norm \(Q/(q_{\mathfrak d}^2q_{\mathfrak f}^2)\) then contributes at the reflected norm \(ZQ/(q_{\mathfrak d}^2q_{\mathfrak f}^2)\). At a row prime, \(w\) turns each Fourier mask into a short Gauss sum. At a prime dividing \(m\) exactly once the result is a first power of the sextic symbol, while a squarefree column prime contributes the power \(-4\) of the same pairing. By reciprocity the product of the two is the cube of the sextic symbol, a quadratic symbol, and the resulting bilinear form in row and column ideals is the object of the quadratic large sieve in Lesson 10.
 

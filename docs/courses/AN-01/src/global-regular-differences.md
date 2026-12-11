@@ -1,6 +1,6 @@
 # Global regular differences
 
-*Exposition, proofs and exercises: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Exposition, proofs and exercises: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 A local derivative-growth function need not extend to the whole real space. It does, however, have a global representative up to an analytic function near any chosen point. A Gaussian reconstruction gives this representative by restricting the Gaussian centers to a small ball. No derivative falls on that restriction. The part with centers outside the ball is analytic near the point.
 

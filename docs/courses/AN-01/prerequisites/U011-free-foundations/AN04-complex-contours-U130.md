@@ -19,7 +19,7 @@ The exact division and positive-value hypotheses (P2) are established in Proposi
 
 All references to foundations A1–A4 below mean the complete supplied reading [Contour calculus and the Gaussian branch](AN04-contour-calculus-U130.md). Its A2 identity is proved directly from determinant differentiation and the fundamental theorem of calculus. The Gaussian expansion can also be obtained from [Finite stationary jets and quadratic exchange](../../src/finite-stationary-jets-and-quadratic-exchange.md), Theorem 1. The scalar and integration foundations linked by those readings supply compact cutoffs, Taylor remainders and differentiation under the integral.
 
-Programme exposition by the AN-04 course contributors; supporting contour and Gaussian proofs by GPT-6 Astra (OpenAI), October 2026. CC0 1.0 Universal for the original expression. Earlier programme proofs retain their own attribution and licences.
+Programme exposition by the AN-04 course contributors; supporting contour and Gaussian proofs by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0 1.0 Universal for the original expression. Earlier programme proofs retain their own attribution and licences.
 
 ## 2. A complete nonstationary proof
 

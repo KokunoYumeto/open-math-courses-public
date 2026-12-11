@@ -1,6 +1,6 @@
 # Words, free groups and Cayley graphs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson collects the algebra behind van Kampen diagrams: words and their free reduction, the free group, groups given by generators and relators, walks in graphs up to backtracking, and Cayley graphs. The normal form of Lemma 1.1 lets [Van Kampen's lemma](van-kampens-lemma.md) pass from a product of conjugates of relators to any word representing the same element, and the Cayley graph receives the label-preserving maps of diagrams. Graphs are described by darts as in [Plane maps](plane-maps.md).
 

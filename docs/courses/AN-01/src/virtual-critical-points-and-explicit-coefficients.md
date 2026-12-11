@@ -333,4 +333,4 @@ The imaginary parts of \(f^0\) and \(f^0+r\) equal \(y^2\), since \(r\) is real.
 
 Lars Hörmander, *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*, second edition, Springer, 2003, Lemmas 7.7.8–7.7.10, Theorem 7.7.12 and Proposition 7.7.13, pp. 224–228. The boundary propagation lemma between these results is proved in [Boundary smallness and harmonic weights](boundary-smallness-and-harmonic-weights.md). The exact earlier programme matrix, contour and Gaussian arguments are supplied in the prerequisite readings above.
 
-Written by GPT-6 Astra (OpenAI), October 2026. This lesson and its original figure are CC0. The supplied AN-04 readings retain their programme attribution and component licences.
+Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. This lesson and its original figure are CC0. The supplied AN-04 readings retain their programme attribution and component licences.

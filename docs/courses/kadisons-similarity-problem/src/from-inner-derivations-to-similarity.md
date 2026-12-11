@@ -1,6 +1,6 @@
 # From inner derivations to similarity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Kirchberg proved that a C\*-algebra has the similarity property exactly when every derivation of it into the bounded operators, relative to any representation, is implemented [Kirchberg]. His argument needs much less than all derivations: a uniform bound for the completely bounded norms of the inner derivations \(x\mapsto tx-xt\) with \(t\) self-adjoint controls every conjugation \(x\mapsto e^{-t}xe^{t}\). Two analytic facts drive this. A three-lines estimate bounds the derivation by the logarithm of the norm of the conjugation, and an integral formula bounds the logarithm of the completely bounded norm of the conjugation by the completely bounded norm of the derivation. Paulsen's theorem brings an arbitrary similarity into this exponential form, and the finite cyclic set theorem of the previous lesson passes from conjugations to arbitrary bounded homomorphisms. As Pisier observed [Pisier-degree, Remark 4.7], the argument gives a polynomial bound: if the inner derivations of every representation satisfy \(\|\delta\|_{\rm cb}\le k\|\delta\|\), then every bounded unital homomorphism satisfies \(\|\pi\|_{\rm cb}\le\|\pi\|^{2k}\).
 

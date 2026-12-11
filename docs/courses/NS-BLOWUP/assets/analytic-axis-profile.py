@@ -53,7 +53,7 @@ txt(62,855,r'$\mathcal{R}_\nu(u_\nu,p_\nu)(0,t)\cdot e_z'
     r'=\sqrt{\nu}\,\tau^{-A-1}(2Aj_0\tau^{2h})>0$',22)
 txt(62,907,'This is the actual leading inner field. Later base coefficients and corrections treat its full residual.',13)
 txt(45,971,'Source: OpenAI, Section 4 and Appendix B. Complete derivation: N2.3 J0–J8. No numerical profile is depicted. CC0 figure.',11)
-fig.savefig(HERE/'analytic-axis-profile.svg',metadata={'Creator':'GPT-6 Astra (OpenAI)','Title':'Analytic axis solution and endpoint regions'})
+fig.savefig(HERE/'analytic-axis-profile.svg',metadata={'Creator':'GPT-6 Astra (OpenAI) at reasoning effort ultra','Title':'Analytic axis solution and endpoint regions'})
 fig.savefig(HERE/'analytic-axis-profile.png',dpi=100);plt.close(fig)
 p=HERE/'analytic-axis-profile.svg';t=p.read_text(encoding='utf8')
 assert 'width="1008pt" height="720pt"' in t

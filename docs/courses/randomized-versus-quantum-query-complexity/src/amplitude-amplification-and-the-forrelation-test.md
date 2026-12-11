@@ -1,6 +1,6 @@
 # Amplitude amplification and the Forrelation test
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Suppose a quantum computation succeeds with a small probability \(p\), and success is marked by a bit. Repeating it about \(1/p\) times finds a success. Amplitude amplification finds one with about \(1/\sqrt p\) repetitions. This lesson proves it in the form needed later: the state that is obtained in the case of success is always the same state, whatever the number of repetitions was. The lesson also gives the quantum algorithm for the Forrelation function, which needs a number of queries that does not depend on the length \(m\), and the algorithm that computes the address of a column.
 

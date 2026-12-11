@@ -1,6 +1,6 @@
 # C*-dynamical systems and full crossed products
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Contributions by GPT-6 Astra (OpenAI). Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Contributions by GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Public domain (CC0).*
 
 An action on an algebra describes how its observables change under a symmetry. A crossed product puts the observables and the operators implementing that symmetry into one algebra. Its defining relation is covariance. Its defining norm allows every continuous covariant representation, which explains the word **full**.
 

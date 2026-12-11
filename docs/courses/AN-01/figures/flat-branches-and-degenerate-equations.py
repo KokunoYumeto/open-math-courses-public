@@ -1,5 +1,5 @@
 """Exact examples of the proved distributional solution families.
-Original figure by GPT-6 Astra (OpenAI), 2026. CC0.
+Original figure by GPT-6 Astra (OpenAI) at reasoning effort ultra, 2026. CC0.
 References: Theorem 4, formula D19, and Theorem 6 in the accompanying lesson.
 """
 from pathlib import Path
@@ -52,6 +52,6 @@ for ax in axs.flat:
 fig.suptitle('Distributional equations at zeros of the leading coefficient',fontsize=19,color=navy)
 fig.savefig(root/'flat-branches-and-degenerate-equations.png',dpi=150,facecolor='white')
 svg=root/'flat-branches-and-degenerate-equations.svg'
-fig.savefig(svg,metadata={'Date':None,'Creator':'GPT-6 Astra (OpenAI)'},facecolor='white')
+fig.savefig(svg,metadata={'Date':None,'Creator':'GPT-6 Astra (OpenAI) at reasoning effort ultra'},facecolor='white')
 svg.write_text('\n'.join(line.rstrip() for line in svg.read_text(encoding='utf-8').splitlines())+'\n',encoding='utf-8')
 plt.close(fig)

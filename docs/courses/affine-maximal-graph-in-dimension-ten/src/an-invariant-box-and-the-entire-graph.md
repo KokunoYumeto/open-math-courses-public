@@ -1,6 +1,6 @@
 # An invariant box and the entire graph
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [A radial solution through the origin](a-radial-solution-through-the-origin.md) produced a solution of the radial system near \(r=0\). This lesson shows that in the dimension \(m=9\), that is for graphs in ten variables, the solution exists for all \(r>0\) with \(F,P>0\), and proves Theorem A of [The affine maximal equation](the-affine-maximal-equation.md), following OpenAI [OpenAI-AM, Section 4]. The danger is that \(P\) reaches \(0\) at a finite radius, as it does when \(m=1\) (Exercise 3.4 of [A radial solution through the origin](a-radial-solution-through-the-origin.md)). It is excluded by following three logarithmic derivatives, which satisfy an autonomous system and stay in a box whose upper corner comes from the singular profile \(r^{9/2}\).
 

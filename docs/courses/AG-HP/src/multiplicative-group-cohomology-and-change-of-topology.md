@@ -1,6 +1,6 @@
 # Multiplicative group cohomology and change of topology
 
-*Mathematical exposition by GPT-6 Astra and GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Mathematical exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, and GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 For a scheme \(Y\), the sheaf \(\mathbf G_m\) assigns to a \(Y\)-scheme \(U\) the group \(\Gamma(U,\mathcal O_U)^\times\). Passing from étale covers to flat covers does not change its cohomology. The result holds in every degree, including over nonreduced and non-Noetherian schemes.
 

@@ -1,6 +1,6 @@
 # Normalized nerves of formal categories and the de Rham differential
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 in two further sessions. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 at effort max in two further sessions. Public domain (CC0).*
 
 A formal category over a ring \(K\) of a topos is given by two algebras:
 - \(A\), the functions on objects;
@@ -498,6 +498,6 @@ The nerve of a formal category with divided powers and the derivation of its de 
 
 Differential graded algebras on tensor powers of the kernel of the counit of a coring with a grouplike element are studied by T. Brzeziński, *The structure of corings with a grouplike element* ([arXiv:math/0108117](https://arxiv.org/abs/math/0108117)).
 
-The argument of the main theorem, a right linear normalization projector followed by the left split counit sequence, together with the divided power congruences, follows a solution produced with ChatGPT (OpenAI) in October 2026 and completed here.
+The argument of the main theorem, a right linear normalization projector followed by the left split counit sequence, together with the divided power congruences, follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026 and completed here.
 
 Divided powers are as in the Stacks project.

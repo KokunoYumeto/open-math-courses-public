@@ -1,6 +1,6 @@
 # The major term and the theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 On a major arc \(\theta=h/k+\lambda/Y\), the phase \(e(\theta(bmn-ars-b+a))\) depends on the six variables through their residues modulo the small integer \(k\) and through a slowly varying factor. Characters modulo \(k\) separate the residues, and a Mellin transform separates the slowly varying factor, so the major sum \(\mathcal Q_Y^{\rm maj}\) of [*Cauchy's inequality and the determinant equation*](cauchys-inequality-and-the-determinant-equation.md) becomes an integral of products of Dirichlet polynomials. Here the twisted cancellation of \(\alpha\) is finally used. It does not suffice by itself, because the frequencies range over an interval of length comparable to \(X\), where the mean square of the other polynomial is large. One group prime is therefore isolated from the marking product: where its polynomial is small, a mean value bound suffices, and where it is large, the frequencies are so sparse that the polynomial of \(\beta\) has small energy there. The lesson ends with the proof of Theorems 2.2 and 2.3 of [*The marked Type II estimate*](the-marked-type-ii-estimate.md).
 

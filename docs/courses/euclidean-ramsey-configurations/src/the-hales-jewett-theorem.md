@@ -1,6 +1,6 @@
 # The Hales–Jewett theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The sufficiency proof of the classification in this course colours words and looks for a monochromatic *combinatorial line*. The existence of such a line, for every number of colours, is the theorem of Hales and Jewett [HJ]. This lesson proves it by the colour-focusing argument; Shelah later found a proof with primitive recursive bounds [Shelah]. Only the existence of the length is used in [The path criterion](the-path-criterion.md).
 

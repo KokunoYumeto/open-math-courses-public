@@ -1,6 +1,6 @@
 # Walsh norms and moment lifts
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson collects the tools for the decay theorem of [Type, cotype and K-convexity](type-cotype-and-k-convexity.md) (Theorem 2.3 there). Walsh norms of an operator are nonincreasing in the dimension, invariant under amplification, and decay like \(2^{-n/2}\) for each fixed finite-rank operator (Lemma 1.1). Cotype of a fixed length passes to finite \(L_2\) sums (Section 2). Kahane's inequality, in the form \(\|S\|_{L_2}\le24\|S\|_{L_1}\) for Rademacher sums, is proved with a stopping time (Lemma 2.1). Together with a quotient-duality principle it gives *moment lifts*: bounded families indexed by signs whose first moments are prescribed vectors (Lemma 3.2).
 

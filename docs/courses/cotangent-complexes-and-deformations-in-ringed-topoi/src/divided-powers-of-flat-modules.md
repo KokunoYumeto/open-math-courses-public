@@ -1,6 +1,6 @@
 # Divided powers of flat modules
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 in two further sessions. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 at effort max in two further sessions. Public domain (CC0).*
 
 The graded pieces of the divided power algebra of a flat module are flat. This lesson proves this for rings in the usual sense, through Lazard's theorem. It deduces that the graded pieces of the divided power envelope of a weakly regular ideal are flat over the quotient ring after tensoring with \(\mathbb Q\). They are flat without tensoring wherever the comparison map \(c\) is an isomorphism. The lesson proves:
 
@@ -66,4 +66,4 @@ Flatness over \(B\) does not give flatness over \(A\): Proposition 6.1 of the le
 
 ## Sources
 
-Divided power algebras and the bases of Lemma 1.1 are due to Roby and to Berthelot, in his work on crystalline cohomology. Lazard's theorem is taken from the Stacks project, cited above. The main argument follows a solution produced with ChatGPT (OpenAI) in October 2026 and completed here.
+Divided power algebras and the bases of Lemma 1.1 are due to Roby and to Berthelot, in his work on crystalline cohomology. Lazard's theorem is taken from the Stacks project, cited above. The main argument follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026 and completed here.

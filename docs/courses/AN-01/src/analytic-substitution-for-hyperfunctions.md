@@ -1,6 +1,6 @@
 # Analytic substitution for hyperfunctions
 
-*Original exposition and proofs: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Original exposition and proofs: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 A hyperfunction can be composed with a real analytic map when none of its singular covectors is killed by the transpose derivative. The construction must respect the relations between holomorphic sides: composing an arbitrary list of sides would otherwise depend on the list. We prove the construction, its precise wavefront bound, and its agreement with both distributional pullback and the earlier coordinate-change formula. In particular, the absolute inverse Jacobian in that formula is retained.
 

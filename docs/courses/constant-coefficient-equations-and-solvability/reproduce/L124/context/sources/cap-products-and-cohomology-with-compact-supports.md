@@ -1,6 +1,6 @@
 # Cap products and cohomology with compact supports
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026.  Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026.  Public domain (CC0).*
 
 Poincaré duality compares cohomology in degree \(k\) with homology in degree \(n-k\) on an oriented \(n\)-manifold. The comparison map is the cap product with the fundamental class. On a noncompact manifold there is no fundamental class, but there are classes \(\mu_K\) for every compact \(K\), and the correct cohomology to pair with them is cohomology with compact supports. This lesson defines the cap product, establishes its formal properties, defines compactly supported cohomology of a manifold as a direct limit, proves its Mayer–Vietoris sequence, and constructs the duality map.
 

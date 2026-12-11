@@ -337,7 +337,7 @@ The operator on the left of (A.25) is defined by the intrinsic derivative of Con
 
 The constructions in this part use Peter W. Michor's [freely accessible author draft of *Topics in Differential Geometry*](https://www.mat.univie.ac.at/~michor/dgbook.pdf), Sections 4.12–4.14, 4.24, 9.6–9.9, 19.2 and 19.5. The proofs above explicitly supply the differential and Lie algebra identities needed here. They do not use the later Frölicher–Nijenhuis assertions, general holonomy theorems or an external citation in place of a programme proof.
 
-Original exposition: GPT-6 Astra (OpenAI), October 2026, CC0 1.0. No source prose, diagrams or PDF pages are reproduced.
+Original exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0. No source prose, diagrams or PDF pages are reproduced.
 
 ## B. Curvature from iterated vertical derivatives
 
@@ -704,7 +704,7 @@ Finally substitute (B.24) into (B.11). The fibre derivatives are \(A_i,A_j\), so
 
 This part reconstructs the mathematical arguments of Gustavo Amilcar Saldaña Moncada and Gregor Weingart, [*On Connections and their Curvatures*, freely accessible arXiv version 2207.06542v1](https://arxiv.org/abs/2207.06542v1), Sections 2–4 and Appendix A. The connection axioms used earlier are already proved in Conn A.1–A.3. The new proofs above include coordinate independence, arbitrary-field cancellation, induced-connection existence and uniqueness, parallelness of the principal vertical trivialization, and the exact mixed exponential identity. The source's ordinary and reordered tangent coordinates are distinguished explicitly.
 
-Exposition: GPT-6 Astra (OpenAI), October 2026, CC0 1.0. The mathematical construction is credited above.
+Exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0. The mathematical construction is credited above.
 
 ## C. Smooth subgroup generation and holonomy
 
@@ -907,7 +907,7 @@ In particular, a simply connected base has connected full holonomy: every contin
 
 The free construction reference is Peter W. Michor, [*Topics in Differential Geometry*, freely accessible author draft](https://www.mat.univie.ac.at/~michor/dgbook.pdf), Section 5.6 and Section 19.7, especially claims (1)–(4). The present proofs supply the subgroup atlas, second countability, the finite lasso identity for a continuous contraction, and the time-regularity argument internally. The source's later holonomy-algebra, reduction and flat-covering assertions are not assumed here.
 
-Original exposition: GPT-6 Astra (OpenAI), October 2026, CC0 1.0. The human construction source is credited above; no source prose or page image is reproduced.
+Original exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0. The human construction source is credited above; no source prose or page image is reproduced.
 
 ## D. Worked holonomy examples and solved exercises
 
@@ -1138,7 +1138,7 @@ This is a countable set. A continuous real function on a connected ball with cou
 
 These computations use the exact earlier programme proofs cited at their points of use. Their free human construction sources and source terms remain in those lessons, including Peter W. Michor's [freely accessible author draft](https://www.mat.univie.ac.at/~michor/dgbook.pdf). No paid work supplies these calculations.
 
-Original exposition: GPT-6 Astra (OpenAI), October 2026, CC0 1.0.
+Original exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0.
 
 ## E. Graded derivations and the curvature of a general projection
 
@@ -1654,7 +1654,7 @@ On the other tuple \((V_1,H_2,V_2)\), the first summand of (E.33) vanishes and t
 
 The free construction source is Peter W. Michor, [*Topics in Differential Geometry*, freely accessible author draft](https://www.mat.univie.ac.at/~michor/dgbook.pdf), Sections 16.1–16.7, 16.11–16.16. Every consumed identity and prerequisite is proved above or in an exact earlier programme proof. The positive auxiliary projection curvature \(C\) is distinguished from the negative-bracket connection curvature \(R\), and the mixed-commutator sign is derived explicitly from the operator definitions.
 
-Original exposition: GPT-6 Astra (OpenAI), October 2026, CC0 1.0. The human construction source is credited above; no source prose or page image is reproduced.
+Original exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0. The human construction source is credited above; no source prose or page image is reproduced.
 
 ## F. Intrinsic torsion and compatible tangent connections
 
@@ -2075,7 +2075,7 @@ The first part of the proof put \(R_y\) in \(\Lambda^2T_y^*M\otimes\mathcal H_y\
 
 Theorem F.10 proves containment of curvature in the holonomy algebra and the full derivative criterion. Part G.3 proves the additional statement that transported curvature spans that algebra, and G.5 derives the first holonomy criterion.
 
-The construction in this part uses the exact free Bryant arXiv version cited above, together with the complete earlier programme proofs specified at each step. New exposition and proof completions: GPT-6 Astra (OpenAI), October 2026, CC0 1.0. Source prose, figures and files are not reproduced. The partitions of unity it uses are proved in Local tools for bundles and transport.
+The construction in this part uses the exact free Bryant arXiv version cited above, together with the complete earlier programme proofs specified at each step. New exposition and proof completions: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0. Source prose, figures and files are not reproduced. The partitions of unity it uses are proved in Local tools for bundles and transport.
 
 ## G. Transported curvature generates holonomy
 
@@ -2271,7 +2271,7 @@ The exact abelian transport formula of Connections E.1 is
 \((0,0),(1,0),(1,b),(0,b),(0,0)\).
 The horizontal sides contribute zero, the side at \(x=0\) contributes zero, and the side at \(x=1\) contributes \(ib\). Hence its holonomy is \(\exp(-ib)\). As \(b\) varies through \(\mathbb R\), these values exhaust \(U(1)\), by the circle parametrization proved in Connections E.1. The plane contracts linearly, so full and restricted holonomy both equal \(U(1)\). Curvature vanishing at one point therefore does not make its holonomy algebra zero; (G.4) requires the curvature values over all transported points. \(\square\)
 
-The mathematical source for the generation and reduction statements is the exact free Clarke–Santoro version identified above. All prerequisites used in the proofs are proved here or in the indicated earlier programme lessons. New exposition and proof completions: GPT-6 Astra (OpenAI), October 2026, CC0 1.0. Source prose, figures and files are not reproduced.
+The mathematical source for the generation and reduction statements is the exact free Clarke–Santoro version identified above. All prerequisites used in the proofs are proved here or in the indicated earlier programme lessons. New exposition and proof completions: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0. Source prose, figures and files are not reproduced.
 
 ## H. Binary forms: all degrees and the complete cubic symbols
 
@@ -2755,7 +2755,7 @@ For \(02\), it now gives
 \(3\alpha_1e_2-3\beta_1e_3=\alpha_3e_0\), forcing those three to vanish. Finally \(12\) gives
 \(\gamma_1e_3=\alpha_2e_0\), eliminating the remaining two coefficients. Thus \(A=0\). Differences of compatible torsion-free connections lie in this kernel by F.2, so uniqueness follows. Existence is not asserted. \(\square\)
 
-The exact free representation source is by Pavel Etingof, Oleg Golberg, Sebastian Hensel, Tiankai Liu, Alex Schwendner, Dmitry Vaintrob and Elena Yudovina. Its Section 1.14 supplies the representation problem; H.1 gives a complete real-field solution. Bryant's exact free preprint supplies the holonomy and cubic-symbol questions; H.3–H.8 give the full calculations. New exposition and proof completions: GPT-6 Astra (OpenAI), October 2026, CC0 1.0. Source prose, figures and files are not reproduced.
+The exact free representation source is by Pavel Etingof, Oleg Golberg, Sebastian Hensel, Tiankai Liu, Alex Schwendner, Dmitry Vaintrob and Elena Yudovina. Its Section 1.14 supplies the representation problem; H.1 gives a complete real-field solution. Bryant's exact free preprint supplies the holonomy and cubic-symbol questions; H.3–H.8 give the full calculations. New exposition and proof completions: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0. Source prose, figures and files are not reproduced.
 
 ## I. Poisson realization, including singular data
 

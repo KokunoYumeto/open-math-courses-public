@@ -54,8 +54,8 @@ def main():
     axes[1].set_xticks([-1,0,1])
     fig.subplots_adjust(left=.065,right=.985,bottom=.13,top=.87,wspace=.26)
     out=HERE/'figures';out.mkdir(exist_ok=True)
-    fig.savefig(out/'separated-kernel-and-convex-lens.png',metadata={'Software':'Matplotlib; GPT-6.1 Sol (OpenAI)'})
-    svg=out/'separated-kernel-and-convex-lens.svg';fig.savefig(svg,metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI); Matplotlib'})
+    fig.savefig(out/'separated-kernel-and-convex-lens.png',metadata={'Software':'Matplotlib; GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra'})
+    svg=out/'separated-kernel-and-convex-lens.svg';fig.savefig(svg,metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; Matplotlib'})
     svg.write_text('\n'.join(line.rstrip() for line in svg.read_text(encoding='utf-8').splitlines())+'\n',encoding='utf-8')
     plt.close(fig)
 

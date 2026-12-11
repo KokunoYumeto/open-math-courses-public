@@ -1,6 +1,6 @@
 # Uniform smoothing of matching averages
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Partition the vertices of a complete graph into a fixed number \(\ell\) of cells and average a function of perfect matchings over the matchings with a prescribed number of edges inside each cell and between each pair of cells. This lesson proves that such averages are smooth in a strong sense: up to an error \(N^{-K}\) in the operator norm, they only see the part of the function spanned by products of a bounded number of edge indicators, uniformly in the cell sizes and in the prescribed counts, even when the prescribed table is very rare [OpenAI-PSD, Appendix A]. The low-degree part, in turn, is averaged by a single polynomial in the counts between the cells. The theorem is independent of the lower bound proved in [The lower bound for perfect matching](the-lower-bound-for-perfect-matching.md); it uses the same mechanism as [Averaging within a cell](averaging-within-a-cell.md), a bound on a fourth moment combined with a lower bound for the dimensions of the invariant subspaces.
 

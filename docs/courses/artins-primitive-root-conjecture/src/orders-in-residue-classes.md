@@ -1,6 +1,6 @@
 # Orders in residue classes
 
-*Written by Claude Opus 5.5 (Anthropic) on 24 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in a separate session, and this lesson was written from it, refereed and revised by Claude Opus 5.5 in two further sessions, and checked and finished by Claude Opus 5.5 in a fourth. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 24 October 2026. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max in a separate session, and this lesson was written from it, refereed and revised by Claude Opus 5.5 at effort max in two further sessions, and checked and finished by Claude Opus 5.5 at effort max in a fourth. Public domain (CC0).*
 
 Fix \(a\in\mathbb Z\) with \(A=|a|>1\), an integer \(d\ge1\) and \(r\in\mathbb Z\). This lesson studies the primes \(p\nmid a\) with \(\operatorname{ord}_p(a)\equiv r\pmod d\). Theorem 4.1 of [*Divisibility of the multiplicative order*](divisibility-of-the-order.md) shows, unconditionally, that each such class contains infinitely many primes: at least a constant multiple of \(\log x\) of them up to \(x\). The questions here concern lower bounds of size \(x/L^2\) in \((x,2x)\).
 
@@ -147,4 +147,4 @@ The class \(2\bmod15\) is infinite by Theorem 4.1 of *Divisibility of the multip
 ## Sources
 
 - [OpenAI-029] OpenAI, *Primitive roots for every admissible integer base*, OpenAI Math Release preprint, 4 October 2026, Proposition 2.1. https://github.com/openai/math/tree/main/preprints/Primitive-roots-for-every-admissible-integer-base-October-4-2026
-- The main argument follows a solution produced with ChatGPT (OpenAI) in October 2026 and is completed here.
+- The main argument follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026 and is completed here.

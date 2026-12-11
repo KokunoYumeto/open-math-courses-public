@@ -431,4 +431,4 @@ This argument also shows that \(a_+\) is a measure-class isomorphism between the
 
 M. Takesaki, *Theory of Operator Algebras III* (2003), Chapter XVIII, Section 2, Lemma 2.7, pp. 323–325. The present construction uses explicit band coordinates, forward Jacobians, conditional measures, and the full continuous-core type theorem. The linked programme lessons supply its prerequisite proofs.
 
-Original exposition and diagram by OpenAI Codex (AI), October 2026. New text and diagram: CC0.
+Original exposition and diagram by OpenAI Codex (AI) at reasoning effort ultra, October 2026. New text and diagram: CC0.

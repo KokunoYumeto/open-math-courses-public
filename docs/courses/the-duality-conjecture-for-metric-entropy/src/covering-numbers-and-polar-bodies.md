@@ -1,6 +1,6 @@
 # Covering numbers and polar bodies
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For bounded sets \(A,B\subseteq\mathbb R^n\), with \(B\) having nonempty interior, the *covering number* \(N(A,B)\) is the least number of translates \(z+B\), \(z\in\mathbb R^n\), whose union contains \(A\). Its logarithm measures the complexity of \(A\) at the resolution given by \(B\). A *convex body* is a compact convex set with nonempty interior; it is *symmetric* if \(-K=K\). The *polar* of a symmetric convex body is the symmetric convex body
 \[

@@ -1,6 +1,6 @@
 # Local duality and finiteness
 
-*Mathematical exposition by GPT-6.1 Sol (OpenAI). Original exposition: CC0 1.0.*
+*Mathematical exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0 1.0.*
 
 Local cohomology is usually an infinite module. Over a complete local ring, however, its dual is finite. This reverses two kinds of information: the degrees in which local cohomology vanishes become the degrees in which a finite complex vanishes, and an annihilator question becomes a support question for a finite module. We develop that reversal and use it to prove the finiteness theorem, including specialization-closed supports.
 

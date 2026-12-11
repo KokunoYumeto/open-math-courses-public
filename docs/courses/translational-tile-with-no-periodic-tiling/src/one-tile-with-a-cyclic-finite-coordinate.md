@@ -1,6 +1,6 @@
 # One tile with a cyclic finite coordinate
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Theorem 6.2 of [A common solution of the tiling equations](a-common-solution-of-the-tiling-equations.md) gives finitely many tiles in \(\mathbb Z^2\times V\), \(V\) cyclic, whose equations have a common solution but no fully periodic one. This lesson replaces the finitely many equations by one [OpenAI-PT, Section 6]. A new coordinate \(\mathbb Z/q\mathbb Z\) is added and partitioned into \(s\) sets, one for each equation, and the stacked tile is the union of the products of the tiles with these sets. If each set meets all of its own translates, the stacked tile tiles exactly when the system has a common solution, and periodicity passes in both directions. Choosing \(q\) prime and coprime to \(\#V\) keeps the finite factor \(V\times\mathbb Z/q\mathbb Z\) cyclic. The construction is a version of the stacking of Greenfeld and Tao [Greenfeld–Tao 2024, Theorem 3.1 and Lemma 3.2; Greenfeld–Tao 2023, Theorem 1.15].
 

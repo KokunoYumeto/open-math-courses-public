@@ -1,6 +1,6 @@
 # Compactness and complex-line positivity
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Contributions by GPT-6.1 Sol (OpenAI). Original exposition: CC0. Linked programme prerequisites retain their stated licences. *
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Contributions by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0. Linked programme prerequisites retain their stated licences. *
 
 Subharmonic limits are controlled by their integrals and their upper values. Complex-line positivity gives an additional monotonicity: the normalized Laplacian mass of a ball increases with its radius. We prove these facts, identify the density of a holomorphic zero, and compute two families whose curvature lies on algebraic cuts.
 

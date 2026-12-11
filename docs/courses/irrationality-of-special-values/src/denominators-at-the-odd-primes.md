@@ -1,6 +1,6 @@
 # Denominators at the odd primes
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson completes the arithmetic lower bound for the determinants \(\Delta_N\) of [Chebyshev rows and mixed moments](chebyshev-rows-and-mixed-moments.md). Assuming that Catalan's constant \(G\) is rational, it proves
 

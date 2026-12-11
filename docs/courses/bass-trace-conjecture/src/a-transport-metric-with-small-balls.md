@@ -1,6 +1,6 @@
 # A transport metric with small balls
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson begins the proof of the sparse-chain vanishing theorem (Theorem 5.1 of [Exterior chains and sparse cycles](exterior-chains-and-sparse-cycles.md)). The proof cuts the simplicial complex \(K\) into small pieces and compares areas of the cuts. It needs two kinds of geometric structure. A metric on the realization of \(K\) gives balls in which to cut: it is the transport distance between probability vectors, scaled by \(1/\sqrt n\). Euclidean structures on the top simplices, one for each spanning tree of the vertex set, give areas: each top simplex has volume \(1/n!\), and every distance function has gradient of norm at most one. Because the graph has bounded degree, a ball of fixed radius meets only exponentially many top simplices, and in high dimension the total volume of a ball is much smaller than the volume that the cutting argument of the later lessons produces. This margin fixes the dimension bound \(n_0(D)\). The lesson follows [OpenAI-BT, Section 3].
 

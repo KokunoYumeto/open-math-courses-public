@@ -1,6 +1,6 @@
 # Singular inputs and zero covectors in hyperfunction kernels
 
-*Original exposition and proofs: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Original exposition and proofs: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 A kernel can carry a singularity at its output even when the input contributes no nonzero covector. When two kernels meet, their common covector can also be zero. We retain these cases while constructing kernel action and contraction for hyperfunctions. Proper addition then gives convolution, including unbounded supports and a direct proof of associativity.
 

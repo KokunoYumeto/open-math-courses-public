@@ -1,6 +1,6 @@
 # Plurisubharmonic potentials
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 On an open subset of \(\mathbf C^n\), a real function \(\varphi\) determines the two-form \(dd^c\varphi\). When \(\varphi\) is plurisubharmonic, the form \(dd^c(|z|^2+\varphi)\) is symplectic, and the balls of the next lesson are found in such forms. This lesson proves the facts about these potentials that the course uses: their behaviour under holomorphic maps and on complex lines (Lemmas 3.1 to 3.3), the potentials \(|f|^2\) and \(\log|f|^2\) of holomorphic maps (Lemma 3.5), a smooth maximum (Lemma 3.7), and radial potentials (Lemma 3.9). The conventions follow [OpenAI-SB, Section 2]. Forms, pullbacks and exterior derivatives are those of [Forms, flows and Moser's method](forms-flows-and-moser-s-method.md).
 

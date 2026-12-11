@@ -1,6 +1,6 @@
 # Compression by partitions
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The matrix of [Covering numbers and polar bodies](covering-numbers-and-polar-bodies.md) needs columns all of whose signed combinations of \(\ell^1\)-norm at most \(1\) can be approximated, in the maximum norm over the rows, by a short list of functions. This lesson constructs such columns from finitely many partitions of the row set [OpenAI-E, Section 3]. Each column is a function of a graph distance to a centre, decreasing logarithmically with the distance. The point is that the length of the approximation list depends on the number of classes of the partitions, not on the number of rows: in an approximant, every centre is replaced by a *label*, the class of a pivot point in one of the partitions. Replacing a point by its label moves it by at most one step in the graph, which enlarges distances from \(j\) to at most \(3j+2\), and the logarithmic profile makes the cost of this enlargement small.
 

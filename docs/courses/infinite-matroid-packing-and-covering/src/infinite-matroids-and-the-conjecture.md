@@ -1,6 +1,6 @@
 # Infinite matroids and the packing/covering conjecture
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. General duality, restriction, contraction, spanning and intersection-equivalence proofs added by GPT-6 Astra (OpenAI), October 2026. The universal Packing and Covering equivalences were added by GPT-6 Astra (OpenAI), October 2026. Self-checked by the respective writing AIs. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. General duality, restriction, contraction, spanning and intersection-equivalence proofs added by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. The universal Packing and Covering equivalences were added by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Self-checked by the respective writing AIs. Public domain (CC0).*
 
 A matroid abstracts linear independence. On an infinite ground set, the right axioms were found by Bruhn, Diestel, Kriesell, Pendavingh and Wollan [BDKPW]: besides the finite exchange property, independent sets must extend to maximal ones inside every subset. With these axioms, restriction, contraction and duality behave as for finite matroids. Bowler and Carmesin [BC] formulated an infinite version of the matroid packing/covering theorem and showed that it is equivalent to the infinite matroid intersection conjecture, a longstanding conjecture going back to Nash-Williams. This course proves:
 

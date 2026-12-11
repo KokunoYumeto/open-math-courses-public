@@ -1,6 +1,6 @@
 # Electrical flows and a weighted projection
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Both constructions of the upper bound produce random vectors that are close to the space \(V\) of normalized gradients of [Weighted moments and sampling](weighted-moments-and-sampling.md) and then project them onto \(V\). For the size bound \(\|F\|_\infty\le K\) to survive, the projection must have small absolute row sums. This lesson proves that, for every weighting of the pairs, a suitable reweighting gives an orthogonal projection onto \(V\) whose absolute row sums are at most \(4\log(2n)\) (Lemma 2.1) [OpenAI-LP, Section 4]. The key input is a bound for electrical flows due to Gurel-Gurevich, Nachmias and Sachdeva [GGNS], which improved an earlier bound \(O(\log^2n)\) of Schild, Rao and Srivastava [SRS]; we prove it by their heat-kernel and entropy method (Lemma 1.3).
 

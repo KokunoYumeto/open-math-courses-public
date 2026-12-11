@@ -1,6 +1,6 @@
 # Truncated operators and stable scattering amplitudes
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 
 **Working question: Does local agreement of truncated forces imply agreement of far-field amplitudes?** The phase \(\varepsilon\log(1+t)\) tends to zero for each fixed time as \(\varepsilon\to0\), but can equal \(\pi\) at an exponentially large time. This simple calculation shows why local coefficient convergence cannot replace uniform resolvent, radiation and amplitude estimates. A growing cutoff must preserve the constants used at infinity.

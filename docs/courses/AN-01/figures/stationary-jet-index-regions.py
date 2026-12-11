@@ -1,5 +1,5 @@
 """Exact finite index sets in F15/F25 and F37, not a numerical proof.
-Original diagram by GPT-6 Astra (OpenAI), CC0.
+Original diagram by GPT-6 Astra (OpenAI) at reasoning effort ultra, CC0.
 Run with Python, NumPy and Matplotlib; outputs are beside this source.
 """
 from pathlib import Path

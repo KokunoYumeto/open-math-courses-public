@@ -1,6 +1,6 @@
 # Descent along proper surjective morphisms
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A singular variety \(X\) is the image of its resolution \(R(X)\), which is smooth. To build a finite étale cover of \(X\) from one of \(R(X)\), we need to know when a cover of \(R(X)\) comes from \(X\). The answer is descent: a cover of \(R(X)\) together with an identification of its two pull-backs to \(R(X)\times_XR(X)\), satisfying a cocycle condition, comes from a unique cover of \(X\). This lesson proves this for every proper surjective morphism of noetherian schemes, and the analogous, easier, statement for covering spaces.
 

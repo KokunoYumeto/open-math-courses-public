@@ -1,6 +1,6 @@
 # Splitting positive semidefinite matrices
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Two positive semidefinite matrices \(A_1,A_2\) have \(\langle A_1,A_2\rangle=0\) exactly when \(A_1A_2=0\), that is, when their ranges are orthogonal (Lemma 1.1(2) of [PSD factorizations and semidefinite lifts](psd-factorizations-and-semidefinite-lifts.md)). Then the whole space splits orthogonally into a part that carries \(A_1\) and a part that carries \(A_2\). This lesson proves a quantitative version for any finite family: if the pairwise overlaps \(\langle A_z,A_{z'}\rangle\) are small, the space splits orthogonally into summands, one for each matrix, such that every matrix is small on the summands of the others. The bound depends on the number of matrices but not on the dimension [OpenAI-PSD, Section 3]. In [Fourier smoothing of matrix squares](fourier-smoothing-of-matrix-squares.md) the lemma is applied to Gram matrices of Fourier coefficients.
 

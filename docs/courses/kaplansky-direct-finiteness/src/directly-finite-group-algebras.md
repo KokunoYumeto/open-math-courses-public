@@ -1,6 +1,6 @@
 # Directly finite group algebras
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 If a square matrix has a right inverse, that inverse is also a left inverse. A group algebra \(K[G]\) is usually infinite-dimensional, but each of its elements is a finite sum. Kaplansky asked whether this finiteness suffices: does \(ab=1\) imply \(ba=1\) for all \(a,b\in K[G]\)? The answer is yes over every field of characteristic zero, and over every field for large classes of groups. In 2026 OpenAI showed that the answer is no in general: there are a finite field \(K\) of characteristic two, a finitely presented group \(G\) and \(a,b\in K[G]\) with \(ab=1\) and \(ba\ne1\) [OpenAI-DF2]. The same group is not sofic, and it carries a cellular automaton that is injective but not surjective. This course proves these statements. This lesson sets up the question and proves the classical positive results.
 

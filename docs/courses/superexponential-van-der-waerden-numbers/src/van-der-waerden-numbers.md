@@ -1,6 +1,6 @@
 # Van der Waerden numbers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Van der Waerden proved in 1927 that for all positive integers \(r\) and \(k\) there is a least integer \(W_r(k)\) such that every colouring of \(\{1,\dots,W_r(k)\}\) with \(r\) colours contains a monochromatic arithmetic progression of length \(k\). How fast \(W_r(k)\) grows is one of the oldest quantitative questions of Ramsey theory. For two colours, Erdős asked whether \(W_2(k)^{1/k}\to\infty\) [Erd]. Lower bounds came from Erdős and Rado, Schmidt, Berlekamp's algebraic construction, and the local lemma of Erdős and Lovász [EL]; Szabó, Kozik and Shabanov, and Hunter sharpened the exponential bounds. Fox and Hunter proved super-exponential growth for three colours [FH], and Campos, Fox and Schildkraut proved \(W_2(k)\ge(1-o(1))k2^{k-1}\) [CFS]. This course presents OpenAI's answer to Erdős's question, for every number of colours at once [OpenAI-vdW]:
 

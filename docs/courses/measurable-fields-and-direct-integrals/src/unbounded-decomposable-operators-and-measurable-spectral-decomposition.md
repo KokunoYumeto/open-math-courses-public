@@ -1,6 +1,6 @@
 # Unbounded decomposable operators and measurable spectral decomposition
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The lesson Decomposable operators and the diagonal algebra shows that a bounded operator on a direct integral \(\int^\oplus H(\gamma)\,d\mu(\gamma)\) commutes with every diagonal operator exactly when it acts fibre by fibre. This lesson extends that result to unbounded operators and proves two consequences that reduction theory uses constantly.
 

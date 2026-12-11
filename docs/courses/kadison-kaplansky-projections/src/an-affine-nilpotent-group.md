@@ -1,6 +1,6 @@
 # An affine nilpotent group
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The voltages of the cover lie in a torsion-free nilpotent group \(F\) built from an affine group \(E\): the semidirect product of the affine functions on the strictly upper triangular matrices by the unitriangular group acting through \(x\mapsto b(1+x)-1\). The constants form the center of \(E\), and the quotient \(\bar E\) carries a real-valued cocycle. Fourier transformation in the central coordinate decomposes the regular representation of \(F\) into a field of *twisted* representations of \(\bar E_{\mathbb Z}\times\bar E_{\mathbb Z}\), indexed by a point \(t\) of the circle. The later lessons build projections of small trace in these fibers. This lesson sets up the group, its grading and Haar measure, the deck group, and the fiber decomposition [OpenAI-KK, Sections 8.2 and 8.3].
 

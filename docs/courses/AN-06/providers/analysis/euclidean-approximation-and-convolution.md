@@ -1,6 +1,6 @@
 # Approximation, convolution and integer Sobolev density
 
-*Written by GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 The rough-coefficient arguments need norm approximation, translation continuity, convolution bounds and actual compact smooth cores. This reading proves these facts with their exact endpoints. The freely accessible comparison is Terence Tao's [Lecture notes 2, Theorem 6.4 and the approximate-identity discussion in Theorem 6.8 and Problem 6.9, printed pages 16–18](https://www.math.ucla.edu/~tao/247a.1.06f/notes2.pdf). The proofs below do not use an interpolation theorem or cite a density assertion in place of proving it. Norm approximation is asserted for $1\le p<\infty$; the uniform statement for continuous functions is separate.
 

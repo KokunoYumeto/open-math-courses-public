@@ -1,6 +1,6 @@
 # Direction spaces and compatible holes
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The pairing of [Polynomial pairings on punctured spaces](polynomial-pairings-on-punctured-spaces.md) needs a family of full affine lines in \(Q^n\) that avoids a set \(O\) of holes, covers every other point exactly \(D=\ell+1\) times, and has incidence girth at least \(12\). Partitions of the space into parallel lines give regularity easily, but every partition has lines through the holes, and simply deleting them lowers the degree of other points as well. The construction instead arranges the lines through each hole in planar bundles: inside a plane through the hole, the \(q\) lines through the hole in all directions but one can be traded for the \(q-1\) parallel lines of the remaining direction that miss the hole. This trade removes the hole and changes no other degree. This lesson fixes the parameters and the direction spaces, describes the trade, and chooses the holes so that the trades are compatible. The next two lessons choose the remaining lines and prove the girth bound.
 

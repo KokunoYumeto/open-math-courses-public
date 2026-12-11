@@ -201,7 +201,7 @@ plt.close(fig)
 
 metadata = {
     "title":"Equal normal degrees: no envelope catch-up, a nonzero Q-image, and a flat coefficient",
-    "creator":"GPT-6.1 Sol (OpenAI)","reasoning_effort":"ultra","license":"CC0",
+    "creator":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra","reasoning_effort":"ultra","license":"CC0",
     "original_research_figure":True,"render_source":"render_and_validate.py",
     "proof_locators":["HQ14--HQ25","HQ28","Exercise3"],
     "human_comparison":"Hörmander II, unnumbered extension after Theorem13.6.1, printed202/PDF208",

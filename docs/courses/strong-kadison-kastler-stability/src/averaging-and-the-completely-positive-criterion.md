@@ -1,6 +1,6 @@
 # Averaging and the completely positive criterion
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Several steps of the proof of strong Kadison–Kastler stability do not produce a homomorphism between the two algebras. They produce an averaged map instead: a unital completely positive map from one algebra into the other, close to the identity at every matrix level. This lesson proves that such a map can be replaced by a spatial isomorphism implemented by a unitary near the identity (Proposition 4.1). The proof transports the product of the second algebra back to the first and corrects it with a theorem of Ricard and Roydor on perturbations of products. The lesson also collects the averaging tools used later: limits of completely positive maps, an invariant mean on the real numbers regarded as a discrete group, Christensen's theorem on injective near inclusions, and the passage of matrix distances to tensor products.
 

@@ -1,6 +1,6 @@
 # An exterior conformal coordinate
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The Faber polynomials of [Faber polynomials and a positive kernel](faber-polynomials-and-a-positive-kernel.md) are defined through a conformal map \(h\) of \(\{|\lambda|>1\}\) onto the exterior of a smooth convex domain \(\Omega\). The estimates there need \(h\) on a slightly larger set \(\{|\lambda|>r_0\}\) with \(r_0<1\), and they need the fact that \(\lambda h'(\lambda)\) is an outward normal of \(\partial\Omega\) when \(|\lambda|=1\). This lesson constructs \(h\) (Theorem 3.7). The result is classical; the form used in the course is the one of OpenAI [OpenAI-DC, Appendix A]. The proof below extends the *inverse* of a Riemann map across the boundary first, with the reflection principle for harmonic functions, and obtains the continuity of the Riemann map on the closed disc as a consequence.
 

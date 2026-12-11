@@ -1,6 +1,6 @@
 # Decomposition of primes in extensions
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; the section on computing primes from a multiplication table and its use in Solution 4 by Claude Opus 5.5 (Anthropic). Self-checked by the writing AI. Original material is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; the section on computing primes from a multiplication table and its use in Solution 4 by Claude Opus 5.5 (Anthropic) at effort max. Self-checked by the writing AI. Original material is public domain (CC0).*
 
 A prime ideal of a smaller ring can become several prime ideals in a larger ring. Each resulting prime has a multiplicity and a residue field. These two pieces of information account for the whole degree of a finite extension. Polynomial factorization often reveals them, but only when the chosen generator describes the ring correctly at the prime in question.
 

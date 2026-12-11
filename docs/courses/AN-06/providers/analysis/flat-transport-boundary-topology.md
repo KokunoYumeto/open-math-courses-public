@@ -1,6 +1,6 @@
 # Flat transport traces and the norm boundary limit
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 This reading supplies the complete flat-transport example used in the first spectral lesson. It retains the course's existing shell, trace and transport arguments, including surjectivity of every flat trace, the exact distance to vanishing tails, both resolvent signs and arbitrary approaches within either half-plane. Its inputs are the proved local measure, Fourier, elementary-function and Banach-valued integration readings; it does not require any later AN-06 lesson.
 

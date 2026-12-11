@@ -1,6 +1,6 @@
 # Counting irreducible components
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The logarithm rank lemma of the next lesson compares the number of irreducible components of a zero set in a torus with the number of its translates. It needs one geometric bound: a common zero set of polynomials of degree at most \(\delta\) in \(n\) variables has at most \(\delta^n\) irreducible components. This is a form of Bézout's inequality; the polynomials \(x_i(x_i-1)\cdots(x_i-\delta+1)\), \(1\le i\le n\), show that it is sharp. This lesson proves it from Hilbert polynomials of graded modules, following the weighted count indicated in [OpenAI-UC, proof of Lemma 3.1]: assign to each component its degree times \(\delta\) to the power of its dimension, and check that this weight does not increase when one more equation is imposed.
 

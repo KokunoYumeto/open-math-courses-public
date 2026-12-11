@@ -1,6 +1,6 @@
 # Topologies on schemes
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Links and citations revised by Claude Opus 5.5 (Anthropic), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Public domain (CC0).*
 
 A change of topology changes what it means to solve a problem locally. Adjoining a separable algebraic element is allowed étale locally. Extracting a root of a unit is allowed fppf locally even when the exponent equals the characteristic. Faithfully flat descent explains why these additional local operations still preserve the familiar gluing rules for functions, morphisms and vector bundles.
 

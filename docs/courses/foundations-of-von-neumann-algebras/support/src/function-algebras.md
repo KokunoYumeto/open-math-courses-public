@@ -1,6 +1,6 @@
 # Function algebras and uniform approximation
 
-*Mathematical exposition by Claude Opus 5.5 (Anthropic), self-checked by the writing AI. CC0 1.0. Independent review of this edition is not asserted.*
+*Mathematical exposition by Claude Opus 5.5 (Anthropic) at effort max, self-checked by the writing AI. CC0 1.0. Independent review of this edition is not asserted.*
 
 This lesson proves the Stone–Weierstrass theorem for continuous functions that vanish at infinity. Let \(X\) be a locally compact Hausdorff space, and let \(A\) be a subalgebra of \(C_0(X)\) that is closed under complex conjugation, separates the points of \(X\), and has no common zero. Then every function in \(C_0(X)\) is a uniform limit of functions in \(A\) ([Theorem 10.1](#oa-fnd-sw-09)). The algebra need not contain the constant functions, and \(X\) need not be compact, \(\sigma\)-compact or metrizable. Commutative C\*-algebras and harmonic analysis on locally compact groups need the theorem in this form.
 

@@ -1,6 +1,6 @@
 # Diagonal growth and the bound on characters
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The profile \(P(a,b)\) of a character, defined in [Two inequalities for polynomial multiplication](two-inequalities-for-polynomial-multiplication.md), is symmetric, equals \(b\) at \(a=1\), is discretely concave in each argument and satisfies shifted tripling. This lesson shows that these four properties alone force \(P(a,a)\ge a^{4/3}\) (Lemma 5.1). Since the rank of polynomial multiplication gives \(P(a,a)\le(2a-1)^{1/t}\), every character satisfies \(t\le\frac34\), that is, \(\lambda(T_d)\le d^{9/4}\) (Theorem 5.2). The argument is OpenAI's [OpenAI-MM, Section 5].
 

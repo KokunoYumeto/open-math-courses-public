@@ -1,6 +1,6 @@
 # Truncated nerves and the level filtration
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The Ext groups that classify the deformations of a flat group scheme, of a homomorphism or of an equivariant morphism are computed by total complexes with one column for each level of a nerve, and filtering by the column index gives the spectral sequences of the lessons on mixed Hom complexes and on the adjoint co-Lie complex. This lesson identifies that filtration. Dividing out the columns of index greater than \(i\) is restricting to the strict \(i\)-truncation of the nerve: the levels \(0,\ldots,i\) with the face maps between them and without degeneracies. For the nerve of a group the complex is relative to the level \(0\), and its quotients compute the Ext groups of the cotangent complexes of the strict truncations of the nerve. The levels \(1,\ldots,i\) alone do not compute these quotients (Exercise 6.1).
 

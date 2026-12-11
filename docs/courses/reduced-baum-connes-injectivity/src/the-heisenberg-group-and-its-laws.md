@@ -1,6 +1,6 @@
 # The Heisenberg group and its laws
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The voltages of the covering graph in this course are elements of the integral Heisenberg group \(\mathsf H\). Two of its properties are used. It is torsion-free and contains the commuting pair \((z,x)\), which spans the torus whose Bott class the course shows to vanish. And its laws are long: if the word of a closed path in a graph is a law in \(\mathsf H\), then some *bicycle*, a connected subgraph of cycle rank two without vertices of valence one, is traversed at least four times. The pruning of the graph in later lessons removes all short bicycles; this lesson turns that into the statement that short closed paths are not laws, which is what the choice of voltages needs [OpenAI-BCI, Lemma 4.13].
 

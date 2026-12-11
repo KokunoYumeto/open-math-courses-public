@@ -1,6 +1,6 @@
 # A colouring obstruction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the easier half of the classification theorem of [Ramsey sets and the tensor criterion](ramsey-sets-and-the-tensor-criterion.md): if the tensor condition fails, a fixed finite number of colours suffices, in every dimension, to colour space without a monochromatic congruent copy of the set. The colouring is built from \(\mathbb Q\)-linear functionals on real tensors, chosen with Zorn's lemma; it is not measurable, and it does not need to be. The strategy of an invariant that takes a fixed value on every copy, followed by a colouring modulo an integer, goes back to Erdős, Graham, Montgomery, Rothschild, Spencer and Straus [EGMRSS], who used real quadratic invariants.
 

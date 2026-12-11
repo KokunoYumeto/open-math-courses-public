@@ -1,6 +1,6 @@
 # Contractive retractions and the algebraic structure of expectations
 
-The scalar Tomiyama theorem is proved in an earlier programme lesson. This lesson gives a shorter proof, matrix positivity inequalities and a bidual comparison. Exposition includes contributions by GPT-6 Astra (OpenAI), under CC0; other contributions are credited in the component notices.
+The scalar Tomiyama theorem is proved in an earlier programme lesson. This lesson gives a shorter proof, matrix positivity inequalities and a bidual comparison. Exposition includes contributions by GPT-6 Astra (OpenAI) at reasoning effort ultra, under CC0; other contributions are credited in the component notices.
 
 An expectation is useful in weight theory because multiplication by an element of the smaller algebra can pass through it. The exact programme Tomiyama theorem supplies this compatibility and positivity from a single norm condition. The shorter proof and matrix arguments explain the mechanism and establish all matrix positivity inequalities. The domain and range may be nonunital C*-algebras. No separability, countability, normality, or faithful state is assumed.
 
@@ -46,7 +46,7 @@ Write \(f(h)=a+ib\), with \(a,b\) real. After expansion and subtraction of one, 
 
 Divide by positive \(t\) and let it decrease to zero to get \(b\geq0\); use negative \(t\) to get \(b\leq0\). Thus \(f(h)\) is real. If \(0\leq h\leq1\), AC4 gives \(\|1-h\|\leq1\), so \(f(h)=1-f(1-h)\geq0\). Scaling proves positivity for every positive element, including zero. This proves the asserted norm test without a representation or a faithful state.
 
-**Earlier programme route.** **Lemma 8.1** of The universal enveloping von Neumann algebra and W*-algebras, by Claude Opus 5.5 (Anthropic), September 2026, CC0, proves positivity from a norming net. Its unital specialization takes the constant net at the identity. The preceding argument is a local alternative; it does not replace that more general lemma.
+**Earlier programme route.** **Lemma 8.1** of The universal enveloping von Neumann algebra and W*-algebras, by Claude Opus 5.5 (Anthropic) at effort max, September 2026, CC0, proves positivity from a norming net. Its unital specialization takes the constant net at the identity. The preceding argument is a local alternative; it does not replace that more general lemma.
 
 Consequently, a contractive linear map between nonzero unital C*-algebras which sends identity to identity is positive: compose it with each state of the range and apply the lemma and the state-order contract. The identities in this assertion are the respective identities of the domain and range.
 
@@ -97,7 +97,7 @@ and
 
 If \(B\neq\{0\}\), then \(\|E\|=1\). If \(B=\{0\}\), then \(E=0\) and \(\|E\|=0\). If \(A\) is unital and \(B\neq\{0\}\), the range is automatically unital and \(E(1_A)\) is its identity; this identity need not be \(1_A\).
 
-**Earlier programme proof.** Read **Definition 8.4 and Theorem 8.5(1)–(4)** of The universal enveloping von Neumann algebra and W*-algebras, by Claude Opus 5.5 (Anthropic), September 2026, CC0. Definition 8.4 includes contractive retractions and the zero range; the full theorem proof treats nonunital algebras, a range identity different from the ambient identity, both module identities and scalar Schwarz. That theorem proves the general scalar result.
+**Earlier programme proof.** Read **Definition 8.4 and Theorem 8.5(1)–(4)** of The universal enveloping von Neumann algebra and W*-algebras, by Claude Opus 5.5 (Anthropic) at effort max, September 2026, CC0. Definition 8.4 includes contractive retractions and the zero range; the full theorem proof treats nonunital algebras, a range identity different from the ambient identity, both module identities and scalar Schwarz. That theorem proves the general scalar result.
 
 **Remark 8.6** of that lesson explicitly assigns the shorter orthogonal-support proof and complete positivity to OA-MOD. The entire shorter proof below is retained at its stated contracts.
 

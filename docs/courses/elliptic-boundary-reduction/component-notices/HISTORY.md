@@ -2,7 +2,7 @@
 
 ## September 2026
 
-The AN-03 course-writing task prepared the independently written *Elliptic Operators & Boundary Problems* draft in OpenAI Codex.
+The AN-03 course-writing task prepared the independently written *Elliptic Operators & Boundary Problems* draft in OpenAI Codex at reasoning effort ultra.
 
 ## October 2026
 

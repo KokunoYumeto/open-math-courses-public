@@ -1,6 +1,6 @@
 # A common purification of effects
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Conditioning a repeated strategy on observed answers replaces the shared state by local positive operators applied to it. To compare such conditioned states without communication, the players need a representation of each positive operator \(T\) by a map \(F\) with \(F^*F=T\) whose values lie in one common space, in such a way that averaging \(T\) over a random question moves \(F\) by an amount controlled by an entropy gap. This lesson constructs such a representation, the resolvent purification, proves its entropy estimate, and shows how answer measurements are transported to the represented vectors with exactly the same answer probabilities.
 

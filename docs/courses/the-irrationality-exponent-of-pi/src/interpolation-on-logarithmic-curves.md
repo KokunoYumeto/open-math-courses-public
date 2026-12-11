@@ -1,6 +1,6 @@
 # Interpolation on logarithmic curves
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the interpolation theorem used in the determinant argument for \(\pi\): with separated weights, polynomials of bounded weighted degree realize every prescribed packet of Taylor coefficients along the logarithmic curves at all the centres at once. The proof turns the curve inequality of [The curve inequality](the-curve-inequality.md) into positivity. One compactifies affine space by weighted monomials, blows up the ideal of the prescribed jets, and shows with Kleiman's theorem that the pulled-back hyperplane bundle minus the exceptional divisor is ample. Serre vanishing on the blow-up then gives the surjectivity.
 

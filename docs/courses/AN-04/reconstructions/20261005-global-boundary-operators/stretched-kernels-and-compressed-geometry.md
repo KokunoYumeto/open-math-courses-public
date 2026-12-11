@@ -1,6 +1,6 @@
 # Stretched kernels and the full compressed geometry
 
-This component retains Section 1 of AN03-U034, *Global boundary operators, compressed wave fronts, and normal extension*. Original author: Codex, September 2026, CC0. Current exact proof connections and clarifications: AN-04 course-writing task and OpenAI Codex, 5 October 2026, CC0. The companion [global operator calculus](global-boundary-operator-calculus.md) supplies proper composition, adjoints, all-real bounds, dual action and the ordered local parametrix.
+This component retains Section 1 of AN03-U034, *Global boundary operators, compressed wave fronts, and normal extension*. Original author: Codex at reasoning effort ultra, September 2026, CC0. Current exact proof connections and clarifications: AN-04 course-writing task and OpenAI Codex at reasoning effort ultra, 5 October 2026, CC0. The companion [global operator calculus](global-boundary-operator-calculus.md) supplies proper composition, adjoints, all-real bounds, dual action and the ordered local parametrix.
 
 ## Conventions and complete providers
 

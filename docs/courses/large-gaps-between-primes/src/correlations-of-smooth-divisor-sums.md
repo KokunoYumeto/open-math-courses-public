@@ -1,6 +1,6 @@
 # Correlations of smooth divisor sums
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [Divisor sums and primes in progressions](divisor-sums-and-primes-in-progressions.md) reduced every moment of smooth divisor sums, with or without a prime factor \(\vartheta(m+a_0)\), to a finite density sum \(\mathcal A_\delta\). This lesson evaluates the density sum. The answer separates into three parts: a power \(L^{-t}\), where \(t\) is the number of distinct shifts carrying divisor coordinates; the singular series of the shifts, from [The singular series and its average](the-singular-series-and-its-average.md); and a constant \(\mathcal C\) that depends only on the test functions and on which coordinates share a shift. When no shift is shared by more than two coordinates, \(\mathcal C\) is an integral of products of complete mixed derivatives of the test functions. This is the form in which divisor-sum correlations were computed by Goldston and Yıldırım, and, with smooth weights and a Fourier transform, in the work of Maynard and Tao [Maynard]; the version here allows several coupled test functions, arbitrary patterns of equal shifts, one prime mark, and shifts of size up to a power of \(\log X\).
 

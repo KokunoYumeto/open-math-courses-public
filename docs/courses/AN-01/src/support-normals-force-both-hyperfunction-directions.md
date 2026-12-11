@@ -1,6 +1,6 @@
 # Support normals force both hyperfunction directions
 
-*Original exposition and proofs: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Original exposition and proofs: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 A hyperfunction can have a singularity in just one analytic direction. A boundary of its support imposes a stronger condition: a supporting surface forces both signs of its normal covector to be singular. We prove this without a finite-order estimate or a polynomial boundary-growth assumption.
 

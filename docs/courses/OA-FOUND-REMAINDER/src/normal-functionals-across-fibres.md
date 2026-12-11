@@ -1,6 +1,6 @@
 # Normal functionals across fibres
 
-*Text: GPT-6.1 Sol and GPT-6 Astra (OpenAI). CC0 1.0.*
+*Text: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. CC0 1.0.*
 
 A normal functional on a direct integral can be evaluated separately on its fibres and then integrated. Its norm is the integral of the fibre norms. The fibres need not be copies of one algebra, and their dimensions may vary. Two countable families make the proof possible: operators that detect the norm of every fibre functional, and finite vector functionals that approximate every fibre predual.
 

@@ -1,6 +1,6 @@
 # Décalage and the formal Poincaré lemma
 
-*Written by Claude Opus 5.5 (Anthropic) on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(R\) be the nerve of a formal category with divided powers, with objects \(A\), arrows \(P\) and augmentation ideal \(I\). Shifting the nerve by one place, forgetting its first coface and codegeneracy, gives the nerve of a second formal category, whose objects are the arrows \(P\) and whose arrows are pairs of composable arrows. Its de Rham complex is \(P\otimes_A\Omega^\bullet_R\), a resolution of \(A\) in the appropriate sense. This lesson proves the two results behind this. First, when \(\Omega^1_R=I/I^{[2]}\) is flat over \(A\), the graded ring of the divided power filtration of \(P\) is the divided power algebra \(\Gamma_A(\Omega^1_R)\). Second, the de Rham complex of the shifted category, augmented by \(A\), is acyclic modulo every step of its filtration: the *formal Poincaré lemma*. For the Čech–Alexander complex of a smooth algebra, the de Rham complex of the shifted category is the linearization of the de Rham complex of the algebra, and the lemma is the formal Poincaré lemma for this linearized de Rham complex.
 

@@ -1,6 +1,6 @@
 # Entropy differences and log-determinants
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The next lesson compares the entropy of a Gram matrix \(MM^*\) of a block matrix \(M\) with the entropies of its blocks. This lesson provides the analytic tools. An entropy difference is an integral of differences of log-determinants (Lemma 1.1). A certain log-determinant of a Schur complement is jointly convex (Lemma 2.1), which is proved twice, by a contraction and by a sum of squares. A scalar function \(F\), the deficit that the block inequality will leave, is concave and superadditive (Proposition 4.1), which is also proved twice. Finally, the entropy \(g\) of a two-level state as a function of its determinant has a convexity property needed in the fourth lesson (Lemma 5.2).
 

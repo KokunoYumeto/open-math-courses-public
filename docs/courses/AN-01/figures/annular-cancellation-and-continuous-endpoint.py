@@ -1,6 +1,6 @@
 """Exact scale bounds and samples of the planar continuous-forcing example.
 
-Original illustration by GPT-6 Astra (OpenAI), CC0 1.0.
+Original illustration by GPT-6 Astra (OpenAI) at reasoning effort ultra, CC0 1.0.
 The accompanying lesson proves M14, M46 and M54 analytically.
 """
 from pathlib import Path

@@ -1,6 +1,6 @@
 # Hypergraph properties
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For \(r\ge3\) and \(n\ge r\), let \(E_{n,r}=\binom{[n]}r\); an element of \(\{0,1\}^{E_{n,r}}\) is an \(r\)-uniform hypergraph on \([n]\), and a *hypergraph property* is a function on this space invariant under the permutations of \([n]\). Friedgut and Kalai conjectured that increasing \(r\)-uniform hypergraph properties have threshold width \(O_{r,\varepsilon}((\log n)^{-r/(r-1)})\), and Bourgain and Kalai came within any power \((\log n)^\eta\) of it. This lesson proves the conjecture [OpenAI-T2]:
 

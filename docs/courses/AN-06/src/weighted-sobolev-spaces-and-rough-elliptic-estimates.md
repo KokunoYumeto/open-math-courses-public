@@ -1,6 +1,6 @@
 # Weighted Sobolev spaces and rough elliptic estimates
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Does the order of a spatial weight and a derivative matter?** Multiplication by \(\langle x\rangle^t\) and the Fourier multiplier \(\langle D\rangle^s\) generally do not commute. Even for integer derivatives the product rule produces lower-order terms. The norm-equivalence theorem controls these terms for all real exponents and then applies the resulting scale to the actual rough elliptic graph.
 

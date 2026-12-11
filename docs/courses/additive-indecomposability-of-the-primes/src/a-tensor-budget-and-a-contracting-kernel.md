@@ -1,6 +1,6 @@
 # A tensor budget and a contracting kernel
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Lessons 3–9 showed that the normalized transforms \(g_p\) of the supports are *flat*: they correlate with no product of a multiplicative and an additive character. Flatness alone allows \(g_p\) to be very sparse, concentrated on a few frequencies. This lesson and the next show that coverage of every large prime excludes this on a large set of primes. For an absolute \(\delta_0>0\), the balanced primes whose transform has \(L^1\) norm \(\gamma_p=\frac1p\sum_v|g_p(v)|\ge\delta_0\) carry harmonic mass at least \(0.15L\) in the band \(0.05L\le\log\log p\le0.9L\) (Theorem 1.1).
 

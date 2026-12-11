@@ -1,6 +1,6 @@
 # Distance from freeness
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [Every copy meets the leaf diagonal](every-copy-meets-the-leaf-diagonal.md) showed that the matrix \(A_h\) of [Ordered copies and tree matrices](ordered-copies-and-tree-matrices.md) has few ordered copies of \(H\). This lesson shows that \(A_h\) is nevertheless far from \(H\)-free: every \(H\)-free binary matrix differs from \(A_h\) in at least \(m^2\) cells (Proposition 1.1). The idea is to choose at random one root-to-leaf path of the tree, the same on both axes, together with one position in each anchor group and in each dummy block. If fewer than \(m^2\) cells were changed, some choice would leave every chosen anchor, dummy and root entry unchanged. Then the anchors and dummies of each mode, through the facts (2.1) of the first lesson, force the plus entries along the path to stay \(1\) and the minus entries to stay \(0\), down to a leaf where plus and minus are the same cell. Notation is that of the first lesson; \(m=2^h\) and \(n=d_hm\) with \(d_h=386h+2\).
 

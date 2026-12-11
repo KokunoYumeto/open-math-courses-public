@@ -1,6 +1,6 @@
 # The homotopy calculus
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson develops the homotopy theory of a single model \(X\) of the fixed coherator \(\mathcal C\): composition, units and inverses, the homotopy relation between parallel cells, components and homotopy groups. Weak equivalences are the morphisms inducing bijections on components and isomorphisms on all homotopy groups. The main results are a test for weak equivalences with exactly prescribed boundaries (Proposition 3.1), their closure properties (Lemma 3.2), and the identification of the morphisms with the right lifting property against all boundary inclusions (Lemma 4.2). No model structure is used.
 

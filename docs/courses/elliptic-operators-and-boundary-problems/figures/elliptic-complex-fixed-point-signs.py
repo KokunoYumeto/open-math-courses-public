@@ -1,6 +1,6 @@
 """Exact U036 circle fixed points, tangent derivatives and full trace factors.
 
-Written and dedicated to the public domain by Codex, October 2026 (CC0).
+Written and dedicated to the public domain by Codex at reasoning effort ultra, October 2026 (CC0).
 Complete programme proofs: EC30--EC36 and LC18, with unit circle metrics.
 """
 from pathlib import Path
@@ -73,7 +73,7 @@ fig.text(.5,.032,'Exact circle coordinates and fixed-point formula: programme pr
          ha='center',fontsize=13)
 fig.savefig(HERE/'elliptic-complex-fixed-point-signs.png',dpi=240)
 fig.savefig(HERE/'elliptic-complex-fixed-point-signs.svg',
-            metadata={'Date':None,'Creator':'Codex; reproducible CC0 programme proof figure'})
+            metadata={'Date':None,'Creator':'Codex at reasoning effort ultra; reproducible CC0 programme proof figure'})
 (HERE/'elliptic-complex-fixed-point-signs.parameters.json').write_text(json.dumps({
     'license':'CC0-1.0','proof_locators':'EC30--EC36; LC18',
     'configuration_space':'S1=R/(2*pi*Z), embedded as (cos(x),sin(x))',

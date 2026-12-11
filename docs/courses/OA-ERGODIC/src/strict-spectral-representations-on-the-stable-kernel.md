@@ -1,6 +1,6 @@
 # Strict spectral representations on the stable kernel
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text is public domain (CC0).*
 
 A spectral decomposition of a groupoid representation initially supplies its fibre operators almost everywhere. The stable kernel requires an actual Borel representation on every arrow of a saturated reduction. We construct that representation, verifying the lifted measure, the sign of the spectral translation, the Borel dimension choices and the Polish unitary targets. The spectral field is initially an equivalence class for a product measure: choosing its representatives is part of the construction.
 
@@ -218,6 +218,6 @@ The conclusion supplies an everywhere Borel stable-kernel representation with th
 
 Bibliography:
 
-- [Claude-WR] Claude (Anthropic), *Weights on random operators and formal dimension*, existing programme *Noncommutative integration*, September 2026, R2, R6, Lemma 3.2 and the complete construction preceding Lemma 8.6.
+- [Claude-WR] Claude (Anthropic) at effort max, *Weights on random operators and formal dimension*, existing programme *Noncommutative integration*, September 2026, R2, R6, Lemma 3.2 and the complete construction preceding Lemma 8.6.
 - [Connes] Alain Connes, *Sur la théorie non commutative de l'intégration*, in *Algèbres d'opérateurs*, Lecture Notes in Mathematics 725, 1979, pp. 19–143; [author-hosted typeset version](https://alainconnes.org/wp-content/uploads/ThNonComm.pdf), integrable modular groups and the stable-kernel construction.
 - [Ramsay] Arlan Ramsay, *Virtual groups and group actions*, Advances in Mathematics 6 (1971), 253–322, [DOI](https://doi.org/10.1016/0001-8708(71)90018-1). The classical almost-homomorphism theorem is proved in the preceding local lesson.

@@ -1,5 +1,5 @@
 """Exact angular functions for two elliptic point-source kernels; CC0.
-GPT-6 Astra (OpenAI). AN01-U137 Exercises 5-6, E19-E22.
+GPT-6 Astra (OpenAI) at reasoning effort ultra. AN01-U137 Exercises 5-6, E19-E22.
 """
 from pathlib import Path
 import numpy as np

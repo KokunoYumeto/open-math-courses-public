@@ -1,6 +1,6 @@
 # Restricted products and profinite completions
 
-*Original independently authored material written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; the section on unrestricted products by Claude Opus 5.5 (Anthropic). Self-checked by the writing AI. Original text: [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
+*Original independently authored material written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; the section on unrestricted products by Claude Opus 5.5 (Anthropic) at effort max. Self-checked by the writing AI. Original text: [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
 A finite adèle records one number in each field \(\mathbb Q_p\), with an integrality condition at all but finitely many primes. Its topology must allow those finitely many exceptions while retaining a compact neighbourhood. Restricted products provide exactly this construction. They also explain how local integrals and local characters combine into global ones.
 

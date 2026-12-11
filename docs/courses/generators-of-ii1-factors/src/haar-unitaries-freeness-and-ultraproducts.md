@@ -1,6 +1,6 @@
 # Haar unitaries, freeness and tracial ultraproducts
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This course proves that every factor of type II₁ with separable predual is generated, as a von Neumann algebra, by a single operator. The proof works with unitaries that behave like free group generators relative to a given algebra, and it constructs them in a tracial ultraproduct. This first lesson collects the tools: norm inequalities in a tracial algebra, Haar unitaries and the decay of their correlations, a working criterion for freeness of a unitary from a C\*-algebra with an absorption lemma, and the facts about tracial ultraproducts that the later lessons use.
 

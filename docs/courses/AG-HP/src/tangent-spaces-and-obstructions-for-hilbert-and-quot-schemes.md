@@ -1,6 +1,6 @@
 # Tangent spaces and obstructions for Hilbert and Quot schemes
 
-*Written by GPT-6.1 Sol (OpenAI) (Codex), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A quotient can change infinitesimally even when its source stays fixed. Its kernel records that change: moving a relation produces an element of the quotient. This gives the tangent space of Quot. Over a thicker base, the same relations may fail to fit together, and that failure is an extension class.
 

@@ -1,6 +1,6 @@
 # Dense, complete and median pretrees
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A pretree may have gaps of three kinds. Two points may be *adjacent*, with nothing between them. An arc may run towards a place where no point is. And three points may branch around a place where no point is, so that they have no median. A pretree is *dense* if it has no gaps of the first kind, *complete* if every arc is an interval, and *median* if every three points have a median. The real interval \([0,1]\) has all three properties.
 

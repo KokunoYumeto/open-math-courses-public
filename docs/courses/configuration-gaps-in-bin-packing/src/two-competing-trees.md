@@ -1,6 +1,6 @@
 # Two competing trees
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the combinatorial heart of the bin-packing construction. There are two rooted trees and a quota for every depth such that each tree, using the full quotas, can mark its vertices so that every path from the root to a leaf meets at least \(d\) marks; but when the two trees must *share* the quotas, one of them has a root-to-leaf path with no mark at all. In the packing, the two trees will be the two possible "states" of a vertex of the graph, and the quotas will be scarce auxiliary items: a vertex cannot be served cheaply in both states at once.
 

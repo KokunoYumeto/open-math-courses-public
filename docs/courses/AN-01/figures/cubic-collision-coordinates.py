@@ -1,5 +1,5 @@
 """Exact polynomial coordinate model for Cubic collisions and uniform amplitudes.
-Original illustration by GPT-6 Astra (OpenAI), October 2026; CC0.
+Original illustration by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026; CC0.
 Samples illustrate formulas C14, C31-C32 and C39; they are not proof.
 """
 from pathlib import Path

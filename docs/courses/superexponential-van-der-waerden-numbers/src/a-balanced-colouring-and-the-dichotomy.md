@@ -1,6 +1,6 @@
 # A balanced colouring and the dichotomy
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson colours the labels of [Coordinates, meshes and label counts](coordinates-meshes-and-label-counts.md) with two colours so that every progression of the group \(G\) either sees both colours often or is very rigid: its centred second coordinates are affine in the index (Theorem 4.1). The colouring is chosen by the local lemma (Proposition 1.1). The rigidity comes from repeated labels: a label that occurs many times along a progression forces a short rational period with a small drift (Section 3). Short periods are removed by the dilation \(\lambda\), and long periods produce eligible patterns, which the colouring balances. Notation is that of [Coordinates, meshes and label counts](coordinates-meshes-and-label-counts.md).
 

@@ -1,6 +1,6 @@
 # Aligned blocks and word counts
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson continues the proof of the bounded-pattern estimate, Proposition 1.2 of [Image graphs and multiplicity stages](image-graphs-and-multiplicity-stages.md) [OpenAI-KZ, Section 3]. The pairing of a system compares words along the chains of its image graph, but the comparisons shift positions by arbitrary amounts. Cutting every chain into blocks of a common length \(s\), chosen by simultaneous approximation of all shifts, makes almost every block match a single partner block letter for letter. The words on all blocks of a connected cluster of matched blocks are then determined by one of them, up to few letters, and the squared-word estimate of [Projective planes and prescribed types](projective-planes-and-prescribed-types.md) bounds the number of words in each weight range. These are the counting inputs for [The bounded-pattern estimate](the-bounded-pattern-estimate.md).
 

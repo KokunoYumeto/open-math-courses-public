@@ -1,6 +1,6 @@
 # Axes, shifts and the two-piece obstruction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves that the manifold \(M\) of [The manifold and its fundamental group](the-manifold-and-its-fundamental-group.md) carries no Riemannian metric of nonpositive sectional curvature, and more generally that its fundamental group admits no proper cocompact isometric action on a proper CAT(0) space ([OpenAI-NC, Theorem 2.1, Proposition 2.3]). Isometries of a space with the CN inequality have translation lengths and minimal sets; a hyperbolic isometry has axes, and elements commuting with it shift its axes by a well-defined amount, which defines a homomorphism to the real numbers. Commutators have shift zero, and for an element of shift zero the translation lengths obey an exact Pythagorean formula. In \(M\), each surface boundary is a commutator in the centralizer of its circle factor, so each piece gives such a formula, and the twisted gluing makes the two formulas contradict each other.
 

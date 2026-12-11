@@ -1,6 +1,6 @@
 # Universal covers and cellular chains
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The universal cover of a connected cell complex is again a cell complex: its cells are the lifts of the cells of the base, and the fundamental group of the base acts on it by deck transformations, permuting the lifts of every cell freely and transitively. Its cellular chains are therefore free modules over the group ring, and its homology is computed from the attaching maps of the base. This lesson collects these facts in the form in which the courses of the programme on group rings and classifying spaces use them: the universal cover and its deck group, the lifting criterion, covers for normal subgroups, the lifting of homotopy equivalences, the boundary formula for cells attached along closed walks, and the cellular chain complex of the universal cover of a presentation complex, the Cayley complex.
 

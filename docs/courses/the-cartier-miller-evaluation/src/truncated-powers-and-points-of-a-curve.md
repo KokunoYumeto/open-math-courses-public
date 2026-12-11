@@ -1,6 +1,6 @@
 # Truncated powers and points of a curve
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(p\) be an odd prime and \(f\) a polynomial of degree three or four with coefficients in the field \(\mathbb F_p\) with \(p\) elements. The power \(f^{(p-1)/2}\) is a polynomial of degree up to \(2p-2\). This lesson is about the part of it of degree less than \(p\), evaluated at a point of \(\mathbb F_p\):
 \[

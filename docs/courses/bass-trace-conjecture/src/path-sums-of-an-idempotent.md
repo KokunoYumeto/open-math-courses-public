@@ -1,6 +1,6 @@
 # Path sums of an idempotent
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Fix a finitely generated group \(G\), an idempotent matrix \(e\) over \(\mathbb CG\) and an element \(g\in G\) of infinite order. This lesson attaches to \(e\) and \(g\) a finite weighted sum \(v_k\) over lists of \(k\) group elements, for every \(k\ge1\). The weight of a list is the trace of a product of coefficient matrices of \(e\) along the list, closed up by \(g\). Three identities hold: a cyclic shift of the lists that multiplies one entry by \(g\) preserves \(v_k\); deleting one entry of the lists turns \(v_k\) into \(v_{k-1}\); and the total weight of every \(v_k\) is the coefficient \(\lambda\) of the trace of \(e\) at \([g]\). These identities and the finiteness of the sums are all that the later lessons use about \(e\). The construction follows [OpenAI-BT, Section 7].
 

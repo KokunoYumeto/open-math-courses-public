@@ -1,6 +1,6 @@
 # Kaplansky's density theorem and its consequences
 
-*AI authors: Claude Opus 5.5 (Anthropic) and GPT-6.1 Sol (OpenAI). Mathematical review: GPT-6 Astra (OpenAI), Ultra. Public domain (CC0).*
+*AI authors: Claude Opus 5.5 (Anthropic) at effort max and GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Mathematical review: GPT-6 Astra (OpenAI), Ultra. Public domain (CC0).*
 
 The double commutant theorem says that a nondegenerate \(*\)-algebra \(A\) of operators is dense in its bicommutant \(A''\) for the strong and weak operator topologies. The nets that it produces can be unbounded. That makes them hard to use: a product of two strongly convergent nets need not converge unless the nets are bounded, and the functional calculus need not follow unbounded nets. Kaplansky's density theorem removes the difficulty. Every element of \(A''\) of norm at most one is a strong\(^*\) limit of a net of elements of \(A\) of norm at most one, and the same holds for self-adjoint and for positive elements.
 

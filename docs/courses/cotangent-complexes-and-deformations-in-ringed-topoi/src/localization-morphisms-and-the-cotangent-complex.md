@@ -1,6 +1,6 @@
 # Localization morphisms and the cotangent complex
 
-*Written by Claude Opus 5.5 (Anthropic) on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A map of rings \(A\to B\) of a topos is a localization morphism if \(B\) is obtained from \(A\) by inverting a subsheaf of sections. Such maps are flat epimorphisms of rings, and a flat epimorphism has a vanishing cotangent complex. This lesson develops localization morphisms in a topos and draws the consequences for cotangent complexes of ringed topoi and of schemes. The cotangent complex of a ringed topos is unchanged by localization. On an affine scheme it is the quasi-coherent module associated with the cotangent complex of the rings, so its homology sheaves are quasi-coherent, and coherent in the noetherian case of finite type. It satisfies Tor-independent base change, for rings of a topos and for ringed topoi whose structure rings are localizations of tensor products, as they are for fibre products of schemes.
 

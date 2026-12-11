@@ -1,6 +1,6 @@
 # Recovering analytic data from harmonic fields
 
-*Original exposition and proofs: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Original exposition and proofs: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 An analytic functional on a real compact set can be observed from outside that set through a harmonic field in one extra dimension. The field changes sign on reflection across the original space. Its normal jump has the correct normalization for distributions, and a cutoff integral recovers every analytic test pairing. Conversely, every such odd harmonic field determines an analytic functional; the only ambiguity is an everywhere harmonic field. Requiring decay at infinity removes that ambiguity.
 

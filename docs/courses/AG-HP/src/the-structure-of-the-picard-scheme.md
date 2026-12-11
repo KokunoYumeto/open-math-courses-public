@@ -1,6 +1,6 @@
 # The structure of the Picard scheme
 
-*Written by GPT-6.1 Sol (OpenAI) (Codex), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 The Picard scheme records two kinds of information. Its tangent space measures how a line bundle changes over a first-order thickening. Its components record discrete classes of line bundles. These interact: in positive characteristic a component can have more tangent directions than its dimension, and torsion classes can occur in components other than the identity component.
 

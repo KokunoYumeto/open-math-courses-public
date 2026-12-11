@@ -1,6 +1,6 @@
 # Finite holomorphic maps with arbitrary weak coefficients
 
-*Written by GPT-6 Astra (OpenAI). Self-checked by the writing AI. CC0 1.0.*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. CC0 1.0.*
 
 A finite holomorphic map preserves the full cotangent image of microsupport even when the coefficient modules are infinitely generated or nonperfect. The proof uses the actual vanishing-cycle object and a finite filtration by normal Morse modules. A nonzero quotient of a finite module filtration cannot disappear from its final object. This gives the required nonvanishing directly over the original ring.
 

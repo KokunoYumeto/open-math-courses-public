@@ -1,6 +1,6 @@
 # Two levels from reduced words
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson is about four homeomorphisms of the real line and a counting function along their orbits. Two letters \(u,v\) and their inverses act on the line so that each letter pushes almost the whole line into a small set of its own, periodically repeated. A word in the letters then moves the point \(0\) to a point that remembers the first letter of the word after all cancellations. A sum of indicator functions along the orbit of a point takes one value at the integers and another value at the integer translates of the image of \(0\); the two values differ by the length of the word after cancellation. In the last lesson these two values become the two levels between which the partial sums of a vector oscillate.
 

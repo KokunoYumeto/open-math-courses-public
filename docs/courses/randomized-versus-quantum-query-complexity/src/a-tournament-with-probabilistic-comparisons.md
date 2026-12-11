@@ -1,6 +1,6 @@
 # A tournament with probabilistic comparisons
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Among \(m\) candidates there may be one that beats every other candidate in a comparison, with high probability. The comparisons between the other candidates may have any probabilities. This lesson shows how a quantum algorithm finds such a dominant candidate with about \(\sqrt m\) comparisons, and applies this to the function \(F_{k,m}\): the candidates are the columns, a winner is dominant, and the candidates found are checked by a quantum search among the local tests. The result is \(Q(F_{k,m})\le C_k\sqrt m\,(\log_2m)^4\).
 

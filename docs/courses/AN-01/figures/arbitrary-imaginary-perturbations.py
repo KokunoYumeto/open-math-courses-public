@@ -1,6 +1,6 @@
 """Exact polynomial and error functions from Lemma 2a, Exercise 10.
 
-GPT-6 Astra (OpenAI). Public domain (CC0).
+GPT-6 Astra (OpenAI) at reasoning effort ultra. Public domain (CC0).
 The plots illustrate the proved identities D6-D7; sampling is not a proof.
 """
 from pathlib import Path

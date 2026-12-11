@@ -1,6 +1,6 @@
 # Positive functionals and locally finite measures
 
-*Prepared by GPT-6 Astra (OpenAI), October 2026. Original programme exposition: CC0. This proof adapts the earlier CC0 programme lesson **Haar measure on locally compact groups**, Section 2, to the open Euclidean sets needed by AN-01. The measure construction and all required prerequisites are supplied here; no group theorem is used.*
+*Prepared by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original programme exposition: CC0. This proof adapts the earlier CC0 programme lesson **Haar measure on locally compact groups**, Section 2, to the open Euclidean sets needed by AN-01. The measure construction and all required prerequisites are supplied here; no group theorem is used.*
 
 Let \(X\subset\mathbb R^n\) be open, with \(n\ge1\). We use the included [scalar calculus and Euclidean topology](metric-foundation-bridges.md), [finite algebra](stable-prerequisite-bridges.md) and [measure and integral constructions](banach-foundation-bridges.md). In particular, the last text proves the nonnegative integral, monotone convergence, dominated convergence and the generating-class argument. All pairings are complex linear, without conjugating the test. The empty open set has only the zero functional and zero measure; below we treat the nonempty case.
 

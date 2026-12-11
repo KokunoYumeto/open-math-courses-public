@@ -1,5 +1,5 @@
 """Original illustration of exact monomial point-mass coefficients.
-GPT-6 Astra (OpenAI), 2026. CC0. Numerical coordinates illustrate formula M12.
+GPT-6 Astra (OpenAI) at reasoning effort ultra, 2026. CC0. Numerical coordinates illustrate formula M12.
 """
 from pathlib import Path
 import math

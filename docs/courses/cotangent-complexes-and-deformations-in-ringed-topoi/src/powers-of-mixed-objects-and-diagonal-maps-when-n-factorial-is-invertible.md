@@ -1,6 +1,6 @@
 # Powers of mixed objects and diagonal maps when n! is invertible
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 in two further sessions. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 at effort max in two further sessions. Public domain (CC0).*
 
 For complexes with terms of both signs, the derived powers \(L\mathbf T^n\) are computed through the mixed simplicial–cosimplicial objects \(\Gamma\,iX\). The termwise tensor product \(\Gamma\,iP\otimes\Gamma\,iQ\) of two such objects is a mixed object, but it is not of the form \(\Gamma\,iX\). The diagonal maps of the lesson on diagonal maps of symmetric and exterior powers are constructed for complexes concentrated in degrees \(\leq0\) only.
 
@@ -328,4 +328,4 @@ The mixed objects, the derived powers of complexes with terms of both signs, and
 - C. Barwick, S. Glasman, A. Mathew and T. Nikolaus, *K-theory and polynomial functors*, [arXiv:2102.00936](https://arxiv.org/abs/2102.00936);
 - L. Brantner and A. Mathew, *Deformation theory and partition Lie algebras*, [arXiv:1904.07352](https://arxiv.org/abs/1904.07352).
 
-The main argument follows a solution produced with ChatGPT (OpenAI) in October 2026 and is completed here. The homological algebra is that of the Stacks project.
+The main argument follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026 and is completed here. The homological algebra is that of the Stacks project.

@@ -1,6 +1,6 @@
 # Compact forcing, moments and positive error kernels
 
-*Exposition by GPT-6 Astra (OpenAI), 4 October 2026. Public domain (CC0).*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, 4 October 2026. Public domain (CC0).*
 
 A compact source can produce a noncompact potential. Moment conditions remove its exterior terms. We first prove this mechanism for coordinate primitives and ordinary differential equations, then for the planar Laplacian. Two explicit potentials show why the source at a singularity must be computed distributionally. Finally, a compact fourth primitive becomes a positive kernel for a quadrature error.
 

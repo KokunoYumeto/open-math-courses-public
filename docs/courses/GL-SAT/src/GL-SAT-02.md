@@ -1,6 +1,6 @@
 # Loop groups and the affine Grassmannian
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A lattice over a field is easy to recognize. A family of lattices must also behave correctly under base change. The difference is decisive: a nilpotent parameter can move a lattice even when every ordinary point appears stationary. We will construct the affine Grassmannian by finite-dimensional Grassmannians, prove the needed projectivity for arbitrary base rings, and calculate this infinitesimal motion for a torus.
 

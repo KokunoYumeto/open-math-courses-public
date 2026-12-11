@@ -1,6 +1,6 @@
 # The inverse Goldbach problem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Goldbach's conjecture asks whether every even number greater than \(2\) is a sum of two primes. Ostmann asked an inverse question: can the set of primes itself, up to finitely many exceptions, be written as a sum \(A+B\) of two sets of nonnegative integers? With \(A=\{0\}\) this is trivially possible, so the question is whether both summands can have at least two elements. This course proves that they cannot. The proof, from OpenAI's 2026 paper [OpenAI-013], uses the large sieve, sums of multiplicative characters, Heath-Brown's quadratic large sieve, zero-free regions of Dirichlet \(L\)-functions, and an estimate over finite fields for binary trees of rational maps.
 

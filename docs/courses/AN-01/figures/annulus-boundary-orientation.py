@@ -1,4 +1,4 @@
-"""Outward-first annulus boundary orientation. GPT-6 Astra; CC0."""
+"""Outward-first annulus boundary orientation. GPT-6 Astra at reasoning effort ultra; CC0."""
 from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')

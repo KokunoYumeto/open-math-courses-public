@@ -1,6 +1,6 @@
 # Two accepted levels and the upper response
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let a labeling of the game of the reduction satisfy a random test with a probability of at least \(\varepsilon\). This lesson draws the first consequences. If the tree is deep enough, there are two levels \(i<j\) of the path at which the constraints are satisfied at the same time with a probability of about \(\varepsilon^2\). The answers of the labeling at the upper level \(j\) are collected in a table on matrices, and the constraint at the level \(j\) shows that this table often keeps its value under the step of rank one. The inverse theorem then gives a slice on which the table is mostly one value. This value determines a set \(z_0+Z\) of linear functionals such that, on the slice, the answer of the right player at the *lower* level \(i\) contains the vector \(Mz_0+\hat y\) more often than a fixed fraction of the time. Every functional of the set takes the value \(1\) at the constant \(1\), and on the products of the rows at a node of the level \(i\) it takes the values of a matrix of rank at most one.
 

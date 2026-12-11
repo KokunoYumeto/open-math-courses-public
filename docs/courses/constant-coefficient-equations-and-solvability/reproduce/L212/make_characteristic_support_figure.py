@@ -1,6 +1,6 @@
 """Two exact sections of an indefinite boundary and its characteristic support.
 
-Original illustration,code and data: GPT-6.1 Sol (OpenAI),October2026.
+Original illustration,code and data: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra,October2026.
 CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
 """
 from pathlib import Path
@@ -41,10 +41,10 @@ def main():
     fig.savefig(OUT/'indefinite-boundary-and-characteristic-support.png',dpi=160,
       metadata={'Software':'Exact characteristic supporting surface sections'})
     svg=OUT/'indefinite-boundary-and-characteristic-support.svg'
-    fig.savefig(svg,metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI),October2026;CC0 1.0'})
+    fig.savefig(svg,metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra,October2026;CC0 1.0'})
     svg.write_bytes(('\n'.join(x.rstrip() for x in svg.read_text(encoding='utf-8').splitlines())+'\n').encode())
     plt.close(fig)
-    data={'chapter':'Characteristic supporting surfaces and boundary curvature','creator':'GPT-6.1 Sol (OpenAI),October2026',
+    data={'chapter':'Characteristic supporting surfaces and boundary curvature','creator':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra,October2026',
       'license':'CC0-1.0','proof_locators':['Theorem1.1','Sections3-5','Example6.1,equations6.1-6.4'],
       'operator':'2*D_t*D_s-D_y^2+i*D_s','D':'-i*partial','principal_symbol':'2*tau*varsigma-eta^2',
       'normal':[0,0,1],'bicharacteristic_vector_original_coordinates':[2,0,0],

@@ -1,6 +1,6 @@
 # Polynomial pairings on punctured spaces
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The incidence criterion of [The glued group and planar balance](the-glued-group-and-planar-balance.md) asks for vectors \(x_v\in K^m\) on the points of an incidence system with
 \[

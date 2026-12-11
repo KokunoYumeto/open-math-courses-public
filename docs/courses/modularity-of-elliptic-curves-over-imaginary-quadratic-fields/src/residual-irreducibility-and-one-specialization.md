@@ -1,6 +1,6 @@
 # Residual irreducibility and one specialization
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The lifting theorem needs residual representations that are absolutely irreducible over a cyclotomic extension and decomposed generic. This lesson chooses one parameter \(t\in K\) for which all residual representations of the congruence chain have these properties, while \(t\) also satisfies the local conditions of Lesson 6. The geometric monodromy of the family of covers contains the two transvections of Lesson 4. On every nontrivial character space they act by opposite unipotent matrices, which forces absolute irreducibility, and a product of them is regular semisimple. Hilbert's irreducibility theorem, applied with prescribed local conditions, keeps these monodromy elements in the Galois image of one specialized curve. To make the Frobenius condition hold at every place above a split rational prime, the curve and its conjugate under \(\operatorname{Gal}(K/\mathbb Q)\) are specialized together, through the restriction of scalars of the parameter line from \(K\) to \(\mathbb Q\).
 

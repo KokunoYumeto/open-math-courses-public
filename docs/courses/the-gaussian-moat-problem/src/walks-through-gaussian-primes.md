@@ -1,6 +1,6 @@
 # Walks through Gaussian primes
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The Gaussian primes are scattered over the plane, and their density near a point \(z\) decreases like \(1/\log|z|\). Can one walk to infinity on them with steps of bounded length? This course proves that one cannot, in the strong uniform form found by OpenAI in September 2026 [OpenAI-moat]: for every step bound \(D\), the graph joining Gaussian primes at distance at most \(D\) has connected components of bounded size, with one bound for all of them.
 

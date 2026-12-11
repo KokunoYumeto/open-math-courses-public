@@ -1,6 +1,6 @@
 # Polynomial avoidance, norm tests and moments
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The voltages and weights are now drawn, independently over the edges of the pruned old graph, from the laws of [The Fourier envelope and the product sampler](the-fourier-envelope-and-the-product-sampler.md). One choice must do two things at once. Its voltages must make every short closed walk of the base graph lift to an open walk of the covering graph: a short closed walk is not an \(\mathsf H\)-law by the pruning, so its holonomy is a nonzero polynomial in the independent horizontal coordinates, and the small atoms of their law make it rarely trivial. And every weighted incidence block must be close, in the full operator norm on \(\ell^2(\mathsf H)\), to its mean, a prescribed spread Bott symbol: a finite Heisenberg box reduces the full norm to a finite matrix, and a high centered moment, counted with the girth of the base graph, controls that matrix. The failure probabilities are summable over all heights [OpenAI-BCI, Sections 5.2 and 5.5-5.8, Proposition 5.2, Lemmas 5.5-5.9].
 

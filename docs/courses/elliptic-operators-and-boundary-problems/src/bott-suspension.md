@@ -1,8 +1,8 @@
 # The Bott operator, suspension, and reduction of the index to Euclidean space
 
-*Written by Claude Opus 5.5 (Anthropic), September 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, September 2026. Self-checked by the writing AI. Public domain (CC0).*
 
-*Edited and supplemented by Codex, September 2026. The additions and editorial corrections are also public domain (CC0).*
+*Edited and supplemented by Codex at reasoning effort ultra, September 2026. The additions and editorial corrections are also public domain (CC0).*
 
 This lesson moves the index of an elliptic operator on a compact manifold to an operator on a Euclidean space. The route has four steps.
 

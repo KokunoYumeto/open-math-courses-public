@@ -1,6 +1,6 @@
 # Central sequences and the character criterion
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A unital separable C\*-algebra \(A\) absorbs the Jiang–Su algebra \(\mathcal Z\) tensorially exactly when its central sequence algebra \(F_\omega(A)\) contains, with the same unit, a separable subhomogeneous subalgebra without characters (Kirchberg and Rørdam). A character of \(F_\omega(A)\) would restrict to a character of such a subalgebra, so the absence of characters on \(F_\omega(A)\) is necessary; Kirchberg and Rørdam asked whether it is sufficient [KR, Question 3.1]. This course proves the theorem of [OpenAI-KRC]: it is. The new ingredient is a finite theorem: every nonzero unital C\*-algebra without characters has a finite maximal tensor power that receives a unital homomorphism from the dimension-drop algebra \(I(2,3)\).
 

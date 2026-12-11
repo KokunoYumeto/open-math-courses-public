@@ -1,6 +1,6 @@
 # Routing in graphs with cut expansion
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In the proof of the cycle decomposition theorem, paths are closed into cycles and the cycles of smaller graphs are lifted to the original graph. Both operations need many connecting paths at once: short, pairwise edge-disjoint, avoiding prescribed vertices, and with disjoint inner vertices whenever several of them become parts of one cycle. This lesson proves that a graph with good cut expansion supplies all of them simultaneously. The proof encodes paths as hypergraph edges and applies Haxell's condition from [Disjoint representatives in hypergraphs](disjoint-representatives-in-hypergraphs.md); the method of encoding and of verifying the condition by ball growth is that of Bucić and Montgomery [BM, Section 2].
 

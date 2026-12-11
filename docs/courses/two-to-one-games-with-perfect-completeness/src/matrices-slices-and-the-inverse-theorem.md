@@ -1,6 +1,6 @@
 # Matrices, slices and the inverse theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The analysis of the reduction of [OpenAI-G] looks at a table: a function on matrices over the field with two elements. If the table often keeps its value when a random matrix of rank one is added to the argument, then one of its values fills a positive fraction of a *slice*, a set of matrices given by a bounded number of prescribed row combinations and prescribed column values. This lesson proves this inverse theorem from a theorem on Grassmann graphs, which is stated as a hypothesis. The bounds do not depend on the number of columns or on the number of values of the table; the later steps need exactly this.
 

@@ -1,6 +1,6 @@
 # Nef line bundles and Kleiman's theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A line bundle is *nef* (numerically effective) if its degree on every curve is nonnegative. Ample bundles are nef, but nef bundles can have degree zero on some curves; the bundle \(\mathcal O(1,0)\) on \(\mathbf P^1\times\mathbf P^1\) is an example. Kleiman's theorem says that nefness, a condition on curves only, controls the intersection numbers on subvarieties of every dimension: a nef bundle has \((L^{\dim V}\cdot V)\ge0\) for every subvariety \(V\). Combined with the Nakai–Moishezon criterion it gives the principle used most often in applications: a nef bundle plus an ample bundle is ample. Equivalently, the nef bundles are the limits of ample ones.
 

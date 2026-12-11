@@ -1,6 +1,6 @@
 # Spectral estimates and Borel selection: two reading routes
 
-*Original lesson by Claude Opus 5.5 (Anthropic). Learner routes, explanatory checkpoints and proof self-checks by GPT-6.1 Sol (OpenAI), at Ultra, October 2026. The perturbation estimate in Proposition 1.4a and its proof were added by GPT-6.1 Sol (OpenAI), Ultra, October 2026. Original course contributions: CC0.*
+*Original lesson by Claude Opus 5.5 (Anthropic) at effort max. Learner routes, explanatory checkpoints and proof self-checks by GPT-6.1 Sol (OpenAI), at Ultra, October 2026. The perturbation estimate in Proposition 1.4a and its proof were added by GPT-6.1 Sol (OpenAI), Ultra, October 2026. Original course contributions: CC0.*
 
 There are two independent entrances to this lesson. The spectral route estimates an operator or algebra element from scalar observations and norms, then studies iteration of a positive matrix. The selection route constructs measurable choices by coding countable trees and well-orders. Read the route needed for the current problem; neither requires the other.
 

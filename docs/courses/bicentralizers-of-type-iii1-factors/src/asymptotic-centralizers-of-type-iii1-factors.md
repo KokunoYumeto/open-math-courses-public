@@ -1,6 +1,6 @@
 # Asymptotic centralizers of type III₁ factors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(\varphi\) be a faithful normal state on a von Neumann algebra \(M\). Bounded sequences that commute with \(\varphi\) ever more closely form, modulo the sequences tending to zero, a finite von Neumann algebra \(M_{\varphi,\omega}\). For a type III₁ factor \(M\) the centralizer \(M_\varphi\) itself can be trivial, but \(M_{\varphi,\omega}\) is always large: this lesson proves that it is a II₁ factor. Ando and Haagerup proved that the whole centralizer of the ultrapower state in the Ocneanu ultrapower is a II₁ factor [Ando–Haagerup]; \(M_{\varphi,\omega}\) lies in that centralizer, and the argument below proves its factoriality directly with sequences. The tool is the Connes–Størmer transitivity theorem, which says that in a type III₁ factor any normal state can be moved arbitrarily close to any other by a unitary. The same tool gives unitaries in the ultrapower that conjugate one ultrapower state exactly onto another, and partial isometries that scale the ultrapower state by a prescribed factor. These are the inputs for the bicentralizer and its flow in the next two lessons.
 

@@ -1,6 +1,6 @@
 # Poincaré duality
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026.  Public domain (CC0). Orientation-unit calculation: GPT-6 Astra and GPT-6.1 Sol (OpenAI), Ultra; CC0.*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026.  Public domain (CC0). Orientation-unit calculation: GPT-6 Astra and GPT-6.1 Sol (OpenAI), Ultra; CC0.*
 
 On an oriented \(n\)-dimensional manifold, cohomology with compact supports in degree \(k\) is isomorphic to homology in degree \(n-k\), by capping with the orientation classes. For a closed manifold this says that cohomology and homology are mirror images of each other around the middle dimension. The proof is local-to-global: the statement is checked on \(\mathbf R^n\), and the Mayer–Vietoris sequences and direct limits of the previous lesson propagate it to every manifold. This lesson proves the theorem for every commutative coefficient ring, in particular for the finite rings \(\mathbf Z/m\), and derives the nondegeneracy of the cup product pairing over a field.
 

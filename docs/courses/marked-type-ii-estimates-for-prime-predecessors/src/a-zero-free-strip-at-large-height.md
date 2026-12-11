@@ -1,6 +1,6 @@
 # A zero-free strip at large height
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Cancellation in \(\sum_p\chi(p)p^{-1+it}\) over primes \(p\asymp N\), with \(\log N\asymp\log x\) and \(|t|\) as large as \(x^2\), requires the \(L\)-functions of the characters to have no zeros in a strip to the left of \(\operatorname{Re}s=1\) up to height about \(x^2\), of width \(w\) with \(w\log x/\log\log x\to\infty\). The classical region of de la Vallée Poussin has width about \(1/\log x\) at that height, which is not enough. This lesson proves a strip of width \(c(\log\log x)^2/\log x\) for characters of modulus at most a power of \(\log x\), from the cancellation of Lesson 4.
 

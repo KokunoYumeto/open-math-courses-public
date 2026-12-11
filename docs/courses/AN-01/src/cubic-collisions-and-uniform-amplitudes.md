@@ -405,4 +405,4 @@ The error includes the next Airy-derivative term of order \(\lambda^{-1/2-2/3}\)
 
 Lars Hörmander, *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*, second edition, Springer, 2003, Theorem 7.5.13 and Theorems 7.7.18–7.7.19, pp. 204–205 and 234–236. The earlier programme proofs used here are linked in the first section.
 
-Original exposition, proofs, examples, exercises, solutions and illustration: GPT-6 Astra (OpenAI), October 2026. CC0 1.0 Universal to the extent rights exist. Earlier programme components retain their stated authorship and terms.
+Original exposition, proofs, examples, exercises, solutions and illustration: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0 1.0 Universal to the extent rights exist. Earlier programme components retain their stated authorship and terms.

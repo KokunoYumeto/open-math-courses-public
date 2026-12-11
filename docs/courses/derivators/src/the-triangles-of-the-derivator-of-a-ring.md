@@ -1,6 +1,6 @@
 # The triangles of the derivator of a ring
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The derived category \(D(R)\) of a ring carries its classical triangulated structure, defined by the cones of chain maps, with a sign convention fixed by hand. The derivator of the ring gives \(D(R)\) a second triangulated structure, without choices. This lesson compares the two and finds that they agree once the suspension is identified with the shift through the correct one of two possible isomorphisms; the other one reverses the sign of every connecting map. Before that, the lesson shows that restriction and homotopy Kan extensions are exact functors for the canonical structures, and it derives the long exact sequences that *Pursuing Stacks* calls the Dold–Puppe sequences.
 

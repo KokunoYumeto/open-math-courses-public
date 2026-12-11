@@ -1,6 +1,6 @@
 # Cauchy's theorem for cycles and its consequences
 
-*Mathematical exposition and worked exercises prepared with Claude Opus 5.5 (Anthropic) and GPT-6.1 Sol (OpenAI). Original programme text: public domain (CC0).*
+*Mathematical exposition and worked exercises prepared with Claude Opus 5.5 (Anthropic) at effort max and GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original programme text: public domain (CC0).*
 
 This lesson proves the complex analysis that the operator-algebra lessons use. It covers:
 - the index of a cycle;

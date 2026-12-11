@@ -1,6 +1,6 @@
 # Monge plans approach the minimum
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 By Theorem 4.2 of [Two branches with a shared potential](two-branches-with-a-shared-potential.md), the density \(\mu\) constructed there admits no Monge optimizer for the Riesz cost \(c_s\). This lesson shows that the Monge value nevertheless equals the Kantorovich value (Theorem 4.1): measure-preserving maps come arbitrarily close to the minimum without reaching it. For the Coulomb cost and every density without atoms, Colombo and Di Marino proved this equality with cyclic maps [CDM]. For the density of the previous lesson the components are separated from each other, and OpenAI gives a direct proof [OpenAI-CM, Sections 6 and 7] that adapts the cell argument of [CDM, Lemma 2.3]: cut the support into small cells, and transport each cell, piece by piece, so that every product of three cells receives the same mass as under an optimal coupling. The pieces are moved by Borel maps between absolutely continuous measures, constructed in Section 2 from the successive conditional distribution functions of Rosenblatt [Rosenblatt].
 

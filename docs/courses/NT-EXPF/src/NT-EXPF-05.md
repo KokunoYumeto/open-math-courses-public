@@ -1,6 +1,6 @@
 # The archimedean place: density and positivity
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; Section 12 by Claude Opus 5.5 (Anthropic). Self-checked by the writing AI. Original exposition, proofs, programs and figures: public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; Section 12 by Claude Opus 5.5 (Anthropic) at effort max. Self-checked by the writing AI. Original exposition, proofs, programs and figures: public domain (CC0).*
 
 The archimedean term of the explicit formula is a Fourier multiplier. Its density is negative near the origin and positive at high frequency. This makes the support of a test function relevant: a function spread over a long interval in \(\log x\) can concentrate its transform in the negative region, whereas a short interval forces a broad transform.
 

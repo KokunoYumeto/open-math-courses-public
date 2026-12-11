@@ -1,6 +1,6 @@
 # A word detector in unitriangular matrices
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The girth condition of the cover asks that every short closed walk of the tower that cannot be shortened has nontrivial holonomy. The voltages will be random elements of a nilpotent group that maps onto the group \(U_{\mathbb Z}\) of upper unitriangular integer \(m\times m\) matrices. This lesson shows why such a group can detect short walks: a short cyclically nonbacktracking closed walk in a graph of large girth has a support of bounded cycle rank, so after collapsing a spanning tree its holonomy is a nontrivial free word of bounded length, and a nontrivial free word of length less than \(m\) is never an identity on \(U_{\mathbb Z}\), by a finite form of the Magnus expansion [OpenAI-KK, Section 8.1].
 

@@ -1,6 +1,6 @@
 # A weighted determinant in a biquadratic field
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson builds the determinant on which the proof of Theorem A rests. Its rows are the vectors \(\bigl(\theta_n^{\alpha_1}\sigma(\theta_n)^{\alpha_2}\sigma\tau(\theta_n)^{\alpha_3}\bigr)_n\) attached to the biquadratic field \(\mathbf Q(\sqrt d,\sqrt2)\). The interpolation theorem of [Interpolation on a projected integer box](interpolation-on-a-projected-integer-box.md) shows that enough of them span. Choosing them in the order of the weight \(\alpha_1+H\alpha_2+H\alpha_3\) puts most of the total degree into the first exponent, the one on which the Frobenius congruence of [Two bounds for the determinant](two-bounds-for-the-determinant.md) acts. The construction follows OpenAI [OpenAI-LS, Section 4]. Determinants of this kind, formed from values of monomials instead of auxiliary functions, are the *interpolation determinants* of Laurent [Laurent].
 

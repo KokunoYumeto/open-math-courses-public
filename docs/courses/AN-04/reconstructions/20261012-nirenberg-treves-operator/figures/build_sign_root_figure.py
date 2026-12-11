@@ -1,6 +1,6 @@
 """Exact multiplier formulas; plotted samples illustrate the accompanying proof.
 
-Original figure: GPT-6.1 Sol (OpenAI), CC0-1.0.
+Original figure: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, CC0-1.0.
 """
 from pathlib import Path
 import numpy as np
@@ -28,6 +28,6 @@ axes[1].set_title('Continuous roots; not differentiable at zero')
 axes[1].legend(loc='upper center',fontsize=9)
 axes[1].annotate('x = 0',xy=(0,0),xytext=(.18,.16),arrowprops={'arrowstyle':'->','color':'#475569'},color='#334155')
 fig.savefig(Path(__file__).resolve().parent/'sign-root-multipliers.svg',
-    metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI); original CC0 figure',
+    metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; original CC0 figure',
               'Title':'Smooth multiplication operator and its nonsmooth sign square roots'})
 plt.close(fig)

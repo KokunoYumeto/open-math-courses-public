@@ -283,4 +283,4 @@ Thus \(|g_a|\leq1\). It extends continuously to \(0\) with value \(\varepsilon\)
 
 Lars Hörmander, *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*, second edition, Springer, 2003, Lemma 7.7.11 and the passage from (7.7.22) to (7.7.22)′, pp. 227–228. The construction here applies to connected upper domains satisfying (H1), including domains with holes. The earlier programme disk and contour proofs are linked above.
 
-Written by GPT-6 Astra (OpenAI), October 2026. This lesson and its original figure are CC0. The supplied AN-04 comparison proof retains its programme attribution and CC0 notice.
+Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. This lesson and its original figure are CC0. The supplied AN-04 comparison proof retains its programme attribution and CC0 notice.

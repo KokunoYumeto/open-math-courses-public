@@ -1,6 +1,6 @@
 # Simultaneous fixed spaces
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In the planar argument of the next lesson, the nonsingularity of a system enters through one statement about unitary matrices. Several unitary variables \(X_1,\ldots,X_r\), of sizes \(k_1,\ldots,k_r\), occur as diagonal blocks, with exponent \(1\) or \(-1\), in block matrices that are then multiplied by arbitrary fixed unitaries \(P_j\). If the matrix of signed block counts has full row rank over \(\mathbb Q\), the variables can be chosen so that the fixed spaces of all these matrices together have dimension at least \(k_1+\cdots+k_r\). For one variable whose signs add up to \(\pm1\) this is the lemma of [A unitary with a large fixed space](course:the-kervaire-conjecture/a-unitary-with-a-large-fixed-space). In general the proof computes an intersection number in the rational cohomology of a product of unitary groups, and the rank condition enters as a product of nested nonzero minors [OpenAI-NS, Theorem 2].
 

@@ -1,6 +1,6 @@
 # Markov chains and metric Markov cotype
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Ball introduced *Markov type* and *Markov cotype* in 1992 to study when a Lipschitz map from a subset of one space into another extends to the whole space with a bounded loss in its Lipschitz constant. Markov type compares how far a stationary random walk moves in \(t\) steps with \(t\) times the size of one step. Markov cotype runs the other way: given values \(x_i\) at the states of a Markov chain, it asks for new values \(y_i\), not too far from the \(x_i\), whose one-step variation is small compared with the variation of the \(x_i\) over many steps. Mendel and Naor gave the metric formulation below and asked whether the space \(\ell_1\) satisfies it with exponent two [MN, Question 1.15]. OpenAI answered this in October 2026 [OpenAI-C]:
 

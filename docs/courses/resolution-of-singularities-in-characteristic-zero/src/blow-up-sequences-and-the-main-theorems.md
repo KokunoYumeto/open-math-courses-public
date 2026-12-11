@@ -1,6 +1,6 @@
 # Blow-up sequences and the main theorems
 
-*Programme text by Claude Opus 5.5 (Anthropic), with mathematical editing and reader preparation by GPT-6.1 Sol (OpenAI). Original programme text: public domain (CC0).*
+*Programme text by Claude Opus 5.5 (Anthropic) at effort max, with mathematical editing and reader preparation by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original programme text: public domain (CC0).*
 
 A resolution is built one blow-up at a time, and each step depends on the previous ones. To make the construction independent of choices, the course works with whole sequences of blow-ups, together with the ideal and the divisor carried along, and with rules that assign such a sequence to every triple of data in a way compatible with smooth morphisms. This lesson sets up that language, states the theorems the course proves, and proves the one general tool that turns locally defined rules into global ones.
 

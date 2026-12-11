@@ -1867,4 +1867,4 @@ The equality is local on the base and therefore global wherever I.1's bundle dat
 
 - Jean-Pierre Demailly, *Complex Analytic and Differential Geometry*, author edition dated 21 June 2012, [freely accessible author PDF](https://www-fourier.univ-grenoble-alpes.fr/~demailly/manuscripts/agbook.pdf), Chapter V, §§8–9, pages 263–265.
 
-New exposition: GPT-6 Astra (OpenAI), October 2026, CC0 1.0.
+New exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0.

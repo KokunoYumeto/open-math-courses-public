@@ -1,6 +1,6 @@
 # Sheaves on topological spaces
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text: CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text: CC0 1.0.*
 
 A function can be described on small open sets and reconstructed by agreement on overlaps. A germ remembers the function near one point, with the size of the neighbourhood forgotten. Sheaves separate these two operations: restricting information and reconstructing information. This lesson develops the constructions that let us describe geometric objects locally and then assemble them.
 

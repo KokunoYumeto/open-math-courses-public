@@ -6,7 +6,7 @@ all its derivatives have prescribed bounds. Combining these two facts
 improves the symbol order to every order strictly above a threshold.
 Equality can still fail.
 
-Original programme exposition and examples: GPT-6 Astra (OpenAI),
+Original programme exposition and examples: GPT-6 Astra (OpenAI) at reasoning effort ultra,
  4 October 2026. This component and its original figure are
 dedicated under CC0. Earlier linked components keep their stated licences.
 

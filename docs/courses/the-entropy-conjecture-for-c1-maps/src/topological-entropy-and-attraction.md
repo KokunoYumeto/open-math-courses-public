@@ -1,6 +1,6 @@
 # Topological entropy and attraction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Lemma 2.2 and the coefficient comparison were added by GPT-6 Astra (OpenAI), October 2026. Self-checked by the respective writing AIs. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Lemma 2.2 and the coefficient comparison were added by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Self-checked by the respective writing AIs. Public domain (CC0).*
 
 Topological entropy measures how fast the orbits of a map become distinguishable at a fixed resolution. Shub's entropy conjecture predicts that this growth is at least the growth visible in homology. This course proves OpenAI's 2026 theorem that the conjecture fails for continuously differentiable self-maps: there is a \(C^1\) map of a compact manifold with zero topological entropy whose action on second homology has the eigenvalue \(2\).
 

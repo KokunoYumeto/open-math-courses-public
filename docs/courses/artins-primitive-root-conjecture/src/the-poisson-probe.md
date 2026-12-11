@@ -1,6 +1,6 @@
 # The Poisson probe
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson defines the probe \(I(X,Y,Z)\) of [*The coefficient family and the plan of the zero-free argument*](the-coefficient-family-and-the-plan-of-the-zero-free-argument.md) and evaluates it in two ways. The probe pairs the coefficient sums \(B_m(Z)\), for rows \(m\) of norm about \(XY\), with an additive polynomial: a normalized sum of \(\chi_{\mathfrak s}(d)\,\mathrm e(-md/s)\) over moduli \(\mathfrak s\) of norm about \(Y\). The first evaluation is an upper bound: by Cauchy–Schwarz, the reflected second moment of [*The quadratic large sieve and the reflected moment*](the-quadratic-large-sieve-and-the-reflected-moment.md), and a large sieve for separated additive fractions, the probe is \(O(Z^{933/2000+\epsilon})\); this is statement (P1). The second evaluation applies Poisson summation to the row variable. The rows then become frequencies \(h=ur^6\), and three Mellin integrals express the probe through Dirichlet series \(\mathcal F_u\), which Lesson 12 factors into Euler products. The use of an additive polynomial with unrestricted cubes follows [QuasiRH].
 

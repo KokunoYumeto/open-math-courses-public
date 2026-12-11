@@ -1,6 +1,6 @@
 # The bicentralizer
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The centralizer \(M_\varphi\) of a faithful normal state consists of the elements that commute exactly with \(\varphi\). Connes introduced a weaker requirement: an element \(a\) lies in the *bicentralizer* of \(\varphi\) when it asymptotically commutes with every bounded sequence that asymptotically commutes with \(\varphi\). The bicentralizer always contains the centre of \(M\), and Connes asked whether, for a type III₁ factor with separable predual, it is always trivial. This lesson develops its basic structure: three equivalent descriptions, one of them inside the Ocneanu ultrapower; the fact that it is a von Neumann subalgebra with a state-preserving conditional expectation; the theorem of Houdayer and Isono that it is its own bicentralizer [HI]; and, for type III₁ factors, the triviality of its centre and of the centralizer of the restricted state.
 

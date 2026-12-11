@@ -1,6 +1,6 @@
 """Laplace contours and convex carriers, exact examples from U113.
 
-Original figure: GPT-6 Astra (OpenAI), 2026. CC0.
+Original figure: GPT-6 Astra (OpenAI) at reasoning effort ultra, 2026. CC0.
 Lemma 2, Theorem 4 and Exercise 5 give the mathematical arguments.
 Requires NumPy and Matplotlib. Outputs are written beside this source.
 """

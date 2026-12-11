@@ -1,6 +1,6 @@
 # Two competing scores
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 We continue in the standing setting (S1)–(S6) of [Gaussian first moments of partitions](gaussian-first-moments-of-partitions.md), Section 4. The bounds of [Rearrangement bounds for one cell](rearrangement-bounds-for-one-cell.md) and [Ehrhard concavity and the loss of one score](ehrhard-concavity-and-the-loss-of-one-score.md) concern one cell at a time. This lesson looks at the cell with the shortest moment and uses its moment identity to constrain how the other scores are correlated. The result is Corollary 3.1: two inequalities between the three largest normalized lengths and the smallest one.
 

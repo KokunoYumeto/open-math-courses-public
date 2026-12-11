@@ -36,7 +36,7 @@ for i,t in enumerate(rows):
     fig.text(.53,.73-.075*i,t,fontsize=14 if i in [0,1,2,6,8] else 16,color='#16263b')
 fig.text(.07,.93,'A stress direction and an exact correction map',fontsize=24,weight='bold',color='#16263b')
 fig.text(.53,.07,'Dashed cone boundary and its vertex are excluded. P6 and Exercise 5.',fontsize=11,color='#36536b')
-fig.savefig(Path(__file__).with_suffix('.svg'),metadata={'Creator':'GPT-6 Astra (OpenAI)','Description':'Exact stress-cone section and five-moment correction map from NS-BLOWUP N2.1.'})
+fig.savefig(Path(__file__).with_suffix('.svg'),metadata={'Creator':'GPT-6 Astra (OpenAI) at reasoning effort ultra','Description':'Exact stress-cone section and five-moment correction map from NS-BLOWUP N2.1.'})
 plt.close(fig)
 
 p=Path(__file__).with_suffix(".svg")

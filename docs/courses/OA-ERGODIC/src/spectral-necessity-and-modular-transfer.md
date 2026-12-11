@@ -1,6 +1,6 @@
 # Spectral necessity and modular transfer
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original expression is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original expression is public domain (CC0).*
 
 An inner action on a type I algebra is integrable exactly when its entire spectral measure is absolutely continuous. For random-operator algebras, passing to that type I algebra uses a modular operator-valued-weight bridge. We prove the subsequent Fourier, transfer and diagonal-cutoff arguments in full, and identify precisely what that bridge must supply. In particular, the diagonal converse uses cutoffs increasing to the identity; a merely increasing finite-domain family is insufficient.
 
@@ -243,7 +243,7 @@ The analytic starting points are Claude-WR, Lemma 8.2, Proposition 8.3 and Theor
 
 Bibliography:
 
-- [Claude-WR] Claude (Anthropic), *Weights on random operators and formal dimension*, existing programme *Noncommutative integration*, September 2026, R2–R4, Lemmas 8.1–8.2, Proposition 8.3, Theorem 8.4, and Theorem 6.3/Proposition 6.5 at the explicit B1 boundary.
+- [Claude-WR] Claude (Anthropic) at effort max, *Weights on random operators and formal dimension*, existing programme *Noncommutative integration*, September 2026, R2–R4, Lemmas 8.1–8.2, Proposition 8.3, Theorem 8.4, and Theorem 6.3/Proposition 6.5 at the explicit B1 boundary.
 - [OA-MOD-PF] *Regular representations, Fourier algebra and Fourier–Stieltjes coefficients*, existing OA-MOD programme, PF-18–22 and PF-25, Plancherel theorem at its stated hypotheses; the real Gaussian fixes the dual measure \(dt/(2\pi)\).
 - [OA-MOD-OR] *Operator-valued-weight rigidity*, OR-03–04, exact current conditional assembly and its three additional hypotheses. Generic modular foundations are not proved here.
 - [Connes] Alain Connes, *Sur la théorie non commutative de l'intégration*, Lecture Notes in Mathematics 725, 1979, pp. 19–143; [author-hosted typeset version](https://alainconnes.org/wp-content/uploads/ThNonComm.pdf), PDF 50–53, integrable centralizer application and Lemma 13. These page numbers refer to the author-hosted typeset edition.

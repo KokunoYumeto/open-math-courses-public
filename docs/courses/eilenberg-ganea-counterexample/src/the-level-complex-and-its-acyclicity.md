@@ -1,6 +1,6 @@
 # The level complex and its acyclicity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(L\) be a finite flag complex with vertex set \(V\), \(P=A_L\) its right-angled Artin group, \(\lambda\colon P\to\mathbb Z\) the height homomorphism with \(\lambda(a_q)=1\), and \(G=\ker\lambda\). The height extends affinely over the cube complex \(E\) of [The cube complex and its universal cover](the-cube-complex-and-its-universal-cover.md), and \(G\) acts on its zero level \(X=\lambda^{-1}(0)\). Bestvina and Brady showed that the levels have the homology of a point when \(L\) is acyclic; Davis's book explains their method [Davis, Section 11.6]. This lesson proves this for the zero level, describes \(X\) as a two-dimensional simplicial complex when \(L\) has dimension two, and reads off a finite alphabet \(S\) and a finite list \(\mathcal D\) of words whose chains form a basis of the cycle module, the input of the comparison theorem [OpenAI-EG, Section 4.3 and Proposition 4.5].
 

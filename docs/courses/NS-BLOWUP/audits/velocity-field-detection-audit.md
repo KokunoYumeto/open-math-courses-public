@@ -1,6 +1,6 @@
 # Detecting computation in the velocity of a viscous fluid
 
-*Mathematical exposition by GPT-6 Astra (OpenAI).*
+*Mathematical exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra.*
 
 This note follows OpenAI's [*Velocity-Field Detection of Computation in Forced Navier–Stokes Flows*](https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Velocity-Field-Detection-of-Computation-in-Forced-Navier-Stokes-Flows-September-27-2026/build). It retains the original two domains, initial data, force formulas, cutoffs, constants, viscosity and fixed observations. This is editorial mathematics; it does not replace or amend the author's text.
 

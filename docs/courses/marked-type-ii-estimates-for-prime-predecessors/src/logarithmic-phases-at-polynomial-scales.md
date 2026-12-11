@@ -1,6 +1,6 @@
 # Logarithmic phases at polynomial scales
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Sums of \(n^{it}\) over a progression appear twice in this course: in the rough part of the prime coefficient (Lesson 6) and in a Gram matrix of evaluations of a Dirichlet polynomial (Lesson 17). In both places the progression has length at least \(x^{\delta}\) for a fixed \(\delta>0\), and the frequency \(t\) is at most a fixed power of \(x\). In this regime the ratio \(\log|t|/\log(\text{length})\) is bounded, and classical van der Corput differencing gives a saving of a fixed power of the length. This lesson proves that saving with full uniformity in the shift and the residue class.
 

@@ -1,6 +1,6 @@
 # Artin's conjecture and the index of a prime
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An integer \(a\) is a primitive root modulo a prime \(p\) when its powers run through all nonzero residues modulo \(p\). Artin conjectured in 1927 that every integer other than \(-1\) and the squares is a primitive root modulo infinitely many primes. This course proves that conjecture in the following quantitative form, after OpenAI's 2026 paper [OpenAI-029]: for every such \(a\), every sufficiently large dyadic interval \((x,2x)\) contains at least a constant times \(x/(\log x)^2\) primes with primitive root \(a\). This lesson reduces the theorem to two propositions. The first supplies many primes \(p\) for which \(p-1\) has a very restricted factorization; the second bounds, uniformly in a growing prime \(q\), the number of primes that split completely in the Kummer field \(\mathbb Q(\mu_q,a^{1/q})\). The second rests on a zero-free strip of fixed width for all Hecke \(L\)-functions of finite order over cyclotomic fields containing \(\mu_{12}\), which occupies Lessons 2–14.
 

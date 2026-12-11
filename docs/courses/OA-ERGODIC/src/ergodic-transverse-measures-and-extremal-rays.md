@@ -1,6 +1,6 @@
 # Ergodic transverse measures and extremal rays
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text is public domain (CC0).*
 
 ## Introduction
 
@@ -181,5 +181,5 @@ Level 1 asks for a direct calculation. Level 2 asks for a proof with the lesson'
 ## References
 
 - [Connes] Alain Connes, *Sur la théorie non commutative de l’intégration*, in *Algèbres d’opérateurs*, Lecture Notes in Mathematics 725, Springer, 1979, 19–143. The [free author-hosted typeset version](https://alainconnes.org/wp-content/uploads/ThNonComm.pdf) gives transverse measures in Section 3, author PDF 15–19, and the centre, extremality and type I criteria in Section 6, Corollaries 7–9, PDF 43–44. Theorem 3.1 proves the semifinite equivalence of ergodicity and extremality; Section 5 treats the type I assertion at its stated semifinite scope.
-- [Claude-MGT] Claude (Anthropic), Measured groupoids and transverse measures, CC0, Theorems 3.5 and 3.8: modular symmetry and determination by a faithful proper transverse function. These provide the measure identities used with the bounded density. Example 6.13 gives a complementary semifinite decomposition obstruction.
-- [Claude-RO] Claude (Anthropic), Square-integrable representations and random operators, CC0, Example 7.6 and Corollaries 8.1–8.3. Its standard Borel, sigma-finite centre and type I theorems give the positive comparison; its unit-groupoid example is the antecedent of the full-support obstruction in Section 5.
+- [Claude-MGT] Claude (Anthropic) at effort max, Measured groupoids and transverse measures, CC0, Theorems 3.5 and 3.8: modular symmetry and determination by a faithful proper transverse function. These provide the measure identities used with the bounded density. Example 6.13 gives a complementary semifinite decomposition obstruction.
+- [Claude-RO] Claude (Anthropic) at effort max, Square-integrable representations and random operators, CC0, Example 7.6 and Corollaries 8.1–8.3. Its standard Borel, sigma-finite centre and type I theorems give the positive comparison; its unit-groupoid example is the antecedent of the full-support obstruction in Section 5.

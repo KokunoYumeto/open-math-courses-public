@@ -1,6 +1,6 @@
 # Component labels and annular depth
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [A continuum without cut points and its graph](a-continuum-without-cut-points-and-its-graph.md) describes a compact connected space \(L\) without cut points, a group \(H\), and a graph \(K\) whose vertices accumulate on \(L\). Paths of \(K\) stay near a point of \(L\) when their ends are near it. In the next lesson such paths are pushed towards \(L\), and for this some vertices of the graph have to be removed. This lesson prepares two tools.
 

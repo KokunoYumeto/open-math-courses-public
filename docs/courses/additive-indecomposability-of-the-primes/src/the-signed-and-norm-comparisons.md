@@ -1,6 +1,6 @@
 # The signed and norm comparisons
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the comparison estimates, Proposition 6.1 of Lesson 14. After Lessons 15 and 16, every comparison expression has been reduced, up to negligible errors, to an integral in which the top giants and the bulk primes are ideal: real logarithmic coordinates, independent uniform residues modulo the spectator product \(d\), and residues modulo the frequency modulus \(Q_f\). The only factor that sees the bulk residues modulo \(d\) is the product of the tree values at the spectators.
 

@@ -1,6 +1,6 @@
 # Measure-universal sets and periodic hitting sets
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A set \(A\subseteq\mathbb R\) is measure universal if every measurable set of positive Lebesgue measure contains an affine copy \(x+sA\) of it, with \(s\ne0\). Finite sets are measure universal. Erdős conjectured in 1974 that no infinite set is; the question is open in general, and the introduction of [Chlebík 2015] surveys what is known. Falconer proved non-universality for sequences \(x_k\to0\) with \(x_{k+1}/x_k\to1\), Bourgain for sums of three infinite sets, and Kolountzakis and Chlebík gave criteria in terms of large finite subsets with large gaps. Geometric progressions \(\{q^n:n\ge1\}\) are the simplest infinite sets that escape these criteria. This course proves OpenAI's theorem that they are not measure universal [OpenAI-ES]: for each \(q\in(0,1)\) there is a compact subset of \([0,1]\) of measure as close to \(1\) as we like that contains no affine copy of \(\{q^n:n\ge1\}\). For \(q=1/2\) the theorem has a formal proof in Lean in OpenAI's release [OpenAI-ESd].
 

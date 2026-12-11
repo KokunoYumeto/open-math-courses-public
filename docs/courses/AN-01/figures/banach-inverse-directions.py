@@ -1,5 +1,5 @@
 """Sections, retractions and a norm error bound for local inversion.
-Original figure: GPT-6 Astra (OpenAI), 2026. CC0.
+Original figure: GPT-6 Astra (OpenAI) at reasoning effort ultra, 2026. CC0.
 Run with numpy and matplotlib; writes PNG and SVG beside this source.
 """
 from pathlib import Path

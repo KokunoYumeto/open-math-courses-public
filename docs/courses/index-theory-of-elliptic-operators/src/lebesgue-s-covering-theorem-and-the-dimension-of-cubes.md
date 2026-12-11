@@ -1,6 +1,6 @@
 # Lebesgue's covering theorem and the dimension of cubes
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The lesson Covering dimension and finite trivializing covers proves that every compact subset of \(\mathbb R^n\) has covering dimension at most \(n\). This lesson proves the reverse inequality for simplices and cubes, so that \(\dim[0,1]^n=n\) (Theorem 4.3). The key is a covering property of the simplex, the lemma of Knaster, Kuratowski and Mazurkiewicz (Theorem 2.1), which we derive from Brouwer's fixed-point theorem. Consequences: cubes of different dimensions are not homeomorphic, nor are open subsets of Euclidean spaces of different dimensions (Corollary 5.1), and a compact subset of an \(n\)-manifold with nonempty interior has covering dimension exactly \(n\) (Corollary 5.2).
 

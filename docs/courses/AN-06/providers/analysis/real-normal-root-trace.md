@@ -1,6 +1,6 @@
 # Boundary traces near a real normal root
 
-*Written by GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 <a id="real-normal-root-trace"></a>
 

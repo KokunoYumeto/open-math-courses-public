@@ -1,6 +1,6 @@
 # Planar transport equations
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For a complex vector \(\theta=\alpha+i\beta\) with \(\theta\cdot\theta=0\), the derivative \(D_\theta=\theta\cdot\nabla\) acts only in the plane spanned by \(\alpha\) and \(\beta\), where it is a multiple of the Cauchy–Riemann operator \(\partial_{\bar z}\). The leading terms of the solutions built in [Exact solutions with prescribed leading terms](exact-solutions-with-prescribed-leading-terms.md) satisfy first-order systems \(D_\theta V=MV\), and their comparison in [Matching the transports](matching-the-transports.md) needs two facts about such planar systems: invertible solutions exist over a whole disk, and a solution with compact support in a disk is determined by its equation [OpenAI-EL, Lemmas 4.1 and 5.2]. This lesson proves both, the first from a named hypothesis on holomorphic frames.
 

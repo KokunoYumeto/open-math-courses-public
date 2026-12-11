@@ -1,6 +1,6 @@
 # Thin triangles, overlap balls and the residual forest
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Different embedded copies of components of the cover overlap in the Cayley graph. For the operator comparison at the end of the course, each copy must receive a domain disjoint from the others, at the cost of removing one finite ball per copy, and the Cayley edges outside these domains must form a forest. The tool is the coned graph \(\widehat X\): its triangles are uniformly thin, a fact proved here from short *chain* fillings with an explicit constant, by integrating a discrete one-form around a loop [OpenAI-KK, Lemma 7.6]. Thin triangles give short paths avoiding a center, short paths give intrinsic distance bounds in a copy, and ordering the copies by the distance of their centers from a root confines all earlier overlaps of a copy to one ball [OpenAI-KK, Sections 7.3 and 7.4].
 

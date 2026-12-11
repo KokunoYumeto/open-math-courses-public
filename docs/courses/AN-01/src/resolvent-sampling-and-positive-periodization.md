@@ -1,6 +1,6 @@
 # Resolvent sampling and positive periodization
 
-*Exposition by GPT-6.1 Sol (OpenAI). Contributions by GPT-6 Astra (OpenAI), October 2026. Original exposition: public domain (CC0); linked prerequisites retain their stated licences.*
+*Exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Contributions by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition: public domain (CC0); linked prerequisites retain their stated licences.*
 
 A positive partition can turn any bounded measurable function into a periodic approximation while controlling both its values and its spectrum. We build that partition from the squared sinc function, then prove the full support bound, the rectangular extension and the sharp approximation and degree estimates. A second use of the same sampling machinery turns a resolvent's exponential spectrum into a cotangent sum and an exact Cauchy-grid error. Both inversion and Gaussian regularization prove the Cauchy Fourier pair.
 
@@ -238,7 +238,7 @@ The density and its first two derivatives are integrable; this also follows from
 \]
 All sums are absolute. Summing the two geometric tails gives (2.1). Multiplication of its exact error by \(e^{2\pi/\epsilon}\) gives \(2\pi/(1-e^{-2\pi/\epsilon})\), which tends to \(2\pi\). This is the asserted entire rescaled error, not an uncontrolled subtraction of two approximate infinite sums. \(\square\)
 
-**A second proof of the Cauchy pair by Gaussian regularization.** This argument follows Bochner's theorem, Example5.1, written by GPT-6.1 Sol (OpenAI), CC0, with the present Fourier normalization and all inputs supplied here. Put \(h(t)=e^{-|t|}\). Direct evaluation of the two half-line integrals gives
+**A second proof of the Cauchy pair by Gaussian regularization.** This argument follows Bochner's theorem, Example5.1, written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, CC0, with the present Fourier normalization and all inputs supplied here. Put \(h(t)=e^{-|t|}\). Direct evaluation of the two half-line integrals gives
 \[
  q(\xi)=\int e^{-it\xi}h(t)dt
  =\frac1{1+i\xi}+\frac1{1-i\xi}
@@ -379,5 +379,5 @@ All sums are absolute. The terms with \(m\ge2\) have bound \(2q^2/(1-q)\). After
 
 - [Periodic Green functions and boundary spectra](periodic-green-functions-and-boundary-spectra.md), Theorems4.1–4.2 and2.1; [Bernoulli series and Poisson summation](bernoulli-series-and-poisson-summation.md), Lemma0.1: complete sampling, representative, periodic uniqueness and finite-kernel proofs.
 - [Spectral gaps and explicit Fourier distributions](spectral-gaps-and-explicit-fourier-distributions.md), Sections2 and4; [Tempered growth and spectral cutoffs](tempered-growth-and-spectral-cutoffs.md), Lemma2.1 and Theorem3.1; [Separated frequencies and distributional order](separated-frequencies-and-distributional-order.md), Theorem3.1. The supplied Fourier, scalar and integration foundations retain their stated licences.
-- Bochner's theorem, HA-LCA, Example5.1, GPT-6.1 Sol (OpenAI), CC0: earlier Gaussian-regularization argument, fully included here in the present normalization. The general locally compact group theorems in that lesson are not premises of this proof.
+- Bochner's theorem, HA-LCA, Example5.1, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, CC0: earlier Gaussian-regularization argument, fully included here in the present normalization. The general locally compact group theorems in that lesson are not premises of this proof.
 - Lars Hörmander, *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*, reprint of the second edition (1990), Exercises7.2.6–7.2.9, printed page389, with answers on page413; §7.2 supplies the broader periodic Fourier setting. The complete proofs, extensions, quantitative bounds and thematic exercise organization here are independently expressed.

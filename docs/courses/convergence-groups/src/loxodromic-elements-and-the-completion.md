@@ -1,6 +1,6 @@
 # Loxodromic elements and the completion
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(\Gamma\) be a convergence group on a compact connected metric space \(M\), and \(T\) an invariant set of cut points. A loxodromic element \(\gamma\) has two fixed points in \(M\). This lesson determines the points that \(\gamma\) fixes in the completion \(\Phi(T)\) of the pretree \(T\). There are two possibilities (Theorem 1.2): either the fixed points form a small configuration, at most three points next to each other; or there are exactly two fixed points, far apart, which are ends of \(\Phi(T)\) in a precise sense, and whose supports in \(M\) are the two fixed points of \(\gamma\).
 

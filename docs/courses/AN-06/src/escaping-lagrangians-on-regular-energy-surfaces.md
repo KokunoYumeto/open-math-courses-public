@@ -1,6 +1,6 @@
 # Escaping Lagrangians on regular energy surfaces
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Can an escaping energy family have a single-valued action on a shell with loops?** Local closed one-forms need not be exact on a space with loops. The normalized Hamilton construction provides a global action rather than appealing to local primitives. The family must also be an actual embedded Lagrangian, because a phase description is not useful if different rays project to the same undesired data.
 

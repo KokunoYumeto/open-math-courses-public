@@ -63,7 +63,7 @@ fig.text(.75,.138,r"$w=2\sqrt{\tau}\cos\theta,\quad z=\tau^{3/2}(\cos\theta+\sin
 fig.text(.5,.067,"Proof locators: HE19-HE22 and KG2-KG12.  Human source comparison: Hormander II, section 13.4, printed pages 191-194.",
     fontsize=14,ha="center",color="#43566a")
 fig.savefig(OUT/(STEM+".png"),dpi=120,metadata={"Software":"AN02 original reproducible mathematical figure"})
-fig.savefig(OUT/(STEM+".svg"),metadata={"Date":None,"Creator":"GPT-6.1 Sol (OpenAI)",
+fig.savefig(OUT/(STEM+".svg"),metadata={"Date":None,"Creator":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra",
     "Title":"Fourier regularity cones and the Kolmogorov Gaussian"})
 plt.close(fig)
 geometry={"schema":"constant-strength-hypoellipticity-exact-figure/v1",

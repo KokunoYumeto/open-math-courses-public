@@ -1,6 +1,6 @@
 # Partitions for moving norms and smooth separation
 
-*Written by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A local measuring ball may change its size and shape from point to point. Slow variation is enough to build a smooth partition whose derivatives obey one prescribed sequence of bounds, even when the norms themselves are discontinuous. We separate the geometric counting argument from the derivative calculation. The construction also gives a smooth function separating two closed sets away from their intersection.
 

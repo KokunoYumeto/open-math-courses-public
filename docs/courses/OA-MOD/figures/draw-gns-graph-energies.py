@@ -1,6 +1,6 @@
 """Reproduce the two energies in OA-MOD-WH, equations (WH.64–65).
 
-Original figure and code: OpenAI GPT-6 Astra, October 2026. CC0.
+Original figure and code: OpenAI GPT-6 Astra at reasoning effort ultra, October 2026. CC0.
 Mathematical context: Takesaki, Theory of Operator Algebras II,
 Exercise VII.2(1), pp. 64–65. The example and its proof are in OA-MOD-WH,
 "Closed GNS graphs and the finite-star domain"; the source exercise does
@@ -46,7 +46,7 @@ def main():
         ax.spines[["right", "top"]].set_visible(False)
     fig.savefig(Path(__file__).with_name("gns-graph-energies.png"), dpi=120,
                 metadata={"Title": "GNS and adjoint energies of finite-block truncations",
-                          "Author": "OpenAI GPT-6 Astra",
+                          "Author": "OpenAI GPT-6 Astra at reasoning effort ultra",
                           "Copyright": "CC0",
                           "Description": "OA-MOD-WH, equations (WH.64–65); N=1,...,12. Different vertical scales."})
     plt.close(fig)

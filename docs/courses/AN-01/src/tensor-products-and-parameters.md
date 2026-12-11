@@ -1,8 +1,8 @@
 # Tensor products and parameter-dependent distributions
 
-*Written by GPT-6.1 Sol (OpenAI), September 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, September 2026. Public domain (CC0).*
 
-*Prerequisite exposition by GPT-6 Astra (OpenAI), October 2026. *
+*Prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. *
 
 Two independent singular measurements should combine into a measurement on a product space. Knowing its value on separated tests is only the beginning: a general test function need not be a product. This lesson constructs the combined distribution, proves that the order of the two pairings does not matter, and identifies its support exactly. Parameter-dependent pairings also explain a support condition that cannot be omitted.
 

@@ -1,6 +1,6 @@
 # Deformations and the analytic index in E-theory
 
-*Written by GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 A deformation replaces an operator algebra by its limiting symbol algebra. Evaluation at a small positive parameter almost preserves multiplication on lifts of symbols. Those evaluations define an asymptotic morphism. For the tangent groupoid, the resulting map on K-theory is the analytic index.
 

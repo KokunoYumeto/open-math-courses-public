@@ -1,5 +1,5 @@
 """Contour geometry and exact complex zeros; original figure, CC0.
-GPT-6 Astra (OpenAI). AN01-U137 A4-A6 and Exercises11-12.
+GPT-6 Astra (OpenAI) at reasoning effort ultra. AN01-U137 A4-A6 and Exercises11-12.
 """
 from pathlib import Path
 import numpy as np

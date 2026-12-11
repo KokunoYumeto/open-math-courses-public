@@ -1,6 +1,6 @@
 # Centers, sides and edge cutoffs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson describes how the hierarchy of [Descriptions and a dynamic program](descriptions-and-a-dynamic-program.md) is built from a full schedule of \(J\). Each node is cut at a *center* slot. Each of the two sides of the center is then cut further at the positions of the shared-cutoff walk from [Separators and the shared-cutoff walk](separators-and-the-shared-cutoff-walk.md), run along a priority order chosen from the node's data. Every node also carries a short list of upward closed sets and satisfies three invariants. The next three lessons show how a child receives its own list and invariants; this lesson defines the data and proves the facts about the cut points.
 

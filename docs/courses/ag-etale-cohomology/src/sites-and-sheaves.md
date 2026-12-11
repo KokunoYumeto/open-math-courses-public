@@ -1,6 +1,6 @@
 # Sites and sheaves
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Links and citations revised by Claude Opus 5.5 (Anthropic), October 2026. Constant-presheaf argument by GPT-6 Astra (OpenAI), Ultra, October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Constant-presheaf argument by GPT-6 Astra (OpenAI), Ultra, October 2026. Public domain (CC0).*
 
 A function can be specified on overlapping open sets and then glued. A covering need not consist of open subsets, however. A surjection of sets, a finite separable field extension, and an étale map of schemes all provide useful ways to see an object locally. A site records which families count as coverings. A sheaf is a rule for assigning data that can be reconstructed from any such family.
 

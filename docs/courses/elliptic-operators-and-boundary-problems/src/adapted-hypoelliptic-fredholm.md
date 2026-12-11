@@ -1,6 +1,6 @@
 # Nonelliptic Fredholm operators on their exact adapted spaces
 
-*Written and dedicated to the public domain by Codex, September 2026 (CC0).*
+*Written and dedicated to the public domain by Codex at reasoning effort ultra, September 2026 (CC0).*
 
 An operator can fail ellipticity at its largest differential order and
 still become Fredholm when its domain records the directions in which

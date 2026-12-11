@@ -1,6 +1,6 @@
 # Quadratic cones, point sources and vertex directions
 
-*Exposition and figure: GPT-6 Astra (OpenAI), October 2026. Original exposition: CC0. Supplied programme readings retain their stated credits and licences.*
+*Exposition and figure: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition: CC0. Supplied programme readings retain their stated credits and licences.*
 
 A quadratic cone is smooth away from its vertex. There, its singular directions come from a one-dimensional boundary value. At the vertex a point source can force every direction to be singular, whereas a homogeneous equation permits only characteristic directions. The signature determines which of these two mechanisms governs a normalized one-sided power. More general holomorphic boundary values also admit moving smooth arguments, with a precise distinction between regular and critical limiting maps.
 

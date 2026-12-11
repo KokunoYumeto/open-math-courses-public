@@ -1,6 +1,6 @@
 # Locally polynomial algebras
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A finitely presented algebra \(A\) over a ring \(K\) is **locally polynomial** if \(A_{\mathfrak m}\) is a polynomial ring over \(K_{\mathfrak m}\) for every maximal ideal \(\mathfrak m\) of \(K\). Geometrically, \(\operatorname{Spec}A\to\operatorname{Spec}K\) is then a family of affine spaces which is trivial over a neighbourhood \(\operatorname{Spec}K_s\), \(s\notin\mathfrak m\), of every maximal ideal \(\mathfrak m\), by Lemma 2.1(3) of the automorphisms lesson. This lesson proves the theorem of Bass, Connell and Wright: such an algebra is the symmetric algebra of a finitely generated projective module, so the fibre space comes from a vector bundle. With the Quillen–Suslin theorem it follows that over a polynomial ring over a field, every locally polynomial algebra is a polynomial ring.
 

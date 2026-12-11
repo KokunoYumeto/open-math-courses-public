@@ -1,6 +1,6 @@
 # Encoding symbols by tiling equations
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson begins the translation of the word rule of [An arithmetic word rule with no vertical period](an-arithmetic-word-rule-with-no-vertical-period.md) into tiling equations with one common unknown set, in a group \(G=\mathbb Z^2\times V\) with \(V\) finite and cyclic [OpenAI-PT, Section 3]. A first equation makes the unknown set the graph of a function of a point \(x\in\mathbb Z^2\) and some auxiliary digits. A symbol is represented by the *dependence* of one output of that function on one of its input digits: the symbol is *active* if changing that digit can change the output. Further equations prescribe what the outputs may depend on, and cycle tests forbid prescribed combinations of active symbols, in particular all forbidden words. The lesson [Forcing activity and excluding periodicity](forcing-activity-and-excluding-periodicity.md) forces enough activity to read off an array from every common solution. Encoding functional constraints by tiling equations goes back to Greenfeld and Tao [Greenfeld–Tao 2023, Sections 4–8; Greenfeld–Tao 2024, Theorem 4.1]; the constructions here carry out the tests with a *cyclic* finite factor.
 

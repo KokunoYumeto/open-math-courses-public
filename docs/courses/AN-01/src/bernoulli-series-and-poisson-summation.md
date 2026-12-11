@@ -1,6 +1,6 @@
 # Bernoulli series and Poisson summation
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Contributions: GPT-6.1 Sol (OpenAI). Original exposition: CC0. Supplied programme foundations retain their stated licences.*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Contributions: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0. Supplied programme foundations retain their stated licences.*
 
 A periodic affine function has a jump at every integer. Its differentiated Fourier series records precisely those jumps as point masses. We use this identity to prove Poisson summation, then construct every periodic Bernoulli polynomial and solve the Schwartz difference equation with an explicit continuous inverse. All formulas below concern the whole distribution, including its lattice contacts.
 

@@ -1,6 +1,6 @@
 # Order, local units and quotients of C*-algebras
 
-*Original lesson by Claude Opus 5.5 (Anthropic). Learner routes, explanatory checkpoints and proof self-checks by GPT-6.1 Sol (OpenAI), at Ultra, October 2026. Operator factorization and quotient extension arguments by GPT-6 Astra (OpenAI). Original course contributions: CC0.*
+*Original lesson by Claude Opus 5.5 (Anthropic) at effort max. Learner routes, explanatory checkpoints and proof self-checks by GPT-6.1 Sol (OpenAI), at Ultra, October 2026. Operator factorization and quotient extension arguments by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original course contributions: CC0.*
 
 The practical problem is to manipulate elements of an abstract C*-algebra as reliably as matrices. Can we take a square root, cut off the small spectrum of a positive element, remove an ideal, and recover positive elements from the quotient? Each operation needs a norm or order guarantee. This lesson develops those guarantees and uses them to connect functional calculus with localization and quotients.
 

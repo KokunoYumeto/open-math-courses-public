@@ -1,6 +1,6 @@
 # Bin packing and the configuration program
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Bin packing asks for the least number of bins of capacity one that hold a given list of items. Its strongest classical lower bound is the *configuration linear program*: it may cut the bins into fractions of feasible bin contents. Scheithauer and Terno conjectured that the integral optimum never exceeds this bound, rounded up, by more than one. This course proves OpenAI's 2026 theorem that the difference is unbounded. It also proves that packing within any fixed additive number of bins above the optimum is NP-hard, using one imported theorem from the theory of probabilistically checkable proofs.
 

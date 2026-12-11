@@ -1,6 +1,6 @@
 # Besicovitch's covering theorem and the differentiation of Radon measures
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For Lebesgue measure on \(\mathbb R^r\), the averages of a locally integrable function over the balls \(B(y,\delta)\) converge to its value at almost every \(y\) as \(\delta\to0\). The usual proof uses a covering argument of Vitali type, which needs a bound \(\lambda B(y,2\delta)\le C\lambda B(y,\delta)\) for the measure \(\lambda\). An arbitrary Radon measure on \(\mathbb R^r\) has no such bound. Besicovitch found a covering principle that uses only the geometry of Euclidean balls: from any family of balls centred at the points of a bounded set one can select \(5^r\) disjoint subfamilies that still cover the set (Theorem 3.1). From it follows the differentiation theorem for every Radon measure on \(\mathbb R^r\) (Theorem 5.1) and the density theorem (Corollary 5.2).
 

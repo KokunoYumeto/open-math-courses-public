@@ -1,6 +1,6 @@
 # Automorphisms of symmetric algebras
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The next lesson proves that a finitely presented algebra which is locally a symmetric algebra is a symmetric algebra. The proof patches local isomorphisms as Quillen's theorem does for modules, but the comparison between two local isomorphisms is now an automorphism of a symmetric algebra, possibly nonlinear. This lesson provides the tool: such an automorphism over a double localization factors into a part over each localization and an affine part. Two properties make this work. Automorphism groups of finitely presented algebras satisfy a rescaling property, called axiom Q; and the automorphisms preserving the augmentation carry an action of the scalars, which interpolates between an automorphism and its linear part. The method is due to Bass, Connell and Wright, following Quillen.
 

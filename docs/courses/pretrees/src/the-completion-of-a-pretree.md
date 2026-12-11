@@ -1,6 +1,6 @@
 # The completion of a pretree
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Every pretree \(T\) sits inside a complete median pretree. This lesson constructs one: its points are the flows on \(T\), a point \(x\in T\) is represented by the flow \(\bar x\) towards \(x\), and the betweenness of three flows is read off from the points of \(T\) that lie between them. The result (Theorems 3.1, 4.1 and 5.2) is that the set \(\Phi(T)\) of all flows, with this betweenness, is a pretree, that every three of its points have a median, and that every arc in it is an interval. Of the three kinds of gaps described in [Dense, complete and median pretrees](dense-complete-and-median-pretrees.md), \(\Phi(T)\) has none of the second and third kind; it may still have adjacent points.
 

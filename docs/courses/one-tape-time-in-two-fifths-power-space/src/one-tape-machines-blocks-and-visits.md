@@ -1,6 +1,6 @@
 # One-tape machines, blocks and visits
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 How much working storage is needed to find out what a machine does in \(T\) steps, if the simulation may take as long as it likes? For a machine with one tape, a classical argument needs about \(\sqrt T\) cells. [OpenAI-S] shows that \(T^{2/5}\) bits, up to powers of \(\log T\), suffice. This course gives the proof.
 

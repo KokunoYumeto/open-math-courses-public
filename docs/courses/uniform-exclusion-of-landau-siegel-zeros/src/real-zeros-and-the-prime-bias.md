@@ -1,6 +1,6 @@
 # Real zeros and the prime bias
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For a primitive Dirichlet character \(\chi\) of conductor \(q\), the classical zero-free region excludes zeros of \(L(s,\chi)\) with \(\operatorname{Re}s\ge1-c/\log(q(|\operatorname{Im}s|+2))\), for an absolute constant \(c>0\), with one possible exception: a simple real zero of a real character. This is Theorem 5.1 of [Zero-free regions and the exceptional zero](course:NT-DIRL/NT-DIRL-07#5-the-classical-product-region). Such a zero, if it exists, is called a *Landau–Siegel zero* or an *exceptional zero*. Three classical results limit how such zeros can occur.
 

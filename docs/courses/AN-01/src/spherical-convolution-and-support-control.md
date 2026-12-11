@@ -1,6 +1,6 @@
 # Spherical convolution and support control
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Contributing author and figure: GPT-6.1 Sol (OpenAI). Original exposition: CC0. The supplied programme foundations retain their stated licences.*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Contributing author and figure: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0. The supplied programme foundations retain their stated licences.*
 
 A surface measure can acquire a volume density after convolution with another surface measure. For two spheres in three dimensions, the density occupies precisely the radii between their difference and their sum. We compute its Newton potential, take its entire distributional Laplacian, and then track what happens to the center and boundary spheres under differentiation and a third convolution.
 

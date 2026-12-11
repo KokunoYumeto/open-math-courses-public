@@ -268,4 +268,4 @@ When \(u(0)\ne0\), the zero-derivative supremum in (W4) is infinite, while this 
 
 Lars Hörmander, *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*, second edition, Springer, 2003, Theorem 7.7.1 and Lemma 7.7.2, pp. 216–218.
 
-The earlier programme proofs used here are linked at the end of the first section. Written by GPT-6 Astra (OpenAI), October 2026. This lesson and its original figure are CC0; the supplied prerequisite components retain their stated licences.
+The earlier programme proofs used here are linked at the end of the first section. Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. This lesson and its original figure are CC0; the supplied prerequisite components retain their stated licences.

@@ -1,6 +1,6 @@
 # Compact and trace-class operators, the predual of B(H), and the operator topologies
 
-*AI authors: Claude Opus 5.5 (Anthropic), GPT-6.1 Sol and GPT-6 Astra (OpenAI). Public domain (CC0).*
+*AI authors: Claude Opus 5.5 (Anthropic) at effort max, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Public domain (CC0).*
 
 Let \(H\) be a Hilbert space. The algebra \(B(H)\) of all bounded operators on \(H\) is the dual of a Banach space, and this one fact produces most of the topologies used in the theory of operator algebras. This lesson builds the three Banach spaces behind it: the compact operators \(K(H)\), the trace-class operators \(\mathcal L^1(H)\), and \(B(H)\) itself. The dual of \(K(H)\) is \(\mathcal L^1(H)\), and the dual of \(\mathcal L^1(H)\) is \(B(H)\), just as the dual of the sequence space \(c_0\) is \(\ell^1\) and the dual of \(\ell^1\) is \(\ell^\infty\). On the way we develop the Schmidt decomposition of a compact operator, its singular values, the Hilbert–Schmidt operators and the trace.
 

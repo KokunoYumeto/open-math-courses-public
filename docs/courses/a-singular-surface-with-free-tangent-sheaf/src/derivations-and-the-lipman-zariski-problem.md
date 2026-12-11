@@ -1,6 +1,6 @@
 # Derivations and the Lipman–Zariski problem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 On a smooth variety of dimension \(d\), the algebraic vector fields form a locally free module of rank \(d\). The Lipman–Zariski problem asks for the converse in characteristic zero: if the vector fields on a variety form a locally free module, is the variety smooth? This course follows the construction, in a 2026 manuscript released by OpenAI, of a normal affine complex surface whose module of vector fields is free of rank two although the surface is singular. The answer to the question is therefore no.
 

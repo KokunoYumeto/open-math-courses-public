@@ -1,6 +1,6 @@
 # Ranks, matchings and pruning
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves a deletion bound for two families of ordered pairs that may conflict with each other (Theorem 3.1). It is the combinatorial engine of [The extremal argument and its consequences](the-extremal-argument-and-its-consequences.md), and it holds for every finite binary relation: no orientation, transitivity or other assumption is used. The proof bounds a maximum matching in an auxiliary bipartite graph by comparing ranks of four matrices with generic coefficients, and then turns the matching into a vertex cover by König's theorem [Kőn]. The link between matchings and ranks of matrices with indeterminate entries goes back to Edmonds [Edm]. Sections 1 and 2 prove the facts about matchings and generic ranks that are used; Section 3 proves the theorem.
 

@@ -1,6 +1,6 @@
 # From tested rank to full rank
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The two decoders of the upper level output bilinear forms \(F_L\) and \(F_R\) that agree on the projected space with a probability of at least \(\gamma\). The left form has the shape \(F_L(x,y)=z(xy)\), and its matrix on the rows of the array \(S\) at the node \(D_i\) has a rank of at most one. This is a statement about the \(\ell_i\) rows that the decoder was given; the decoder may choose a different form for every array. This lesson proves that a fixed part of the agreement comes from left forms whose rank on the whole space is bounded: with a probability of at least \(\gamma/2\) the forms agree and \(F_L\) has a rank of at most \(s\), where \(s\) depends only on \(\gamma\).
 

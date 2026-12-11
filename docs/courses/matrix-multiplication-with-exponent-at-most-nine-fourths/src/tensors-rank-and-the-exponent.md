@@ -1,6 +1,6 @@
 # Tensors, rank and the exponent
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The *exponent of matrix multiplication* \(\omega\) is the infimum of the real numbers \(\tau\) such that, for every \(\varepsilon>0\), two \(n\times n\) complex matrices can be multiplied with \(O(n^{\tau+\varepsilon})\) arithmetic operations. The schoolbook method gives \(\omega\le3\). Strassen multiplied \(2\times2\) matrices with seven multiplications; applied recursively, this gives \(\omega\le\log_27<2.81\). Approximate algorithms, Schönhage's asymptotic sum inequality and Strassen's laser method lowered the bound further; Bläser's survey [Bl] explains these tools. Refinements of the laser method reached \(\omega<2.371177\) in August 2026 [DEK+]. OpenAI proved \(\omega\le9/4\) [OpenAI-MM] by a different route: Strassen's *characters* of tensors are bounded on matrix multiplication through two inequalities for polynomial multiplication. This course gives a complete proof (Theorem A below). OpenAI's companion papers on the bound \(\omega<2.258\) in characteristic zero and on bounds over every field [OpenAI-MM2] are not treated.
 

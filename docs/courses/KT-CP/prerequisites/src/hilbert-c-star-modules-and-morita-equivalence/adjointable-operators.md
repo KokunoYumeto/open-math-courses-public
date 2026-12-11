@@ -1,6 +1,6 @@
 # Adjointable operators
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A Hilbert module carries both a norm and an inner product with values in a C*-algebra. Its operators must respect this extra information. Bounded module maps need not have adjoints, and closed submodules need not admit orthogonal projections. We will see both failures explicitly. We will then prove that adjointable maps form a C*-algebra, develop their order properties, and show how closed range restores orthogonal decompositions and polar decomposition.
 

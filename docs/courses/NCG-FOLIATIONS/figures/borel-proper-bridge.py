@@ -143,11 +143,11 @@ fig.text(0.5, 0.047,
 fig.subplots_adjust(left=0.015, right=0.99, top=0.90, bottom=0.10, wspace=0.04)
 fig.savefig(OUT / "borel-proper-bridge.png", dpi=170, facecolor="white",
             metadata={"Title": "Principal action, orbit cutoff, and presentation pullback",
-                      "Author": "GPT-6.1 Sol (OpenAI)",
+                      "Author": "GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra",
                       "Description": "Exact finite schematic accompanying an original mathematical proof."})
 fig.savefig(OUT / "borel-proper-bridge.svg", facecolor="white",
             metadata={"Title": "Principal action, orbit cutoff, and presentation pullback",
-                      "Creator": "GPT-6.1 Sol (OpenAI)",
+                      "Creator": "GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra",
                       "Description": "Exact finite schematic accompanying an original mathematical proof."})
 plt.close(fig)
 print("Created PNG and SVG; exact cutoff sums checked for both classes.")

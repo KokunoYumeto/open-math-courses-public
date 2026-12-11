@@ -1,6 +1,6 @@
 # The étale fundamental group
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 The étale fundamental group records every finite étale covering of a connected scheme. Its definition uses a geometric fibre, but its content is the entire category of covers and their maps. The categorical theorem of *Galois categories* will do the reconstruction once we verify the geometric axioms. We then compute examples, explain the function-field description for normal schemes, and prove the exact sequence separating geometric covers from arithmetic ones.
 

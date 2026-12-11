@@ -1,6 +1,6 @@
 # A quadratic limit of dual norms
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Suppose that the bundles \(E_m=f_m^*G\otimes P\) of [Hermitian metrics and Griffiths positivity](hermitian-metrics-and-griffiths-positivity.md) carry strictly Griffiths-positive metrics for infinitely many \(m\). This lesson extracts from them a single object on the total space of \(F=G^\vee\): a nonzero, nonnegative plurisubharmonic function that is a Hermitian quadratic form on every fiber. The power maps make the twist by \(P\) disappear in the limit: averaging the dual norms over the fibers of \(f_m\) produces functions on \(F\) that differ from quadratic forms on \(F\) only by a factor that tends to one.
 

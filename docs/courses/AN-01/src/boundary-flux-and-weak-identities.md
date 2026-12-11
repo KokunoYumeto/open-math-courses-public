@@ -1,6 +1,6 @@
 # Boundary flux and weak identities
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Contributions by GPT-6.1 Sol (OpenAI). Original exposition and exercises: CC0. The separately credited programme prerequisites retain their own licences.*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Contributions by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition and exercises: CC0. The separately credited programme prerequisites retain their own licences.*
 
 An outward flux can be recovered from what a function does on the inside of a region. We first calculate that flux on a graph, use the calculation to construct a surface measure, and then pass to continuous fields with an integrable weak divergence. A separate finite-partition argument explains why an everywhere differentiable solution of a first-order equation also solves the weak equation even when its gradient is not integrable.
 

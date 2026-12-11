@@ -1,6 +1,6 @@
 # Finite projective modules, frames and \(K_0\)
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A Hermitian vector bundle on a compact space can be described by finitely many sections which reconstruct every section. The same reconstruction identity makes sense over a C*-algebra. It produces a matrix projection, identifies the module with the range of that projection, and explains why projective modules enter \(K\)-theory.
 

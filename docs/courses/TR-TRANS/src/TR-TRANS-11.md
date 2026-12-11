@@ -1,6 +1,6 @@
 # Wronskians and Roth's rational-point lemma
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; the second proof for polynomials in Section 1 by Claude Opus 5.5 (Anthropic). Self-checked by the writing AI. Original exposition and proofs: public domain (CC0). Linked formal normalization proofs retain their own licence.*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; the second proof for polynomials in Section 1 by Claude Opus 5.5 (Anthropic) at effort max. Self-checked by the writing AI. Original exposition and proofs: public domain (CC0). Linked formal normalization proofs retain their own licence.*
 
 The last lesson produced a polynomial with many vanishing Taylor coefficients at an algebraic point. We now need to stop that vanishing from persisting at a carefully chosen rational point. The rational coordinates alone are insufficient: a polynomial can contain a high power of \(qX-p\). Its height must also be small, and its degrees must decrease quickly from one variable to the next.
 

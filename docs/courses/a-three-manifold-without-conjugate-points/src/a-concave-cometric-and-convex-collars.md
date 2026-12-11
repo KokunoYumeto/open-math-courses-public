@@ -1,6 +1,6 @@
 # A concave cometric and convex collars
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson constructs the metric on the manifold \(M\) of [The manifold and its fundamental group](the-manifold-and-its-fundamental-group.md). On the neck \([0,1]\times T\) it is
 \[

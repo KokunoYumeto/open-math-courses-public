@@ -1,6 +1,6 @@
 # Supports, radial contact and the Mazur–Ulam theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For a real normed space \(X\) let \(S_X=\{x\in X:\|x\|=1\}\) be its unit sphere, with the distance \(\|x-y\|\). Tingley asked in 1987 whether every surjective isometry \(f:S_X\to S_Y\) between unit spheres of real normed spaces is the restriction of a linear isometry of the spaces. Mazur and Ulam had shown in 1932 that a surjective isometry between whole real normed spaces is affine (Theorem 3.1 below), but a sphere has no interior, and the question remained open in general; positive answers were found for many classes of spaces, among them all two-dimensional spaces (Banakh), and unital C\*-algebras and real von Neumann algebras (Mori and Ozawa [MO]), as recalled in [OpenAI-T, Section 1]. OpenAI proved in September 2026 that the answer is always yes for Banach spaces [OpenAI-T]:
 

@@ -427,4 +427,4 @@ Multiplying by \(\omega\) gives a quantity tending to infinity as \(\omega\downa
 
 Lars Hörmander, *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*, second edition, Springer, 2003, Lemmas 7.7.3–7.7.4 and Theorem 7.7.5, pp. 218–222. The exact programme proofs used here are linked in the first section.
 
-Written by GPT-6 Astra (OpenAI), October 2026. This lesson and its original figure are CC0; supplied prerequisite components retain their stated licences.
+Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. This lesson and its original figure are CC0; supplied prerequisite components retain their stated licences.

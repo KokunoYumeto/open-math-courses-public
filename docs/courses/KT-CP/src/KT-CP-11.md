@@ -1,6 +1,6 @@
 # The Connes–Thom isomorphism II: surjectivity, naturality and consequences
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The missing step from Lesson 10 is universal surjectivity of the Wiener–Hopf index. We prove it by moving a coefficient representation into the complement of a shrinking rank-one projection. The complementary representation has the same \(K_0\)-map, while the sum converges to the original representation. This forces the rank-one inclusion to have zero map into the extension algebra.
 

@@ -1,6 +1,6 @@
 # A common centre for the quadratic biases
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The translates \(t_p\) chosen in Lesson 3 were arbitrary, one residue at each prime of the block \(\mathcal P\). This lesson proves that a large subset \(\mathcal P_0\subseteq\mathcal P\) shares a single rational centre: there are integers \(h\) and \(m\ge1\), with \(m\) tiny and \(|h|\) not much larger than \(X\), such that \(t_p\equiv h/m\pmod p\) for every \(p\in\mathcal P_0\) (Proposition 4.2). The route has three steps. On the event \(\mathcal E\) of Lesson 4, one quadratic exponential sum is large, and an inverse theorem for quadratic Weyl sums turns this into a rational approximation to \(\theta=t_M/M\) (Lemma 1.1 and Proposition 2.1). Clearing denominators gives an integer \(n\), not much larger than \(X\), with \(n\equiv at_p\pmod p\) for all \(p\mid M\). Counting such integers over many tuples then shows that one of them fits a large set of primes.
 

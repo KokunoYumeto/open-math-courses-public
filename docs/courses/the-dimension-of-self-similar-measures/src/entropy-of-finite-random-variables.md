@@ -1,6 +1,6 @@
 # Entropy of finite random variables
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The entropy of a random variable with finitely many values measures, in bits, how uncertain its value is. This lesson proves the rules for computing with entropies that the course uses throughout: the chain rule, the effect of conditioning, mutual information, mixtures, and two estimates for the entropy of a biased coin. In September 2026 OpenAI released a proof of a formula for the dimension of self-similar measures on the line [OpenAI-S]; its argument is a calculation with entropies at different scales, and these rules are its arithmetic.
 

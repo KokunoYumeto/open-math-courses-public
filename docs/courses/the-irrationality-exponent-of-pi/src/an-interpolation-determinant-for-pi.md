@@ -1,6 +1,6 @@
 # An interpolation determinant for π
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Suppose that \(\pi\) has very good rational approximations \(p_i/q_i\), \(1\le i\le m\). This lesson builds from them a matrix of Taylor coefficients of polynomials along logarithmic curves centred at Gaussian rational points, takes a nonzero maximal minor \(\Delta_H\) (it exists by [Interpolation on logarithmic curves](interpolation-on-logarithmic-curves.md)), and proves two bounds. Arithmetically, clearing denominators shows that \(\Delta_H\) cannot be too small. Analytically, moving the centres to the exact periods \(2\pi\mathrm ij\) of the exponential and expanding in Taylor series shows that \(\Delta_H\) is very small, either because many rows test the same entire functions, or because the approximation errors \(|\pi-p_i/q_i|\) enter to a high power. The last proposition states when the two bounds contradict each other; [The irrationality exponent of π is two](the-irrationality-exponent-of-pi-is-two.md) chooses parameters for which they do.
 

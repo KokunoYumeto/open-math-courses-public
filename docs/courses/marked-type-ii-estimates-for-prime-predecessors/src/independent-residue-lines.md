@@ -1,6 +1,6 @@
 # Independent residue lines
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The moment \(\mathfrak m\) of [*From the moment to the pairing*](from-the-moment-to-the-pairing.md) is a sum over closed paths starting at a root position \(P\). Written in coordinates adapted to the root, every condition along the path takes one of two forms: an archimedean condition on the root \((u,v)\) and its ratio \(r\), or a divisibility condition \(p\mid(\text{first coordinate})\), which says that a fixed projective line modulo \(p\) equals the kernel line of the root matrix modulo \(p\). This lesson uses [*Root residues*](root-residues.md) to replace the sum over roots by an integral over the archimedean data and by independent, uniformly distributed kernel lines, one for each group prime. The damping factors involve every group prime, so the product over primes is first truncated by Bonferroni's inequalities; the truncation is accurate because, in the model, a prime that is never in a list affects the path only with probability \(O(N/p)\).
 

@@ -1,6 +1,6 @@
 # Global polynomial resolvent estimates
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: What turns infinitely many regular patches into one resolvent estimate?** A hyperbolic polynomial can have an unbounded energy shell even away from its critical value. Normalized translations supply local constants, but their reconstruction requires a norm estimate over all patch centres. The flat polynomial \(p=\xi_1\) gives a useful control case: division remains valid although transverse propagation has no elliptic gain.
 

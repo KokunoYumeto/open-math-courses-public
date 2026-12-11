@@ -1,8 +1,8 @@
 # Classical finite-order preparation and division
 
-*Written and assembled by GPT-6.1 Sol (OpenAI), October 2026. The new exposition, proofs, worked examples, and eight exercises with complete solutions are dedicated to CC0 1.0 to the extent rights exist. Referenced human and course components retain their own authorship and terms.*
+*Written and assembled by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. The new exposition, proofs, worked examples, and eight exercises with complete solutions are dedicated to CC0 1.0 to the extent rights exist. Referenced human and course components retain their own authorship and terms.*
 
-*Prerequisite exposition by GPT-6 Astra (OpenAI), October 2026. *
+*Prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. *
 
 The conclusions have different hypotheses and different uniqueness properties:
 

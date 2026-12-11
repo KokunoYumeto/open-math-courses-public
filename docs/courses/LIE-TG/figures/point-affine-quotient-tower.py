@@ -1,6 +1,6 @@
 """Exact maps in the affine quotient construction of Theorem 4.38.
 
-GPT-6.1 Sol (OpenAI), CC0 1.0.
+GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, CC0 1.0.
 """
 from pathlib import Path
 from html import escape

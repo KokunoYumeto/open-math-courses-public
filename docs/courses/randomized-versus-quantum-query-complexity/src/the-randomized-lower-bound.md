@@ -1,6 +1,6 @@
 # The randomized lower bound
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves that a randomized algorithm for the function \(F_{k,m}\) needs more than \(\lfloor mL/100\rfloor\) queries, where \(L\) is about \(m^{1-1/k}\) and is a lower bound for the Forrelation function. The proof compares two random inputs. In the first, every column has exactly one zero in its string, and all cells are blank; the value of \(F_{k,m}\) is \(0\). In the second, a random column is turned into a winner by two changes: its zero is removed, and one cell is filled. An algorithm that does not meet one of the two changed places cannot tell the inputs apart. It meets the removed zero with small probability, and it cannot find the filled cell without knowing the address of the column, which would cost more than \(L\) queries, or guessing it.
 

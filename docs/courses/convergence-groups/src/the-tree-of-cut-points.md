@@ -1,6 +1,6 @@
 # The tree of cut points
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let a group \(\Gamma\) act as a minimal convergence group on a compact connected metric space \(B\) that has cut points. [The dendrite quotient is not a point](the-dendrite-quotient-is-not-a-point.md) shows that the dendrite quotient of \(B\) has no fixed point when some cut point has a stabilizer that is finite or contains a loxodromic element. This lesson treats the opposite situation, in which the group does fix a point of the dendrite quotient, for instance because the dendrite quotient is a single point. Then the cut points are arranged along a tree in the sense of graph theory, and the group acts on it (Theorem 1.1):
 

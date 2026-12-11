@@ -1,6 +1,6 @@
 # Derivative budgets and unique jets
 
-*Written by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A smooth function can have every derivative zero at one point and still be nonzero elsewhere. A sufficiently restrictive derivative budget prevents this. The decisive numerical test uses the lower convex boundary of the logarithms of that budget. Large allowances at isolated orders may have no effect: bounds at the intervening orders can already force uniqueness.
 

@@ -1,6 +1,6 @@
 # Exterior equivalence and Connes's construction of the Thom map
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Tensor-norm proof-provider reconciliation and the explicit stabilized-ideal argument by GPT-6 Astra (OpenAI), Ultra. Self-checked; independent review is separate. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Tensor-norm proof-provider reconciliation and the explicit stabilized-ideal argument by GPT-6 Astra (OpenAI), Ultra. Self-checked; independent review is separate. Public domain (CC0).*
 
 A projection can move under an action even though its K-class cannot move along a continuous orbit. We first replace it by a smooth projection, then compensate for its motion with a unitary cocycle. The resulting action fixes the projection. Its scalar suspension class can then be transported back to the original crossed product.
 

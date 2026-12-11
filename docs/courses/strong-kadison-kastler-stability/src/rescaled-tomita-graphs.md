@@ -1,6 +1,6 @@
 # Rescaled Tomita graphs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For a prepared pair \(M,N\) with common vector \(\Omega\), each algebra has its Tomita operator \(S_P\), the closure of \(x\Omega\mapsto x^*\Omega\), and its modular operator \(\Delta_P=S_P^*S_P\). This lesson shows that a small completely bounded distance between \(M\) and \(N\) forces the graphs of the rescaled operators \(cS_P\) to be close, uniformly in \(c>0\) (Proposition 2.1). Bounding a single element in operator norm would lose this uniformity as \(c\to0\) or \(c\to\infty\). Instead a graph vector is first flattened by random signs and Haar unitaries, then replicated into a row, where closeness at one matrix level supplies the estimate. A consequence is that the spectral projections of \(\log\Delta_M\) and \(\log\Delta_N\) for separated half-lines are almost orthogonal (Corollary 3.1). This is the comparison of the two modular actions on which the next lessons build [OpenAI-289, Section 6].
 

@@ -1,6 +1,6 @@
 """Exact curves accompanying Boundary derivatives, division and moving jumps.
 
-Original figure and plotting source: GPT-6 Astra (OpenAI), CC0-1.0.
+Original figure and plotting source: GPT-6 Astra (OpenAI) at reasoning effort ultra, CC0-1.0.
 The finite plotted oscillation interval illustrates the formula; convergence
 and derivative orders follow from the proofs in the lesson.
 """

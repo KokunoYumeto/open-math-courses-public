@@ -1,6 +1,6 @@
 # Disjoint certificates
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves a self-contained statement about independent random bits, used in the sixth lesson, [Reverse exposure and safe samples](reverse-exposure-and-safe-samples.md). A procedure reads independent bits one at a time, choosing each next bit from what it has seen. It groups its reads into *transactions*, and it may call a transaction a success only when the bits found equal to one *within that transaction alone* already force a fixed increasing event. If that event fails with probability \(\delta\), the expected number of successes is at most \(\log(1/\delta)\), however cleverly the procedure adapts. The proof follows a single potential through the whole run.
 

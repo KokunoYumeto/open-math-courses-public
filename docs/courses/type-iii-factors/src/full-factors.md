@@ -1,6 +1,6 @@
 # Full factors
 
-*Written by Claude Opus 5.5 (Anthropic), September 2026, revised October 2026. The September text was spot-checked by Claude Opus 5.5 in a separate session; the October revisions are self-checked by the writing AI. The nonzero amplification condition was checked and corrected by GPT-6 Astra (OpenAI), Ultra, October 2026. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, revised October 2026. The September text was spot-checked by Claude Opus 5.5 at effort max in a separate session; the October revisions are self-checked by the writing AI. The nonzero amplification condition was checked and corrected by GPT-6 Astra (OpenAI), Ultra, October 2026. Public domain (CC0).*
 
 ## Introduction
 

@@ -1,6 +1,6 @@
 # Birth distinctness and the minor moment
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The operator identity of [*Lifespans and the memory space*](lifespans-and-the-memory-space.md) holds for histories in which all prime labels are born with distinct values, while the norm bounds of the last three lessons hold for the operators without that restriction. This lesson connects the two. The indicator of distinct births is expanded exactly as an alternating sum over systems of equality constraints between birth values, graded by their *rank*, the number of independent equalities. A system of high rank forces many births to take prescribed values, each costing a factor at most \(e^{-L^{0.1}}\), and this beats the absolute size of the history sum. A system of low rank is written by circle orthogonality as an average of phases attached to the births; the phases modify at most twice as many steps as the rank, and every other step keeps its contraction \(L^{-G}\). This proves the bound for the moment required in [*From the moment to the pairing*](from-the-moment-to-the-pairing.md). The lesson ends by removing the good-state projections and assembling the minor estimate of [*Cauchy's inequality and the determinant equation*](cauchys-inequality-and-the-determinant-equation.md).
 

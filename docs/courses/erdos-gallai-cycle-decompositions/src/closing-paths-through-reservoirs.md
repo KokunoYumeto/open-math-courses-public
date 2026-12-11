@@ -1,6 +1,6 @@
 # Closing paths through reservoirs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An expanding piece found in [Splitting a graph at a scale](splitting-a-graph-at-a-scale.md) can be decomposed into linearly many cycles and edges, apart from a residue that lives on a small part of its vertex set. This lesson proves it. The edges are first cut into paths with few ends at every vertex, by [Lovász's theorem](paths-cycles-and-lovasz-decompositions.md); every path is then closed into a cycle through one of three small random *reservoirs*, using connecting paths supplied by the [routing theorem](routing-in-graphs-with-cut-expansion.md). The reservoirs keep only edges that were reserved for connections and remained unused. Reserving vertices and edges to close paths is central to the cycle decompositions of Conlon, Fox and Sudakov [CFS, Section 3], and the use of three vertex classes, with every path closed through a class it avoids, is due to Bucić and Montgomery [BM, Section 5].
 

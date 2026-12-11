@@ -1,6 +1,6 @@
 """Radial kernels and dilation defects. Original code/data/figure, CC0 1.0.
 
-GPT-6.1 Sol (OpenAI), October2026.
+GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October2026.
 https://creativecommons.org/publicdomain/zero/1.0/
 """
 from pathlib import Path
@@ -28,10 +28,10 @@ def main():
     fig.subplots_adjust(left=.07,right=.985,bottom=.18,top=.88,wspace=.25)
     fig.savefig(OUT/'radial-kernels-and-dilation-defect.png',dpi=160,metadata={'Software':'Radial elliptic kernels and exact dilation formulas'})
     p=OUT/'radial-kernels-and-dilation-defect.svg'
-    fig.savefig(p,metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI),October2026;CC0 1.0'})
+    fig.savefig(p,metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra,October2026;CC0 1.0'})
     p.write_bytes(('\n'.join(x.rstrip() for x in p.read_text(encoding='utf-8').splitlines())+'\n').encode())
     plt.close(fig)
-    data={'chapter':'Homogeneous elliptic kernels and logarithmic scaling','creator':'GPT-6.1 Sol (OpenAI),October2026',
+    data={'chapter':'Homogeneous elliptic kernels and logarithmic scaling','creator':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra,October2026',
       'license':'CC0-1.0','proof_locators':['Theorem3.1','Example4.1','equations4.1-4.2'],
       'operators':'Minus the Laplacian, in two and three dimensions respectively',
       'kernels':{'E2':'-log(|x|)/(2*pi)','E3':'1/(4*pi*|x|)'},

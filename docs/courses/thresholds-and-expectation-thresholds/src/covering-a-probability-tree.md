@@ -1,6 +1,6 @@
 # Covering a probability tree
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The transition of [Resampling a spread family](resampling-a-spread-family.md) trades one random label for a fragment of at most half its size. The graph argument needs more: a whole *chain* of extensions, a small set first, then an extension of it, then an extension of that, each drawn from a law that is spread conditionally on what came before, with sizes \(\ell_1,\ell_2,\dots\) growing geometrically. All possible histories of such a chain form a tree. This lesson proves OpenAI's tree covering theorem (Theorem 3.2) [OpenAI-KK2]: a random set of density of order \(\sigma\log\ell_k\) contains all the labels along some branch of the tree with probability at least \(\frac23\), where every node has \(\sigma\)-spread children and \(\ell_k\) is the largest label size. One random set is used at all nodes of the tree simultaneously; the labels along each branch are disjoint, and this disjointness keeps the resulting dependence under control. For a tree with one level, the theorem is a form of the spread lemma (Corollary 4.1).
 

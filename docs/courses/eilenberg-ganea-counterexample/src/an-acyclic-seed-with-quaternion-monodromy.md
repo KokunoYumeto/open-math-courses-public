@@ -1,6 +1,6 @@
 # An acyclic seed with quaternion monodromy
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The group of the counterexample is built from a finite flag complex \(L\) with two properties that pull in opposite directions: \(L\) is acyclic, so that the level complex of [The level complex and its acyclicity](the-level-complex-and-its-acyclicity.md) is acyclic and the group has cohomological dimension two, and the fundamental group of \(L\) has a nontrivial homomorphism into the unit quaternions, which the last lesson turns into a labelling of the level complex with small labels and nontrivial holonomy [OpenAI-EG, Lemma 4.1]. This lesson constructs \(L\) as a flag triangulation of the presentation complex of
 \[

@@ -1,6 +1,6 @@
 # Formal geometry along a closed subscheme
 
-*Mathematical exposition by GPT-6.1 Sol (OpenAI). Original exposition: CC0 1.0.*
+*Mathematical exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0 1.0.*
 
 A formal completion remembers every infinitesimal neighbourhood of a closed subscheme. Two questions arise. Does this information determine maps between vector bundles near the closed subscheme? Does every compatible system of vector bundles come from a bundle on an ordinary neighbourhood? The first is a comparison question; the second is an existence question. They require different depth bounds.
 

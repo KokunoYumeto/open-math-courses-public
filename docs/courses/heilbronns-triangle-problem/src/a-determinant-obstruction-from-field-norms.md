@@ -1,6 +1,6 @@
 # A determinant obstruction from field norms
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Erdős's parabola (first lesson) uses three points \((1,x,x^2)\) over \(\mathbb F_p\): distinct labels give a nonzero Vandermonde determinant. This lesson builds random integer columns, modulo a large prime power \(h=B^k\), that carry the same information in a hidden form. Every column has a random label \(\xi\) in a finite field \(K\). If the three labels of three columns are distinct, the determinant of the columns modulo \(h\) is far from zero: it has no representative in \([-\tau,\tau]\) with \(\tau\approx B^{k-1}/2\). The construction takes the norm of the Vandermonde determinant, writes the resulting polynomial over \(\mathbb F_r\) as a sum of determinants of monomials, and places each summand at a designated digit of a base-\(B\) expansion, so that one digit of the determinant equals the norm.
 

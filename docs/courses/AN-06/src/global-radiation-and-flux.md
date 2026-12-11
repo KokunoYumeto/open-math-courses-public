@@ -1,6 +1,6 @@
 # Global radiation and flux
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: How much of a forced solution is measured by its far-field amplitudes?** Adding a homogeneous shell wave changes the incoming and outgoing amplitudes without changing the forcing. Passing to the quotient by vanishing tails records exactly the persistent part. The flux pairing then relates the two amplitudes, while a stronger hypothesis is needed to identify which quotient classes admit a forcing representative.
 

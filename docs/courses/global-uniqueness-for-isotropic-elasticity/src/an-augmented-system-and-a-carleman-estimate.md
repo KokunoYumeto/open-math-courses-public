@@ -1,6 +1,6 @@
 # An augmented system and a Carleman estimate
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The Lamé operator couples the components of the displacement through \(\nabla\operatorname{div}u\), so its principal part is not a multiple of the identity. Adjoining the divergence as a fourth unknown \(d\) gives a system whose principal part, after normalization, is the Laplacian on each of the four components; this goes back to Weck's work on unique continuation for the Lamé system (see the account in [Imanuvilov–Yamamoto 2004, Section 1]), and the identities used here keep \(d\) independent of \(u\), with an exact formula for the defect \(\operatorname{div}u-d\) [OpenAI-EL, Section 3]. For the Laplacian there are Carleman estimates with linear weights. With the complex phase \(e^{\tau\theta\cdot x}\), where \(\theta\cdot\theta=0\), they give an estimate that is uniform as \(\tau\to\infty\), and by duality the solvability of the elastic equation with this phase.
 

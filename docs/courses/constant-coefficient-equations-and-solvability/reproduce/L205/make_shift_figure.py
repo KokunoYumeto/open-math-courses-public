@@ -34,8 +34,8 @@ def main():
     fig.suptitle('An analytic lift for the left-shift equation',fontsize=19,y=.965)
     fig.subplots_adjust(left=.035,right=.98,bottom=.09,top=.87)
     out=HERE/'figures';out.mkdir(exist_ok=True)
-    fig.savefig(out/'shift-and-geometric-lift.png',dpi=170,metadata={'Software':'Matplotlib; GPT-6.1 Sol (OpenAI)'})
-    fig.savefig(out/'shift-and-geometric-lift.svg',metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI); Matplotlib'})
+    fig.savefig(out/'shift-and-geometric-lift.png',dpi=170,metadata={'Software':'Matplotlib; GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra'})
+    fig.savefig(out/'shift-and-geometric-lift.svg',metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; Matplotlib'})
     svg=out/'shift-and-geometric-lift.svg'
     svg.write_text('\n'.join(line.rstrip() for line in svg.read_text(encoding='utf-8').splitlines())+'\n',encoding='utf-8')
     plt.close(fig)

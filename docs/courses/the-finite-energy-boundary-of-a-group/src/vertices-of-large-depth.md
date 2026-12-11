@@ -1,6 +1,6 @@
 # Vertices of large depth
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [Component labels and annular depth](component-labels-and-annular-depth.md) attaches to a closed set \(A\) and a group element \(g\) the depth \(D(A,g)\), the largest number of nested annuli between \(A\) and \(g\). This lesson studies the vertices of the graph \(K\) that have depth at least \(m\), and the components into which they fall. Its results are the following.
 

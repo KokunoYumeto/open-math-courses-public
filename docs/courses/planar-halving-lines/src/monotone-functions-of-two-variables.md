@@ -1,6 +1,6 @@
 # Monotone functions of two variables
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 By Proposition 3.3 of [Rank coordinates](rank-coordinates.md), in the chart given by two windows every other rank coordinate is a function that is monotone in each of the two variables. Such functions are differentiable almost everywhere: Saks proved this in the plane, and Chabrillac and Crouzeix stated it in all dimensions [BBL, Theorem 1(f) and Section 3]. This lesson proves it, following OpenAI's argument [OpenAI-HL, Section 4]: monotonicity bounds oscillations by increments, a covering argument makes the increments linear in the scale at almost every point, and Rademacher's theorem applies on the pieces where this happens. The lesson also proves that a map of the plane has a null set of critical values, among the points where it is differentiable, without any further regularity. Both statements are used in [Independent gradients and tangent directions](independent-gradients-and-tangent-directions.md).
 

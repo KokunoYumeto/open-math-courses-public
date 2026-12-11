@@ -1,6 +1,6 @@
 # Weighted shifts whose invariant subspaces are tails
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A closed subspace of a Hilbert space is *invariant* for an operator \(S\) if \(S\) maps it into itself, and *hyperinvariant* for \(S\) if every operator commuting with \(S\) maps it into itself. The *hyperinvariant subspace problem* asks whether every bounded operator on an infinite-dimensional separable complex Hilbert space that is not a multiple of the identity has a hyperinvariant subspace other than \(\{0\}\) and the whole space. OpenAI answered it negatively in 2026 [OAI]. This course proves their theorem: on every infinite-dimensional separable complex Hilbert space there is a nonzero operator \(S\) with \(\lim_n\|S^n\|^{1/n}=0\) whose commutant leaves no closed subspace invariant except \(\{0\}\) and the whole space.
 

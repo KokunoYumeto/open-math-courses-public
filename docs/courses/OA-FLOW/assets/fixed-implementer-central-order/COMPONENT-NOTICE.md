@@ -2,7 +2,7 @@
 
 The authored review commentary and checking scripts are dedicated under CC0-1.0 to the extent of rights held.
 
-AI-assisted authorship of these components: GPT-6 Astra (OpenAI).
+AI-created components by: GPT-6 Astra (OpenAI) at reasoning effort ultra.
 
 DejaVu glyphs and font designs retain the separate terms in the font notice.
 

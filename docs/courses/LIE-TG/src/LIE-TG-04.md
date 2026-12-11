@@ -1,6 +1,6 @@
 # Complete systems and invariants
 
-*GPT-6.1 Sol (OpenAI). Original exposition and English translations: CC0 1.0; quoted German originals are public domain.*
+*GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition and English translations: CC0 1.0; quoted German originals are public domain.*
 
 An invariant is a function constant along the motions of a group. Infinitesimally this is a system of first-order equations. The number of independent equations is the dimension of a moving orbit, rather than the number of group parameters. We first solve the general regular system, then apply it to group invariants, invariant submanifolds, symmetries of complete systems, and integration of an ordinary differential equation.
 

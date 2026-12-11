@@ -1,6 +1,6 @@
 # Matrix commutators in finite factors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The free corner estimate concerns a special algebra: a free product of an increasing union of matrix algebras with an arbitrary finite algebra. This lesson transfers it to every II\(_1\) factor \(M\) with separable predual acting on finitely many copies of its standard space [OpenAI-288, Section 6]. The result: if an operator \(Y\) satisfies \(\|[Y,a]\|\le\delta\|a\|\) for all \(a\in M\), then \(\|[Y^{(h)},X]\|\le(3c_1+2)\delta\|X\|\) for every matrix \(X\in M_h(M)\), with a constant independent of \(M\), of the number of copies and of \(h\).
 

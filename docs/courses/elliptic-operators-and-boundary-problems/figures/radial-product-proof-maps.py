@@ -1,6 +1,6 @@
 """Reproduce the U039 endpoint maps and exact n=1 exponent regions.
 
-Written and dedicated to the public domain by Codex, October 2026 (CC0).
+Written and dedicated to the public domain by Codex at reasoning effort ultra, October 2026 (CC0).
 All diagram mathematics is proved in radial-symbol-index-transport.md,
 PT15--PT21 and RS1--RS29. No external mathematical source is used.
 """
@@ -147,7 +147,7 @@ fig.text(.5, .020,
 fig.canvas.draw()
 fig.savefig(ROOT/"radial-product-proof-maps.png", dpi=240)
 fig.savefig(ROOT/"radial-product-proof-maps.svg",
-            metadata={"Date": None, "Creator": "Codex; reproducible CC0 programme proof diagram"})
+            metadata={"Date": None, "Creator": "Codex at reasoning effort ultra; reproducible CC0 programme proof diagram"})
 (ROOT/"radial-product-proof-maps.parameters.json").write_text(
     json.dumps(PARAMETERS, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
 plt.close(fig)

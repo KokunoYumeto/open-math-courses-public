@@ -1,6 +1,6 @@
 # Tannakian categories
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A group can be recovered from the linear transformations that act compatibly on all its representations. The compatibility includes every subobject and every tensor product. We construct the coordinate Hopf algebra from those finite-dimensional constraints, prove the reconstruction over all parameter algebras, and then translate generation properties into properties of the group.
 

@@ -1,6 +1,6 @@
 # Thompson's group F is not amenable
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Ross Geoghegan asked in 1979 whether Thompson's group \(F\) is amenable; the survey [Gu, Section 1] records the question and the work on it. OpenAI answered it in September 2026 [OpenAI-F]; the same release contains a Lean formalization of the theorem [OpenAI-Lean]. Kim and Lodha wrote a short exposition of the argument with an invariant mean in place of Følner sets [KL]; Remark (5) in Section 5 describes it.
 

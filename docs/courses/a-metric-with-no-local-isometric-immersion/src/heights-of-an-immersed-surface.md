@@ -1,6 +1,6 @@
 # Heights of an immersed surface
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A metric on an open set of the plane prescribes the lengths of curves. Is it the metric of a surface in three-dimensional space, at least near a given point? In September 2026 OpenAI released a proof that the answer can be no: there is a smooth metric on a square such that no neighbourhood of the centre has a smooth isometric immersion into \(\mathbb R^3\) [OpenAI-I]. This course presents the proof. The first lesson collects three tools that concern any immersion.
 

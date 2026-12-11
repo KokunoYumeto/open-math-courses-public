@@ -1,6 +1,6 @@
 # The glued group and planar balance
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The counterexample is built from many copies of the finite group \(\mathbb F_\ell^2\), one for each point of a finite incidence system, glued along their lines according to the incidences. Gluing finite groups along subgroups can collapse them: relations in one copy combined with relations in another may force elements to become trivial. This lesson proves that no collapse happens when the incidence graph has girth at least \(12\). An equality \(s=1\) in the glued group is turned into a planar graph with weights that balance at all vertices but one; a minimal such graph has high vertex degrees and long faces, which contradicts Euler's formula.
 

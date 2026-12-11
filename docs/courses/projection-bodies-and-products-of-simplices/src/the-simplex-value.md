@@ -1,6 +1,6 @@
 # The simplex value
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson computes \(R_d\) for simplices, following OpenAI [OpenAI-PB, Section 3]. By Cauchy's formula (Proposition 2.3 of [Projection bodies of polytopes](projection-bodies-of-polytopes.md)), the projection body of the standard simplex is the sum of \(d+1\) segments. Up to a translation and a factor, it is the unit cube plus one diagonal segment, and its volume follows from a fibre count. All simplices of one dimension have the same value, by affine invariance.
 

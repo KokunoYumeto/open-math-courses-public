@@ -1,6 +1,6 @@
 # Random matchings with large girth
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 With the types of [Projective planes and prescribed types](projective-planes-and-prescribed-types.md) fixed, the edges of the two graphs are chosen at random: for every pair of inverse letters, the vertices that must carry the letter are matched with those that must carry its inverse [OpenAI-KZ, Section 2.3]. This lesson conditions the random graphs on having no short cycles, proves that conditioning in this way keeps the probability of any prescribed set of edges as small as in a uniform matching, and shows that the components of the graphs have small diameter. These are the probabilistic inputs for [The bounded-pattern estimate](the-bounded-pattern-estimate.md) and for [Planar separation and the absence of arrangements](planar-separation-and-the-absence-of-arrangements.md).
 

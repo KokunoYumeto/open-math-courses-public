@@ -1,4 +1,4 @@
-"""Exact diagrams for BR42a--BR43a, dedicated to CC0 1.0 by Codex."""
+"""Exact diagrams for BR42a--BR43a, dedicated to CC0 1.0 by Codex at reasoning effort ultra."""
 from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")

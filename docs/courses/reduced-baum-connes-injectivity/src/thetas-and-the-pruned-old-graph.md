@@ -1,6 +1,6 @@
 # Thetas and the pruned old graph
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The second deletion removes all short bicycles. In the graph \(X^{(1)}\), which has no short cycles, a short bicycle must be a *theta*: two branch vertices joined by three paths. For a theta, the terminal tests alone give about \(se/2\) bits of constraints against about \(se\) bits of labels, which is not enough. The extra saving comes from the third incident evaluation at each branch vertex, which must be compatible with the other two at every full block: one relation of \(s\) bits per block. Arranged so that these tests use other source updates than the terminal ones, and so that the two branch vertices do not share tables, they give about \(0.64H\) more bits. Together with the theorem that \(\mathsf H\)-laws use a bicycle four times, the pruned graph then has no short closed paths that are laws [OpenAI-BCI, Sections 4.6-4.8, Lemmas 4.10-4.12, Proposition 4.14].
 

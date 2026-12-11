@@ -1,6 +1,6 @@
 # Algebraization
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The preceding lesson produced a normal complex surface germ \((X,x)\), singular only at \(x\), whose derivations form a free module of rank two. This lesson replaces it by an affine algebraic surface with the same completed local ring, and deduces the main theorem of the course. Approximating the defining equations of the germ by algebraic ones does not by itself keep their relations, and so need not keep the complete local ring. The remedy, in Section 1, is to approximate the equations and a matrix of their relations together: an exact relation between the approximations, together with closeness of sufficiently high order, forces the same complete local ring. Freeness of the derivations then descends from the completion (Section 3).
 

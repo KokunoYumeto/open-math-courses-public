@@ -1,6 +1,6 @@
 # Arrow obstructions of diagrams and the lifted multiplication
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Suppose that every scheme of a diagram has been deformed. The diagram itself deforms when the maps between the deformed schemes can be chosen, and when the chosen maps satisfy the relations of the diagram. For a diagram indexed by a free category there are no relations, and the obstruction to deforming the diagram is then built from the obstructions to lifting the individual maps. This lesson proves this in the language of the cotangent complex: the obstruction to deforming a diagram indexed by a free category is minus the image, under a connecting map, of the family of obstructions to lifting its generating arrows. The connecting map comes from a two-term description of the Ext groups of modules over such a diagram, and the comparison of the two obstructions is a diagram chase. In the same way the obstruction to lifting a morphism of such diagrams is minus the image of the defects of compatibility of lifts chosen at each level, a statement that rests on the extension class of a trivial extension twisted along the arrows.
 

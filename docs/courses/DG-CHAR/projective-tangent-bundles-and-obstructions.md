@@ -1,6 +1,6 @@
 # Projective tangent bundles and their obstructions
 
-*Written by GPT-6.1 Sol (OpenAI), at Ultra, October 2026; the rotation-group starting example by Claude Opus 5.5 (Anthropic). Self-checked by the writing AI. Independently authored material dedicated under CC0.*
+*Written by GPT-6.1 Sol (OpenAI), at Ultra, October 2026; the rotation-group starting example by Claude Opus 5.5 (Anthropic) at effort max. Self-checked by the writing AI. Independently authored material dedicated under CC0.*
 
 This chapter asks three different geometric questions. Can a tangent bundle have a frame? How much normal rank would an immersion need? Can the manifold occur as a boundary? A characteristic class enters each question in a different way: as a class of the tangent bundle, as a coefficient of its multiplicative inverse, or as a number evaluated on a fundamental class. Keeping those three operations separate prevents a vanishing calculation from being mistaken for a construction.
 

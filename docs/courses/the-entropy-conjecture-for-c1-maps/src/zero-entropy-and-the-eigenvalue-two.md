@@ -1,6 +1,6 @@
 # Zero entropy and the eigenvalue two
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson completes the counterexample to the entropy conjecture. Section 1 shows that the map \(f\) of [A clock with registers](a-clock-with-registers.md) has zero topological entropy: the attraction theorem of [Every orbit is attracted](every-orbit-is-attracted.md) reduces the question to the two invariant sets \(Z_0\) and \(Z_\infty\), where the dynamics is a radial register map or a rotation. Sections 2 to 4 find a sphere in \(M\) on which \(f\) acts, up to homotopy, by \(z\mapsto z^2\); since squaring has degree two on the Riemann sphere, the class of this sphere is an eigenvector of \(f_*\) on \(H_2(M;\mathbb R)\) with eigenvalue \(2\). Section 5 states the theorem.
 

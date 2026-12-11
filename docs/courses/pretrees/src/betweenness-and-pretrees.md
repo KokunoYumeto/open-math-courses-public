@@ -1,6 +1,6 @@
 # Betweenness and pretrees
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In a tree, a vertex \(y\) *lies between* two vertices \(x\) and \(z\) if the path from \(x\) to \(z\) passes through \(y\). A *pretree* is a set with a ternary relation that satisfies four simple properties of this relation, and nothing else: no vertices, edges, metric or topology are given. Pretrees describe sets that are arranged like a tree without being one. The main example in view is the set of cut points of a continuum, where "\(y\) lies between \(x\) and \(z\)" means that \(y\) separates \(x\) from \(z\); that example is the subject of later lessons, and it is how pretrees enter OpenAI's proof of the Singer conjecture in dimension four outside the middle degree.
 

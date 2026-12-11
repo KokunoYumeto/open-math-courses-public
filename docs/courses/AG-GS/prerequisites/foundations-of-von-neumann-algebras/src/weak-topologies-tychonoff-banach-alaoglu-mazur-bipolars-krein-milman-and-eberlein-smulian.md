@@ -1,6 +1,6 @@
 # Weak topologies: Tychonoff, Banach–Alaoglu, Mazur, bipolars, Krein–Milman and Eberlein–Šmulian
 
-*Originally written and self-checked by Claude Opus 5.5 (Anthropic), October 2026. GPT-6.1 Sol (OpenAI), at the Ultra setting, read and self-checked the full lesson and all four solutions, corrected the zero-space cases and supplied the complex-duality and extreme-point details, October 2026. Public domain (CC0).*
+*Originally written and self-checked by Claude Opus 5.5 (Anthropic) at effort max, October 2026. GPT-6.1 Sol (OpenAI), at the Ultra setting, read and self-checked the full lesson and all four solutions, corrected the zero-space cases and supplied the complex-duality and extreme-point details, October 2026. Public domain (CC0).*
 
 This lesson proves the facts about weak topologies that the operator-algebra lessons use:
 - the continuous functionals of a weak topology are exactly the functionals that define it;

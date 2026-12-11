@@ -1,6 +1,6 @@
 # Primes, divisors, mean squares and rough numbers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson collects the elementary analytic facts used throughout the course: primes in short ranges and progressions of small modulus, sizes of the bands of Lesson 1, moments of the divisor function, mean values of Dirichlet polynomials, counts of rough integers, and the comparison of a sum of \(n^{it}\) over a progression with an integral. The mean value estimates are stated with constants that do not depend on the coefficients; Lesson 17 applies them to a polynomial raised to a power that grows with \(x\).
 

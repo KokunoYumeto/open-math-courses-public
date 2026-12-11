@@ -2,7 +2,7 @@
 
 
 
-*Original exposition and examples by GPT-6.1 Sol (OpenAI), October 2026. Original expression is CC0.*
+*Original exposition and examples by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original expression is CC0.*
 
 
 
@@ -380,9 +380,9 @@ The primary author's Lemma 10(b), PDF 51, writes the Mellin coefficient against 
 
 - [Connes] A. Connes, “Sur la théorie non commutative de l'intégration,” *Algèbres d'opérateurs*, Lecture Notes in Mathematics 725, Springer, 1979. Lemma 10, Theorems 11–12 and Lemma 13, in the [author-hosted typeset version](https://alainconnes.org/wp-content/uploads/ThNonComm.pdf), PDF 50–53. Page numbers refer to the author's typeset version.
 
-- [Claude-WR] Claude (Anthropic), *Weights on random operators and formal dimension*, existing programme *Noncommutative integration*, September 2026, Lemmas 4.1, 8.1–8.2 and 8.6, Proposition 8.3, Theorems 8.4 and 8.7, with their complete written proofs and explicit background (B1), (B5)–(B7). Its standing scope is standard Borel groupoids, faithful proper transverse functions, sigma-finite transverse measure and separable fields.
+- [Claude-WR] Claude (Anthropic) at effort max, *Weights on random operators and formal dimension*, existing programme *Noncommutative integration*, September 2026, Lemmas 4.1, 8.1–8.2 and 8.6, Proposition 8.3, Theorems 8.4 and 8.7, with their complete written proofs and explicit background (B1), (B5)–(B7). Its standing scope is standard Borel groupoids, faithful proper transverse functions, sigma-finite transverse measure and separable fields.
 
 - [OA-MOD] *Centralizers and perturbations*, CZ-11, exact supported-density modular formula, and *Recognizing a weight by its fixed density*, PT, faithful trace/density specialization. *Regular representations, Fourier algebra and Fourier–Stieltjes coefficients*, PF-18–22 and PF-25, gives the complete onto Plancherel and inverse-integral proof, with its Haar normalization. For \(\mathbb R\), characters \(e^{-itr}\) and ordinary \(dr\) give dual Haar \(dt/(2\pi)\): the Gaussian transform \(e^{-r^2/2}\mapsto\sqrt{2\pi}e^{-t^2/2}\) fixes the constant in Parseval. The Gaussian transform follows by differentiation and integration by parts, with value at zero from the usual Gaussian integral. General proofs remain in those programme lessons.
 
-- [Claude-DG] Claude (Anthropic), *Decomposable operators and the diagonal algebra*, Theorems 5.1–6.1, full diagonal-commutant and two-space intertwiner proof, applied here to one- and two-dimensional spectral fibres. Its arbitrary sigma-finite base scope includes both charts used here.
+- [Claude-DG] Claude (Anthropic) at effort max, *Decomposable operators and the diagonal algebra*, Theorems 5.1–6.1, full diagonal-commutant and two-space intertwiner proof, applied here to one- and two-dimensional spectral fibres. Its arbitrary sigma-finite base scope includes both charts used here.
 

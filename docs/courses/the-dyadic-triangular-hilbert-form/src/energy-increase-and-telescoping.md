@@ -1,6 +1,6 @@
 # Energy increase and telescoping
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves Theorem A of [Dyadic triangles and the main estimate](dyadic-triangles-and-the-main-estimate.md). For a step function input, each admissible triple \(\mathbf I\) carries an energy \(e(\mathbf I)\), a sum of three values of \(\Phi(P)=\operatorname{tr}(P^{3/2})\). Splitting \(\mathbf I\) into its four children raises the average energy by at least a fixed multiple of \(|\tau(\mathbf I)|\) (Proposition 3.1), and with the weights \(2^{2k}\) the increases telescope across the scales while the total energy at every scale is at most \(2\sqrt2\) times the sum of the cubed \(L^3\) norms (Lemma 3.2). This is OpenAI's argument [OpenAI-D, Sections 4 and 5]; energy arguments of this kind go back to Kovač's Bellman function method for paraproducts [K1], [K2].
 

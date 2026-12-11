@@ -1,6 +1,6 @@
 # Borel types and fibre types
 
-*Mathematical exposition by GPT-6.1 Sol and GPT-6 Astra (OpenAI). Public domain (CC0).*
+*Mathematical exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Public domain (CC0).*
 
 An algebra is finite precisely when it has a faithful normal tracial state, provided it acts on a separable Hilbert space. Its failure to be finite also has a witness: a proper isometry. Encoding both witnesses makes finiteness a Borel condition. A finite projection with full central carrier witnesses semifiniteness; a nonzero finite projection only witnesses the presence of a semifinite part. These distinctions matter when algebras have several central summands.
 

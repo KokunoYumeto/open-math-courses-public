@@ -1,6 +1,6 @@
 # Lipschitz functions are close to juntas
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A *junta* is a function of many variables that depends only on a few of them. This lesson proves a theorem of T. Austin [Austin]: a function on the cube \([0,1]^N\) with values in \([-1,1]\) that is Lipschitz for the sup distance is close, in the mean square, to a junta on a set of coordinates whose size is bounded in terms of the Lipschitz constant and the allowed error only. The number \(N\) of the variables does not enter.
 

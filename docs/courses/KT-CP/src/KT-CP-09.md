@@ -1,6 +1,6 @@
 # Proper actions, free actions and the orbit space
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A proper action has a Hausdorff orbit space. Its crossed product still remembers the stabilizers. We construct the Hilbert module over the orbit space and identify exactly the ideal it represents. The ideal is the whole crossed product precisely when the action is free. Compact groups give a parallel construction for any coefficient algebra: averaging produces a corner, and fullness of that corner is called saturation.
 

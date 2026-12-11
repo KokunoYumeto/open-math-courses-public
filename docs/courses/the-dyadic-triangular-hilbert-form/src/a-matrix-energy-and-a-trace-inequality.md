@@ -1,6 +1,6 @@
 # A matrix energy and a trace inequality
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the two finite-dimensional facts behind Theorem A of [Dyadic triangles and the main estimate](dyadic-triangles-and-the-main-estimate.md). The first concerns the energy \(\Phi(P)=\operatorname{tr}(P^{3/2})\) of a positive semidefinite matrix: its second derivative \(b_P\) decreases by at most the factor \(a^{-1/2}\) when \(P\) is replaced by a matrix at most \(a\) times as large (Lemma 2.3), and this gives a midpoint gap (Corollary 2.4). The second is a bound for the trace of a cyclic product of three matrices and three symmetric contractions by these second derivatives, with a constant independent of the dimensions (Proposition 2.5). Both are due to OpenAI [OpenAI-M, Sections 2 and 3], [OpenAI-D, Sections 2 and 3].
 

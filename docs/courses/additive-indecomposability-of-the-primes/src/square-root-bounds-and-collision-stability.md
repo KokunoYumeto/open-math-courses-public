@@ -1,6 +1,6 @@
 # Square-root bounds and collision stability
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Under the standing assumption of Lesson 1, every large prime is a sum \(a+b\) with \(a\in A\), \(b\in B\), so \(A(Y)B(Y)\gg Y/\log Y\). This lesson proves the matching upper bounds: both counting functions lie within powers of \(\log Y\) of \(\sqrt Y\) (Theorem 3.1, due to Elsholtz). Two sieves are played against each other. The large sieve says that a set avoiding many residue classes is small; the *larger sieve*, which counts congruent pairs, says that a set occupying few residue classes is small. Exclusion makes the large elements of \(A\) avoid the classes occupied by \(-B\), so the two sieves bound each other.
 

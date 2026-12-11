@@ -1,6 +1,6 @@
 # Neck passages and the index form
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 By Proposition 2.3 of [Conjugate points and index forms](conjugate-points-and-index-forms.md), the metric of [A concave cometric and convex collars](a-concave-cometric-and-convex-collars.md) has no conjugate points as soon as the index form of every compactly supported field is nonnegative on every visit of a geodesic to the open neck. This lesson studies such visits. Concavity of the cometric makes the second variation of a variation that is linear in the neck coordinates nonnegative; it differs from the intrinsic index form by endpoint terms, which are nonnegative when the field is tangent to the boundary tori. Removing tangential components handles every visit except those that enter the neck, turn and return to the torus they came from; for these the lesson reduces the problem to an inequality between the coordinate energy, a boundary term and the change of the torus component of the field, proved in [Returning passages and the main theorem](returning-passages-and-the-main-theorem.md).
 

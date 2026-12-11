@@ -1,6 +1,6 @@
 # Intersection numbers of line bundles
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 On a proper scheme over a field, the Euler characteristic of a coherent sheaf twisted by several line bundles is a polynomial in the twisting exponents. Its top mixed coefficients are integers, the intersection numbers. For two line bundles on a surface they count intersection points of curves; for a line bundle on a curve they give its degree. This lesson proves the polynomial property and the basic rules for intersection numbers: multilinearity, reduction to integral components, restriction to a divisor, pullback along generically finite maps, and positivity for ample bundles. The next lessons use them to state and prove numerical criteria for ampleness.
 

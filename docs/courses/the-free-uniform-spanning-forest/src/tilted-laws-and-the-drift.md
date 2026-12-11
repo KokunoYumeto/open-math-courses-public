@@ -1,6 +1,6 @@
 # Tilted laws and the drift
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Suppose a random set of edges is hidden, and each edge is observed through a number that is larger on average if the edge is present, with Gaussian noise added. Given the observed numbers on finitely many edges, the conditional law of the hidden set is the original law with a density that is the exponential of a linear function: a *tilt*. This lesson studies the tilts of the free uniform spanning forest. Their dependence on the observed numbers is bounded by the constant \(\tfrac12\) of the response identity, for every graph and every finite set of observed edges. From the tilts the lesson defines, for every edge, a function of all the numbers on the graph, the *drift*, and proves that it is measurable, respects isomorphisms of graphs, and satisfies the same bound.
 

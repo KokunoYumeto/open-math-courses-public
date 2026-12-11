@@ -1,6 +1,6 @@
 # Two-scale configurations
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The weights of [A finite lattice identity](a-finite-lattice-identity.md) split into a positive and a negative part with the same evaluation values at every point of the set. Read as two lists of affine functions, they give two configurations whose corresponding points have the same coordinates in different orders. Their gradient Gram matrices differ by the identity, but the negative one is not yet small. This lesson makes it as small as desired, while keeping every cancellation exact: the weights are smoothed by a Gaussian average, discretized on a fine lattice, and finally made rational. The result is the following pair of configurations, at scales one and \(q\), with \(q>0\) as small as desired.
 

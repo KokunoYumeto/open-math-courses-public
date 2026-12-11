@@ -4,7 +4,7 @@ Hermite functions, tempered distributions, the Schwartz kernel theorem, the Bott
 
 Open index.html to read offline. The download includes the selected mathematical sources and local MathJax assets. Linked prerequisite works require an internet connection.
 
-Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).
+Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).
 
 Schwartz's 1952 kernel-theorem paper in the IMU archive and Simon's 1971 paper on his author site remain credited and linked in the full references. Their text is not copied into this reader; free access is not a redistribution licence. The linked programme providers retain their own authorship and component terms.
 

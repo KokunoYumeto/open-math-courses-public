@@ -1,6 +1,6 @@
 # From filtrations to chains
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the sparse-chain vanishing theorem (Theorem 5.1 of [Exterior chains and sparse cycles](exterior-chains-and-sparse-cycles.md)) from the filtrations of the two preceding lessons. For each \(\epsilon>0\), [Near-minimal separators](near-minimal-separators.md) gives an admissible filtration whose last stratum has expected point count of order \(\epsilon\) in every top simplex. Subdividing the original simplices along the filtration and labelling every vertex of the subdivision by the average of the vertices of \(Y\) met by its stratum component gives an equivariant chain map \(F^\epsilon\) from \(C_*(K)\) to the full exterior complex \(E_*\). Only flags that pass through a point of the last stratum survive this labelling, at most \(2^n\) per point, so a fixed invariant cocycle evaluates on \(F^\epsilon\) of a top simplex to \(O(\epsilon)\). An equivariant chain homotopy between \(F^\epsilon\) and the inclusion shows that the evaluation on a coinvariant cycle does not depend on \(\epsilon\); so it is zero. The lesson follows [OpenAI-BT, Section 6]; the labelling and flag counting are modelled on [Alpert, Lemmas 4 and 10].
 

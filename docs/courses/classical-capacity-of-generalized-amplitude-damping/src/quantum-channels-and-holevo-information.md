@@ -1,6 +1,6 @@
 # Quantum channels and Holevo information
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A qubit in contact with an environment at a fixed temperature relaxes towards a stationary state: it loses and gains excitations, and its coherences decay. One use of such a qubit as a communication line is described by the *generalized amplitude-damping channel* \(\mathcal A_{\gamma,\nu}\), with damping strength \(\gamma\in[0,1]\) and stationary excited population \(\nu\in[0,1]\). This course proves the theorem of [OpenAI-GAD]: for all \(\gamma\) and \(\nu\), the Holevo information of \(n\) uses of the channel is \(n\) times the Holevo information of one use, and the latter is an explicit maximum over one variable. With the classical coding theorem, the classical capacity of the channel is its one-use Holevo information. The Holevo information, the minimum output entropy and the regularized Holevo information are moreover additive when the channel is used together with any finite-dimensional channel.
 

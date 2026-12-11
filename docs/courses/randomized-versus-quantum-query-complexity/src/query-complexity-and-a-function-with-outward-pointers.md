@@ -1,6 +1,6 @@
 # Query complexity and a function with outward pointers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A Boolean function of \(n\) bits can be computed by reading input bits one at a time, each choice depending on the bits read before. The least number of bits that must be read in the worst case is a measure of the difficulty of the function. It depends on the kind of algorithm: deterministic, randomized, or quantum. For functions that are defined on all inputs, the three numbers are related by polynomial inequalities, and the best known one for the randomized number \(R\) and the quantum number \(Q\) is \(R(f)\le C\,(1+Q(f))^4\). [OpenAI-Q] shows that the exponent \(4\) cannot be lowered. It constructs functions \(F_{k,m}\) with \(Q\) about \(\sqrt m\) and \(R\) about \(m^{2-1/k}\).
 

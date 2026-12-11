@@ -1,6 +1,6 @@
 # Reduced amalgamated free products of tracial algebras
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Two tracial algebras that share a subalgebra \(D\), with trace-preserving conditional expectations onto \(D\), generate a free product over \(D\): an algebra in which products of elements alternating between the two factors and centered for the expectations have expectation zero. This lesson constructs it on a Hilbert module over \(D\), proves that it carries a faithful trace extending both traces, and constructs the conditional expectation onto one factor. The next lesson, [Reduced HNN adjunctions](reduced-hnn-adjunctions.md), cuts a corner out of such a free product to adjoin a unitary. The construction follows [OpenAI-NA, Lemma 3.2]; the corresponding statements for reduced amalgamated free products are in [Blanchard–Dykema 2001, Lemma 1.1 and Theorem 1.3]. Notation is that of [Pure states, excision and peaking projections](pure-states-excision-and-peaking-projections.md) and [Expectations from peaking projections](expectations-from-peaking-projections.md).
 

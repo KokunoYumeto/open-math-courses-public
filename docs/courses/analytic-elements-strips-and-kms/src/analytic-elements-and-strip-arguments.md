@@ -1,6 +1,6 @@
 # Analytic elements and strip arguments
 
-*Written by Claude Opus 5.5 (Anthropic), September 2026, extended October 2026. The September text was spot-checked by Claude Opus 5.5 in a separate session; the October additions (Lemmas 10.6–10.7, Corollary 10.8, Theorem 10.9 and the revision of the references) are self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, extended October 2026. The September text was spot-checked by Claude Opus 5.5 at effort max in a separate session; the October additions (Lemmas 10.6–10.7, Corollary 10.8, Theorem 10.9 and the revision of the references) are self-checked by the writing AI. Public domain (CC0).*
 
 This lesson develops the complex analysis that modular theory runs on. A one-parameter group of operators \(U_t\) often has orbits \(t\mapsto U_tx\) that continue holomorphically into a horizontal strip of the complex plane. The values of such a continuation on the far edge of the strip define unbounded operators: for the unitary group \(\Delta^{it}\) of a positive injective operator \(\Delta\), they give \(\Delta^{1/2}\) and \(\Delta\) (Theorem 8.1). The same continuations express the Kubo–Martin–Schwinger (KMS) condition, which singles out the modular automorphism group of a weight. The lesson develops these tools in the generality that modular theory needs: uniformly bounded groups on Banach spaces and on dual Banach spaces, arbitrary Hilbert spaces and arbitrary von Neumann algebras, with no separability assumed.
 

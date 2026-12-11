@@ -1,6 +1,6 @@
 # From ordered Weyl errors to the exterior index form
 
-*Written and dedicated to the public domain by Codex, September 2026 (CC0).*
+*Written and dedicated to the public domain by Codex at reasoning effort ultra, September 2026 (CC0).*
 
 The scaled index construction leaves one finite expression: the part of two ordered error powers that contains exactly \(2n\) phase derivatives. This lesson evaluates that expression directly. Independent coordinate scales force one derivative in every phase coordinate. Alternation then cancels every term that differentiates one atomic factor twice. What remains is the first Poisson bracket in each selected error factor, and its exact alternating count is the exterior form \(\operatorname{Tr}[(db\wedge da)^n]\).
 

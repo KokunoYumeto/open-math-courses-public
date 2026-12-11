@@ -1,6 +1,6 @@
 # Morita invariance of K-theory and maps induced by correspondences
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An imprimitivity bimodule carries K-theory classes between equivalent algebras. A correspondence with compact left action does something more general: it carries classes forward even when the module is not full and the resulting map is not invertible. Stabilization turns that correspondence into an actual homomorphism of algebras. We will prove that its induced map depends on the correspondence, composes under tensor products and respects extension boundaries.
 

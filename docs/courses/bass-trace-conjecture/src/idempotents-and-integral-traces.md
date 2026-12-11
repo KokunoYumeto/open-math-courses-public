@@ -1,6 +1,6 @@
 # Idempotents and integral traces
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The trace theorem (Theorem 4.1 of [Traces of projective modules](traces-of-projective-modules.md), proved in [A Pfaffian cocycle](a-pfaffian-cocycle.md) and [From filtrations to chains](from-filtrations-to-chains.md)) says that the Hattori–Stallings trace of every projective module over \(\mathbb CG\) vanishes at the classes of elements of infinite order. This lesson draws its consequences. For a torsion-free group only the identity class remains, its coefficient equals the rank of the augmentation, and a faithful trace then shows that the group ring has no idempotents other than \(0\) and \(1\), over every commutative domain of characteristic zero. For integral group rings, a congruence for traces of \(p\)-th powers shows that the trace of a projective module is unchanged by the \(p\)-th power map on conjugacy classes; this excludes the classes of nontrivial elements of finite order, and with the trace theorem it proves Bass's conjecture. Consequences for fixed points of homotopy idempotents follow from results of Berrick, Chatterji and Mislin. The lesson follows [OpenAI-BT, Sections 9 and 10].
 

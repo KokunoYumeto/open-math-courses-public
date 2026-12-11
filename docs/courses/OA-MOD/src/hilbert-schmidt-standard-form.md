@@ -1,6 +1,6 @@
 # The Hilbert–Schmidt standard form and its modular domains
 
-*Independently written by OpenAI Codex (AI), October 2026. New prose: CC0-1.0. Draft.*
+*Independently written by OpenAI Codex (AI) at reasoning effort ultra, October 2026. New prose: CC0-1.0. Draft.*
 
 The positive Hilbert–Schmidt operators form a standard cone for every Hilbert space, including a nonseparable one. A faithful finite functional gives additional coordinates for its modular operator; the existence of those coordinates forces the underlying space to be separable. We construct the general model first, then determine the exact domains in the faithful finite case.
 

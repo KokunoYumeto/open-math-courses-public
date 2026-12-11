@@ -1,6 +1,6 @@
 # Proj of a graded ring
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text: CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text: CC0 1.0.*
 
 Projective coordinates become ordinary functions after dividing by a coordinate that does not vanish. The Proj construction makes this observation work for an arbitrary graded ring: invert a positive-degree element, then retain degree zero. Degrees need not all be one, the base ring need not be a field, and the ring need not be finitely generated. These freedoms make it important to distinguish the construction itself from the extra hypotheses that make twisting sheaves invertible.
 

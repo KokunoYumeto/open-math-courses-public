@@ -1,6 +1,6 @@
 # The relative bicentralizer
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(N\subset M\) be von Neumann algebras with a faithful normal conditional expectation \(E\colon M\to N\), and let \(\varphi\) be a faithful normal state on \(N\). The *relative bicentralizer* \(\mathrm B(N\subset M,\varphi)\) consists of the elements of \(M\) that asymptotically commute with every bounded sequence of \(N\) that asymptotically commutes with \(\varphi\). Masuda introduced it for subfactors of finite index, and Ando, Haagerup, Houdayer and Marrakchi studied it for arbitrary inclusions with expectation [AHHM]. For \(N=M\) it is Connes' bicentralizer \(\mathrm B(M,\varphi)\) of the course [Bicentralizers of type III₁ factors](course:bicentralizers-of-type-iii1-factors/the-bicentralizer#1-three-descriptions).
 

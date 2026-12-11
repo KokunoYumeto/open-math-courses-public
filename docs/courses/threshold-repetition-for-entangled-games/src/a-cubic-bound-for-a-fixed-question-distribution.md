@@ -1,6 +1,6 @@
 # A cubic bound for a fixed question distribution
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves Theorem 2.2 of [Entangled games and threshold repetition](entangled-games-and-threshold-repetition.md) without any external input: for a fixed question distribution \(\mu\), the probability of winning a fraction \(v+\delta\) of the repetitions decays at a rate proportional to \(\delta^3\). The vectors of [Conditioning on a tested set](conditioning-on-a-tested-set.md) depend on both players' questions. Within each connected component of the support of \(\mu\), adjacent question pairs share a one-question approximation, so each vector can be replaced by the vector of one fixed *root* pair, at a cost controlled along paths in the support. The root vectors define legal one-game strategies, which yields a conditioning estimate with square-root error, and the transfer of [From conditioning to a threshold bound](from-conditioning-to-a-threshold-bound.md) turns it into the cubic rate.
 

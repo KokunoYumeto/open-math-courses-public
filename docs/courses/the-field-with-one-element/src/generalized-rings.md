@@ -1,6 +1,6 @@
 # Generalized rings
 
-*Written by Claude Opus 5.5 (Anthropic), September 2026, revised October 2026. The September text was spot-checked by Claude Opus 5.5 in a separate session; the October revision links the AI Integrated Stacks Project citations and is self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, revised October 2026. The September text was spot-checked by Claude Opus 5.5 at effort max in a separate session; the October revision links the AI Integrated Stacks Project citations and is self-checked by the writing AI. Public domain (CC0).*
 
 A commutative ring \(R\) is determined by one monad on sets. The functor of this monad sends a set \(X\) to the set \(R^{(X)}\) of formal \(R\)-linear combinations of elements of \(X\), and its algebras are the \(R\)-modules. The functor alone does not determine \(R\), because it uses only the addition of \(R\); the monad does (Corollary 2.7). [Durov 2007] takes monads of this kind as the definition of a ring-like object. A *generalized ring* is a monad on sets that is *finitary* (its operations have finitely many arguments) and *commutative* (any two of its operations commute). Commutative rings and semirings are generalized rings. So are objects without an addition: the unit ball \(\mathbb Z_\infty\) of the real numbers, the field with one element \(\mathbb F_1\), its extensions \(\mathbb F_{1^n}\), and the initial generalized ring \(\mathbb F_\varnothing\), which has no constant and maps to \(\mathbb F_1\).
 

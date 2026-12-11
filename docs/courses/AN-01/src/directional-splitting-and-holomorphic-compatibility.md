@@ -1,6 +1,6 @@
 # Directional splitting and holomorphic compatibility
 
-*Written by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 Suppose several closed sets of covector directions cover all directions. A hyperfunction can be separated into pieces whose singular directions lie in those sets, without introducing a new singular direction. The pieces are not unique. Their exact ambiguity consists of antisymmetric exchanges on pairwise intersections. When the directional sets are convex, these exchanges become holomorphic functions on sums of imaginary approach cones. This gives a concrete description of which collections of holomorphic sides represent the same hyperfunction.
 

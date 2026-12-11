@@ -1,6 +1,6 @@
 # An elliptic curve on the quadric
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The curve of genus 21 at the centre of the construction lies on the quadric surface \(\Sigma=\mathbb P^1\times\mathbb P^1\), where it has contact of order four with an elliptic curve \(\Gamma\) at six points. This lesson builds \(\Gamma\) and the data carried by the six points. Section 1 collects the facts about curves on \(\Sigma\) used throughout the course: cohomology, degrees, and the residue description of the canonical bundle. Section 2 constructs an explicit smooth curve \(\Gamma\) of bidegree \((2,2)\) on which the two rulings differ by a line bundle of exact order four. Section 3 attaches to \(\Gamma\) a nondegenerate quadratic form on a two-dimensional space of sections. Section 4 chooses six points of \(\Gamma\) and six vectors in that quadratic space with two normalizations that the gluing of vector fields in a later lesson requires.
 

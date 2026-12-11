@@ -1,6 +1,6 @@
 # The counterexample
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson gives the group and the complex that answer the finite D(2) problem in the negative. A group \(P\) with five generators and four relations has a perfect normal subgroup \(K\) that is generated, as a normal subgroup, by two elements. The plus construction for \(K\) gives a complex \(X\) of dimension three with the condition D(2). A character \(\rho\) of the quotient \(G=P/K\) has the value \(-1\) on an element of order two, and the second homology of \(X\) twisted by \(\rho\) vanishes. By the tower obstruction, no finite complex of dimension two has these two properties together.
 

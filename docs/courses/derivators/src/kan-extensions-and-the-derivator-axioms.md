@@ -1,6 +1,6 @@
 # Kan extensions and the derivator axioms
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A prederivator \(\mathbb D\) assigns to each small category \(J\) a category \(\mathbb D(J)\) of "diagrams of shape \(J\)" and to each functor \(u:J\to K\) a restriction \(u^*\). For the represented prederivator of a category \(\mathcal C\), restriction along \(u\) has a left adjoint and a right adjoint whenever \(\mathcal C\) has enough colimits and limits: these are the left and right Kan extensions, and they are computed at each object by a colimit or a limit over a comma category (Kan's formulas). *Pursuing Stacks* (§69) names the existence of both adjoints as the main property to demand of the system \(I\mapsto D(I)\). The derivator axioms demand it, together with Kan's formulas, without asking for any actual colimits in the categories \(\mathbb D(J)\).
 

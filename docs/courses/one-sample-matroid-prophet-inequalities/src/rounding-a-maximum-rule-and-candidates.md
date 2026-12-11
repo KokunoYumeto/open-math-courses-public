@@ -1,6 +1,6 @@
 # Rounding, a maximum rule and candidates
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson begins the construction of the fixed-vector rule of Proposition 4.1 of [Prophets, matroids and an almighty adversary](prophets-matroids-and-an-almighty-adversary.md). Throughout, \(M=(E,\mathcal I)\) is a finite matroid with a fixed label order, and \(w\in[0,\infty)^E\) is a fixed hidden weight vector. The rule rounds weights to powers of a large base; with probability one half it runs a simple rule aimed at the single most valuable label; otherwise it sacrifices four random masks and keeps only labels that are not spanned by more valuable sacrificed labels. These *candidates* carry, in expectation, at least half of the rounded optimum and at most all of it.
 

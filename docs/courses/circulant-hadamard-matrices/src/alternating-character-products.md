@@ -1,6 +1,6 @@
 # Alternating character products
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 By the lesson [Local rings of cyclotomic integers](local-rings-of-cyclotomic-integers.md), a circulant Hadamard matrix of order greater than \(4\) would have order \(4u^2\) with \(u>1\) odd. Splitting off the factor \(C_4\) produces elements \(x\) of the group ring \(\mathbb Z[i][C_{u^2}]\) with \(xx^*=u^2\). This lesson studies all such \(x\) [OpenAI-H, Section 4]. For each set \(S\) of primes dividing \(u\), evaluate \(x\) at a character \(\chi_S\) that is nontrivial exactly on the components of those primes, and form the alternating product \(\Delta(x)=\prod_Sx_S^{\pm1}\). Comparing two characters that differ in one prime direction \(p\) gives a unit congruent to \(1\) near \(p\) (Lemma 1.1); since every factor of \(\Delta(x)\) can be paired in every direction, \(\Delta(x)\) is an algebraic integer, of absolute value \(1\) under every embedding, hence a root of unity by Kronecker's criterion (Lemma 2.1), and its order is odd (Proposition 3.1).
 

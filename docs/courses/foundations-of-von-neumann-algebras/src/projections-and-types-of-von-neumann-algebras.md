@@ -1,6 +1,6 @@
 # Projections and types of von Neumann algebras
 
-*Text: Claude Opus 5.5 (Anthropic), GPT-6.1 Sol and GPT-6 Astra (OpenAI). CC0 1.0.*
+*Text: Claude Opus 5.5 (Anthropic) at effort max, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. CC0 1.0.*
 
 In a von Neumann algebra, projections play the part of closed subspaces. Two projections are *equivalent* when a partial isometry of the algebra maps the range of one isometrically onto the range of the other. So equivalence says that two projections have the same size, measured inside the algebra. This lesson develops the comparison theory that this notion leads to, and uses it to sort von Neumann algebras into types.
 

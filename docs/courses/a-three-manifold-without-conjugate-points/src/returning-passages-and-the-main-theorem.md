@@ -1,6 +1,6 @@
 # Returning passages and the main theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The last lesson reduced the absence of conjugate points to the returning passages: geodesics that enter the neck through a boundary torus, turn, and leave through the same torus. For these, Lemma 5.2 of [Neck passages and the index form](neck-passages-and-the-index-form.md) bounds the normal index form below by the coordinate energy, plus a boundary term controlling one component of the change \(X\) of the torus part of the field, minus a tangential term \((p^{\mathsf T}X)^2/L\). This lesson shows that the first two terms dominate the third, uniformly over all returning passages, once the parameter \(\delta\) is small. The tool is the Cauchy–Schwarz inequality in a Hilbert space adapted to the coordinate energy, combined with a quadratic minimization; a timing estimate for passages that leave the end portion supplies the margin. The lesson then assembles the estimates and proves the main theorem.
 

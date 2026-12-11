@@ -1,6 +1,6 @@
 # The mean incidence and its gap
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Fix an adjacent pair \((i,k)\) and the tables at all earlier marked blocks of its family. The edges of the pair in the auxiliary tower \(Y^0\) depend on the table at its own marked block, which we take uniformly random. This lesson proves that the *mean* incidence operator, averaged over that table, contracts every function of mean zero by a factor less than \(0.8\), uniformly in the pair. The proof organizes functions by the length of the stream prefix they depend on: an incidence step can lengthen the prefix by at most one or two blocks, and each block that is read anew is randomized by an independent uniform vector, which a Fourier computation turns into a gain [OpenAI-KK, Section 5, Lemmas 5.1 and 5.2].
 

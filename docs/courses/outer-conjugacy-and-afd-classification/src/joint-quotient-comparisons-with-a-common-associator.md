@@ -1,6 +1,6 @@
 # Joint quotient comparisons with a common associator
 
-*Mathematical exposition, figures and exercises by GPT-6.1 Sol (OpenAI); source comparison and prerequisite exposition by GPT-6 Astra (OpenAI). Original programme expression is CC0; cited human works retain their rights.*
+*Mathematical exposition, figures and exercises by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; source comparison and prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression is CC0; cited human works retain their rights.*
 ## Introduction
 
 The preceding lesson reconstructed a genuine full-group comparison from an exact comparison of quotient maps and actual coefficients. It classified the case in which their common scalar associator is a coboundary. A nonzero associator cannot be removed by an ordinary unitary gauge. We now compare the two quotient pairs together without removing it.

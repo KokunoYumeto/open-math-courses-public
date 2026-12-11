@@ -1,6 +1,6 @@
 # The uniform slice estimate
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(F:\mathbb D\to D\) and its inverse \(g\) be the maps of [A planar conformal map](a-planar-conformal-map.md). For an integer \(k\ge2\) and \(v+it\in D\), put
 \[

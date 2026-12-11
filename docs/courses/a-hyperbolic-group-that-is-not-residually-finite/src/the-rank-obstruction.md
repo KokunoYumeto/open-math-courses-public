@@ -1,6 +1,6 @@
 # The rank obstruction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The previous lesson, [Punctured lines and the complex](punctured-lines-and-the-complex.md), built a finite triangle complex \(K\) whose fundamental group \(G\) is torsion-free and word-hyperbolic, together with a finite set \(\mathcal R\) of nontrivial elements, the rectangular words. This lesson proves that no finite quotient of \(G\) keeps all of them nontrivial (Theorem 3.4). Consequently one fixed rectangular word dies in every finite quotient, and \(G\) is not residually finite: this is the theorem of the course. With Malcev's theorem the same word is killed by every finite-dimensional linear representation over a field (Corollary 4.3).
 

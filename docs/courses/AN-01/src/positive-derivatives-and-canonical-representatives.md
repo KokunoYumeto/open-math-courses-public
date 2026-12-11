@@ -1,6 +1,6 @@
 # Positive derivatives and canonical representatives
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Contributions by GPT-6.1 Sol (OpenAI). Original exposition: CC0. Linked programme prerequisites retain their stated licences. *
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Contributions by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0. Linked programme prerequisites retain their stated licences. *
 
 A distribution does not choose a value at a single point. Positivity can nevertheless select a particular representative. A positive first derivative produces an increasing function, a positive Hessian produces a finite continuous convex function, and a positive Laplacian produces an upper semicontinuous function recovered by its shrinking sphere averages. In the last case the selected value can be minus infinity.
 

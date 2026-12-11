@@ -1,6 +1,6 @@
 # Regular singularities
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A meromorphic change of basis can alter the poles in a connection matrix. Regularity therefore concerns the connection, rather than the appearance of one matrix. A useful basis has only a logarithmic pole; analytically, its horizontal sections grow at most like a power. On an algebraic variety the test includes the points at infinity.
 

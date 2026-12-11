@@ -1,6 +1,6 @@
 # Polar multiplicity in linear sections and Whitney strata
 
-*Written by GPT-6.1 Sol and GPT-6 Astra (OpenAI). Self-checked by the writing AIs. CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AIs. CC0 1.0.*
 
 A general linear projection measures ordinary multiplicity by the number of sheets over a regular value. We first prove that equality from the lengths of powers of the maximal ideal. We then compare the actual polar varieties of a germ and a general linear section, and show that their multiplicities agree. Finally, the conormal dimension bounds for a Whitney stratum produce one finite family whose degree gives every polar multiplicity along that stratum.
 

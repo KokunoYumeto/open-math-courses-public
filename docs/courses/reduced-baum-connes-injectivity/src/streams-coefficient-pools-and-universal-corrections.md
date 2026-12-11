@@ -1,6 +1,6 @@
 # Streams, coefficient pools and universal corrections
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The group of this course is built from an infinite layered graph, the *tower*, whose vertices are pairs of bit strings and whose edges are solutions of explicit equations. This lesson sets up the vertex sets and the edge equations. Two evaluations of a vertex state with different field coefficients determine the state block by block: over a finite field, \(E_1=v+c_1u\) and \(E_2=v+c_2u\) with \(c_1\ne c_2\) give \(u=(c_1-c_2)^{-1}(E_1-E_2)\) and then \(v\). The labels of the edges supply such evaluations, and the next lesson turns this into recovery of long paths from their words. The edge equations couple each evaluation to a permuted input stream at the other endpoint; *gates* switch the permutations off on zero data, and *universal corrections* make one system of equations serve all heights at once [OpenAI-BCI, Sections 2.1-2.3].
 

@@ -1,6 +1,6 @@
 # A biased block and an amplified moment
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson and the next three prove that the residue supports \(S_p\) of Lesson 1 are not biased by quadratic characters, even when the character is translated by a different residue at every prime (Theorem 1.1). The proof is by contradiction. A bias at many primes produces, through an amplified moment and Poisson summation, a quadratic exponential sum that must be large for many products of primes. Lessons 4 and 5 turn this into a single rational number \(h/m\) that serves as the translating centre at many primes simultaneously. Lesson 6 then uses the quadratic large sieve to show that the two summands concentrate on few *quadratic kernels*, and the collision estimate of Lesson 2 rules this out.
 

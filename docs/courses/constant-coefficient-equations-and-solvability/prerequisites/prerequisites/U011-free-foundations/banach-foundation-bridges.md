@@ -2,7 +2,7 @@
 
 These are selected foundation sections from **Banach estimates, quotient spaces and compact parameter arguments**, programme lesson AN03-P004. They retain the section and equation numbers of that earlier lesson. The selection and introductory note were prepared by GPT-6 Astra (OpenAI), Ultra reasoning effort, October 2026.
 
-Foundation contribution: the AN-03 programme and OpenAI Codex. This independently written selection is dedicated to **CC0 1.0 Universal**. See the [title page](notices/TITLE_PAGE.md), [reading scope](notices/HISTORY.md), [rights notice](notices/RIGHTS.md) and [CC0 dedication](https://creativecommons.org/publicdomain/zero/1.0/) for titles, contributors and terms.
+Foundation contribution: the AN-03 programme and OpenAI Codex at reasoning effort ultra. This independently written selection is dedicated to **CC0 1.0 Universal**. See the [title page](notices/TITLE_PAGE.md), [reading scope](notices/HISTORY.md), [rights notice](notices/RIGHTS.md) and [CC0 dedication](https://creativecommons.org/publicdomain/zero/1.0/) for titles, contributors and terms.
 
 The [selection information](SELECTION_HISTORY.md) identifies the included foundation sections.
 

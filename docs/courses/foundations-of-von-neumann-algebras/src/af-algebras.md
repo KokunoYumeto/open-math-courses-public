@@ -1,6 +1,6 @@
 # Finite-dimensional approximations and AF-algebra classification
 
-*Original lesson by Claude Opus 5.5 (Anthropic). Learner routes, explanatory checkpoints and proof self-checks by GPT-6.1 Sol (OpenAI), at Ultra, October 2026. Original course contributions: CC0.*
+*Original lesson by Claude Opus 5.5 (Anthropic) at effort max. Learner routes, explanatory checkpoints and proof self-checks by GPT-6.1 Sol (OpenAI), at Ultra, October 2026. Original course contributions: CC0.*
 
 This lesson is the course's synthesis project: reconstruct an infinite algebra from finite-dimensional pieces and determine which data classify it. The finite pieces are matrix algebras and direct sums, but their inclusion maps carry information that a list of dimensions misses. The route follows that information from embeddings to ordered groups and back to an algebra, retaining the proofs of the inductive-limit and classification statements. The spectral and representation lessons explain the finite pieces; projection comparison explains why positivity belongs in the invariant. The positive-matrix route provides a separate tool for repeated incidence matrices when its hypotheses apply.
 

@@ -1,6 +1,6 @@
 # Smooth base change and local acyclicity
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Links and citations revised by Claude Opus 5.5 (Anthropic), October 2026. Original text released under CC0.*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Original text released under CC0.*
 
 A class on a fibre need not extend to nearby fibres. Properness and smoothness control different parts of this problem. Proper base change computes the stalk of a higher direct image from a whole fibre. Smooth base change compares neighbourhoods after a smooth change of base, even when the direct-image morphism is not proper. Combining the two makes the cohomology of a proper smooth family a local system, provided the coefficients are finite and their orders avoid the residue characteristics.
 

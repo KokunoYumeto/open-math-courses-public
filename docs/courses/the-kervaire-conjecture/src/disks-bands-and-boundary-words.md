@@ -1,6 +1,6 @@
 # Disks, bands and boundary words
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A relation in a group with one added generator \(t\) can be drawn as a planar surface: disks whose boundaries read the relator \(w\) or its inverse, joined in pairs along their occurrences of \(t\) by bands. What is left of the boundary reads words in the coefficient group \(A\). This lesson sets up these surfaces, states the planar boundary theorem that the next lesson proves, and collects the combinatorics the proof uses: the boundary circles as cycles of a permutation, their number, computed from the Euler characteristic, and real "flows" that put a prescribed phase on each boundary circle [OpenAI-K, Section 4.1].
 

@@ -1,6 +1,6 @@
 # Pushforward, pullback and finite morphisms
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Links and citations revised by Claude Opus 5.5 (Anthropic), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Public domain (CC0).*
 
 A pushforward records sections on the inverse image of a neighbourhood. Its geometric stalk therefore sees a scheme over a strict henselization, rather than just an ordinary fibre. For a finite morphism that scheme separates into finitely many strictly local pieces. The pushforward stalk is a product of their stalks, and its higher cohomology vanishes.
 

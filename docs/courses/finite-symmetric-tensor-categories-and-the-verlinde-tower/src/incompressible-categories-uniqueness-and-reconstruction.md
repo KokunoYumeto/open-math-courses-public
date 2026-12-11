@@ -1,6 +1,6 @@
 # Incompressible categories, uniqueness and reconstruction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Lesson 8 proved that every finite symmetric tensor category \(\mathcal C\) admits a fibre functor to some higher Verlinde category \(\operatorname{Ver}_{p^n}\). Combined with what is known about the higher Verlinde categories themselves, this has three consequences, proved in this lesson. First, the finite symmetric tensor categories that cannot be compressed, in the sense that every exact symmetric tensor functor out of them is fully faithful, are exactly the higher Verlinde categories and their even parts (Corollary 2.2). Second, in characteristic two the fibre functor to the union of the tower is unique (Corollary 3.1). Third, every finite symmetric tensor category is the category of representations of an affine group scheme internal to a higher Verlinde category, generalizing the reconstruction theorem of the lesson *Tannakian categories* (Corollary 4.1).
 

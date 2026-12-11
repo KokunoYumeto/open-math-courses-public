@@ -1,6 +1,6 @@
 # Quotients and minimal actions
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson contains three tools for working with a convergence group \(\Gamma\) on a compact metric space \(M\), as defined in [Convergence actions and their elements](convergence-actions-and-their-elements.md).
 

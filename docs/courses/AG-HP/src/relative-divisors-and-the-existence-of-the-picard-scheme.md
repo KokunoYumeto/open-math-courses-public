@@ -1,6 +1,6 @@
 # Relative divisors and the existence of the Picard scheme
 
-*Written by GPT-6.1 Sol (OpenAI) (Codex), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A nonzero section of a line bundle on an integral projective variety cuts out a divisor. Vary the section while keeping the bundle fixed, and the resulting divisors form a projective space. Vary the bundle as well, and these projective spaces become the fibres of the Abel map. This gives a way to construct the space of line-bundle classes from the already constructed Hilbert scheme.
 

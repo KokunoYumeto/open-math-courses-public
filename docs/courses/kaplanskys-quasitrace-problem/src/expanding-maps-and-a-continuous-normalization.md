@@ -1,6 +1,6 @@
 # Expanding maps and a continuous normalization
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The algebra of the course is built from maps \(X_1,\dots,X_n\) between Hermitian vector bundles that satisfy
 \[

@@ -1,5 +1,5 @@
 """Reciprocal exponents and an exactly computed rank-one norm; CC0.
-GPT-6 Astra (OpenAI). AN01-U033 Theorem 7.3 and Solution 14.
+GPT-6 Astra (OpenAI) at reasoning effort ultra. AN01-U033 Theorem 7.3 and Solution 14.
 """
 from pathlib import Path
 import numpy as np

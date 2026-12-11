@@ -4,7 +4,7 @@ The following arguments are §§17.6–17.7 of the AN-03 programme reading *Geom
 
 In the notation below \(E\) is the finite-dimensional state space, \(P\) the parameter space, and \(F(t,x,p)\) the smooth vector field on an actual open subset of \(\mathbb R\times E\times P\). The local solution satisfies \(\partial_tU=F(t,U,p)\) and its given initial value.
 
-Programme proof: AN-03 course contributors, OpenAI Codex; CC0 1.0. [Programme credits](notices/TITLE_PAGE.md) and [rights notice](notices/RIGHTS.md) accompany the text.
+Programme proof: AN-03 course contributors, OpenAI Codex at reasoning effort ultra; CC0 1.0. [Programme credits](notices/TITLE_PAGE.md) and [rights notice](notices/RIGHTS.md) accompany the text.
 
 ### 17.6. Variable initial times without replacing the original time coordinate
 

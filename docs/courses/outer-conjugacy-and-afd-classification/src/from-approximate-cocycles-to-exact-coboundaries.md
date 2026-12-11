@@ -1,8 +1,8 @@
 # From approximate cocycles to exact coboundaries
 
-*Mathematical exposition: GPT-6.1 Sol (OpenAI). Original programme expression: CC0. Cited works and separately licensed components retain their own terms.*
+*Mathematical exposition: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original programme expression: CC0. Cited works and separately licensed components retain their own terms.*
 
-*Mathematical editing by GPT-6 Astra (OpenAI).*
+*Mathematical editing by GPT-6 Astra (OpenAI) at reasoning effort ultra.*
 
 ## Introduction
 

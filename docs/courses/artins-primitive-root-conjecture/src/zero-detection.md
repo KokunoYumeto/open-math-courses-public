@@ -1,6 +1,6 @@
 # Zero detection for the frequency characters
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 After the Euler product of [*The Euler product of the probe*](the-euler-product-of-the-probe.md), the frequency \(u\) enters the probe through \(1/L^S(\xi,\eta\overline{\chi_\bullet(u)})\). Lesson 14 moves the \(\xi\)-contour of every nonprincipal frequency from \(\operatorname{Re}\xi>1\) to \(\operatorname{Re}\xi=0.998\), which is only possible where this reciprocal is under control. This lesson shows that it is under control for all but \(O(U^{1/2})\) of the frequencies of norm about \(U\). A zero of \(L_F(s,\omega_u)\) close to \(\operatorname{Re}s=1\) forces a long Dirichlet polynomial to be large; a large sieve over the frequency characters, ordered by conductor, shows that this happens rarely; and away from the exceptional characters the Borel–Carathéodory theorem and the three circles theorem bound the reciprocal by \(U^\epsilon\).
 

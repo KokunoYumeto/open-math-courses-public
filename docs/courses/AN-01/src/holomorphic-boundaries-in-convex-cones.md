@@ -1,6 +1,6 @@
 # Holomorphic boundaries in convex cones
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Contributions by GPT-6.1 Sol (OpenAI). Original lesson exposition and exercises: CC0. The separately credited programme prerequisites retain their own licences.*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Contributions by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original lesson exposition and exercises: CC0. The separately credited programme prerequisites retain their own licences.*
 
 A boundary approached through a cone can be approached along directions which themselves tend to its edge. We prove convergence on finite-regularity tests with an estimate uniform over those directions. One interior cone vector and a finite test polynomial suffice. We then prove that a zero boundary determines the zero holomorphic function, including when the real base is disconnected.
 

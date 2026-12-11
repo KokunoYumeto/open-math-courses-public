@@ -1,6 +1,6 @@
 # A cap at an auxiliary prime
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The determinant obstruction of [A determinant obstruction from field norms](a-determinant-obstruction-from-field-norms.md) works modulo \(h\) and cannot see determinant zero: three integer columns can be linearly dependent while their residues modulo \(h\) are not. This lesson adds a second, independent condition at a large prime \(q\). The residues modulo \(q\) of the sampled columns are taken from a random set \(V\subseteq\mathbb F_q^3\) with no three points on a line, obtained from a piece of an elliptic quadric by a restricted random translation and a random invertible linear map. Three distinct points of \(V\) then admit no short integer linear relation; and the probability that prescribed residues lie in \(V\) is bounded in three regimes, according to how degenerate the residues are. These bounds feed the zero-determinant count of the seventh lesson.
 

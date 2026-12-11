@@ -1,6 +1,6 @@
 # Paths in locally connected spaces
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A connected space need not be path connected: the closed topologist's sine curve of Exercise 6.1 is a compact connected subset of the plane in which some pairs of points are joined by no path. This lesson proves that local connectedness and completeness together exclude this. In a locally connected complete metric space, every connected open set is path connected (Theorem 4.1). In particular a locally connected compact connected metric space is path connected, and so is each of its connected open subsets (Corollary 4.2).
 

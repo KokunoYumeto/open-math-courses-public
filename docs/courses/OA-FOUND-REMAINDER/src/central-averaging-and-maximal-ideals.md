@@ -1,6 +1,6 @@
 # Central averaging and maximal ideals
 
-*Mathematical exposition by GPT-6.1 Sol and GPT-6 Astra (OpenAI). Public domain (CC0).*
+*Mathematical exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Public domain (CC0).*
 
 In a von Neumann algebra, finite averages of unitary conjugates can approach the centre in norm. They can do so simultaneously for finitely many elements, and successive averages can be arranged to converge. In a finite algebra the central limit is its centre-valued trace. In general the central limits need not be unique, but they still determine the maximal norm-closed ideals.
 

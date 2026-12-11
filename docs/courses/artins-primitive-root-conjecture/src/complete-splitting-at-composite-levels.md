@@ -1,6 +1,6 @@
 # Complete splitting at composite levels
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 in two further sessions. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 at effort max in two further sessions. Public domain (CC0).*
 
 This lesson extends Proposition 5.2 of [*Artin's conjecture and the index of a prime*](artins-conjecture-and-the-index-of-a-prime.md) from prime levels \(q\) to every integer level \(n\), with no lower threshold on \(n\). The Kummer field at level \(n\) is \(K_n=\mathbb Q(\mu_n,a^{1/n})\).
 
@@ -218,4 +218,4 @@ By the tower formula, \(D_n\) is divisible only by primes dividing \(an\). A pri
 
 - [OpenAI-029] OpenAI, *Primitive roots for every admissible integer base*, OpenAI Math Release preprint, 4 October 2026, Section 9. https://github.com/openai/math/tree/main/preprints/Primitive-roots-for-every-admissible-integer-base-October-4-2026
 - [HSW] E. Hasanalizade, Q. Shen and P.-J. Wong, *Counting zeros of Dedekind zeta functions*, Math. Comp. 91 (2022), Corollary 1.2. https://arxiv.org/abs/2102.04663
-- The main argument follows a solution produced with ChatGPT (OpenAI) in October 2026 and is completed here.
+- The main argument follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026 and is completed here.

@@ -1,6 +1,6 @@
 # The resolvent away from the energy surface
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 
 **Working question: Why must an off-energy inverse control both position and frequency?** Away from the energy surface, a reciprocal gives derivative gain. A residual that is only smooth in frequency can still have a long spatial tail, so it need not preserve arbitrary polynomial weights. The corrected inverse therefore needs cutoffs and decay in both variables. This is the first half of a resolvent estimate, with the characteristic frequencies deliberately left for a different argument.

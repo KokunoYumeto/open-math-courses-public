@@ -1,6 +1,6 @@
 # Energy-shell factors and outgoing equations
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Why does factorizing an energy graph leave an outgoing choice?** A first-order factor has homogeneous solutions as well as a particular solution. The outgoing condition supplies the direction of integration, just as in the transport model, but here the solution may initially have only endpoint ball bounds. The proof has to recover genuine Hilbert-space slices rather than assuming them at the start.
 

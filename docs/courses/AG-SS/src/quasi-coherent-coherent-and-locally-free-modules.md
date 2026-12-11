@@ -1,6 +1,6 @@
 # Quasi-coherent, coherent and locally free modules
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text: CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text: CC0 1.0.*
 
 A sheaf of modules can require infinitely many local generators, infinitely many relations, or both. Finiteness conditions control these two difficulties separately. Local freeness adds a geometric condition: near each point there is a basis, although the bases need not fit together globally. An invertible module is the simplest example of this distinction between local and global triviality.
 

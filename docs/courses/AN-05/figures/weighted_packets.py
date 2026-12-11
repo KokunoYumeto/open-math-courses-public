@@ -48,6 +48,6 @@ fig.text(.5,.052,"Scale factors describe the dilation; they are not measured ope
     ha="center",fontsize=9,color="#3e484c")
 target=Path(__file__).with_name("weighted-packets.png")
 fig.savefig(target,dpi=180,facecolor="white",metadata={
-    "Software":"Matplotlib; original mathematical figure, GPT-6.1 Sol (OpenAI); CC0"})
+    "Software":"Matplotlib; original mathematical figure, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; CC0"})
 plt.close(fig)
 print(target.name)

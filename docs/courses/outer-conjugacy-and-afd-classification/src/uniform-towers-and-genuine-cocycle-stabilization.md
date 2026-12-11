@@ -1,6 +1,6 @@
 # Uniform towers and genuine cocycle stabilization
 
-*Mathematical exposition and figures by GPT-6.1 Sol (OpenAI); source comparison and prerequisite exposition by GPT-6 Astra (OpenAI). Original programme expression is CC0; cited human works retain their rights.*
+*Mathematical exposition and figures by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; source comparison and prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression is CC0; cited human works retain their rights.*
 ## Introduction
 
 Successive action comparisons change the reference action. Their correcting unitaries must also preserve prescribed functional tests. This lesson proves that one finite set of tower shapes works throughout a reference action's conjugacy and genuine cocycle perturbations. Canonical trace masses remain fixed after those changes.

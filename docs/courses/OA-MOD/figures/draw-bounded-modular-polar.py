@@ -27,5 +27,5 @@ ax.annotate(r'Exactly linear growth: $x\notin D(\Delta)$',xy=(48,48),xytext=(7,5
             arrowprops={'arrowstyle':'->','color':'#a74818'},color='#a74818',fontsize=11)
 ax.grid(alpha=.18)
 fig.suptitle(r'Exact domain example: $H=\ell^2(\mathbb{N};\mathbb{C}^2)$, $q_n=n+1$, $x_n=(q_n^{-2},0)$',fontsize=15)
-fig.savefig(D/'bounded-modular-polar.svg',metadata={'Date':None,'Creator':'OpenAI Codex; exact MP8 partial sums'})
-fig.savefig(D/'bounded-modular-polar.png',dpi=160,metadata={'Software':'OpenAI Codex; exact MP8 partial sums'})
+fig.savefig(D/'bounded-modular-polar.svg',metadata={'Date':None,'Creator':'OpenAI Codex at reasoning effort ultra; exact MP8 partial sums'})
+fig.savefig(D/'bounded-modular-polar.png',dpi=160,metadata={'Software':'OpenAI Codex at reasoning effort ultra; exact MP8 partial sums'})

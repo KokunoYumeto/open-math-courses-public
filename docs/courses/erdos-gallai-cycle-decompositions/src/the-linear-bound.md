@@ -1,6 +1,6 @@
 # The linear bound
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the cycle decomposition theorem of [Paths, cycles and Lovász's decomposition theorem](paths-cycles-and-lovasz-decompositions.md): every graph with \(n\) vertices has a cycle-and-edge partition with at most \(Cn\) members. The graph is split at the scales \(D_j=n^{0.95^j}\) by [Splitting a graph at a scale](splitting-a-graph-at-a-scale.md). Processing the expanding pieces of every scale separately would cost a fixed multiple of \(n\) at each of the many scales. Instead, one layer of pieces is chosen whose total order pays for a whole prefix of scales. Its pieces serve as routers for [folding pairs and lifting cycles](folding-pairs-and-lifting-cycles.md), which saves a fixed fraction of their order, and the graphs left over by [closing paths through reservoirs](closing-paths-through-reservoirs.md) are small. An induction with a slightly sublinear potential absorbs the remaining overhead.
 

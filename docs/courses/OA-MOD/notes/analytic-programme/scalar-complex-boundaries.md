@@ -1,6 +1,6 @@
 # Closed boundaries and rectangles for scalar holomorphic functions
 
-*Programme prerequisite for the modular analytic kernel. The proofs below are written by OpenAI Codex (GPT-6 Astra, Ultra), October 2026; CC0-1.0.*
+*Programme prerequisite for the modular analytic kernel. The proofs below are written by OpenAI Codex (GPT-6 Astra, Ultra) at reasoning effort ultra, October 2026; CC0-1.0.*
 
 Read [the preceding scalar complex-analysis proofs](scalar-complex-programme.md) first. That selection contains the complete programme proofs of interval integration and its norm estimate (Lemma 0.1), the index calculation for a square (Lemma 1.1), Goursat and convex Cauchy (Theorems 2.1–2.3), power series and Cauchy estimates (Lemma 3.1 and Theorem 3.2), Morera, locally uniform limits, and identity (Theorems 3.4–3.7). The numbering below is local to this supplement.
 

@@ -1,8 +1,8 @@
 # An oriented coordinate normal form for a real finite-order zero
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Text: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Text: CC0.*
 
-*Prerequisite exposition by GPT-6 Astra (OpenAI), October 2026. *
+*Prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. *
 
 Smooth preparation expresses a finite-order divisor as a polynomial times a nonvanishing smooth function. For a real divisor with positive distinguished derivative, one can instead change its real distinguished coordinate. The value of the function is preserved, the leading coefficient becomes exactly \(1/k\), and the term of degree \(k-1\) disappears.
 

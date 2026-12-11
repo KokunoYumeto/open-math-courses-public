@@ -1,6 +1,6 @@
 # Analytic tests and real carriers
 
-*Original exposition and proofs: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Original exposition and proofs: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 A distribution at a point reads finitely many derivatives. An analytic functional at a point can read infinitely many, provided its coefficients decrease fast enough. To make this a local theory on real sets, we must first show that a functional initially defined on entire functions can act on a function holomorphic only near its carrier. The central construction below gives that extension by an explicit Gaussian approximation. In one complex variable, regular simple arcs give minimal complex carriers; polynomial approximation distinguishes a genuine carrier from a path image containing a loop.
 

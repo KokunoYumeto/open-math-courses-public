@@ -1,6 +1,6 @@
 # A continuum without cut points and its graph
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The boundary \(B\) of the earlier lessons either has no cut point, or it contains a block \(L\) without cut points ([A block of the boundary](a-block-of-the-boundary.md)). In both cases there is a compact connected space without cut points, of dimension at most one, together with a graph whose vertices accumulate on it and a group that acts on both. This lesson states the properties of these data that the later arguments use, in one list (Theorem 2.1), and verifies them in the two cases. Nothing else about the group and the boundary is used afterwards.
 

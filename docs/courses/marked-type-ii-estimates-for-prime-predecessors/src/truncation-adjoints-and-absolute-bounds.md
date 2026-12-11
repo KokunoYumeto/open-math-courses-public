@@ -1,6 +1,6 @@
 # Truncation, adjoints and absolute bounds
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The operator identity of [*Lifespans and the memory space*](lifespans-and-the-memory-space.md) writes the model moment as a matrix element of a product of ghost and edge operations. To bound it by a product of operator norms, three preparations are needed. The memory must be truncated to a finite size, so that counting choices of particles costs only a power of \(L\). The adjoints of the operations must be identified, because norms are bounded by a weighted Schur test that uses row sums of an operation and of its adjoint. And the ghost operations, together with all edges, need absolute bounds; the ghost operations are bounded by a constant, the edges by a power of \(L\). The signed bounds that give decay are proved in the next two lessons.
 

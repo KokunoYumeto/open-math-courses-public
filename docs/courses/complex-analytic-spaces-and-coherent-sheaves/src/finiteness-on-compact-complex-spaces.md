@@ -1,6 +1,6 @@
 # Finiteness on compact complex spaces
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 On a compact complex space, the cohomology of every coherent analytic sheaf is finite-dimensional in every degree. This theorem of H. Cartan and J.-P. Serre is the analytic counterpart of the finiteness of coherent cohomology on proper schemes, and it is the input that makes Serre's comparison of algebraic and analytic geometry work for arbitrary coherent analytic sheaves. The proof compares two finite coverings by small Stein pieces, one inside the other: both compute the cohomology, and the comparison map is compact, so Schwartz's theorem gives finiteness. The only new point is that finite intersections of the pieces, which may be embedded in different charts, are again acyclic; this follows from Theorem B applied on products of balls. The last section lists where the analytic results of this course are used in the proof of the comparison theorems.
 

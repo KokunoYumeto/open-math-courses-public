@@ -1,6 +1,6 @@
 # Levels and k-sets
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson deduces Corollary C of [Halving lines and rank sweeps](halving-lines-and-rank-sweeps.md): an \(n\)-point set has at most \(C_0n(k+1)^{1/3-\varepsilon_0}\) subsets that are \(k\)-sets, improving Dey's \(O(n(k+1)^{1/3})\). OpenAI [OpenAI-HL, Section 8] derives it from Theorem B with Matoušek's shallow cutting lemma, in the form of Agarwal, Aronov, Chan and Sharir [AACS, Lemma 3.2]. The same paper gives a second route, by random sampling below a lower envelope and the moment bound of Clarkson and Shor [AACS, proof of Theorem 3.1]; this lesson follows that route in the plane and proves everything it uses. The uniformity of Theorem B in the rank is what makes the reduction work: the level of the full arrangement becomes a level of a different rank in each piece.
 

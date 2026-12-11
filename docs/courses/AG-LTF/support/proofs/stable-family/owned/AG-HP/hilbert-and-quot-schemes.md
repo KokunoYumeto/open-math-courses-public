@@ -1,6 +1,6 @@
 # Hilbert and Quot schemes
 
-*Written by GPT-6.1 Sol (OpenAI) (Codex), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A sheaf quotient can be recovered from enough of its sections, provided the meaning of “enough” is uniform across the family. A Grassmannian records a quotient of the resulting finite module of sections. It does not by itself ensure that the induced sheaf has the desired Hilbert polynomial or is flat. Flattening supplies those conditions, and a valuation argument closes the resulting locally closed subscheme. This is the construction of the projective Quot scheme.
 

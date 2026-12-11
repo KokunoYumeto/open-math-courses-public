@@ -1,6 +1,6 @@
 # A bimodule complex that realizes selection
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Proposition 3.1 of [Clearing denominators in a finite diagram](clearing-denominators-in-a-finite-diagram.md) gives complexes \(D_0,D_1,D_2\), chain maps \(f_a\) for the arrows of \(B\), and homotopies \(h_\rho\) for its relations. A diagram of shape \(B\) whose relations hold only up to homotopy does not, in general, come from a complex of \(B\)-bimodules: higher coherences can obstruct it [Keller, Sections 2 and 6]. For \(B\) the obstruction disappears, because every relation runs from vertex \(0\) to vertex \(2\) and nothing can be composed with it. This lesson writes down one complex \(P\) of \(B\)-bimodules in three columns whose differential contains the arrows, the maps \(f_a\) and the homotopies \(h_\rho\) (Lemma 1.1), recovers the \(D_i\) and \(f_a\) from it up to homotopy (Lemmas 2.1 and 2.2), and concludes
 \[

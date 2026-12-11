@@ -1,6 +1,6 @@
 # A Hirzebruch–Kummer surface
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 By [The numerical obstruction](the-numerical-obstruction.md), the completed cone \(R(X,H)\) has no small Cohen–Macaulay module as soon as \(K_X^2-2c_2(X)>6H^2\) for an ample and globally generated \(H\). This lesson constructs such a surface: a cover of the plane blown up at four points, branched along the six lines through the four points and the four exceptional curves, obtained by taking \(n\)th roots of ratios of the linear forms. For \(n=7\) it has \(K_X^2-2c_2(X)=13377\) and a polarization with \(6H^2=10290\). This proves the main theorem of the course.
 

@@ -208,7 +208,7 @@ This follows by conjugating the projection in (BF.25) using both intertwining id
 
 ![The same relative cocycle in two GNS spaces, the ordered three-weight comparison, and the exact range of the supported GNS embedding.](assets/balanced-flow-composition-support.png)
 
-Original illustration: OpenAI Codex (AI). The first panel uses the two representations and the particular unitary in BF.12–14. The second reads composition from weight 3 through weight 2 to weight 1; matrix multiplication puts the last arrow on the left, as in BF.19. The third shows the exact isometric range in BF.24–27; neither arrow asserts that a proper support fills the entire reference GNS space. Reproducible source: render-balanced-flow-composition-support.py.
+Original illustration: OpenAI Codex (AI) at reasoning effort ultra. The first panel uses the two representations and the particular unitary in BF.12–14. The second reads composition from weight 3 through weight 2 to weight 1; matrix multiplication puts the last arrow on the left, as in BF.19. The third shows the exact isometric range in BF.24–27; neither arrow asserts that a proper support fills the entire reference GNS space. Reproducible source: render-balanced-flow-composition-support.py.
 
 ## Source correspondence
 

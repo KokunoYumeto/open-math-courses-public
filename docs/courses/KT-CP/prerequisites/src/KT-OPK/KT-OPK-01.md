@@ -1,6 +1,6 @@
 # Idempotents, projections and their equivalences
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An idempotent records a direct-sum decomposition. A projection records one with an orthogonal complement. Operator K-theory begins by deciding when two such decompositions describe the same object. There are several answers: compare their ranges algebraically, change coordinates, or deform one continuously into the other. These answers differ in a fixed algebra. They agree once we allow extra zero matrix blocks.
 

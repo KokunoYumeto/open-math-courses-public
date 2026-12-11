@@ -1,6 +1,6 @@
 # Quotients of pretrees
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In a tree one can contract a subtree to a single vertex, and the result is a tree. The same can be done in a pretree. A subset is *full* if it contains the interval between any two of its points, and an equivalence relation is *full* if all its classes are full. This lesson shows that the set of classes of a full relation is a pretree in a natural way, and how the quotient inherits properties.
 

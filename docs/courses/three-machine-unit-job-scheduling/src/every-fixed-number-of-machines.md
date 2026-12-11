@@ -1,6 +1,6 @@
 # Every fixed number of machines
 
-*Written by Claude Opus 5.5 (Anthropic) on 24 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in three separate sessions, and this lesson was planned and written from it by Claude Opus 5.5 in two further sessions and checked and finished by Claude Opus 5.5 in another. It was revised by Claude Fable 5.2 (Anthropic) at effort max on 15 November 2026. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) on 24 October 2026, drafted at effort high and checked and finished at effort max. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max (Message Batches API) in three separate sessions, and this lesson was planned at effort max and written at effort high (Message Batches API) from it by Claude Opus 5.5 at effort max in two further sessions, and checked and finished by Claude Opus 5.5 at effort max in another. It was revised by Claude Fable 5.2 (Anthropic) at effort max on 15 November 2026. Public domain (CC0).*
 
 This lesson finishes the proof that for every fixed number \(m\) of identical machines the problem \(Pm\mid\mathrm{prec},p_j=1\mid C_{\max}\) is solvable in polynomial time. It builds on two lessons:
 
@@ -483,7 +483,7 @@ When \(m\) is part of the input, the exponent grows with the input. For \(m=n\),
 
 ## References
 
-- The main argument of this lesson follows a solution produced with ChatGPT (OpenAI) in October 2026 and completed here.
+- The main argument of this lesson follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026 and completed here.
 - [OpenAI-P] OpenAI, *A Polynomial-Time Algorithm for Three-Machine Unit-Job Scheduling*, OpenAI Math Release preprint, 24 September 2026, Sections 8 and 9. https://github.com/openai/math/tree/main/preprints/A-polynomial-time-algorithm-for-three-machine-unit-job-scheduling-September-24-2026. It states and proves the three-machine case. It is named for credit; this lesson does not depend on it.
 - [OpenAI-Lean] OpenAI Math Release, scope of the Lean formalization of the same paper. https://github.com/openai/math/blob/main/lean/docs/124.md. Context only.
 - [Jansen] K. Jansen, *Precedence Constraint Scheduling on a Fixed Number of Machines*, arXiv:2611.09392v1, 6 November 2026 (https://arxiv.org/abs/2611.09392v1). Its main theorem, in Section 1, states an exact algorithm for every fixed \(m\geq3\) with the running times quoted in §3 of this lesson, and the budget lemma of its Section 7 gives the leaf budgets \(4m+5\) and \(m+3\). It is the sharper published result; this lesson does not depend on it.

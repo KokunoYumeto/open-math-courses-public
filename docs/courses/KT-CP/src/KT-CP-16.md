@@ -1,6 +1,6 @@
 # C*-algebras of foliations and their Morita equivalences
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A transversal records the transport between plaques, while the foliation algebra also contains the integral kernels along them. Groupoid equivalence explains precisely how these descriptions retain the same operator-module and K-theoretic information. We apply it to submersions, orbit foliations and suspensions, keeping track of which groupoid is actually the holonomy groupoid.
 

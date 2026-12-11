@@ -1,6 +1,6 @@
 # Locally nilpotent derivations
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An action of the additive group of a field on an affine variety is the same thing as a locally nilpotent derivation of its coordinate ring. The derivation is the infinitesimal action, and the action is its exponential. Such derivations are the main tool for telling affine space apart from varieties that resemble it: affine space has many of them, and a variety that is too rigid to carry them cannot be affine space. This lesson develops what the next lessons use. It proves the correspondence between derivations and actions, the additivity of the order of an element, which makes the kernel closed under taking factors, the description of these derivations on a polynomial ring in one variable, and two ways of replacing a derivation by a homogeneous one: taking the extreme component for a grading, and passing to the associated graded ring of a filtration.
 

@@ -1,6 +1,6 @@
 # Divisibility of the multiplicative order
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 in two further sessions. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 at effort max in two further sessions. Public domain (CC0).*
 
 This lesson proves two unconditional results on the order of an integer \(a\) with \(|a|>1\) modulo primes. First, for every \(k\ge1\), at least \(x/(2k|a|^{8k}\log x)\) primes \(p\in(x,2x]\) satisfy \(k\mid\operatorname{ord}_p(a)\), once \(x\) is large. Second, every residue class of \(\operatorname{ord}_p(a)\) modulo \(d\) contains infinitely many primes, with an explicit logarithmic lower bound.
 
@@ -161,4 +161,4 @@ Then \(t_3=e_3=s_3=1\), so \(R=3\), \(H=9\) and \(E=\mathbb Q(\zeta_9,2^{1/3})\)
 - [BV] G. D. Birkhoff and H. S. Vandiver, *On the integral divisors of \(a^n-b^n\)*, Annals of Mathematics (2) 5 (1904), 173–180, Theorem V. https://nonagon.org/ExLibris/sites/default/files/pdf/Integral-Divisors-Birkhoff-Vandiver-1904.pdf
 - [Milne] J. S. Milne, *Algebraic Number Theory*, version 3.08 (2020), Theorem 8.31. https://www.jmilne.org/math/CourseNotes/ANT.pdf
 - [M05] P. Moree, *On primes \(p\) for which \(d\) divides \(\operatorname{ord}_p(g)\)*, Functiones et Approximatio 33 (2005), 85–95, Theorem 1. https://arxiv.org/abs/math/0407421
-- The main argument follows a solution produced with ChatGPT (OpenAI) in October 2026 and is completed here.
+- The main argument follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026 and is completed here.

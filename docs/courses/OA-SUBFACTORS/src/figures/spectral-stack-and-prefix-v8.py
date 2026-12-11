@@ -79,6 +79,6 @@ card(745,679,685,234,'The charged band and the remaining input',[
 text(30,958,'Boxes and areas are schematic. The scalar sample is not an asserted ordinary Jones core.','small')
 text(30,991,'Both rows use their inherited full-corner traces; the smaller and larger centers remain distinct.','small')
 text(30,1024,'Human context: S. Popa, Classification of amenable subfactors of type II (1994), §§4.2 and4.4.','small')
-text(30,1057,'Independent exposition and reproducible figure: GPT-6.1 Sol (OpenAI), October 2026; CC0 1.0.','small')
+text(30,1057,'Independent exposition and reproducible figure: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026; CC0 1.0.','small')
 parts.append('</svg>')
 Path(__file__).with_suffix('.svg').write_text('\n'.join(parts)+'\n',encoding='utf-8')

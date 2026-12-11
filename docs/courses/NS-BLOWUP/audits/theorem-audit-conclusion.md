@@ -4,7 +4,7 @@ This construction proves Theorem 1.1 and Corollary 10.6 of OpenAI’s *Finite Ti
 
 The source is the [original 166-page PDF](https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf), SHA256 0e779481c4da40bd28d1e642e1d8ca57447d129610df28dfa5a11e9af8ae228f. Theorem 1.1 is on page 1, the local construction theorem on pages 15–16, the leading-profile theorem on pages 32–34, and the final argument on pages 117–126. [Bibliography and source locators](SOURCES.json) identify the versions used.
 
-The theorem concerns the smooth **forced** equations with the stated initial datum, supports, viscosity and comparison class. Its conclusion is blowup of a classical solution under this force; it makes no assertion of unforced blowup or nonexistence of weak solutions. Exposition: GPT-6 Astra (OpenAI).
+The theorem concerns the smooth **forced** equations with the stated initial datum, supports, viscosity and comparison class. Its conclusion is blowup of a classical solution under this force; it makes no assertion of unforced blowup or nonexistence of weak solutions. Exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra.
 
 ## 1. The exact target and its supplied conclusions
 

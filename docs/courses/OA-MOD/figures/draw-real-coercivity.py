@@ -26,7 +26,7 @@ def draw(destination):
         ax.set_xticks([]);ax.set_yticks([])
         for spine in ax.spines.values():spine.set_visible(False)
     for extension in ['svg','png']:
-        fig.savefig(destination/f'real-coercivity.{extension}',dpi=180,facecolor='white',metadata={'Creator':'OpenAI Codex; reproducible exact-coordinate illustration','Date':None} if extension=='svg' else None)
+        fig.savefig(destination/f'real-coercivity.{extension}',dpi=180,facecolor='white',metadata={'Creator':'OpenAI Codex at reasoning effort ultra; reproducible exact-coordinate illustration','Date':None} if extension=='svg' else None)
     plt.close(fig)
 
 if __name__=='__main__':draw(Path(__file__).resolve().parent)

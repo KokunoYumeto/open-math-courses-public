@@ -1,6 +1,6 @@
 # Certain output from deferred filters
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 One step of amplitude amplification [BHMT 2002, Section 2] turns a success probability of exactly \(\frac14\) into certainty (Lemma 4.1 of [Exact circuits and dyadic probabilities](exact-circuits-and-dyadic-probabilities.md)). Mosca and Zalka used this for exact Fourier transforms, reducing a known success probability to \(\frac14\) [Mosca–Zalka 2004, Section 2.1], and they noted that the success probability must be known in advance although it may depend on the unknown instance. The process of [Factoring with verifiable auxiliary data](factoring-with-verifiable-auxiliary-data.md) has such instance-dependent probabilities: each of its transitions has a good output with a probability \(s\ge1-2^{-2n}\) that is computed from the data \(\mathcal D(N)\), which are known only after a completed run. This lesson uses the data after they have been generated [OpenAI-EQF, Section 5]. Every transition is first corrected to the same passing probability \(z\), so that a run passes all its \(L\) transitions with the known probability \(z^L\); a second correction brings the probability to exactly \(\frac14\); and one amplification step gives the factorization with certainty. This proves Theorem 5.1 of [Exact circuits and dyadic probabilities](exact-circuits-and-dyadic-probabilities.md).
 

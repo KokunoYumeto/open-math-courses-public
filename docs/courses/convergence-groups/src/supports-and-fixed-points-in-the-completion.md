@@ -1,6 +1,6 @@
 # Supports and fixed points in the completion
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let a group \(\Gamma\) act on a compact connected metric space \(M\), and let \(T\) be an invariant set of cut points. By [Quotients and minimal actions](quotients-and-minimal-actions.md) the group acts on the completion \(\Phi(T)\) of the pretree \(T\). The points of \(\Phi(T)\) are abstract: they are flows of \(T\). This lesson attaches to each of them a closed connected subset of \(M\), its *support*, and uses the supports to find out which points of the completion a group element can fix.
 

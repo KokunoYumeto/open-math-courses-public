@@ -1,6 +1,6 @@
 # Sizes that enforce the patterns
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The previous lesson, [Coordinates, cells and items](coordinates-cells-and-items.md), listed the \(5B\) items of the reduction with their roles, subclasses, labels and coordinates. This lesson gives them rational sizes. Each size is \(1/5\) plus three perturbations of decreasing order: a *primary score* that detects whether five items follow one of the four table patterns, a *secondary score* that compares labels, and the coordinate. A bin then holds at most five items; a five-item bin can fit only if its primary score is not positive; and a good tuple fits exactly when its coordinates sum to at most zero. The scores sum to zero over the whole instance, which limits how far any packing with few extra bins can stray from the patterns: Lemma 3.1 below loses at most \(3K\) anchors per vertex, a bound that does not grow with the number of positions. We keep the notation of the previous lesson; in particular the role and subclass names and the constants \(P_0,K\) of (1.1) there.
 

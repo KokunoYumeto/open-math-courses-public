@@ -1,6 +1,6 @@
 # Every orbit is attracted
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves that every orbit of the map \(f:M\to M\) of [A clock with registers](a-clock-with-registers.md) approaches one of two small invariant sets: either the clock stops at \(50\) and the main coordinate tends to \(0\), or the main coordinate tends to \(\infty\) and the registers become zero. The second case is the heart of the construction. In every complete period of the clock, the registers are first erased, then loaded with predictions, and then read out in phase with the square of the main coordinate; the readouts never decrease the modulus of \(z^2\), and one of them adds at least \(2\) to it unless \(|z|\) was already larger than one at a preparation step. The proofs only use the formulas of the previous lesson; we refer to its displays as (2.1), (3.1), (5.1), (5.2) and to its Lemma 2.1 as the clock barrier lemma.
 

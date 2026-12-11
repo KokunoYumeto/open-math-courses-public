@@ -1,6 +1,6 @@
 # Doubling spaces and coloured strips
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A metric space \((X,d)\) is *doubling with constant at most \(\lambda\)* if every ball of radius \(t\) in \(X\) is covered by at most \(\lambda\) balls of radius \(t/2\) with centres in \(X\). Every subset of a Euclidean space \(\mathbb R^k\) is doubling (Proposition 1.2), with a constant depending on \(k\). A map \(f:X\to\mathbb R^k\) is a *bi-Lipschitz embedding with distortion at most \(D\)* if for some scale \(a>0\)
 \[

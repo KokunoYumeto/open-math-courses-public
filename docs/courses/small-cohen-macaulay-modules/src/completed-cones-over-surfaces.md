@@ -1,6 +1,6 @@
 # Completed cones over surfaces
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A *small Cohen–Macaulay module* over a Noetherian local ring \((R,\mathfrak m)\) is a nonzero finitely generated \(R\)-module \(M\) with \(\operatorname{depth}M=\dim R\). Hochster asked whether every complete Noetherian local domain has one. [OpenAI-SCM] answers this in the negative: there is a three-dimensional complete Noetherian normal local domain, containing \(\mathbb C\) and with residue field \(\mathbb C\), without a small Cohen–Macaulay module. This course gives the proof.
 

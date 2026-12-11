@@ -1,6 +1,6 @@
 # Voltage covers and embedded copies
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The group of the course is defined by a graphical presentation whose relator graphs are the components of a *voltage cover* \(P\) of the tower \(Y\): a vertex of \(P\) is a vertex of \(Y\) together with an element of a torsion-free group \(F\), and each edge changes that element by its *voltage*. Under a girth condition on \(P\), which a later lesson establishes for suitable random voltages, every component of \(P\) embeds in the Cayley graph. The argument is the diagram argument of [Graphical presentations and coned diagrams](course:irrational-trace-and-baum-connes/graphical-presentations-and-coned-diagrams), with one new feature: relators are attached to actual closed walks in \(P\), and two faces may be merged only when their walks are aligned by a deck transformation [OpenAI-KK, Sections 7.1 and 7.2].
 

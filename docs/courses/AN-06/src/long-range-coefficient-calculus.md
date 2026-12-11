@@ -1,6 +1,6 @@
 # Regularizing long-range coefficients
 
-*Written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: How much smoothing can a slowly varying coefficient tolerate?** At distance \(R\), an averaging radius \(R^\rho\), with \(0<\rho<1\), grows but has relative size \(R^{\rho-1}\to0\). Thus a derivative can be improved without averaging across a macroscopic part of the escaping ray. Moment cancellation decides the size of the remainder; a positive kernel alone cannot cancel every even moment.
 

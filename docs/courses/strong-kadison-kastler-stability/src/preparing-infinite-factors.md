@@ -1,6 +1,6 @@
 # Preparing infinite factors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For infinite factors the proof of strong stability works with *prepared pairs*: type III\(_1\) factors on one Hilbert space with a common cyclic separating vector and a common irreducible hyperfinite II\(_1\) subfactor whose left and right actions agree (Definition 5.1). This lesson shows that two close infinite factors on a separable space become a prepared pair after tensoring with one fixed factor \(D\) and moving the second algebra by a small unitary, with control of the completely bounded distance (Proposition 5.2). The fixed factor is an infinite tensor product of \(2\times2\) matrix algebras with two incommensurable ratios. Its centralizer is irreducible, and tensoring with it makes every factor of type III\(_1\) (Proposition 2.3). The subfactor comes from the programme's construction of an injective subalgebra in a type III\(_1\) factor (Proposition 3.1), and the common vector from the uniqueness of normal representations of type III factors (Lemma 4.1) [OpenAI-289, Section 6].
 

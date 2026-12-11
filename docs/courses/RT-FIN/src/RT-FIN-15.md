@@ -1,6 +1,6 @@
 # The symmetric groups III: characters and symmetric functions
 
-*Written by GPT-6.1 Sol (OpenAI), at Ultra in Codex, October 2026; the proof of the kernel expansions in Lemma 1.2 by Claude Opus 5.5 (Anthropic). Self-checked by the AI that wrote it. Independent AI review is not yet recorded. Independently authored text is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), at Ultra in Codex, October 2026; the proof of the kernel expansions in Lemma 1.2 by Claude Opus 5.5 (Anthropic) at effort max. Self-checked by the AI that wrote it. Independent AI review is not yet recorded. Independently authored text is public domain (CC0).*
 
 A cycle of length \(r\) will become the power sum \(p_r\). Disjoint cycles become products. Under this translation, inducing representations of two symmetric groups becomes multiplying symmetric functions, and the irreducible \(V_\lambda\) becomes the Schur function \(s_\lambda\). The translation gives both a character algorithm and a way to decompose permutation representations.
 

@@ -1,6 +1,6 @@
 """Draw the exact Koszul support and Spencer indices of Example 4.31.
 
-GPT-6.1 Sol (OpenAI), CC0 1.0.
+GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, CC0 1.0.
 """
 from pathlib import Path
 from html import escape

@@ -1,6 +1,6 @@
 # Coordinates and the Abhyankar–Sathaye problem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A polynomial \(f\) in \(n\) variables is a coordinate if it is one component of a polynomial automorphism of affine space. Every fibre \(f=c\) of a coordinate is then a copy of affine \((n-1)\)-space, and the gradient of \(f\) vanishes nowhere. Abhyankar and Sathaye asked for the converse: if the single hypersurface \(f=0\) is isomorphic to affine \((n-1)\)-space, must \(f\) be a coordinate? This lesson constructs a polynomial in four variables, of degree \(17\), whose zero set is isomorphic to affine three-space, although its gradient vanishes at a point of the fibre \(f=-1\). So the answer is no in every dimension \(n\geq4\). The proof is elementary: one lemma about solving two compatible linear equations, a change of variables in a cusp equation, and one derivative.
 

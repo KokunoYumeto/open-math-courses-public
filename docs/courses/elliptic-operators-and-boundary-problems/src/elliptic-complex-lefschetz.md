@@ -1,6 +1,6 @@
 # Elliptic complexes, diagonal traces, and fixed points
 
-*Written and dedicated to the public domain by Codex, September 2026 (CC0).*
+*Written and dedicated to the public domain by Codex at reasoning effort ultra, September 2026 (CC0).*
 
 An elliptic complex has a finite-dimensional space of harmonic representatives even though its individual differentials may be rectangular. That finite space makes an Euler index possible. A commuting operator with a singular kernel can still have a trace along the diagonal when its singular directions avoid the diagonal conormal. The same chain homotopy then turns that distributional supertrace into a cohomological one. For pullback by a smooth self-map, the trace becomes a signed count of nondegenerate fixed points, including maps whose derivative is singular.
 

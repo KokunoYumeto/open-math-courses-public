@@ -1,6 +1,6 @@
 # Lipschitz functions on a torus: extension, juntas and influences
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The proof of [OpenAI-I] turns an independent set of the graph of the first lesson into functions on the sets \(\mathbb T^M\) of families of phases. These functions have values in \([-1,1]\), they are Lipschitz for the sup distance with a constant that does not depend on the number of the phases, and they change their sign under the half shift. This lesson proves what the course needs about such functions, and states a theorem of T. Austin that is proved in another course: a Lipschitz function of many variables is close to a function of a bounded number of them.
 

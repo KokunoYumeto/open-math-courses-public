@@ -1,6 +1,6 @@
 # Homotopy exact squares
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The axiom (Der4) says that two particular squares of small categories, built from comma categories, induce invertible base change morphisms in a derivator. Many other squares share this property, and recognizing them is the main computational tool of the theory: a square is *homotopy exact* when its base change morphism is invertible in every derivator. This lesson proves that base change is compatible with pasting squares side by side and on top of each other, that a right adjoint does not change homotopy colimits, that homotopy Kan extensions along fully faithful functors are fully faithful, and that extensions along sieves and cosieves are extensions by terminal and initial objects.
 

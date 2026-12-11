@@ -1,6 +1,6 @@
 # Commuting copies in principal groupoid factors
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text is public domain (CC0).*
 
 ## Introduction
 
@@ -378,9 +378,9 @@ so the measure is at most \(3j\). For \(N=\{q=\infty\}\), \(q\ge k1_N\) for ever
 ## References
 
 - [Connes] Alain Connes, *Sur la théorie non commutative de l’intégration*, in *Algèbres d’opérateurs*, Lecture Notes in Mathematics 725, Springer, 1979, 19–143. The [free author-hosted typeset version](https://alainconnes.org/wp-content/uploads/ThNonComm.pdf) states the commuting-copy conclusion and the internal-flip distinction in Section 6, Corollary 11 and the following Sakai note, author PDF 44–45. The random-operator and centre constructions are in the same section. Theorem 4.1 gives the conclusion for standard Borel principal groupoids, with the factor-support reduction and the three-coordinate joint-generation argument. The unrestricted weak-measurable existence question retains its separate boundary.
-- [Claude-MGT] Claude (Anthropic), Measured groupoids and transverse measures, CC0, Theorem 3.5: modular symmetry for proper transverse functions before sigma-finiteness of the unit measure. This is the measure identity used in the support reduction.
-- [Claude-RO] Claude (Anthropic), Square-integrable representations and random operators, CC0, Theorem 4.4, Proposition 5.1, Proposition 6.2 and Remark 6.4, Theorems 7.1–7.2, Corollary 8.1 and Proposition 8.5 with Remark 8.6. The tensor-field equivalence, internal symmetry and relative-commutant construction follow its standard Borel, sigma-finite proof; Section 3 supplies the additional joint-generation argument.
-- [Programme-DG] Claude Opus 5.5 (Anthropic) and GPT-6 Astra (OpenAI), Decomposable operators and the diagonal algebra, CC0, Theorem 5.1 and Proposition 6.1: the diagonal commutant and direct-integral intertwiners for varying separable fibres on an arbitrary sigma-finite base.
-- [Claude-TY] Claude (Anthropic), Projections and types of von Neumann algebras, CC0, Proposition 15.2(4): infinite projections in a sigma-finite factor are equivalent. Its projection comparison and halving inputs are retained.
+- [Claude-MGT] Claude (Anthropic) at effort max, Measured groupoids and transverse measures, CC0, Theorem 3.5: modular symmetry for proper transverse functions before sigma-finiteness of the unit measure. This is the measure identity used in the support reduction.
+- [Claude-RO] Claude (Anthropic) at effort max, Square-integrable representations and random operators, CC0, Theorem 4.4, Proposition 5.1, Proposition 6.2 and Remark 6.4, Theorems 7.1–7.2, Corollary 8.1 and Proposition 8.5 with Remark 8.6. The tensor-field equivalence, internal symmetry and relative-commutant construction follow its standard Borel, sigma-finite proof; Section 3 supplies the additional joint-generation argument.
+- [Programme-DG] Claude Opus 5.5 (Anthropic) at effort max and GPT-6 Astra (OpenAI) at reasoning effort ultra, Decomposable operators and the diagonal algebra, CC0, Theorem 5.1 and Proposition 6.1: the diagonal commutant and direct-integral intertwiners for varying separable fibres on an arbitrary sigma-finite base.
+- [Claude-TY] Claude (Anthropic) at effort max, Projections and types of von Neumann algebras, CC0, Proposition 15.2(4): infinite projections in a sigma-finite factor are equivalent. Its projection comparison and halving inputs are retained.
 - [Programme-PB] Polish spaces and standard Borel spaces, CC0, Theorem 4.3(5): an injective Borel map from a standard Borel space has a Borel image and inverse. This is the endpoint identification used in Section 1.
 - [Programme-MF] The modular group and its analytic algebra, the commutant and modular fundamental theorem sections: the generic left Hilbert-algebra theorem passes through full completion and retains the original closed involution and polar data. This is the modular input to Lemmas 1.1 and 2.1.

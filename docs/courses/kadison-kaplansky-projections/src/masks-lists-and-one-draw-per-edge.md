@@ -1,6 +1,6 @@
 # Masks, lists and one draw per edge
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The realization theorem of [The model operator and finite tests](the-model-operator-and-finite-tests.md) is proved by drawing, independently on every edge of a block \((i,k)\), one pair \((W,z)\) of a matrix weight and a voltage from a finite distribution whose expectation is close to \(h_i(t)h_k(t)p(t)\) in every fiber. This lesson builds that distribution in three approximations. The projection field \(p(t)\) is replaced by compactly supported coefficient templates at magnitudes on a logarithmic grid, multiplied by smooth scalar masks of the central parameter. The masks are realized by finitely many central powers, through their Fourier series. The second-factor templates, which carry the matrices \(R_\gamma\), are replaced by finite lists, so that only finitely many matrix weights occur: one list for each template used below the layer \(I=H_0\), and one common list from \(I\) on, obtained by factoring through the congruence subgroup \(\Lambda_q\). The lesson ends with the size of the resulting alphabet and the ranges of the voltage coordinates, which the girth argument of the next lesson needs [OpenAI-KK, Sections 9.4 to 9.6].
 

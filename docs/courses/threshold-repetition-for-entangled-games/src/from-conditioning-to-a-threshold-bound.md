@@ -1,6 +1,6 @@
 # From conditioning to a threshold bound
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the probabilistic half of threshold repetition. If the upper tail of the number of wins is not exponentially small, a few randomly sampled coordinates form a tested set \(C\) that is won with not too small probability, and given that \(C\) is won the other coordinates are won at a high average rate. A conditioning estimate, which bounds that rate in terms of the conditioning cost of \(C\), rules this out. The argument uses only the joint law of the win indicators, and turns any conditioning estimate into an exponential rate. With Song's estimate (S) it proves Theorem 2.1 of [Entangled games and threshold repetition](entangled-games-and-threshold-repetition.md); a last section derives two-sided error amplification.
 

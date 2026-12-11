@@ -1,6 +1,6 @@
 # Expansion and the sequential law
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The permutation tables of the tower are now chosen. Two things are needed from one probability law on all tables. Every auxiliary incidence must *expand*: its normalized incidence operator, restricted to functions of mean zero, must have norm at most a fixed \(\rho<1\), for all heights at once. And the law must stay close to independent uniform tables at each step: conditioning on the expansion of the current incidence may raise the probability of a joint test of \(k\) current tables by at most \(e^{\varepsilon_sk}\) with \(\varepsilon_s\to0\). The pruning lessons need the second property. Both come from a Fourier bound on the mean incidence, a concentration bound for each cut, and the local lemma with its conditional form [OpenAI-BCI, Section 3].
 

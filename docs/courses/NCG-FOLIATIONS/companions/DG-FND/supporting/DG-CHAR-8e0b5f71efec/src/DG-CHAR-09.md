@@ -527,4 +527,4 @@ For completeness, the dimension-zero version is read directly on points. A compa
 
 The exact earlier programme proofs supply the Thom, Gysin, projective, flag, line, fundamental-class and index arguments cited in the text. Their human construction sources remain credited in those lessons.
 
-Original exposition: GPT-6 Astra (OpenAI), October 2026, CC0 1.0. Human construction sources are credited above. No source prose, diagrams or source PDFs are reproduced.
+Original exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0. Human construction sources are credited above. No source prose, diagrams or source PDFs are reproduced.

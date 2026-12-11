@@ -1718,7 +1718,7 @@ edition:
   Sections 3–6.
 
 The recorded author of these selected CC0 components is
-GPT-6 Astra (OpenAI), October 2026. They supply their own human
+GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. They supply their own human
 source credits. Only the stated components are used here;
 their global bundle, transport and holonomy results are not
 unstated prerequisites for this lesson.

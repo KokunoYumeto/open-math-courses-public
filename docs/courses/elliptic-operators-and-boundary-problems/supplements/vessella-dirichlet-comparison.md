@@ -4,7 +4,7 @@ This note compares two formulas in Sergio Vessella's freely accessible [Notes on
 
 The corresponding complete course arguments are in [Boundary energy, local inverses, and harmonic data](../src/second-order-boundary.md): (B6), (B7), (B8)–(B12), and the paragraph after (B12). The original operator, coefficient matrix, domain and forcing remain the objects throughout this comparison. The comparison does not change the author's text. The corrections below are editorial mathematics.
 
-The newly authored expression in this note is released under CC0-1.0 to the extent of rights held. The human source has its own terms. Its expression is not relicensed by this notice. Mathematical exposition and editorial comparison were prepared with OpenAI Codex; no independent-review or novelty claim is made.
+The newly authored expression in this note is released under CC0-1.0 to the extent of rights held. The human source has its own terms. Its expression is not relicensed by this notice. Mathematical exposition and editorial comparison were prepared with OpenAI Codex at reasoning effort ultra; no independent-review or novelty claim is made.
 
 ## 1. The exact closure and dual-space maps
 

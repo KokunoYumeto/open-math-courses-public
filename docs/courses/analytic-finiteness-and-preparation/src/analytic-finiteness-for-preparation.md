@@ -1,6 +1,6 @@
 # Analytic finiteness for preparation
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026; self-checked by the writing AI. Original text: public domain (CC0). The theorems and the route of proof are those of Guillaume Valette, [On subanalytic geometry](https://arxiv.org/abs/2507.23622v1), arXiv:2507.23622v1, Chapter 1 and §2.3. Global subanalytic sets are defined by the projective product convention of Jean-Marie Lion and Jean-Philippe Rolin, [Théorème de préparation pour les fonctions logarithmico-exponentielles](https://www.numdam.org/item/10.5802/aif.1583.pdf).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026; self-checked by the writing AI. Original text: public domain (CC0). The theorems and the route of proof are those of Guillaume Valette, [On subanalytic geometry](https://arxiv.org/abs/2507.23622v1), arXiv:2507.23622v1, Chapter 1 and §2.3. Global subanalytic sets are defined by the projective product convention of Jean-Marie Lion and Jean-Philippe Rolin, [Théorème de préparation pour les fonctions logarithmico-exponentielles](https://www.numdam.org/item/10.5802/aif.1583.pdf).*
 
 This reading derives the finiteness theorems of global subanalytic geometry from Weierstrass division. Division makes the ring of convergent real power series Noetherian, and the Artin–Rees lemma and Krull's intersection theorem follow. A linear approximation theorem then shows that a real analytic function of \((u,z)\) is controlled, near a point, by finitely many of its Taylor coefficients in \(z\):
 

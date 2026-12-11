@@ -1,6 +1,6 @@
 # Weighted positivity from Gaussian packets
 
-*Written by GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 This reading proves the precise positivity estimate used by the near-frequency resolvent argument, including symbols without compact frequency support. The construction uses positive Gaussian-packet quantization, as presented in Nicolas Lerner's freely available [author Chapter 2, Definition 2.4.1 and Proposition 2.4.3(1)–(3), printed pages 101–103](https://webusers.imj-prg.fr/~nicolas.lerner/ch2booklerner.pdf). The proof below supplies its own localization and error estimates. It does not import the general metric Gårding theorem or a symbol-composition theorem.
 

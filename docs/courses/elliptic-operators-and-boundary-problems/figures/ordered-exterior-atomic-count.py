@@ -1,6 +1,6 @@
 """Exact U044 atomic pairing and complete n=2 exterior-word count.
 
-Written and dedicated to the public domain by Codex, October 2026 (CC0).
+Written and dedicated to the public domain by Codex at reasoning effort ultra, October 2026 (CC0).
 Programme proofs: ordered-weyl-exterior-reduction.md, OE1--OE23.
 """
 from pathlib import Path
@@ -96,7 +96,7 @@ fig.text(.5,.031,"Complete programme proof: OE3–OE12. Coordinates, matrix orde
          ha="center",fontsize=11)
 fig.savefig(HERE/"ordered-exterior-atomic-count.png",dpi=240)
 fig.savefig(HERE/"ordered-exterior-atomic-count.svg",
-            metadata={"Date":None,"Creator":"Codex; reproducible CC0 programme proof diagram"})
+            metadata={"Date":None,"Creator":"Codex at reasoning effort ultra; reproducible CC0 programme proof diagram"})
 (HERE/"ordered-exterior-atomic-count.parameters.json").write_text(json.dumps({
     "license":"CC0-1.0","proof_source":"Complete programme proof OE3--OE12.",
     "configuration_dimension":2,"error_power":3,

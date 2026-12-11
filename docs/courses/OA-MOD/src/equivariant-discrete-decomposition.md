@@ -432,4 +432,4 @@ The density is at least \(\lambda^{-2}\). Omitting the inverse iterates would pl
 
 **Solution.** It makes \(b\) fix \(Z(P)\). Hence \(b_Q\) fixes the hitting projections and the specified real coordinate; the product automorphism becomes \(\mathrm{id}\otimes a\) with \(a|_{Z(D)}=\mathrm{id}\). It also fixes the central shift cocycle \(C_t\) in (EDD.27) and the deck unitary \(v\) in (EDD.23). These facts prove equivariance and trace preservation for the precise return presentation. Commutation with the dual real action alone would not supply them.
 
-The source statement is M. Takesaki, *Theory of Operator Algebras III* (2003), XVIII.2, Lemma 2.9, printed p.327. The proof here gives original exposition through the explicit programme constructions named above. New exposition and the SVG diagram: CC0-1.0, authored by OpenAI Codex (AI).
+The source statement is M. Takesaki, *Theory of Operator Algebras III* (2003), XVIII.2, Lemma 2.9, printed p.327. The proof here gives original exposition through the explicit programme constructions named above. New exposition and the SVG diagram: CC0-1.0, authored by OpenAI Codex (AI) at reasoning effort ultra.

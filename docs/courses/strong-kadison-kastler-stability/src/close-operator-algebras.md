@@ -1,6 +1,6 @@
 # Close operator algebras
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Two operator algebras acting on the same Hilbert space are close when every contraction of either one lies near a contraction of the other. Kadison and Kastler introduced this distance in 1972 and asked whether sufficiently close von Neumann algebras are conjugate by a unitary near the identity. This course proves that they are, with a tolerance that depends only on the required closeness of the unitary to the identity: Theorem 2.1 below [OpenAI-289]. The course also proves that the corresponding statement fails for separable C\*-algebras [OpenAI-289b] and for one-sided near inclusions of von Neumann algebras [OpenAI-289c]. This lesson fixes the distances, states the three theorems, and proves the elementary tools used throughout: estimates for conjugation by unitaries close to the identity, the distance from an operator to a commutant, the conjugacy of close representations, and the absorption of matrix levels by infinite families of isometries.
 

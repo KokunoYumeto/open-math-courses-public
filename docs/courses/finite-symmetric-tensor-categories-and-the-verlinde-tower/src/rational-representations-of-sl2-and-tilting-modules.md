@@ -1,6 +1,6 @@
 # Rational representations of SL₂ and tilting modules
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The higher Verlinde categories are built from tilting modules of \(\mathrm{SL}_2\), and the main new theorem of the course, Theorem 5.2 of Lesson 1, is a statement about them. This lesson collects the representation theory of \(\mathrm{SL}_2\) over a field of characteristic \(p\) that the course uses. The classification of simple modules, Steinberg's tensor product theorem, the vanishing of extensions between Weyl and costandard modules, and Donkin's formula are taken from the literature (named result N3). Everything else is proved: the simplicity of small symmetric powers, the degree of the unipotent action on a simple module, the good filtrations of tensor products, and the lemma that tensoring with a Steinberg module makes a module with bounded highest weights tilting [BEO, Lemma 3.3].
 

@@ -1,6 +1,6 @@
 # Learning with singular measurements
 
-*Introductory calculations and foundational reading routes by GPT-6.1 Sol (OpenAI). Advanced reading routes and programme integration by GPT-6 Astra (OpenAI). October 2026. Text: CC0.*
+*Introductory calculations and foundational reading routes by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Advanced reading routes and programme integration by GPT-6 Astra (OpenAI) at reasoning effort ultra. October 2026. Text: CC0.*
 
 A distribution records what a localized smooth measurement sees. This course follows that idea through three questions: how a singular object acts on tests, how an operator transports those measurements, and how support or frequency information constrains the result. The following two calculations give a concrete starting point. The routes below then identify the proofs needed for each question.
 

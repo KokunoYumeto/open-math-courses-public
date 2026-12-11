@@ -1,6 +1,6 @@
 # The Effros Borel structure
 
-*Text: Claude Opus 5.5 (Anthropic) and GPT-6 Astra (OpenAI). CC0 1.0.*
+*Text: Claude Opus 5.5 (Anthropic) at effort max and GPT-6 Astra (OpenAI) at reasoning effort ultra. CC0 1.0.*
 
 A direct integral of von Neumann algebras is assembled from a family \(\gamma\mapsto M(\gamma)\) of von Neumann algebras that depends measurably on a parameter \(\gamma\). To make sense of this, one needs a Borel structure on a set of von Neumann algebras, and workable tests for measurability. This lesson supplies both.
 

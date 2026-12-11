@@ -1,6 +1,6 @@
 # Tilings of abelian groups and periodicity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A finite set \(F\) in an abelian group \(G\) tiles \(G\) if the translates of \(F\) by the elements of some set \(A\) partition \(G\). The periodic tiling conjecture asked whether every such tile also tiles \(G\) with a set \(A\) that is invariant under a subgroup of finite index. In \(\mathbb Z\) and \(\mathbb Z^2\) it does. OpenAI proved in 2026 that the conjecture fails in \(\mathbb Z^3\) [OpenAI-PT]: there is a finite set \(T\subset\mathbb Z^3\) that tiles \(\mathbb Z^3\) but admits no such tiling, and the union of the unit cubes with lower corners in \(T\) has the same property in \(\mathbb R^3\), even when arbitrary real translations are allowed. This course proves that theorem. This lesson sets up tilings, periods and the passage from \(\mathbb Z^d\) to \(\mathbb R^d\), proves Newman's theorem that every tiling of \(\mathbb Z\) by a finite set is periodic, and lays out the proof of the theorem.
 

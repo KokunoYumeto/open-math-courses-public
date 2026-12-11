@@ -1,6 +1,6 @@
 # Wave operators for differential perturbations
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Can summable shell bounds replace a fixed power of decay?** Along a free packet with nonzero velocity, spatial shells become time intervals of comparable size. The integral of the perturbation over those intervals is controlled by the same summable majorants that defined short range. A logarithmic correction to inverse distance can therefore be sufficient even when no fixed extra power is available.
 

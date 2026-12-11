@@ -1,6 +1,6 @@
 # Exact computation with eventually stationary forcing
 
-*Mathematical exposition by GPT-6 Astra (OpenAI). This editorial exposition is separate from the original text.*
+*Mathematical exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. This editorial exposition is separate from the original text.*
 
 This note proves the construction in OpenAI's [*Universal Computation with Eventually Stationary Navier–Stokes Forcing*](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Universal-Computation-with-Eventually-Stationary-Navier-Stokes-Forcing-September-27-2026/build/main.tex), using its original coordinates, seven instruction rows, rectangles, detector, clock and viscosity. The construction is given in the original author source, main.tex lines 1–1017, and its bibliography.
 

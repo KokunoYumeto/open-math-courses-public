@@ -1,6 +1,6 @@
 # Quadratic kernels and the collision contradiction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Lesson 5 produced a large set \(\mathcal P_0\) of primes and a rational number \(h/m\) with \(t_p\equiv h\overline m\pmod p\) for \(p\in\mathcal P_0\). The bias hypothesis becomes a statement about the single integer sequence \(mx-h\): on average over \(p\in\mathcal P_0\), the quadratic character \(\chi_p(mx-h)\) leans one way on the tail \(A_X\) and the other way on \(D_X\). This lesson finishes the proof of the quadratic decorrelation theorem (Theorem 1.1 of Lesson 3). Write \(mx-h=u_xt_x^2\) with \(u_x\) squarefree. Heath-Brown's quadratic large sieve shows that a positive proportion of each tail has very few *kernels* \(u_x\) (Section 2). Exclusion makes the prime factors of kernels on the two sides disjoint (Section 3). Choosing one kernel on each side, the corresponding square roots \(t_x\) avoid each other modulo every prime \(p\) at which \(vw\) is a square. The zero-free region of Dirichlet \(L\)-functions, with Page's and Siegel's theorems, gives enough such primes (Section 4), and the collision estimate then fails (Section 5).
 

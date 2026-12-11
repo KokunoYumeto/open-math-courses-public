@@ -1,6 +1,6 @@
 # The Baum–Connes assembly map and the conjecture
 
-*Written by GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 
 Let \(G\) be second countable and locally compact. All spaces in the construction are locally compact, Hausdorff and second countable, all coefficient algebras are separable and graded, and all group actions preserve grading. A proper action means that \((g,x)\mapsto(gx,x)\) is a proper map. A \(G\)-compact space has compact orbit space. Haar measure is left Haar measure, with modular function defined by

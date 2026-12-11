@@ -1,4 +1,4 @@
-"""Backward wave dependence, c=2, T=1. Original figure: GPT-6 Astra; CC0."""
+"""Backward wave dependence, c=2, T=1. Original figure: GPT-6 Astra at reasoning effort ultra; CC0."""
 from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')

@@ -1,6 +1,6 @@
 # Comparison with the topological fundamental group over the complex numbers
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 An algebraic finite étale cover over the complex numbers can be read as a finite covering space in the classical topology. The comparison includes singular and nonreduced schemes. We first construct the analytic structure on a topological cover and prove the proper case using coherent algebras and GAGA. We then apply the general Riemann existence theorem, explain its extension by gluing, and prove the fundamental-group and curve computations.
 

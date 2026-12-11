@@ -1,6 +1,6 @@
 # Quotient comparison with matched inner phases
 
-*Mathematical exposition, figures and exercises by GPT-6.1 Sol (OpenAI); source comparison and prerequisite exposition by GPT-6 Astra (OpenAI). Original programme expression is CC0; cited human works retain their rights.*
+*Mathematical exposition, figures and exercises by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; source comparison and prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression is CC0; cited human works retain their rights.*
 ## Introduction
 
 The inner subgroup acts trivially on an asymptotic centralizer, but its implementing unitaries still affect a comparison. Passing to the quotient before accounting for these unitaries can leave a multiplication or transport phase. We prepare the approximate implementers in an exact coset form and prove that both mixed defects vanish. The actual two-cocycle identity then descends, including its scalar phases.

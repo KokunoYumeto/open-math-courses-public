@@ -1,6 +1,6 @@
 # A tree of predicted outputs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 We keep the standing data of [Minimal invariant sets and diametral sequences](minimal-invariant-sets-and-diametral-sequences.md) and the point \(x\), the families \(\mathcal G\supseteq\mathcal H_m\) and the points \(b_j=R_j(x)\) of [Resolvents and an anchor point](resolvents-and-an-anchor-point.md). This lesson builds one infinite tree [OpenAI-K, Section 4]. Every node \(v\) carries a map \(G_v\in\mathcal G\), the point \(y_v=G_v(x)\), a positive weight, and, away from the root, a functional \(f_v\) of norm at most \(1\). The tree defines a nonlinear "evaluation": given points at the nodes of one level, each parent applies its map to the weighted average of its children's points, up to the root. In the lesson [Kirk's problem](kirks-problem.md), the points at the bottom level are replaced one at a time by a common point, and the functional \(f_v\) has to detect the resulting change of the root output when the block of leaves below \(v\) switches. The difficulty is that \(f_v\) must be chosen before the weights of \(v\) and its siblings are known. It is chosen to work for a whole compact family of *predicted* root outputs, parametrized by the possible weights (Section 2).
 

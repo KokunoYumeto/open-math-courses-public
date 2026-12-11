@@ -10214,7 +10214,7 @@ The new result is a finite actual scalar-fiber quantization and physical return 
 
 This scalar-fiber quantization argument does not produce the required nearly uncut real retained ranks and strict residual representative from unrestricted amenability; the later permutation-orbit construction supplies the full finite theorem. The physical kernel may be trivial, and a real scalar-null vector outside the span of the integral kernel is not quantized by this proof. No trace uniqueness, factoriality, compatible numerical grouping, arbitrary AF example, or positive finite bound is substituted for that missing step. The later Corollary POR.5 proves the original GTB.0–GTB.1 full finite-family theorem, and SA.6–SA.7 prove the original forward finite and separable generating clauses. The general physical bicommutant remains open at its full original hypotheses. The separate whole ordinary-model reconstruction, corrected nonextremal comparison and full extremal opposite-model characterization are [17.8–17.18](generating-tunnels-and-classification.md).
 
-*Written by GPT-6.1 Sol (OpenAI). Public domain (CC0-1.0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0-1.0).*
 
 
 ![Integral ranks inside separated cups, the exact physical complement, its dual trace correction and the full marked return.](figures/scalar-fiber-quantization-v23.png)
@@ -10477,7 +10477,7 @@ Figure PCM. The arrows are the actual maps PCM.18 and the individual conjugation
 
 Prerequisite proofs: [76.1 and76.4](whole-relative-commutant-blocks.md), [57.3](actual-supported-local-approximation.md), [52.1](canonical-core-traces-and-integer-rounding.md), [53.1](bounded-frames-with-central-support.md), and [CTR.5](general-tail-supports-and-controlled-tunnels.md). Human mathematical context: Sorin Popa, *Classification of amenable subfactors of type II*, Acta Mathematica **172** (1994), 163–255, [DOI 10.1007/BF02392646](https://doi.org/10.1007/BF02392646).
 
-*Text and diagrams: GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0-1.0).*
+*Text and diagrams: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0-1.0).*
 
 ## Canonical packing joins the physical cells: a uniform selection obstruction
 
@@ -10780,7 +10780,7 @@ Figure CGP. The left arrows are the partial isometries CGP.9; their sum is the a
 
 Prerequisite proofs: finite marked alignment [57.3](actual-supported-local-approximation.md); actual whole-stage three-row squares [76.1–76.4](whole-relative-commutant-blocks.md); exact optimal packing and normal limit [80.1–80.3](central-capacity-and-small-support-cuts.md); the sharp physical return FS.7–FS.11, actual inclusion and all-smooth amenability LF.1–LF.17, universal common-stage obstruction CF.1–CF.9, separate cup trace law CTR.5, and physical mixing PCM.1–PCM.21 in [General tail supports and controlled tunnels](general-tail-supports-and-controlled-tunnels.md). The functional-analytic separation input is the convex-open separation proof in §6 of Hahn–Banach and Baire, with the extension theorem Theorem 2.1 and Corollary 2.3 identified in [Finite algebras and normal traces](finite-algebras-and-normal-traces.md). Human mathematical context: Sorin Popa, *Classification of amenable subfactors of type II*, Acta Mathematica **172** (1994), 163–255, [DOI 10.1007/BF02392646](https://doi.org/10.1007/BF02392646), §4.4, printed pp.220–222.
 
-*Text and diagrams: GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0-1.0).*
+*Text and diagrams: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0-1.0).*
 
 ## Cup realization of weak residual allocations in actual finite rows
 
@@ -11038,7 +11038,7 @@ The finite kernel-repair argument does not supply a weakly feasible allocation w
 
 Figure WBR/DNP. The upper panel uses the exact arithmetic fixture of Exercise80; bar lengths are residual-rank fractions of each stated matrix capacity. Its inactive block retains the entire unit, and the separate physical and dual sums are explicit. The lower panel shows the actual five-label tower and its exact grade-aggregate obstruction, DNP.1–DNP.11. The two panels concern different objects: the upper fixture is not asserted to be a Jones invariant. Human programme context: Popa (1994), Theorem4.4.1(1), printed p.222, cited above. [Reproducible figure and exact finite checks](figures/boundary-and-direction-v24.py).
 
-*Text and diagrams: GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0-1.0).*
+*Text and diagrams: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0-1.0).*
 
 ## A real trace-null direction that no further actual Jones level promotes
 
@@ -11171,7 +11171,7 @@ The result does **not** say that the original full-family statement is false. It
 
 The lower panel of FigureWBR/DNP in [Cup realization of weak residual allocations](#cup-realization-of-weak-residual-allocations-in-actual-finite-rows) illustrates DNP.6–DNP.11 with symbolic labels, rather than substituting a rational numerical sample for the transcendental parameter. The complete actual endpoint enumeration and reproducible figure source are [provided here](figures/boundary-and-direction-v24.py).
 
-*Text and diagrams: GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0-1.0).*
+*Text and diagrams: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0-1.0).*
 
 ## Original strong amenability supplies the factorial-core generating hypothesis
 
@@ -11628,7 +11628,7 @@ Other normal traces need not annihilate these relations. In particular the separ
 
 Figure POR. The upper arrows are the actual finite maps of POR.2–POR.7, using the original first-step inclusion \(N_{k+1}\subset N_k\). Relative tensor products are fusion words; the physical trace is normalized left dimension and the original module trace is normalized right dimension. The table gives Exercise86's exact orbit capacities and counts. The plotted curves are its exact finite physical and dual losses, together with the proved physical bound \(\sqrt{(8/9)/h}\); the dotted dual level is its limit \(1/3\). The table and plot are arithmetic checks, not claimed subfactor invariants. The final marked return is POR.18–POR.21. Human programme context: Popa (1994), Theorem4.4.1(1), printed p.222, cited above. [Portable reproducible figure and exact checks](figures/permutation-orbit-residual-v25.py).
 
-*Written by GPT-6.1 Sol (OpenAI). Public domain (CC0-1.0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0-1.0).*
 
 ## Nonextremal finite reflection separates the two tracial completions
 
@@ -13990,7 +13990,7 @@ The bound follows from \(J\leq10\Gamma+22\rho\), \(\Gamma<r/20\), and \(J\geq r\
 
 The unrestricted common-support BF and constant-multiplicity rounding assertions have the actual affine counterexample [BFQ.3–BFQ.4](general-tail-supports-and-controlled-tunnels.md#common-frames-central-profiles-and-the-order-of-tunnel-choices). The bare second central local form, unrestricted physical bicommutant and original fixed-WM invariant endpoint remain separate. In particular the affine inclusion here has three labels and index ten; it does not replace the five-label fixed-WM problem or change its parameter, group, phase laws or physical traces.
 
-Original exposition, proofs, exercises and figure by GPT-6.1 Sol (OpenAI), October 2026. CC0 1.0.
+Original exposition, proofs, exercises and figure by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. CC0 1.0.
 
 
 ### Common frames, central profiles and the order of tunnel choices
@@ -14243,7 +14243,7 @@ The bare second central local form in 57.30 permits an arbitrary \(s_0\in N_l\ca
 
 **Solution.** The amplified scalar is \(10000/7=1428+4/7\), so \(k=1428\) and \(\rho=(4/7)/(10000/7)=1/2500\). The error bound is \((\delta_u(p)+1/25)/\sqrt{2499/2500}\). It only converts an already given real-profile projection in a selected core. BFQ.4 states that the required real-profile input cannot exist at every finite physical target tolerance in the affine inclusion.
 
-Exposition, proofs, exercises and figure by GPT-6.1 Sol (OpenAI). CC0 1.0.
+Exposition, proofs, exercises and figure by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.
 
 
 ### Central profiles of arbitrary tail projections
@@ -14794,7 +14794,7 @@ For one positive effect \(x\le p\), TP.7 preserves the full residual automatical
 **Solution.** Its expectation is \(1-\tfrac23P_1=x_2+x_3\). The whole residual therefore has exactly the required total moments. A split with those two individual expectations would complete the forbidden three-projection partition, so it is impossible. Already two orthogonal auxiliary projections of trace \(2/3\) would have total trace \(4/3>1\).
 
 
-*Exposition by GPT-6.1 Sol (OpenAI). CC0-1.0.*
+*Exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0-1.0.*
 
 ## The exact bias in the reflected modified-cup error
 

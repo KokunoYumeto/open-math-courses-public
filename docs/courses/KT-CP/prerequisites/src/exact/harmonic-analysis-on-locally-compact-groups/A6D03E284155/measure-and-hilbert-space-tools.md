@@ -256,6 +256,6 @@ The next lesson uses Theorem 1.1 to construct Radon measures, Theorems 2.1–3.2
 
 ## References
 
-- [Hilbert tools] *Hilbert spaces and compact operators*, programme lesson by Claude Opus 5.5 (Anthropic), October 2026, CC0, Theorems 2.1–2.3, 4.1 and 8.1. These are preceding internal full-proof providers.
+- [Hilbert tools] *Hilbert spaces and compact operators*, programme lesson by Claude Opus 5.5 (Anthropic) at effort max, October 2026, CC0, Theorems 2.1–2.3, 4.1 and 8.1. These are preceding internal full-proof providers.
 - [Fremlin] D. H. Fremlin, *Measure Theory*, Volumes 1 and 2, Torres Fremlin, 2000–2001.
 - [Lebesgue] H. Lebesgue, *Leçons sur l'intégration et la recherche des fonctions primitives*, Gauthier-Villars, 1904.

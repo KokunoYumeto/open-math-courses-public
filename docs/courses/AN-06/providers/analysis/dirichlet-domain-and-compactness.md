@@ -1,6 +1,6 @@
 # The smooth Dirichlet domain and its compact inverse
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 This proves the exact bounded-region prerequisite used in AN06-U001. Let $n\geq1$ and let $\Omega\subset\mathbb R^n$ be a bounded open set with smooth boundary. Connectedness is unnecessary. The empty set gives the zero Hilbert space and all statements below trivially. No arbitrary rough boundary, higher-order boundary condition, or higher-order regularity theorem is asserted.
 

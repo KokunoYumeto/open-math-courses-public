@@ -1,6 +1,6 @@
 # Hilbert-valued integration for the evolution equations
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 
 We prove the integration statements used in [Commuting coordinates for long-range evolution](../../src/commuting-coordinates-for-long-range-evolution.md), [Transverse moments and outgoing amplitudes](../../src/transverse-moments-and-outgoing-amplitudes.md), [Truncated operators and stable scattering amplitudes](../../src/truncated-operators-and-stable-scattering-amplitudes.md) and [Spectral transforms and completeness of modified waves](../../src/spectral-transforms-and-completeness-of-modified-waves.md). They concern strongly measurable integrable forcing, continuous bounded-operator propagators, norm primitives and products. The proofs also apply to the complete first-moment space used in the second lesson and to the Banach space of bounded operators when an integrand is continuous in operator norm.

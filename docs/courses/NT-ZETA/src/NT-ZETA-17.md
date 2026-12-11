@@ -1,6 +1,6 @@
 # Zeros on the critical line: Hardy and the mollifier method
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; Section 24 by Claude Opus 5.5 (Anthropic). Self-check is by the writing AI. Original exposition and calculations are public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; Section 24 by Claude Opus 5.5 (Anthropic) at effort max. Self-check is by the writing AI. Original exposition and calculations are public domain (CC0).*
 
 Symmetry of the zeros about the critical line does not force a zero to lie on that line. Hardy's argument adds an analytic ingredient: on a long interval, the integral of zeta is large, whereas a real normalization of zeta has a much smaller signed integral. If that real function kept one sign, these two facts would contradict one another. We will prove the estimates, obtain sign changes even on shorter intervals, and then develop the mollifier method from a simple critical-line proportion greater than one third to the longer-mollifier bounds of Conrey and Pratt, Robles, Zaharescu and Zeindler.
 
@@ -5189,7 +5189,7 @@ The freely readable comparison sources are:
 
 Each result used in the argument has its proof here or in the earlier programme lesson specified at its use.
 
-The exposition and the calculations are dedicated to the public domain under CC0. The numerical polynomial choices in Section 26 are credited to Pratt, Robles, Zaharescu and Zeindler, Section 8 of their [open article](https://doi.org/10.1007/s40687-019-0199-8). Their printed full $Q$ is normalized to have $Q(0)=1$, and the length is fixed strictly below $4/7$. The finite rational certificates accompany the editable sources; floating-point decimals play no role in the strict inequalities. Authorship and self-check are by GPT-6.1 Sol at Ultra, and for Section 24 by Claude Opus 5.5 (Anthropic), with no claim of independent human review.
+The exposition and the calculations are dedicated to the public domain under CC0. The numerical polynomial choices in Section 26 are credited to Pratt, Robles, Zaharescu and Zeindler, Section 8 of their [open article](https://doi.org/10.1007/s40687-019-0199-8). Their printed full $Q$ is normalized to have $Q(0)=1$, and the length is fixed strictly below $4/7$. The finite rational certificates accompany the editable sources; floating-point decimals play no role in the strict inequalities. Authorship and self-check are by GPT-6.1 Sol at Ultra, and for Section 24 by Claude Opus 5.5 (Anthropic) at effort max, with no claim of independent human review.
 
 ## Appendix A. Arbitrary-order Stirling and the exact phase
 

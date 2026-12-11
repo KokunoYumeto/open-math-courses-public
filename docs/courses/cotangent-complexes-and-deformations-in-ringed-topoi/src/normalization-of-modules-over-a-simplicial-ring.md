@@ -1,6 +1,6 @@
 # Normalization of modules over a simplicial ring
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 in two further sessions. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 at effort max in two further sessions. Public domain (CC0).*
 
 Let \(R\) be a simplicial ring of a topos. Normalization carries simplicial \(R\)-modules to differential graded modules over \(A=NR\), and quasi-isomorphisms to quasi-isomorphisms. This lesson proves the following.
 
@@ -279,4 +279,4 @@ where \(\Gamma\) is formed in \(\Lambda\)-modules. Its underlying simplicial she
 
 ## Sources
 
-The question whether normalization identifies the derived category of modules over a simplicial ring of a topos with the connective part of the derived category of differential graded modules is due to Illusie, in his work on the cotangent complex. For the punctual topos the statement is contained in the Quillen equivalence of Schwede and Shipley, *Equivalences of monoidal model categories*, [arXiv:math/0209342](https://arxiv.org/abs/math/0209342), whose left adjoint is the same coequalizer. The Dold–Kan correspondence and the Eilenberg–Zilber theorem are taken from the programme lesson *The cotangent complex* and the Stacks project. The main argument follows a solution produced with ChatGPT (OpenAI) in October 2026 and completed here.
+The question whether normalization identifies the derived category of modules over a simplicial ring of a topos with the connective part of the derived category of differential graded modules is due to Illusie, in his work on the cotangent complex. For the punctual topos the statement is contained in the Quillen equivalence of Schwede and Shipley, *Equivalences of monoidal model categories*, [arXiv:math/0209342](https://arxiv.org/abs/math/0209342), whose left adjoint is the same coequalizer. The Dold–Kan correspondence and the Eilenberg–Zilber theorem are taken from the programme lesson *The cotangent complex* and the Stacks project. The main argument follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026 and completed here.

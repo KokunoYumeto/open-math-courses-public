@@ -1,6 +1,6 @@
 # Interpolation on a projected integer box
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The determinant of [A weighted determinant in a biquadratic field](a-weighted-determinant-in-a-biquadratic-field.md) is formed from evaluation rows: monomials \(z_1^{\alpha_1}z_2^{\alpha_2}z_3^{\alpha_3}\) evaluated at the \(N^4\) points \(An\in\mathbf C^3\), where \(n\) runs over the integer box \(\{0,\dots,N-1\}^4\) and \(A:\mathbf C^4\to\mathbf C^3\) is linear. For that determinant to be nonzero, enough of the rows must be linearly independent. This lesson proves that polynomials with separately bounded degrees \(t_1,t_2,t_3\) take arbitrary values at these points once \(\prod_j(t_j-3(N-1)+1)>(4N-3)^4\), provided the kernel of \(A\) is spanned by a vector whose coordinates are linearly independent over \(\mathbf Q\). The three degrees may be very unequal. The proof, which follows OpenAI [OpenAI-LS, Section 3], combines a dimension count, a nearest-point argument for an integer polytope, and Lagrange interpolation on one of its faces.
 

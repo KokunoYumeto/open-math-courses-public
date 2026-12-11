@@ -1,6 +1,6 @@
 # Energy estimates where the curvature is negative
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Where the curvature is negative the height equation is hyperbolic: it can be solved for the second derivative in one direction, and that direction plays the role of time. This lesson proves the energy estimate for the resulting equations and uses it to carry bounds for all derivatives of a solution from one line \(\theta=\theta_0\) to the lines \(\theta>\theta_0\), as long as the metric has bounds for all its derivatives. In the proof of the patch obstruction, this carries the bounds of the lesson on regularity on a cap through the central region of the model square, up to the edge of a thin strip where the metric oscillates.
 

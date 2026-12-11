@@ -1,6 +1,6 @@
 # The displacement-to-traction map
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An elastic body occupies a bounded region \(\Omega\subset\mathbb R^3\). Its material is described by two functions, the Lamé moduli \(\lambda\) and \(\mu\). Prescribing the displacement of the boundary determines the displacement inside, and the forces that the body then exerts on its boundary are the tractions. The inverse problem asks whether the map from boundary displacements to boundary tractions determines both moduli everywhere inside. This course presents OpenAI's proof that it does, for smooth moduli on a bounded connected domain with smooth boundary, under the two positivity conditions that make the elastic energy positive [OpenAI-EL]. For the scalar conductivity equation this question was posed by Calderón [Calderón 1980]. For elasticity, Tan and Liu proved that the boundary map determines all derivatives of both moduli on the boundary [Tan–Liu 2023], and Imanuvilov and Yamamoto proved uniqueness of both moduli in two dimensions [Imanuvilov–Yamamoto 2015].
 

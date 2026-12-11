@@ -1,6 +1,6 @@
 # Kummer classes and S-units
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The next lesson bounds the number of primes that the partial local correspondence misses. A missed prime \(w\) of the target field gives an element \(a_w\) generating a power of \(w\), and the compatible \(\ell\)-power roots of \(a_w\) give a cohomology class. Pulled back along the homomorphism to the Galois group of the domain field, these classes are unramified away from \(\ell\), and such classes are counted by \(S\)-units. This lesson provides the tools: first cohomology with \(\ell\)-adic coefficients, Kummer theory for the \(\ell\)-adic Tate twist, the relation between ramification of a Kummer class and valuations, the identification of classes unramified outside \(S\) with \(S\)-units, and the character of the \(S\)-unit group as a Galois representation.
 

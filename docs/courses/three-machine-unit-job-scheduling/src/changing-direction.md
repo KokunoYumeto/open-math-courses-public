@@ -1,6 +1,6 @@
 # Changing direction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A child created on a switched side receives the switch pair of [Carried and pruned lists](carried-and-pruned-lists.md), built from an upset \(G\) that covers the parent's set \(X\) and avoids everything scheduled at or before the parent's boundary. This lesson constructs \(G\). The construction looks one step up, at the edge by which the parent was created, and needs a global description of that edge's low set. Done naively, such descriptions nest: the switch entry of one run would contain the switch entry of the previous run, and formulas would grow with the number of direction changes. The *flattening* lemma removes this history, and every entry of every list then has at most 25 leaves.
 

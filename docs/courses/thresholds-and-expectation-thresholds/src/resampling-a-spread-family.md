@@ -1,6 +1,6 @@
 # Resampling a spread family
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The proof of the second Kahn–Kalai conjecture repeatedly meets the following situation. A probability law on subsets of a finite set \(X\) is given, and a random set \(W\) of small density \(\rho\) should contain one of its sets. In a single step this is hopeless: a fixed set of size \(m\) lies inside \(W\) with probability \(\rho^m\). The step proved in this lesson makes partial progress instead. With high probability, one sample of \(W\) selects a set \(A_b\) of the law and leaves only the *fragment* \(A_b\setminus W\), of at most half the size, still to be covered; the fragments are again spread, so the step can be repeated. The selection plants a set from the law into \(W\) and resamples it from the posterior distribution; this construction is due to Mossel, Niles-Weed, Sun and Zadik [MNSZ-2]. Theorem 3.1 is the version used by OpenAI [OpenAI-KK2] in [Covering a probability tree](covering-a-probability-tree.md); its second part bounds how much the selection changes the law of \(W\) outside the selected set.
 

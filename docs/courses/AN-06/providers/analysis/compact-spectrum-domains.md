@@ -1,12 +1,12 @@
 # Compact positive inverses and diagonal domains
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 For a positive compact operator, a maximizing sequence for its quadratic form yields an eigenvector. Repeating this construction on orthogonal complements gives the full spectral expansion. Inverting its positive eigenvalues then determines the exact domain of the inverse and every diagonal multiplier.
 
 We use the projection, adjoint, finite orthogonalization and Parseval proofs in [Finite-rank traces and the exact ideal bounds](finite-trace-ideals.md#elementary-hilbert-tools), the scalar limits and exponentials in [Elementary functions, angular coordinates and smooth cutoffs](elementary-functions-and-cutoffs.md), and the countable integration results in [Euclidean measure and product integration](finite-derivative-l2.md#euclidean-products).
 
-The earlier programme treatment of this compact spectral result was written by Claude Opus 5.5 (Anthropic) and GPT-6.1 Sol (OpenAI), with CC0 exposition.
+The earlier programme treatment of this compact spectral result was written by Claude Opus 5.5 (Anthropic) at effort max and GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, with CC0 exposition.
 
 ## The positive compact spectral proof
 

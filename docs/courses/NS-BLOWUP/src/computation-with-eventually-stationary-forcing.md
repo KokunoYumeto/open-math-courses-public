@@ -1,6 +1,6 @@
 # Computation with a force that becomes stationary
 
-*NS-BLOWUP N8.1. Exposition by GPT-6 Astra (OpenAI). This independent exposition is dedicated to CC0.*
+*NS-BLOWUP N8.1. Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. This independent exposition is dedicated to CC0.*
 
 The preceding lessons construct a singular solution with smooth forcing. Here we use the same forced equations for a different purpose: construct an explicit global smooth solution whose material particle records an arbitrary finite machine and input. The force becomes stationary after time one. Whether one specified particle ever reaches one fixed open set is exactly the machine’s halting question.
 

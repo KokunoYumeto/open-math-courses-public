@@ -1,6 +1,6 @@
 # Induced algebras and Green's imprimitivity theorem
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A representation of a subgroup can be spread over the cosets of that subgroup. Green's theorem does the same thing with a C*-algebra carrying a subgroup action. Its two crossed products act on opposite sides of one Hilbert module. We construct that module, including positivity and the norm estimates needed for the full completions.
 

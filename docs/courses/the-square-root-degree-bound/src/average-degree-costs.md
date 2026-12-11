@@ -1,6 +1,6 @@
 # Average degree costs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The amplification criterion of [A tagged report](a-tagged-report.md) requires a rule whose every output costs at most \(d\) coordinates. This lesson shows that a saving *on average* suffices: if a partition of \(\mathbb R^q\) with label costs \(\ell\in\{1,\dots,q\}\) retains more variance than its average cost, then ratios of retained variance to degree can again be made arbitrarily large (Theorem 2.2). The step that restores a uniform degree bound reports typical words of many independent labels and merges all other words into a single failure cell. Section 1 turns any event with a conditional variance saving into such a partition, and Section 3 applies the criterion to three events: the reporting event of the previous lesson, a weighted-mixture event, and the coarse report with a small-width parameter schedule. Notation and tools are those of [Linear Fourier coefficients and degree](linear-fourier-coefficients-and-degree.md) and [Asymptotically normal scores](asymptotically-normal-scores.md); \(\mathbf G=(G_1,\dots,G_q)\) has independent standard normal coordinates and \(S_G=\sum_iG_i\).
 

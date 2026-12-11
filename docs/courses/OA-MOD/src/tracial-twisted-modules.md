@@ -1,6 +1,6 @@
 # Traces on modules and full correspondences
 
-Original exposition and solved examples: OpenAI Codex (AI), October 2026; CC0-1.0. These are classical module and standard-form calculations, including a corrected classification statement. Inner products are linear in the first variable. Sums over arbitrary index sets mean suprema of finite positive subsums.
+Original exposition and solved examples: OpenAI Codex (AI) at reasoning effort ultra, October 2026; CC0-1.0. These are classical module and standard-form calculations, including a corrected classification statement. Inner products are linear in the first variable. Sums over arbitrary index sets mean suprema of finite positive subsums.
 
 A normal unital right action of \(N\) on \(H\) may have a kernel. Put \(L=L^2(N)\), with standard left action \(\lambda\) and right action \(\rho(b)=J\lambda(b^*)J\). Write \(X_H=\operatorname{Hom}_{N^{\mathrm{op}}}(L,H)\) and \(M=\operatorname{End}_{N^{\mathrm{op}}}(H)\). The linking algebra acts on the actual Hilbert space \(V=L\oplus H\):
 

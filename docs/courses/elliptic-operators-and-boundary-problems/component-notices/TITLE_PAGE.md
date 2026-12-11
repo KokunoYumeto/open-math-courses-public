@@ -2,7 +2,7 @@
 
 This is a modified version of the earlier course draft *Elliptic Operators & Boundary Problems*.
 
-**Entities responsible for the 2026 modifications:** AN-03 course-writing task and OpenAI Codex.
+**Entities responsible for the 2026 modifications:** AN-03 course-writing task and OpenAI Codex at reasoning effort ultra.
 
 **Principal author entity of the earlier draft:** AN-03 course-writing task.
 

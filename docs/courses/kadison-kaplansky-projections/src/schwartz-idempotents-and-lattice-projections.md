@@ -1,6 +1,6 @@
 # Schwartz idempotents and lattice projections
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In the fiber at \(t\), the twisted algebra \(C_r^*(\bar E_{\mathbb Z},tc)\) must contain a nonzero projection of trace about \(|t|^{n_{\mathrm f}}\). The continuous group \(\bar E\) has a twisted representation on \(L^2(\mathfrak n)\) in which Schwartz functions on \(\bar E\) correspond exactly to Schwartz integral kernels, so the rank-one projection onto a Gaussian comes from a Schwartz *idempotent* for twisted convolution. Rescaling it by the dilations of the grading and sampling it on the lattice \(\bar E_{\mathbb Z}\) gives an almost idempotent element of the discrete twisted algebra, which functional calculus turns into a projection; its trace is controlled by the \(\ell^2\) norm of the samples, which is about the square root of the cell volume [OpenAI-KK, Section 8.4, Lemmas 8.5 to 8.8].
 

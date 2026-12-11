@@ -1,6 +1,6 @@
 # Three lifts and descent
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The previous lessons supply every ingredient. Fix the parameter \(t\in U(K)\) of Proposition 4.1 of Lesson 7, chosen inside the local open sets of Lesson 6, and write \(B=B_t\), \(A=A_t\). The four systems \(V_\eta=H^1(A)\), \(V_\chi\), \(V_\psi\) and \(V_1=H^1(B)\) are linked by the congruences of Lesson 5, have the same local behaviour at the places above \(3\) and \(p\) (Lesson 6), and have absolutely irreducible, decomposed-generic residual representations at the primes where they are compared (Lesson 7). This lesson starts from the modularity of \(A\) over \(F\), moves automorphy along the three congruences with the lifting theorem, descends from \(F=K(\mu_{3p})\) to \(K\) by cyclic base change, and twists from \(B\) back to \(E\). It ends with the local parameters and with elliptic curves that have complex multiplication.
 

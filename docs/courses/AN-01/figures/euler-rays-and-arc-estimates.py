@@ -1,5 +1,5 @@
 """Euler ray rotation for both signs, with exact finite contours; CC0.
-GPT-6 Astra (OpenAI). AN01-U017 Lemma H1a, (R1)-(R4).
+GPT-6 Astra (OpenAI) at reasoning effort ultra. AN01-U017 Lemma H1a, (R1)-(R4).
 """
 from pathlib import Path
 import numpy as np

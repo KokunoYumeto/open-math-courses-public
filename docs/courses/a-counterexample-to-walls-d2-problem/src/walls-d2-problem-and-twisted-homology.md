@@ -1,6 +1,6 @@
 # Wall's D(2) problem and twisted homology
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A finite CW complex of dimension three can behave, for homology and cohomology with all systems of coefficients, like a complex of dimension two. Wall asked whether such a complex is then homotopy equivalent to a finite complex of dimension two. [OpenAI-W] gives a complex for which the answer is no. The proof has three parts: an obstruction that every finite complex of dimension two satisfies, a construction that produces complexes of dimension three with the required homology, and one explicit group.
 

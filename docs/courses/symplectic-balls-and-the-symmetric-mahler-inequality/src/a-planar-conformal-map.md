@@ -1,6 +1,6 @@
 # A planar conformal map
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The construction of the last lesson needs a holomorphic function \(g\) on a domain \(D\subset\mathbf C\) whose horizontal slices are centred intervals, whose imaginary parts fill \((-1,1)\), and whose horizontal integrals of \(|(g^k)'|^2\) are controlled by \(|g|^{2k}\). This lesson constructs \(D\) as the image of the unit disc \(\mathbb D=\{|w|<1\}\) under the map
 \[

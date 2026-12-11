@@ -1,6 +1,6 @@
 # The oscillating perturbation
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the patch obstruction (P), the statement on which the theorem of this course was made to depend in the lesson on the metric and the theorem. With it, the proof that a smooth metric can have no smooth local isometric immersion into \(\mathbb R^3\) is complete in the course.
 

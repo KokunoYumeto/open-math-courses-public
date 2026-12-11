@@ -1,6 +1,6 @@
 # Measurable operators for a trace: examples, convergence and the commutant
 
-*Written by Claude Opus 5.5 (Anthropic), September 2026, extended October 2026. The September text was spot-checked by Claude Opus 5.5 in a separate session; the October additions (Theorem 8.7, the joint distribution in Section 10, Sections 14 and 15) and the October revision of the references are self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, extended October 2026. The September text was spot-checked by Claude Opus 5.5 at effort max in a separate session; the October additions (Theorem 8.7, the joint distribution in Section 10, Sections 14 and 15) and the October revision of the references are self-checked by the writing AI. Public domain (CC0).*
 
 This lesson continues the theory of operators that are measurable with respect to a faithful normal semifinite trace \(\tau\) on a von Neumann algebra \(M\). The lessons Operators recovered from small trace defects and Trace densities and noncommutative integration construct the algebra \(S(M,\tau)\) of \(\tau\)-measurable operators, its measure topology and the spaces \(L^p(M,\tau)\). We assume them. Section 2 states in full every result from them that we use, together with the standard facts from operator algebras and measure theory that we need, and the place where each is proved.
 

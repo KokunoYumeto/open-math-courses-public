@@ -1,6 +1,6 @@
 # Gaussian windows and analytic directions
 
-*Original exposition and proofs: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Original exposition and proofs: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 A Gaussian centered at a complex point records both position and covector direction. Its unrestricted growth is known exactly. A strict exponential improvement near one complex center is equivalent to absence of the corresponding analytic singularity. We prove this for every compactly supported hyperfunction, without a distributional order bound. The main steps are moving a carrier, recovering a source from its Gaussian windows, and separating the directions of a holomorphic boundary.
 

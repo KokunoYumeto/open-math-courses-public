@@ -1,6 +1,6 @@
 # Deformation gerbes of flat modules beyond finite rank
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 in two further sessions. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 at effort max in two further sessions. Public domain (CC0).*
 
 For a flat module \(M\) over \(R=B/I\), the sign comparison of the lesson on the gerbe of local deformations holds as soon as the first two Ext sheaves of \(M\) into \(N=I\otimes_RM\) vanish. This lesson proves this and two related facts:
 - the cohomology \(H^n(T,H)\) of the band \(H=\mathcal Hom_R(M,N)\) agrees with \(\operatorname{Ext}^n_R(M,N)\) for \(n\le2\), and the class of the gerbe is \(-\omega(B,M)\);
@@ -76,4 +76,4 @@ By Corollary 1.2, the band in this example is \(H=\operatorname{Hom}_k(M,I\otime
 
 ## Sources
 
-The question of the comparison is due to Illusie, in his work on the cotangent complex, and gerbes are due to Giraud. The main argument follows a solution produced with ChatGPT (OpenAI) in October 2026, completed here. The homological algebra is that of the Stacks project.
+The question of the comparison is due to Illusie, in his work on the cotangent complex, and gerbes are due to Giraud. The main argument follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026, completed here. The homological algebra is that of the Stacks project.

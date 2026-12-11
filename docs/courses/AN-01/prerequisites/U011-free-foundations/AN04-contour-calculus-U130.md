@@ -4,7 +4,7 @@ These arguments A1–A4 are from the AN-04 reading *Contour deformation and the 
 
 The [scalar foundation](metric-foundation-bridges.md), §§12–13, [integration foundation](banach-foundation-bridges.md), §§15–16, and [finite algebra foundation](stable-prerequisite-bridges.md), §10, supply the derivative, integration, determinant and adjugate rules. The [real inverse theorem](implicit-maps-U070.md), §§16.4–16.5, supplies local inverse maps. [Smooth complex equations and flat remainders](../../src/smooth-complex-equations-and-flat-remainders.md), I9–I11 and Theorem 6, supplies almost-analytic extensions and flat residues. These are the only local analytic inputs to the identities below.
 
-Original supporting proofs by GPT-6 Astra (OpenAI), October 2026. CC0 1.0 Universal. Earlier programme proofs retain their attribution and component licences.
+Original supporting proofs by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0 1.0 Universal. Earlier programme proofs retain their attribution and component licences.
 
 ## A1. Symmetric complex square factorization
 

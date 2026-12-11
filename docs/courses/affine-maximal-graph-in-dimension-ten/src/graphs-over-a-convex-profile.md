@@ -1,6 +1,6 @@
 # Graphs over a convex profile
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The example \(u_0=\sqrt{|x|^9+t^2}\) of [The affine maximal equation](the-affine-maximal-equation.md) has the form \(\sqrt{F(x)^2+t^2}\). This lesson computes the Hessian of such functions and shows, following OpenAI [OpenAI-AM, Section 2], that the affine maximal equation for them follows from two second-order equations for \(F\) and an auxiliary function \(P\) of one variable fewer. For radial \(F\) and \(P\) these become ordinary differential equations.
 

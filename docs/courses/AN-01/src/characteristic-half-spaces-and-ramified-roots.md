@@ -1,6 +1,6 @@
 # Characteristic half-spaces and ramified roots
 
-*Written by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0). *
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0). *
 
 A characteristic plane can bound the exact support of a smooth homogeneous solution. The lower terms of the operator matter: a function of the normal coordinate alone generally does not solve the equation. We construct a complex characteristic curve that accounts for every lower term, integrate its exponential solutions on an upper contour, and then move that contour to prove analyticity on the occupied side.
 

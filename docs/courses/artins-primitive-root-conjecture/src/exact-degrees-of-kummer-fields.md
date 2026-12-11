@@ -1,6 +1,6 @@
 # Exact degrees of Kummer fields
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 in two further sessions. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 at effort max in two further sessions. Public domain (CC0).*
 
 This lesson computes \([K_n:\mathbb Q]\) exactly for \(K_n=\mathbb Q(\mu_n,a^{1/n})\), for every rational \(a\notin\{-1,0,1\}\). It then bounds the discriminant of \(K_n\) and proves the uniform splitting bound for every level \(n\).
 
@@ -183,4 +183,4 @@ Proposition 21.1 and Theorem 21.2 of *Artin L-functions, conductors and discrimi
 
 - [OpenAI-029] OpenAI, *Primitive roots for every admissible integer base*, OpenAI Math Release preprint, 4 October 2026, Section 9. https://github.com/openai/math/tree/main/preprints/Primitive-roots-for-every-admissible-integer-base-October-4-2026
 - [M05] P. Moree, *On primes p for which d divides ord_p(g)*, Funct. Approx. Comment. Math. 33 (2005), Lemma 3 (signed Kummer degrees, for comparison). https://arxiv.org/abs/math/0407421
-- The main argument follows a solution produced with ChatGPT (OpenAI) in October 2026 and completed here.
+- The main argument follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026 and completed here.

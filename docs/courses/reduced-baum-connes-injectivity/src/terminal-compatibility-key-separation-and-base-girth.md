@@ -1,6 +1,6 @@
 # Terminal compatibility, key separation and base girth
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson counts coherent returns. The constraints are *terminal*: a reconstructed state must vanish beyond its cutoff, and at each vertex this costs about as many bits as the evaluation stream exceeds the input stream. Probabilities of terminal tests at different vertices multiply when the tested tables are different, that is, when their *keys* differ. A repeated key would identify two vertex prefixes, hence a shorter coherent return, unless the two vertices lie near opposite ends of the path; so tests in fixed end intervals are omitted. The resulting first-moment bound shows that deleting all minimal coherent returns removes a vanishing fraction of each layer, and leaves a graph without cycles shorter than \(0.93m_i\) [OpenAI-BCI, Sections 4.4-4.5, Lemmas 4.5-4.9].
 

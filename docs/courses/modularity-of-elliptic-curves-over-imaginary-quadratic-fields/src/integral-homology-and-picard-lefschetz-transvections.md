@@ -1,6 +1,6 @@
 # Integral homology and Picard–Lefschetz transvections
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The cyclic cover \(C_m\to E\) of degree \(m\) carries an action of its deck group \(\Gamma_m=\mu_m\). This lesson shows that its first integral homology is free of rank two over the integral group ring \(\mathbb Z[\Gamma_m]\), by cutting the torus along a slit and gluing \(m\) copies. The same basis is then followed into the nodal degeneration of the previous lesson, where the vanishing cycles are differences of adjacent sheets. The Picard–Lefschetz formula turns them into two monodromy transformations whose off-diagonal entries are \(\pm(2-u-u^{-1})\), where \(u\) generates the deck group. Freeness over the group ring, rather than over the cyclotomic integers, is what later allows congruences at primes dividing \(m\); the two transformations later give residual irreducibility.
 

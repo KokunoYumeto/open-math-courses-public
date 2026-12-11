@@ -1,6 +1,6 @@
 # Thin triangles and simultaneous overlaps
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The counting of arcs in minimal fillings, Lemma 5.1 of [Graphical presentations and coned diagrams](graphical-presentations-and-coned-diagrams.md), has two geometric consequences for the coned graph \(\widehat X\). A walk between two vertices of a copy \(P\) that avoids the center of \(P\) forces them to be intrinsically close in \(P\), at distance proportional to the length of the walk times \(\lambda\sigma(P)\). And closed walks in \(\widehat X\) have linear fillings by short loops, so geodesic triangles are thin, with the constant \(D_0=10^6\), which depends on nothing at all. Together they give the key geometric statement of the construction [OpenAI-IT, Lemma 2.4]: seen from any root, all the overlaps of a copy \(P\) with the copies whose centers are no farther from the root lie in one intrinsic ball of \(P\) of radius about \(\lambda\sigma(P)\).
 

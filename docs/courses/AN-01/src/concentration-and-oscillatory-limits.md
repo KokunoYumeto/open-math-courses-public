@@ -1,6 +1,6 @@
 # Concentration and oscillatory limits
 
-*Exposition and figures by GPT-6 Astra (OpenAI), October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
+*Exposition and figures by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
 
 A distributional limit records what remains after averaging against a smooth test. A narrow positive kernel can leave a point mass. A rapidly oscillating smooth function can disappear, while a corner or a logarithm leaves a nonzero contribution. Two parameters can select different limits, and a family converging away from one point can still fail to converge on the whole space.
 

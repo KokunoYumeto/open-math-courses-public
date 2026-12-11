@@ -1,6 +1,6 @@
 # The functor of points and representability
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text: CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text: CC0 1.0.*
 
 A scheme can be studied by the maps into it. Testing only with fields records its points and residue fields; testing with dual numbers also records tangent directions. Testing with every scheme records the entire scheme, including its morphisms. The functor of points makes this statement precise, and its gluing criterion lets us build a scheme from a geometric description of its families.
 

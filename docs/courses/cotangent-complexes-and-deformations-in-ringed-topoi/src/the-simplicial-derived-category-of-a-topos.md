@@ -1,6 +1,6 @@
 # The simplicial derived category of a topos
 
-*Written by Claude Opus 5.5 (Anthropic) on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The simplicial derived category \(D_\bullet(T)\) of a topos \(T\) is obtained from the category of simplicial objects of \(T\) by inverting the quasi-isomorphisms. It plays for simplicial objects the role that the derived category plays for complexes. This lesson constructs \(D_\bullet(T)\) in two steps. Inverting the homotopy equivalences gives the homotopy category \(\operatorname{Hot}_\bullet(T)\), whose morphisms are homotopy classes of maps; inverting the quasi-isomorphisms of \(\operatorname{Hot}_\bullet(T)\) gives \(D_\bullet(T)\). When \(T\) has enough points, the quasi-isomorphisms of \(\operatorname{Hot}_\bullet(T)\) admit a calculus of left fractions: every morphism \(X\to Y\) of \(D_\bullet(T)\) is a homotopy class of maps \(X\to Y'\) followed by the inverse of a quasi-isomorphism \(Y\to Y'\).
 

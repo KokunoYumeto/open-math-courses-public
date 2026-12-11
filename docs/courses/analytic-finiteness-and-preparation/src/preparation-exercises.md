@@ -1,6 +1,6 @@
 # Exercises on analytic preparation
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026; self-checked by the writing AI. Original text: public domain (CC0). The function in Exercise 15 is an example from Guillaume Valette, On subanalytic geometry, arXiv:2507.23622v1.*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026; self-checked by the writing AI. Original text: public domain (CC0). The function in Exercise 15 is an example from Guillaume Valette, On subanalytic geometry, arXiv:2507.23622v1.*
 
 These two exercises use the cell preparation and Puiseux theorems proved in [Analytic finiteness for preparation](../analytic-finiteness-for-preparation.html).
 

@@ -1,6 +1,6 @@
 # Triangle complexes and their links
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A group is *residually finite* if every nonidentity element survives in some finite quotient. Finitely generated linear groups have this property, and so do many groups of geometric origin; whether every word-hyperbolic group is residually finite was a central question in Gromov's theory of hyperbolic groups. This course proves the theorem of [OpenAI-RF]: there is a torsion-free word-hyperbolic group that is not residually finite. The group is the fundamental group of a finite complex of Euclidean triangles with three vertices, and one of finitely many explicit elements dies in every finite quotient. As a consequence, this element is killed by every finite-dimensional linear representation over every field.
 

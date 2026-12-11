@@ -1,6 +1,6 @@
 # Compact perturbations in weighted Hilbert spaces
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: What changes when the amplitude weight approaches zero?** On \((0,1)\), the measures \(dx\) and \(x\,dx\) give different norms; a vector can be large near zero in one norm and small in the other. Compactness in the unweighted space alone does not justify a weighted extension. The conserved weighted norm supplies the missing endpoint, after which interpolation transfers the compact part.
 

@@ -1,6 +1,6 @@
 # Monge plans at infinitesimal resolution
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For the density \(\mu\) of [Two branches with a shared potential](two-branches-with-a-shared-potential.md), pairs of measure-preserving maps come within every \(\epsilon>0\) of the Kantorovich value (Theorem 4.1 of [Monge plans approach the minimum](monge-plans-approach-the-minimum.md)), no pair attains it, and the optimal coupling \(\pi_0\) is not given by maps (Theorem 4.2 of [Two branches with a shared potential](two-branches-with-a-shared-potential.md)). Abraham Robinson's nonstandard analysis gives infinitesimals a rigorous meaning [Keisler]. In its language these facts become statements about a single object: an internal pair of maps, built at an infinitely fine resolution, preserves \(\mu\), exceeds the minimum by a positive infinitesimal, and has the coupling \(\pi_0\) as its standard part (Theorem 3.2). Each central point outside an internal null set is sent to one place, infinitely close to one of four branch points; which branch is followed changes at infinitesimal scale, and at every standard resolution a quarter of the central mass follows each branch (Section 4). The hyperreal numbers are built from an ultrafilter in Section 1, so every step is proved from Zorn's lemma, elementary measure theory and the earlier lessons.
 

@@ -1,6 +1,6 @@
 # Plane maps
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A van Kampen diagram records a relation in a group by a plane graph whose edges carry generators and whose faces read relators. This course develops such diagrams combinatorially and proves van Kampen's lemma: a word represents the identity exactly when it is the boundary word of a diagram, and the least number of faces of such a diagram is the least number of relators needed to produce the word. This first lesson fixes the plane maps underlying diagrams and proves the operations on them that the later lessons use: faces and Euler's formula, deleting and contracting edges, adding pendant edges, chords and loops, and cutting along a loop. It rests on the lesson [Sphere maps](course:barnettes-conjecture/sphere-maps) of the course on Barnette's conjecture, which develops maps by counting and by linear algebra over the field with two elements; its definitions and notation are used throughout. The second lesson, [Words, free groups and Cayley graphs](words-free-groups-and-cayley-graphs.md), treats free groups, presentations, walks and Cayley graphs, and the third, [Van Kampen's lemma](van-kampens-lemma.md), defines diagrams and proves the lemma.
 

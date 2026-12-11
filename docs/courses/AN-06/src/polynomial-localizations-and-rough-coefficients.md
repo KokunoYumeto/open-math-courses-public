@@ -1,6 +1,6 @@
 # Polynomial localizations and rough coefficients
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Can narrow high peaks satisfy a short-range coefficient test?** A peak's height does not determine its local multiplication norm: its support size matters as well. The exponent selected by the available derivatives measures that tradeoff. Elliptic and real-principal-type operators supply different local regularity, so their admissible coefficient exponents must be computed rather than copied from one case to the other.
 

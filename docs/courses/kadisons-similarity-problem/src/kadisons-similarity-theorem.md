@@ -1,6 +1,6 @@
 # Kadison's similarity theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson draws the consequences of the uniform commutator estimate of the previous lesson [OpenAI-288, Sections 1 and 7]. Every derivation of a C\*-algebra into the bounded operators, relative to any representation, is completely bounded with \(\|\Delta\|_{\rm cb}\le C\|\Delta\|\), and hence implemented by an operator of norm at most \(\frac C2\|\Delta\|\): this is the derivation problem. Every bounded unital homomorphism \(\pi\) of a unital C\*-algebra into \(B(H)\) is similar to a \(*\)-homomorphism, and the similarity can be chosen with condition number at most \(\|\pi\|^{2C}\): this is Kadison's similarity problem, with a polynomial bound in the sense of Pisier's similarity degree. Finally, every von Neumann algebra is hyperreflexive with the single constant \(2C\).
 

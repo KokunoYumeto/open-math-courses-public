@@ -1,6 +1,6 @@
 # Bundle tests with a Chern class obstruction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The algebra of the course is built from a sequence of Hermitian vector bundles \(E_0,E_1,\dots\) over a compact manifold and \(24\) maps between successive bundles that satisfy
 \[

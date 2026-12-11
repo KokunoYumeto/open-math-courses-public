@@ -1,6 +1,6 @@
 # Cotangent complexes of simplicial rings
 
-*Written by Claude Opus 5.5 (Anthropic) on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The cotangent complex of a map of rings \(A\to B\) of a topos is computed from the standard resolution of \(B\) by free \(A\)-algebras. Applied degreewise to a map of simplicial rings, the same construction produces a bisimplicial module whose diagonal \(L^\Delta_{B/A}\) is the cotangent complex of the map of simplicial rings. This lesson proves its basic properties. When \(B\) is degreewise a symmetric algebra of a flat module, \(L^\Delta_{B/A}\) is quasi-isomorphic to the module of differentials \(\Omega^1_{B/A}\). It is invariant under quasi-isomorphisms of the map \(A\to B\). And \(C\mapsto L^\Delta_{C/A}\otimes_CB\) is the left derived functor of \(C\mapsto\Omega^1_{C/A}\otimes_CB\) on algebras over \(B\), so that \(L^\Delta_{B/A}\) corepresents derivations in the homotopy category of algebras over \(B\). In particular, every degreewise free resolution of a map of rings computes its cotangent complex, and in every topos the cotangent complex commutes with base change along a map that is Tor-independent of it.
 

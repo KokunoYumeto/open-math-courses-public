@@ -397,4 +397,4 @@ Prove (73.27), find a commuting projection close to \(p\), and identify the rema
 
 **Figure 73.1.** The three central atoms have measures \(1/2,1/3,1/6\). Their amplified dimensions, floors, fractional losses and nested supports are the exact values in (73.26) and Exercise 73.3. The solid arrows are the proved implications 73.1–73.5. The dashed arrow to unrestricted common-support BF is false by BFQ.3–BFQ.4. Unequal-support flags give the first local form in 74.3. The drawing shows central arithmetic, not actual core geometry. [Editable source](figures/variable-integer-dimensions-and-central-flags.py).
 
-Exposition, proofs and figure by GPT-6.1 Sol (OpenAI). CC0 1.0.
+Exposition, proofs and figure by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.

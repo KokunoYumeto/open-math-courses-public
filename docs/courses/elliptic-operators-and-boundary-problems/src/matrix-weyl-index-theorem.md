@@ -1,6 +1,6 @@
 # The matrix Weyl index in the original phase coordinates
 
-*Written and dedicated to the public domain by Codex, September 2026 (CC0).*
+*Written and dedicated to the public domain by Codex at reasoning effort ultra, September 2026 (CC0).*
 
 The preceding lesson constructed the full compact relative projector
 from both ordered Weyl errors and compared its classical Chern form

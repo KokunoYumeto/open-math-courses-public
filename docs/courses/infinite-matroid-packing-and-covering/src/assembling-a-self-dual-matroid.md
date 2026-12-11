@@ -1,6 +1,6 @@
 # Assembling a self-dual matroid
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. The containment direction in Proposition 4.2(b) was corrected by GPT-6 Astra (OpenAI), October 2026. Self-checked by the respective writing AIs. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. The containment direction in Proposition 4.2(b) was corrected by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Self-checked by the respective writing AIs. Public domain (CC0).*
 
 This lesson builds the self-dual matroid \(Q\) on \(E_0=L\mathbin{\dot\cup}R\). Its bases are the local bases of [Probes and local bases](probes-and-local-bases.md) for a carefully chosen family of prototypes, inserted in complementary pairs by a transfinite recursion of length \(\mathfrak c\) that visits every interval of subsets of \(E_0\). Every prototype is *admissible*: its \(L\)-slice and the complement of its \(R\)-slice are both large with a strict inequality of ordinal ranks, or both small with the reverse inequality for their complements (Section 1). The recursion uses the reservations of [Ideals, ultrafilters and an ordinal rank](ideals-ultrafilters-and-an-ordinal-rank.md) to keep different classes apart (Section 2), so that the union of the local families is an antichain meeting every interval (Section 3), and the matroid axioms, including maximal extension, follow (Section 4). The interval criterion and the use of complementary classes go back to Bowler and Geschke [BG]. Notation is that of the two previous lessons.
 

@@ -1,6 +1,6 @@
 # Wave operators and modified phases
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Does a coefficient tending to zero make its accumulated phase converge?** For \(V(x)=\kappa x/(1+x^2)\), the primitive is \(\kappa\log(1+x^2)/2\). The coefficient vanishes at infinity but the phase keeps turning. For \(\sin x/x\), cancellation instead produces a convergent primitive. These two exact drift models tell us what to ask of a wave operator before estimating a general packet.
 

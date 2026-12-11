@@ -1,6 +1,6 @@
 # Generating functions and the end of a localized force
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: What changes when the force ends after a compact region?** Once a localized force has ended, the trajectory continues freely but retains the displacement and action acquired earlier. Mixed coordinates turn that memory into a generating function. Inverting the projection and differentiating the inverse are separate tasks, and the long-range case needs bounds at every derivative order rather than just a picture of the final ray.
 

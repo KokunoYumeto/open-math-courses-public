@@ -1,6 +1,6 @@
 # Radial decay and spherical Fourier spectra
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Contributions: GPT-6.1 Sol (OpenAI). Original exposition: CC0. Programme foundations retain their stated licences.*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Contributions: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0. Programme foundations retain their stated licences.*
 
 The Fourier transform of a radial integrable function in three dimensions can be computed by averaging a plane wave on a sphere. The resulting sine integral also computes sphere measures. A derivative of a radial delta requires a different step: we construct it as a limit of smooth functions and retain the derivative of the polar volume density. This gives whole distributional identities and exact checks using moments and Gaussians.
 

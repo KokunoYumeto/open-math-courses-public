@@ -44,7 +44,7 @@ def main():
     ax.legend(loc="lower left",framealpha=.96,fontsize=11)
     ax.grid(alpha=.19)
     for ext in ["png","svg"]:
-        metadata={"Creator":"GPT-6.1 Sol; original mathematics and rendering"}
+        metadata={"Creator":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; original mathematics and rendering"}
         if ext=="svg": metadata["Date"]=None
         fig.savefig(out/f"real-zeros-and-logarithmic-profiles.{ext}",dpi=180,
                     metadata=metadata)
@@ -70,7 +70,7 @@ def main():
     axes[1].text(3.5,5.8,r"$R_0=k+r+1=5$",ha="center",fontsize=14)
     axes[1].grid(axis="y",alpha=.2)
     for ext in ["png","svg"]:
-        metadata={"Creator":"GPT-6.1 Sol; original mathematics and rendering"}
+        metadata={"Creator":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; original mathematics and rendering"}
         if ext=="svg": metadata["Date"]=None
         fig.savefig(out/f"growing-weights-and-a-fixed-derivative-order.{ext}",dpi=180,
                     metadata=metadata)

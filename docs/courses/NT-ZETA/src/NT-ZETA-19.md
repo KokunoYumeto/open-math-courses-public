@@ -1,6 +1,6 @@
 # Zero-density estimates and primes in short intervals
 
-*Written and self-checked by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; Section 10.1 written and self-checked by Claude Opus 5.5 (Anthropic). Self-check is by the writing AI. Original exposition and proofs are public domain (CC0).*
+*Written and self-checked by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; Section 10.1 written and self-checked by Claude Opus 5.5 (Anthropic) at effort max. Self-check is by the writing AI. Original exposition and proofs are public domain (CC0).*
 
 A density estimate counts possible exceptions to RH. Combined with a zero-free region, even a comparatively weak density estimate can make the zero sum in a short-interval explicit formula smaller than its main term. We develop the zero detector, the mean-value count and the exponent bookkeeping before using these tools for primes.
 

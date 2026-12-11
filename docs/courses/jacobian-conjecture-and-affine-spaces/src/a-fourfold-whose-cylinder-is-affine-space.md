@@ -1,6 +1,6 @@
 # A fourfold whose cylinder is affine space
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Zariski's cancellation problem asks whether an affine variety \(X\) with \(X\times\mathbb A^1\cong\mathbb A^{n+1}\) must itself be \(\mathbb A^n\). In algebraic terms: if adjoining one variable to a finitely generated algebra \(A\) gives a polynomial ring in \(n+1\) variables, is \(A\) a polynomial ring in \(n\) variables? This lesson and the next answer the question negatively in dimension four, in characteristic zero. This lesson constructs the fourfold, a hypersurface in affine five-space given by one explicit equation, and writes down an isomorphism of its cylinder with affine five-space. The next lesson, [Cancellation fails in dimension four](cancellation-fails-in-dimension-four.md), proves that the fourfold itself is not affine four-space.
 

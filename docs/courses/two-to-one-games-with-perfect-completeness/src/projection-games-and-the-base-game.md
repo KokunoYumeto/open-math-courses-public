@@ -1,6 +1,6 @@
 # Projection games and the base game
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In a projection game two players answer questions, and the answer of the first determines the only accepted answer of the second. In a *2-to-1 game* every answer of the second player is the image of exactly two answers of the first. Khot's 2-to-1 games conjecture with perfect completeness says that it is NP-hard to tell games in which the players can always win from games in which they win with a probability of at most \(\delta\), for every fixed \(\delta>0\). [OpenAI-G] gives a proof.
 

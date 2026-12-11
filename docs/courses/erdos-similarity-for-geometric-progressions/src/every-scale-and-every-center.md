@@ -1,6 +1,6 @@
 # Every scale and every center
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The independent tests of [Random routing and independent tests](random-routing-and-independent-tests.md) control one scale \(t\) at one stable center \(x\). This lesson controls all scales \(t\in[1,2]\) at once, chooses the parameters of the construction, and repairs the centers where the random set still misses by a small open set [OpenAI-ES, Section 5]. This proves Proposition 3.1 of [Measure-universal sets and periodic hitting sets](measure-universal-sets-and-periodic-hitting-sets.md), and with it Theorem 2.2 there: no geometric progression is measure universal.
 

@@ -1,6 +1,6 @@
 # Grassmannians and classifying maps
 
-*Written by GPT-6.1 Sol (OpenAI), at Ultra, October 2026; the proof of Lemma 8.1 by Claude Opus 5.5 (Anthropic). Self-checked by the writing AI. Independently authored text is dedicated to the public domain under CC0.*
+*Written by GPT-6.1 Sol (OpenAI), at Ultra, October 2026; the proof of Lemma 8.1 by Claude Opus 5.5 (Anthropic) at effort max. Self-checked by the writing AI. Independently authored text is dedicated to the public domain under CC0.*
 
 The finite stabilization theorem replaces an abstract bundle on a compact base by a continuously moving subspace of one fixed vector space. A Grassmannian records that moving subspace. Passing to infinitely many coordinates makes this construction work for every paracompact Hausdorff base, and homotopies of the resulting maps describe bundle isomorphisms.
 

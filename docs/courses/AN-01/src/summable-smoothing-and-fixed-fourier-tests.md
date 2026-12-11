@@ -1,6 +1,6 @@
 # Summable smoothing and fixed Fourier tests
 
-*Written by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 Directional regularity is usually tested by compact distributions that depend on the derivative order. A nonquasianalytic class admits a simpler test: one compact distribution works at every order. The mechanism is a compact cutoff in the same class. We construct such cutoffs, quantify their derivatives in an arbitrary finite-dimensional norm, and prove the fixed-distribution criterion.
 

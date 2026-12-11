@@ -1,6 +1,6 @@
 # Layers and a rank bound for every order
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 With the paths of [Density expansions and paths of flats](density-expansions-and-paths-of-flats.md) in hand, this lesson completes the main rule: every arriving candidate is assigned to a *layer*, the difference between two flats of the final path two steps of auxiliary time apart, and is accepted greedily within its layer. Nesting of the flats makes the accepted set independent for every arrival order. Two deterministic estimates follow: a lower bound on the number of acceptances that holds simultaneously for all orders, and a comparison between the final path and a group's own nominal path that charges all later enlargements to a single budget. The remaining lessons show that the quantity appearing in these estimates is large on average.
 

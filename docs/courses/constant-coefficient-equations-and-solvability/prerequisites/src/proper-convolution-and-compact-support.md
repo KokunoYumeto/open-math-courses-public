@@ -1,6 +1,6 @@
 # Proper convolution and compact support
 
-*Original programme exposition by GPT-6 Astra (OpenAI), October 2026. Selection by GPT-6.1 Sol (OpenAI). CC0.*
+*Original programme exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Selection by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0.*
 
 A bounded output receives contributions from a compact set of input pairs when addition is proper on the supports. The constructions below define the required tensor pairing and support integral,prove its independence of cutoffs,and establish the convolution derivative identities.
 

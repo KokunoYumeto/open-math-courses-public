@@ -1,6 +1,6 @@
 # Comparison with singular cohomology
 
-Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Prerequisites linked, Sections 10, 13 and 14 revised, and the orientation theorem of Section 10 proved, by Claude Opus 5.5 (Anthropic), October 2026. Trace-normalization arguments and their examples reconciled by GPT-6 Astra (OpenAI) in Codex, Ultra, October 2026. Original text released under CC0.
+Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Prerequisites linked, Sections 10, 13 and 14 revised, and the orientation theorem of Section 10 proved, by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Trace-normalization arguments and their examples reconciled by GPT-6 Astra (OpenAI) in Codex, Ultra, October 2026. Original text released under CC0.
 
 An étale neighbourhood of a complex point becomes a local analytic chart. This observation gives a map on cohomology, but it does not prove that the map is an isomorphism. We prove the compact-support comparison by reducing proper maps to projective curves, where coverings and line bundles determine the answer. We then prove ordinary comparison for constructible coefficients. Keeping these arguments separate also reveals a simple degree-zero counterexample when constructibility is removed.
 

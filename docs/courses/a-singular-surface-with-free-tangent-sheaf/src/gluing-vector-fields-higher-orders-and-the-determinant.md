@@ -1,6 +1,6 @@
 # Gluing vector fields: higher orders and the determinant
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The preceding lesson matched the two vector fields through order two, with \(A\wedge B=t^2+O(t^3)\) on every chart. This lesson continues the matching through order seven. From order three on, each step must extend the fields and also the determinant they are required to have, because the gluing changes of order four and higher do not preserve the two-form \(\sigma\). The output, Proposition 3.1, is the finite jet that the next lesson lifts to actual vector fields on a surface.
 

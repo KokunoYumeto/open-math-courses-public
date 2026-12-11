@@ -1,6 +1,6 @@
 # Fourier decomposition and enabled graphs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A Fourier transform in the abelian normal subgroup \(V\) of \(G_{\mathrm{sur}}=V\rtimes\Gamma\) turns the left regular representation of \(G_{\mathrm{sur}}\) into a field of representations \(\pi_\omega\) on \(\ell^2(\Gamma)\), one for each point \(\omega\) of the compact dual \(\Omega\) of \(V\). In \(\pi_\omega\), the elements of \(V\) act by multiplication by functions of the pattern \(X_\omega\), and \(\Gamma\) acts by right translations. The norm of every element of \(C_r^*(G_{\mathrm{sur}})\) is the supremum of its norms in the representations \(\pi_\omega\), and its trace is the average of a diagonal coefficient [OpenAI-IT, Section 5.1]. The operator \(T\) of the construction becomes, in \(\pi_\omega\), the Laplacian \(dI-\operatorname{Adj}(G_\omega)\) of the *enabled graph* \(G_\omega\): the subgraph of the Cayley graph \(X\) whose edges are allowed by the decoded pattern at both ends. Copies whose pattern is the prototype are isolated expanders in \(G_\omega\). On the rest of the graph, edges are missing in a controlled way, and this lesson proves the two deficit estimates that lead to the spectral gap of the next lesson [OpenAI-IT, Lemmas 5.2 and 5.3].
 

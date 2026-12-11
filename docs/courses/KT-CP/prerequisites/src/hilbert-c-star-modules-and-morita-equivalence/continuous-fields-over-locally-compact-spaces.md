@@ -1,6 +1,6 @@
 # Continuous fields over locally compact spaces
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026; the continuous-basis and lifting proofs in Section 7 by Claude Opus 5.5 (Anthropic). Self-checked by the writing AI. Original text: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026; the continuous-basis and lifting proofs in Section 7 by Claude Opus 5.5 (Anthropic) at effort max. Self-checked by the writing AI. Original text: CC0.*
 
 A Hilbert module over \(C_0(X)\) packages Hilbert spaces varying over \(X\). Its inner product records all fibre inner products at once, and the module norm is the supremum of the fibre norms. The fibres alone do not determine the module: one must specify which sections are continuous. This distinction becomes visible when the fibre dimension changes.
 

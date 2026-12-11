@@ -1,6 +1,6 @@
 # The dense quotient of a pretree
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A quotient of a pretree by a full relation is a pretree ([Quotients of pretrees](quotients-of-pretrees.md)), and it may or may not be dense. This lesson studies the full relations whose quotient is dense; they are called *codense*. The results:
 

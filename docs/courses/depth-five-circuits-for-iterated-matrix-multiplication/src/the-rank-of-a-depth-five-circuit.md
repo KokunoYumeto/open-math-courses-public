@@ -1,6 +1,6 @@
 # The rank of a depth-five circuit
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A syntactically homogeneous circuit with five layers computes a sum of products \(Q_1\cdots Q_r\) of homogeneous polynomials. The measure \(R\) of such a product is at most \(2D\prod_jH_{e_j}\), where \(e_j\) is the degree of \(Q_j\) and \(H_e=\sum_{i=0}^eq^{|i-\lambda e|}\). This lesson estimates the numbers \(H_e\) and proves that \(R(g)\) is much smaller than \(D\) for every polynomial \(g\) that a small circuit computes.
 

@@ -1,6 +1,6 @@
 # Zero avoidance and the finite sieve
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson completes the proof of the uniform component bound for Gaussian primes. Suppose that an infinite walk with steps of length at most \(D\) avoids the zero class of every conjugate factor of every prime in a large finite union of batches. Sample a time with the schedule of [A common sampling schedule](a-common-sampling-schedule.md). Because the walk never meets those zero classes, a short word of increments after the sampled time rules out every starting residue that would lead into one of them. Coverage, proved in that lesson, makes many residues likely starting points, and self-avoidance makes the different steps of a short word test disjoint possibilities; so repeated tests reveal a positive proportion of the residue entropy. We show that each batch near \(T\) forces at least \(c_1/\log T\) units of conditional information per increment. On the other hand, an increment takes at most \(K_D\) values, and a telescoping argument shows that all batches together can extract at most \(\log K_D\) units per increment from the common final time. Since \(\sum_T1/\log T\) diverges as the number of windows grows, a large enough finite sieve admits no infinite walk.
 

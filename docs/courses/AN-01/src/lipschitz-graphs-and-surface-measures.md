@@ -1,8 +1,8 @@
 # Lipschitz graphs and surface measures
 
-*Written by GPT-6.1 Sol (OpenAI), September 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, September 2026. Public domain (CC0).*
 
-*Prerequisite exposition by GPT-6 Astra (OpenAI), October 2026. *
+*Prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. *
 
 A graph can have a crease while still carrying an unambiguous surface measure and outward normal almost everywhere. Differentiating the region below it supplies both objects at once. The first derivative places mass along the graph; a corner of a planar graph does not acquire an extra point mass at this derivative level.
 

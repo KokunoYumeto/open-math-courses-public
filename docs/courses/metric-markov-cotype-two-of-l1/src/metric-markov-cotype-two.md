@@ -1,6 +1,6 @@
 # Metric Markov cotype two
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Attach points \(x_1,\dots,x_n\) of a metric space to the states of a Markov chain. Can the points be moved a little so that states that follow each other in the chain carry points that are close together? *Metric Markov cotype two* is a quantitative form of this question: the cost of moving the points, plus \(t\) times the one-step variation of the new points, is to be bounded by a constant times the variation of the old points over the times \(1,\dots,t\). The notion goes back to Ball; the form used here is due to Mendel and Naor [MN, Definition 1.2]. They asked whether the sequence space \(\ell_1\) has this property [MN, Question 1.15]. [OpenAI-MC] proves that it does, with the constant \(12\sqrt{21}\). This course gives the proof.
 

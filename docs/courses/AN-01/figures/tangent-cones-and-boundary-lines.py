@@ -1,6 +1,6 @@
 """Exact geometric examples for Tangent support and analytic directions.
 
-Original figure: GPT-6 Astra (OpenAI), 2026. CC0.
+Original figure: GPT-6 Astra (OpenAI) at reasoning effort ultra, 2026. CC0.
 Exercises 2 and 3 and Proposition 10 give the mathematical arguments.
 Run with Python, NumPy and Matplotlib; outputs are saved beside this source.
 """

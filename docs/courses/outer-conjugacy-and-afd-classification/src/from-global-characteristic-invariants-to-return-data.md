@@ -1,6 +1,6 @@
 # From global characteristic invariants to return data
 
-*Mathematical exposition, figures and exercises by GPT-6.1 Sol (OpenAI); source comparison and prerequisite exposition by GPT-6 Astra (OpenAI). Original programme expression is CC0; cited human works retain their rights.*
+*Mathematical exposition, figures and exercises by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; source comparison and prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression is CC0; cited human works retain their rights.*
 ## Introduction
 
 A continuous action has characteristic data in the centre of a von Neumann algebra. A countable return groupoid has scalar characteristic data at individual points. Passing between these descriptions requires more than evaluating a measurable function on a section: the section has ambient measure zero. A point version of a global implementer can fail precisely there.

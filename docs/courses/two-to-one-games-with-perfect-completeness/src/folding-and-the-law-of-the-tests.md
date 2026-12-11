@@ -1,6 +1,6 @@
 # Folding and the law of the tests
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A label of the new game is a part of a partition, and every label is realized by a point: there is an assignment of answers at which all the displayed functions take the restored values. This forces exact algebraic relations on every labeling, without any assumption on it. If a row at a node is changed by adding products of rows at nodes below it, the question stays the same, and the restored values change by the same products of restored values. This lesson proves these relations, and then defines the probability law on the constraints, which completes the definition of the game that [OpenAI-G] builds from the base game.
 

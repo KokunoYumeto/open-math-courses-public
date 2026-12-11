@@ -1,6 +1,6 @@
 # Forcing activity and excluding periodicity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The tiling equations of [Encoding symbols by tiling equations](encoding-symbols-by-tiling-equations.md) restrict which labels can be active together, but they allow no label to be active at all. This lesson adds one tile for each channel [OpenAI-PT, Section 4]. Its equation forces every ordinary channel to have an active label at every point and each seed to be active somewhere. The mechanism is a list of output shifts with *nonuniform* multiplicities: an output that does not depend on its digits cannot absorb these shifts evenly. The list has uniform counts in each coordinate, which the lesson [A common solution of the tiling equations](a-common-solution-of-the-tiling-equations.md) uses to build a solution. With the activity forced, every common solution carries an array that satisfies the line rule and has no constant column, and a fully periodic common solution would give such an array with a vertical period. This contradicts Proposition 4.1 of [An arithmetic word rule with no vertical period](an-arithmetic-word-rule-with-no-vertical-period.md).
 

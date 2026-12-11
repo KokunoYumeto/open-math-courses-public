@@ -1,6 +1,6 @@
 # The model operator and finite tests
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The *model operator* puts the transverse projections \(p(t)\) of the previous lesson on the tower: each normalized incidence of \(Y^0\) between \(B_k\) and \(A_i\) is tensored with \(h_i(t)h_k(t)p(t)\). Its upper band is spanned by layerwise constant vectors on the one or two active layers, tensored with the range of \(p(t)\); its identity trace equals the trace of \(p(t)\), and the rest of the spectrum lies below \(1-\chi\). The *realization theorem* states that a weighted adjacency operator on a voltage cover of \(Y\), with finitely many matrix weights and with large girth, approximates the compressed model in norm. This lesson proves the statements about the model, states the realization theorem, and proves two tools for its proof: norms in the regular representation of \(F\) are tested on finite boxes, and expectations of random operators are replaced by finite empirical averages [OpenAI-KK, Sections 9.1 to 9.3].
 

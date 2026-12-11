@@ -1,6 +1,6 @@
 # Weighted multiplicity estimates
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A zero estimate converts the vanishing of many derivatives of a polynomial into geometric information. This lesson proves the local estimate behind the zero estimate of this course. Polynomials of weighted degree at most \(N\) whose derivatives along a commuting frame of vector fields vanish on a subvariety \(Z\), up to a weighted order proportional to \(N\), force an inequality between the degree weights of the coordinate directions transverse to \(Z\) and the costs of the vector fields transverse to \(Z\). The vanishing of derivatives gives a lower bound for a local multiplicity on a transverse slice; Bézout's inequality gives an upper bound by degrees. Neither bound depends on the polynomials, on \(Z\), or on \(N\).
 

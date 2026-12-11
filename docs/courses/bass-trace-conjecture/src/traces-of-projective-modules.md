@@ -1,6 +1,6 @@
 # Traces of projective modules
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The rank of a free module is a number. A finitely generated projective module over a group ring has a finer invariant, its Hattori–Stallings trace, which assigns a coefficient to every conjugacy class of the group. Bass conjectured in 1976 that over the integral group ring only the identity class carries a coefficient. Over the complex numbers, classes of elements of finite order can carry coefficients, and the question is whether every class of elements of infinite order has coefficient zero. OpenAI proved this in 2026 for every group [OpenAI-BT, Theorem 1.1]. For torsion-free groups the theorem gives Kaplansky's idempotent conjecture in characteristic zero: the group ring of a torsion-free group over a field of characteristic zero has no idempotents other than \(0\) and \(1\). Together with a restriction on the finite-order coefficients, it also gives Bass's conjecture for integral group rings. This course proves these statements. This lesson defines the trace, states the results and reduces them to finitely generated groups.
 

@@ -1,6 +1,6 @@
 # The transformed function at distant nodes
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [Gaussian damping and Fourier pairs](gaussian-damping-and-fourier-pairs.md) attaches to every cardinal function \(p\) a transformed function \(K_p\), shows that \(K_p\) decays like \(e^{-qs}\) with \(q\approx0.188\), and that the jet operator \(S\) has norm less than \(4000\). This lesson sharpens these bounds. The slow rate \(0.187\) comes only from the frequencies \(t\) near \(\pm1\); all other frequencies decay at the rate \(0.70\), and the part with the slow rate carries an additional factor \(1/s\), apart from the multiple of the sine product.
 

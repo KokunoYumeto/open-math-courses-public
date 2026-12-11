@@ -15,8 +15,8 @@ OUT.mkdir(exist_ok=True)
 plt.rcParams.update({'font.size':13,'font.family':'DejaVu Sans','svg.hashsalt':'AN02-CF042-v1'})
 BLUE='#245dad'; RED='#bb4138'; GREEN='#21816a'; GRAY='#536274'
 def save(fig,name):
-    fig.savefig(OUT/(name+'.png'),dpi=150,bbox_inches='tight',metadata={'Author':'GPT-6.1 Sol (OpenAI)','Description':'Original mathematical illustration; CC0.'})
-    fig.savefig(OUT/(name+'.svg'),bbox_inches='tight',metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI)','Description':'Original mathematical illustration; CC0.'})
+    fig.savefig(OUT/(name+'.png'),dpi=150,bbox_inches='tight',metadata={'Author':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra','Description':'Original mathematical illustration; CC0.'})
+    fig.savefig(OUT/(name+'.svg'),bbox_inches='tight',metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra','Description':'Original mathematical illustration; CC0.'})
     plt.close(fig)
 
 fig,axes=plt.subplots(1,2,figsize=(12,5),gridspec_kw={'width_ratios':[1.35,1]})

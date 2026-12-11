@@ -1,6 +1,6 @@
 # The regular identity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(f\) be a polynomial of degree three or four over \(\mathbb F_p\) without repeated root and with \(f(0)=1\), and let \(S_f(\lambda)\) be the truncated coefficient sum of [Truncated powers and points of a curve](truncated-powers-and-points-of-a-curve.md). This lesson proves the identity that expresses \(S_f(\lambda)\) through a function on the curve \(v^2=f(w)\).
 

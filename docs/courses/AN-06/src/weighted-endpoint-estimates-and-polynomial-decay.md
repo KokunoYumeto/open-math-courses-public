@@ -1,6 +1,6 @@
 # Weighted endpoint estimates and polynomial decay
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 
 **Working question: How is one decay estimate promoted to every polynomial weight?** The vanishing-tail condition lets an exterior estimate absorb an annular error. A bounded approximation to a polynomial weight first keeps all operator constants uniform. Increasing the weight in finite steps then bootstraps the solution, rather than assuming that an unbounded weight is already allowed in the graph equation.

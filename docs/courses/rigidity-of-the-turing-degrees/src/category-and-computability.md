@@ -1,6 +1,6 @@
 # Category and computability
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A subset of the line or of the plane is *meager* if it is a countable union of nowhere dense sets. Meager sets are small in the sense of category, as sets of measure zero are small in the sense of measure. This lesson proves three statements that connect this notion with computability. A Borel function is continuous on the complement of a meager set. For a Borel function \(F\) from the reals to the sets of natural numbers, the least index of a reduction of \(F(x+y)\) to \(F(x)\oplus F(y)\) is again a Borel function. And two real numbers, taken outside a meager set of pairs, do not help to compute a set: if \(Y\) is not computable from \(A\), then \(Y\) is not computable from \(A\) together with the cuts of \(u\) and \(v\), except for a meager set of pairs \((u,v)\).
 

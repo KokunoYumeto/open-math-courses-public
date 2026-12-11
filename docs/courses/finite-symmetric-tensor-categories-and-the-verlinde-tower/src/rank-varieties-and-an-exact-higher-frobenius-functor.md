@@ -1,6 +1,6 @@
 # Rank varieties and an exact higher Frobenius functor
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Lesson 6 produced, for a finite symmetric tensor category \(\mathcal C\) with projective generator \(P\), a least rank \(r\) for which the \(kE_r\)-module \(M=\operatorname{Hom}(P,P^{\otimes p^r})\) is not projective, while its restrictions to all proper subgroups are. This lesson chooses the embedding \(\iota\colon E_r\to U(k)\) so that \(R_\iota(\operatorname{St}_{r-1})\otimes M\) is still not projective. By the restricted tilting theorem this module is the restriction of a tilting module, so \(\Theta\) does not kill it, hence does not kill \(M\), and the higher Frobenius functor \(\Phi\) is exact (Theorem 5.2). The choice is made with Carlson's rank varieties, which detect projectivity and turn tensor products into intersections. The support of \(M\) consists of points with coordinates linearly independent over \(\mathbb F_p\), the support of the restricted Steinberg module is cut out by explicit equations in the embedding parameters, and a Moore determinant argument solves those equations.
 

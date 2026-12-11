@@ -1,6 +1,6 @@
 # The Connes–Thom isomorphism I: the Wiener–Hopf extension
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A real action changes the parity of K-theory. The useful extension has a coefficient space with one endpoint at infinity: its open part gives compact operators, and evaluation at the endpoint gives the crossed product whose K-theory we want. We construct that extension, calculate its scalar index, and prove a reduction that will make one surjectivity argument sufficient for the entire theorem.
 

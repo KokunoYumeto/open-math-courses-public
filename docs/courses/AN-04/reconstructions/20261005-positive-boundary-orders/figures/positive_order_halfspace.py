@@ -1,4 +1,4 @@
-# Original AN03-U032 figure, Codex, September 2026, CC0.
+# Original AN03-U032 figure, Codex at reasoning effort ultra, September 2026, CC0.
 # AN04 correction, 5 October 2026: distinguish the output vector from its scalar pairing.
 from pathlib import Path
 import matplotlib

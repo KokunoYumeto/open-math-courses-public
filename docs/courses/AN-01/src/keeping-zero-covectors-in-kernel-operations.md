@@ -1,6 +1,6 @@
 # Keeping zero covectors in kernel operations
 
-*Written by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A kernel has two covector components. Either component may vanish although the pair is singular. Those zero components determine whether a kernel can act on a distribution, and even a zero intermediate covector can carry a singularity through a composition. We develop products, integration and kernel action with these cases included, and prove the convergence statement that makes extension from smooth inputs unique. Transverse smooth densities have explicit restriction and product formulas, including the intersection angle factor and the support of each restricted weight. Tangential coefficients and transverse deltas give exact wavefront formulas; analytic submanifold densities retain both normal signs at every point in the support of their coefficient.
 

@@ -1,6 +1,6 @@
 # Coboundary expansion
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A graph is an expander if every set of vertices has many edges leaving it, in proportion to its size. Coboundary expansion is the corresponding property of simplicial complexes of higher dimension: it compares the size of a set of faces with the size of the set of faces of the next dimension that contain an odd number of them. In September 2026 OpenAI released a proof that for every dimension \(d\ge3\) there are arbitrarily large complexes that are coboundary expanders with a common constant, and in which every vertex lies in a bounded number of faces [OpenAI-C]. This lesson gives the definitions, proves the basic properties, and states the theorem.
 

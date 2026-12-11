@@ -1,6 +1,6 @@
 # The explicit formula with general test functions
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 Prime powers and zeros are two ways of testing the same distribution. A smooth weight makes their relation easy to use. A weight with a jump does something more concrete: it counts all prime powers below a chosen point, with half of the last one when the point itself is a prime power. This lesson explains where that half comes from and derives the explicit formula, including its term at the infinite place.
 

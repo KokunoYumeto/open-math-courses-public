@@ -1,6 +1,6 @@
 # Pairs of states
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Fix a black face of a coloured sphere triangulation and call its three vertices the roots. The remaining black faces and the remaining vertices are equally many. A *state* assigns to each remaining black face one of its vertices, using every non-root vertex exactly once, and a *pair* consists of two states that choose differently at every face. These face–vertex matchings are Tutte's states from his theory of trinity; Hine and Kálmán give a modern treatment and relate their moves to Kauffman's clock theorem [HK]. This lesson proves that a pair exists when the triangulation has no separating triangle (Proposition 3.3). The proof combines an integral flow argument (Section 2) with a density inequality for sets of vertices (Proposition 3.1), which is proved face by face with the regions of [Sphere maps](sphere-maps.md).
 

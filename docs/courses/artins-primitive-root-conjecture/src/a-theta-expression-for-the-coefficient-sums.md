@@ -1,6 +1,6 @@
 # A theta expression for the coefficient sums
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson writes each coefficient sum \(B_m(Z)\) of [*The coefficient family and the plan of the zero-free argument*](the-coefficient-family-and-the-plan-of-the-zero-free-argument.md) as an average of the cubic theta function. The theta function is translated by a diagonal element \(a(y)\) at the places of \(S\) and by finitely many unipotent elements at the primes dividing \(m\); the unipotent translations, weighted by Fourier masks, produce the twist \(\chi_{\mathfrak A}(m)\). The average runs over a set of fixed norm modulo sixth powers of \(S\)-units, against a character with a nontrivial angular part, which removes the constant term. Unfolding the remaining Fourier series gives the coefficients of \(B_m\) multiplied by the profile \(V\) of [*Norm sheets and exact Gaussian smoothing*](norm-sheets-and-exact-gaussian-smoothing.md), and the kernel \(\mathcal K\) of that lesson turns \(V\) into the Gaussian weight. The method is the reflection method of [QuasiRH]; Lesson 9 applies the Weyl element to the same average.
 

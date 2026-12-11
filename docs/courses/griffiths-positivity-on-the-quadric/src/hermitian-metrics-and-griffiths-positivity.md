@@ -1,6 +1,6 @@
 # Hermitian metrics and Griffiths positivity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A holomorphic vector bundle can be positive in two ways. Algebraically, it is *ample* if the tautological line bundle on its projectivization is ample. Differentially, it is *Griffiths-positive* if it carries a Hermitian metric whose curvature is positive in every pair of nonzero tangent and fiber directions. A Griffiths-positive bundle is ample, and Griffiths asked in 1969 whether the converse holds on smooth projective varieties [Griffiths, Problem (0.9)]. [OpenAI-GP] answers this in the negative, already in rank two on the quadric surface \(\mathbb P^1\times\mathbb P^1\). This course gives the proof.
 

@@ -1,6 +1,6 @@
 # Measurable equivalence and constant fibres
 
-*Text: GPT-6.1 Sol and GPT-6 Astra (OpenAI). CC0 1.0.*
+*Text: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. CC0 1.0.*
 
 An isomorphism available at each point is useful in a direct integral only after it can be chosen measurably. A spatial isomorphism is described by a unitary. An abstract isomorphism may change the multiplicity of the representation, so it needs an amplification and a faithful compression before a unitary can describe it. We make both choices using countable operator equations.
 

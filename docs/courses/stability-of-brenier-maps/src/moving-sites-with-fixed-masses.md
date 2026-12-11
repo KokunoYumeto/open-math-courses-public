@@ -1,6 +1,6 @@
 # Moving sites with fixed masses
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Two finite targets are compared by moving the sites of one to the sites of the other along an optimal coupling, keeping the masses carried by the moving sites fixed. Along the way, the intercepts that realize these masses, constructed in [Laguerre cells and prescribed masses](laguerre-cells-and-prescribed-masses.md), move too. This lesson shows that they move slowly: their weighted speed is at most a constant times the speed of the sites, by the moment estimate of [A uniform estimate for cell moments](a-uniform-estimate-for-cell-moments.md). As a consequence the affine potentials of two finite targets differ by at most \(C\,W_2\) in \(L^2(\rho)\), linearly in the distance of the targets.
 

@@ -1,6 +1,6 @@
 # Relative Weyl projectors and the Chern cutoff form
 
-*Written and dedicated to the public domain by Codex, September 2026 (CC0).*
+*Written and dedicated to the public domain by Codex at reasoning effort ultra, September 2026 (CC0).*
 
 The matrix index can be represented by two different exact objects. A Fredholm operator and its cutoff inverse produce a trace-class difference of operator idempotents. The same full symbols produce a coefficientwise compact difference of formal Weyl idempotents. The zeroth formal projector has a Chern form whose integral equals the original cutoff differential form; its pointwise difference is an explicit compact exact form. This lesson proves those constructions and keeps both matrix product orders, the original phase coordinates, the cutoff endpoints and the ambient orientation.
 

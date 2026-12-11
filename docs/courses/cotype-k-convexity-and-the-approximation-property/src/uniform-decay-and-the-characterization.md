@@ -1,6 +1,6 @@
 # Uniform decay and the characterization
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the decay theorem of [Type, cotype and K-convexity](type-cotype-and-k-convexity.md) (Theorem 2.3 there). Iterating the growth lemma of [Growth from a slow decrease](growth-from-a-slow-decrease.md) against the fixed bound \(D_T2^{-n/2}\) of a finite-rank operator shows that slow decrease is impossible beyond an index that depends only on the cotype data; so Walsh norms of finite-rank operators, and of their norm limits, decay uniformly (Theorem 1.1). The approximation property then transfers this decay to the identity of the space, through a compact map whose domain keeps a controlled cotype estimate on its dual (Lemma 2.1). A last section derives a consequence for tensor norms from two further results of the literature.
 

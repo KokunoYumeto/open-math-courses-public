@@ -1,6 +1,6 @@
 # Forms, flows and Moser's method
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson collects the calculus of one-forms and two-forms on open subsets of \(\mathbf R^N\) that the course needs, in the language of vectors and matrices: pullbacks, exterior derivatives of one-forms, closed and symplectic two-forms, the volume preserved by symplectic maps (Lemma 2.4), and Moser's method, which turns a compactly supported deformation of symplectic forms into a diffeomorphism (Theorem 2.8). Moser introduced the method for volume forms [Mo]. Solutions of differential equations and their smooth dependence on the initial data are taken from the programme lesson [Local tools for bundles and transport](course:DG-FND/local-tools-for-bundles-and-transport#2-differential-equations-and-their-parameters), Theorem 2.1, and the inverse function theorem from Theorem 1.2 of the same lesson.
 

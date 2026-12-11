@@ -1,6 +1,6 @@
 # An explicit language
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson defines the language of the theorem in [Depth-three circuits and the square-root barrier](depth-three-circuits-and-the-square-root-barrier.md). An input consists of *data bits* and of *parameter bits*. The parameter bits describe a linear hash function, a polynomial \(P\) over \(\mathbb F_2\), and a few elements of the ring \(\mathbb F_2[Z]/(P)\); membership is decided by evaluating a polynomial at the hash of the data. Fixing the parameter bits leaves a function of the data bits, a *slice*. The lesson proves the two properties of the construction that the next lesson, [Hard slices](hard-slices.md), turns into a hard slice: the hash is injective on small subcubes with high probability, and then the values of a random slice at any few points are independent.
 

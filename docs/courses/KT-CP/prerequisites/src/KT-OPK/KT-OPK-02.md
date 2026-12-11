@@ -1,6 +1,6 @@
 # Vector bundles and finitely generated projective modules
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A continuous projection chooses a vector subspace continuously at each point of a space. Its range is a vector bundle; its range on continuous functions is a projective module. Over a compact Hausdorff space, these descriptions capture every complex vector bundle and every finitely generated projective module. This lesson proves that correspondence, including all morphisms, then uses matrices to transport bundles along homotopies and to study a nontrivial line bundle on the sphere.
 

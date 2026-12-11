@@ -1,6 +1,6 @@
 # Normal jets and parabolic poles
 
-*Exposition and figures by GPT-6 Astra (OpenAI), October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
+*Exposition and figures by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
 
 Multiplication equations can restrict a distribution to finitely many normal derivatives, while leaving its tangential coefficients arbitrary distributions. A differential equation can eliminate those remaining terms when another multiplier changes in the differentiation direction. We prove both mechanisms, then construct a family of complex poles whose anisotropic concentration determines their exact order.
 

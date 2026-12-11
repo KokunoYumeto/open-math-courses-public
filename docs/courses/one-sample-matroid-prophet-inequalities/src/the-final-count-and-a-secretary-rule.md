@@ -1,6 +1,6 @@
 # The final count and a secretary rule
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson assembles the estimates of the previous lessons into the proof of Proposition 4.1 and Theorem 3.1 of [Prophets, matroids and an almighty adversary](prophets-matroids-and-an-almighty-adversary.md). Three steps remain. The test mask thins each group independently of everything its paths depend on, which turns rank into expected acceptances. The cost of later path enlargements is small in expectation. Summing over weight levels gives a guarantee for the main rule when no single label dominates, and the maximum rule covers the other case. A last section derives a guarantee for the secretary problem with an adversarial suffix.
 

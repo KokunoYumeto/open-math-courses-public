@@ -1,6 +1,6 @@
 # The switch chain
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 How can one choose, uniformly at random, a simple graph on \(\{1,\dots,n\}\) in which vertex \(i\) has a prescribed degree \(d_i\)? A natural method is a random walk: start from any such graph and repeatedly perform a *switch*, which removes two disjoint edges and inserts another perfect matching on their four endpoints, when both new edges are absent. Switches preserve every degree. The question whether this walk mixes in polynomial time for every degree sequence goes back to Kannan, Tetali and Vempala, who studied it for bipartite graphs; in its present form it is the Kannan–Tetali–Vempala conjecture [EGMMSS, Conjecture 1.1]. Cooper, Dyer and Greenhill proved rapid mixing for regular graphs, later work covered growing classes of irregular sequences, including every P-stable class [EGMMSS], and Fu, Qin and Wang proved the bipartite case, that is, binary matrices with prescribed row and column sums, for all margins [FQW]. This course presents OpenAI's proof for simple graphs and every degree sequence [OpenAI-SW]:
 

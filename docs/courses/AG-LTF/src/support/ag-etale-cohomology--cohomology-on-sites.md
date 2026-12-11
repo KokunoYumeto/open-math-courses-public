@@ -1,6 +1,6 @@
 # Cohomology on sites
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Links and citations revised by Claude Opus 5.5 (Anthropic), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Public domain (CC0).*
 
 A section of a quotient sheaf can lift on every member of a covering and still fail to lift globally. Cohomology records this failure. In degree one, the local lifts themselves form a torsor. In higher degrees, an injective resolution organizes the successive failures into groups and connecting maps.
 

@@ -1,6 +1,6 @@
 # Borel sets with countable sections
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026, adapting a proof by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026, adapting a proof by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(X\) and \(Z\) be standard Borel spaces and \(E\subseteq X\times Z\) a Borel set. The projection of \(E\) to \(X\) need not be Borel: projections of Borel sets are only Souslin sets in general. When every vertical section \(E_x=\{z:(x,z)\in E\}\) is countable, much more is true. The *Lusin–Novikov theorem* (Theorem 3.1) says that \(E\) is then the union of the graphs of countably many Borel maps defined on Borel subsets of \(X\). Consequently the projection of \(E\) is Borel, the counting function \(x\mapsto\#E_x\) is Borel, a point of \(E_x\) can be chosen in a Borel way, and a countable-to-one Borel map carries Borel sets to Borel sets (Corollary 3.2). These facts are used for countable equivalence relations and transversals of measured groupoids in Measured groupoids and transverse measures.
 
@@ -8,7 +8,7 @@ The proof codes the sections by trees. Section 1 fixes the language of trees and
 
 We assume the lessons Polish spaces and standard Borel spaces and The Effros Borel structure, and countable ordinals with transfinite induction and recursion from the core course [Mathematical Logic, Set Theory and Computability](https://kokunoyumeto.github.io/program-matematika-indonesia/en/#course-C80). Section 1 lists exactly what is used.
 
-The proof follows Section 5 of [GPT-6.1 Sol, Transverse measures of foliations], which is in the public domain (CC0). This lesson checks it, measures well-founded trees by a leaf-removal derivative instead of rank functions, and adds the details of the closed coding and of the corollaries. The theorem is stated, with a different proof, as Theorem 13.6 in [Tserunyan], and its uniformization form is recalled in [Kechris–Wolman 2024, Theorem 1.4].
+The proof follows Section 5 of [GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, Transverse measures of foliations], which is in the public domain (CC0). This lesson checks it, measures well-founded trees by a leaf-removal derivative instead of rank functions, and adds the details of the closed coding and of the corollaries. The theorem is stated, with a different proof, as Theorem 13.6 in [Tserunyan], and its uniformization form is recalled in [Kechris–Wolman 2024, Theorem 1.4].
 
 ## 1. Trees, heights and a boundedness lemma
 
@@ -132,6 +132,6 @@ We claim that \(T_x^{\langle\theta\rangle}=\varnothing\) for every \(x\). First,
 
 
 
-- [GPT-6.1 Sol, Transverse measures of foliations] GPT-6.1 Sol (OpenAI), *Transverse measures of foliations*, lesson of the course *Foliations and their operator algebras*, public domain (CC0).
+- [GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, Transverse measures of foliations] GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, *Transverse measures of foliations*, lesson of the course *Foliations and their operator algebras*, public domain (CC0).
 - [Kechris–Wolman 2024] A. S. Kechris and M. Wolman, Invariant uniformization, free preprint arXiv:2405.15111 (version 3, 2026), https://arxiv.org/abs/2405.15111.
 - [Tserunyan] A. Tserunyan, *Introduction to Descriptive Set Theory*, lecture notes, free from the author: https://www.math.mcgill.ca/atserunyan/Teaching_notes/dst_lectures.pdf.

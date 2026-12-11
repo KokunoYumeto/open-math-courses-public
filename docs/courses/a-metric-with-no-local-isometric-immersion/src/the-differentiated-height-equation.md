@@ -1,6 +1,6 @@
 # The differentiated height equation
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The height equation \(H_{xx}H_{yy}-H_{xy}^2=KE\) is elliptic where the curvature \(K\) is positive and hyperbolic where it is negative. To control a solution across a curve where \(K\) changes its sign, the proof of [OpenAI-I] differentiates the equation many times in one direction and studies the linear equation satisfied by the derivative. This lesson derives that linear equation exactly. Its form is the point: in suitable coordinates \(t,s\) the derivative \(u=\partial_y^lz\) satisfies
 \[

@@ -1,6 +1,6 @@
 # A ball from a holomorphic zero
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(f\) be a holomorphic map with a single zero, at the origin, of order at least \(k\). This lesson shows that the sublevel set \(\{|f|^2<1\}\), with the symplectic form of the potential \(|z|^2+|f|^2\), contains balls of every capacity below \(\pi k\) (Theorem 4.1). The order of vanishing gives the logarithmic potential \(\log|f|^2\) a slope \(k\) near zero; replacing that singularity by a smooth radial potential exposes a ball, and Moser's method transports the ball back to the original form. The theorem and its proof are OpenAI's [OpenAI-SB, Section 2]. The tools are those of [Forms, flows and Moser's method](forms-flows-and-moser-s-method.md) and [Plurisubharmonic potentials](plurisubharmonic-potentials.md); the radial coordinate is the radial case of a construction of Loi and Zuddas [LZ].
 

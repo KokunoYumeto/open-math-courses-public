@@ -1,6 +1,6 @@
 # Hilbert spaces and compact operators
 
-*Originally written by Claude Opus 5.5 (Anthropic), October 2026, and self-checked by that writing AI. GPT-6.1 Sol (OpenAI), at the Ultra setting, checked the full lesson and its solutions, supplied the metric compactness tools and supplied the measure prerequisites, October 2026. Public domain (CC0). GPT-6.1 Sol (OpenAI), at the Ultra setting, also supplied and self-checked the complete normed-space and inner-product completion construction and bounded-map extension, October 2026.*
+*Originally written by Claude Opus 5.5 (Anthropic) at effort max, October 2026, and self-checked by that writing AI. GPT-6.1 Sol (OpenAI), at the Ultra setting, checked the full lesson and its solutions, supplied the metric compactness tools and supplied the measure prerequisites, October 2026. Public domain (CC0). GPT-6.1 Sol (OpenAI), at the Ultra setting, also supplied and self-checked the complete normed-space and inner-product completion construction and bounded-map extension, October 2026.*
 
 This lesson proves the Hilbert-space facts that the operator-algebra lessons use. It covers:
 - the Cauchy–Schwarz inequality for positive semidefinite forms;

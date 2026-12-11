@@ -1,6 +1,6 @@
 # The derivator of a ring
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For a ring \(R\) and a small category \(I\), the functors from \(I\) to left \(R\)-modules form an abelian category \(\operatorname{Mod}_R^I\), and its derived category \(D(\operatorname{Mod}_R^I)\) is the category of \(I\)-shaped diagrams of complexes up to levelwise quasi-isomorphism. *Pursuing Stacks* (§69) proposes the assignment \(I\mapsto D(\operatorname{Mod}_R^I)\) as the full structure carried by the derived category of \(R\), and singles out one property to check: every restriction functor should have adjoints on both sides. This lesson proves that the assignment is a derivator, and that it is strong.
 

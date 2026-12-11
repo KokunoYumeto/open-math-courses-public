@@ -1,7 +1,7 @@
 # Commuting coordinates for long-range evolution
 
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 
 **Working question: Which moving coordinates keep the evolution energy controlled?** Removing a long-range phase changes the natural position coordinates of a packet. Coordinates that commute with the free part expose the remaining coefficient as a product of real factors. Energy control depends on the adjoint defect of each product, so a bound only for their sum cannot justify the required evolution estimate.

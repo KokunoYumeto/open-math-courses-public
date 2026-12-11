@@ -1,6 +1,6 @@
 # Flows on a pretree
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A pretree may lack points where one expects them: the end of an arc, or the place around which three points branch ([Dense, complete and median pretrees](dense-complete-and-median-pretrees.md)). To add such points one needs a way to speak about a place that is not there. A *flow* does this. Seen from a point \(a\) of a pretree, every other point \(x\) has a direction towards \(a\): the points \(y\) with \(y\in(x,a]\) are those one passes on the way from \(x\) to \(a\). A flow is a binary relation "from \(x\) one passes \(y\)" with the three properties that this relation has, whether or not a point exists towards which everything flows.
 

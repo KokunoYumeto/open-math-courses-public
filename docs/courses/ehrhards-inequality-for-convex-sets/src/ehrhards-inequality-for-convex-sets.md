@@ -1,6 +1,6 @@
 # Ehrhard's inequality for convex sets
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson deduces Theorem A of [Gaussian heat semigroups and a gradient bound](gaussian-heat-semigroups-and-a-gradient-bound.md) from Theorem 2.1 of [A quantity monotone along the heat flow](a-quantity-monotone-along-the-heat-flow.md). Three limits are needed: the smoothing time \(\varepsilon\) tends to \(0\), which turns the hypothesis of Theorem 2.1 into a pointwise inequality between uniformly continuous functions (Proposition 3.1); Lipschitz functions approximate the indicator functions of convex sets (Proposition 3.3); and the correlation \(\rho\) tends to \(1\), so that \(\sigma\to1\). Corollary 3.4 records the concavity along translates in the form used in the course [The Gaussian propeller bound](course:the-gaussian-propeller-bound/gaussian-first-moments-of-partitions).
 

@@ -1,6 +1,6 @@
 # Wulff bodies and the reduction to a variance bound
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(K\) and \(L\) be convex bodies in \(\mathbb R^n\) that are symmetric about the origin. In every direction \(u\) take the geometric mean \(h_K(u)^{1-\lambda}h_L(u)^\lambda\) of their support numbers, and intersect the half-spaces \(\langle x,u\rangle\le h_K(u)^{1-\lambda}h_L(u)^\lambda\). The *logarithmic Brunn-Minkowski inequality* says that the volume of this intersection is at least \(|K|^{1-\lambda}|L|^\lambda\). According to [OpenAI-L] it was conjectured by Böröczky, Lutwak, Yang and Zhang in 2012 and proved by them in the plane. [OpenAI-L] gives a proof in every dimension. Liu, Sun and Xiong extended it to convex bodies whose centroid is the origin, with the cases of equality [LSX]; Section 5 of [The variance bound and the inequality](the-variance-bound-and-the-inequality.md) states their results.
 

@@ -1,6 +1,6 @@
 # The finite walk
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the second main statement of the course. Let \(N\) be a norm on finite sequences that does not change when zeros are inserted and does not increase when neighbouring entries are added. For every \(n\) there is a reversible stationary walk whose steps carry labels of norm \(1\), with opposite labels for a step and its reverse, such that the sum of the first \(n\) labels has a norm of at least \(n/24\) with a probability of at least \(\tfrac3{20}\). Together with the reduction of the first lesson this proves that a space with nontrivial Markov type is superreflexive.
 

@@ -1,6 +1,6 @@
 # Fibre products and base change
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text: CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text: CC0 1.0.*
 
 A fibre product makes two maps to the same base agree. On test schemes its points are pairs of compatible maps. On affine charts its ring is a tensor product. These descriptions fit together because the compatible-map functor is a Zariski sheaf with affine open charts. They also explain why the underlying points of a scheme fibre product need not be just pairs of underlying points: there can be several ways to combine their residue fields.
 

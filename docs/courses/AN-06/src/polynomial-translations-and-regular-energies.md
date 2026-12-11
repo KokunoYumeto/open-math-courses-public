@@ -1,6 +1,6 @@
 # Polynomial translations and regular energies
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: How can one control patches whose centres run to infinity?** For \(p(\xi_1,\xi_2)=\xi_1-\xi_2^2\), translating the centre changes the linear and constant coefficients. Dividing by the full derivative strength makes those coefficients a bounded finite-dimensional family. For \(p=\xi_1\), translation in the second direction changes nothing. That invariant direction is part of the model and must remain in the normalization.
 

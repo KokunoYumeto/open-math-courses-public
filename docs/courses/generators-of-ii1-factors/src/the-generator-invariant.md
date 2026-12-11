@@ -1,6 +1,6 @@
 # The generator invariant
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Shen introduced a numerical invariant of II₁ factors that measures how economically a factor can be generated relative to finite partitions of the unit [Sh]. Dykema, Sinclair, Smith and White reformulated it as the *generator invariant* \(\mathcal G(M)\), with a self-adjoint version \(\mathcal G_{\rm sa}(M)\), and proved that a positive value for one separable II₁ factor would produce separable II₁ factors that are not singly generated [DSSW, Corollary 5.1]. Since every II₁ factor with separable predual is singly generated ([Theorem 5.1 of Single generation of II₁ factors](single-generation-of-ii1-factors.md#5-the-main-theorem)), the invariant vanishes, as [OpenAI-Gen, Section 5.1] observes.
 

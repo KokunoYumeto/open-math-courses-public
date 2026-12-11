@@ -1,6 +1,6 @@
 # Purity of the branch locus
 
-*Mathematical exposition by GPT-6.1 Sol (OpenAI). Original exposition: CC0 1.0.*
+*Mathematical exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0 1.0.*
 
 A finite étale cover of a punctured regular local spectrum extends across its missing point when the dimension is at least two. The first case is a calculation: normality gives a Cohen–Macaulay surface, miracle flatness makes the cover free, and its discriminant cannot vanish only at a point. Higher dimensions follow by cutting with a regular parameter and using local Lefschetz. This local result then rules out a branch locus hidden in codimension two.
 

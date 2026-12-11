@@ -1,4 +1,4 @@
-"""Original reproducible coefficient diagrams; CC0-1.0, GPT-6.1 Sol (OpenAI)."""
+"""Original reproducible coefficient diagrams; CC0-1.0, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra."""
 from pathlib import Path
 import json
 import matplotlib
@@ -51,9 +51,9 @@ ax.text(.02,.95,r"$P_1u=\sin(\pi x)u'$;  $P_1^t\delta_j=0$ for every $j\in\mathb
 ax.set_xlabel("Marked points show Dirac supports; the integer family continues over the whole line.")
 ax.grid(axis="x",alpha=.14)
 fig.savefig(OUT/"variable-coefficient-singularities.png",dpi=150,
-            metadata={"Software":"Matplotlib; original diagram GPT-6.1 Sol (OpenAI)"})
+            metadata={"Software":"Matplotlib; original diagram GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra"})
 fig.savefig(OUT/"variable-coefficient-singularities.svg",
-            metadata={"Date":None,"Creator":"GPT-6.1 Sol (OpenAI)"})
+            metadata={"Date":None,"Creator":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra"})
 plt.close(fig)
 data={"title":"Compact zero regions and isolated zeros",
       "displayed_x_interval":[-3,3],"displayed_integer_supports":list(map(int,integers)),

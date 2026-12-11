@@ -1,6 +1,6 @@
 # Signed crossings and cycles
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson attaches to a normal drawing a bilinear form \(J\) on the edge space: for two oriented edges, \(J\) adds up the signs of their crossings and, if they share an endpoint, half the sign of their order around it. The main theorem says that \(J\) vanishes on every pair of cycles [OpenAI-B, Lemma 3.1], [OpenAI-C, Lemma 2.1]. It is the only place in the course where the geometry of the plane enters, through one fact: two closed polygonal curves in general position cross as often from left to right as from right to left. The lower bounds of [The Zarankiewicz formula](the-zarankiewicz-formula.md) and [The lower bound for complete graphs](the-lower-bound-for-complete-graphs.md) are linear algebra built on this theorem.
 

@@ -46,7 +46,7 @@ These solved checks explain positivity and support at a norm-attaining contracti
 
 ## The programme polar decomposition and its support convention
 
-Read [The polar decomposition of a normal functional](https://kokunoyumeto.github.io/open-math-courses-public/courses/foundations-of-von-neumann-algebras/polar-decomposition-of-functionals-and-weak-compactness-in-preduals.html#oa-fnd-pd-03), **Theorem 2.2, parts (1), (3) and (4), and Definition 2.3**, in *Foundations of von Neumann algebras*. That existing programme lesson contains the full proof for arbitrary complex normal functionals on any von Neumann algebra. It was written by Claude Opus 5.5 (Anthropic), September 2026, and released under CC0. We use its exact theorem here and do not reprove it.
+Read [The polar decomposition of a normal functional](https://kokunoyumeto.github.io/open-math-courses-public/courses/foundations-of-von-neumann-algebras/polar-decomposition-of-functionals-and-weak-compactness-in-preduals.html#oa-fnd-pd-03), **Theorem 2.2, parts (1), (3) and (4), and Definition 2.3**, in *Foundations of von Neumann algebras*. That existing programme lesson contains the full proof for arbitrary complex normal functionals on any von Neumann algebra. It was written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, and released under CC0. We use its exact theorem here and do not reprove it.
 
 With \(\eta\) in place of the provider's \(\varphi\), and the same module
 convention (NF.1), it gives the unique pair \((v,\omega)\) with

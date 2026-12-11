@@ -1,6 +1,6 @@
 # Holomorphic boundary values without growth bounds
 
-*Original exposition and proofs: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Original exposition and proofs: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 A holomorphic function can grow too rapidly at a real edge to have a distributional boundary. Hyperfunctions still give it a boundary value. The construction measures where changes in a displaced integration surface are carried, rather than how large the function becomes. A spherical kernel then detects the singular directions of that boundary and proves uniqueness. It also reconstructs a holomorphic function from the allowed directions.
 

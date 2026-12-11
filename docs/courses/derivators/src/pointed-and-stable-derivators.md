@@ -1,6 +1,6 @@
 # Pointed and stable derivators
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 *Pursuing Stacks* (§69) observes that for the two shapes of a span and a cospan, the adjoints of restriction give amalgamated sums and fibre products, "and hence also" cofibres and fibres, and that the two Dold–Puppe sequences follow formally "with a suitable extra axiom" for exactness. This lesson supplies that axiom. A derivator is *pointed* when its underlying category has a zero object; then homotopy pushouts along zero objects give cofibres and suspensions, and homotopy pullbacks give fibres and loops. It is *stable* when a square is a homotopy pushout exactly when it is a homotopy pullback. The main theorem shows that the derivator of a ring is stable, by reducing both conditions to the acyclicity of one total complex.
 

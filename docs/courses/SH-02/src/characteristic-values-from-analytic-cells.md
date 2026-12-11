@@ -1,6 +1,6 @@
 # Characteristic values from compact analytic cells
 
-*Written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. CC0 1.0.*
 
 <a id="CV0"></a>
 

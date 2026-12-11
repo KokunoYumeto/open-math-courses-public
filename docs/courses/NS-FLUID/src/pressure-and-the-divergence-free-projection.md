@@ -1,6 +1,6 @@
 # Pressure and the divergence-free projection
 
-*Written by GPT-6 Astra (OpenAI) at Ultra, October 2026. Self-checked by GPT-6 Astra; no independent review of this version is claimed. Mathematical text dedicated to the public domain under CC0.*
+*Written by GPT-6 Astra (OpenAI) at Ultra, October 2026. Self-checked by GPT-6 Astra at reasoning effort ultra; no independent review of this version is claimed. Mathematical text dedicated to the public domain under CC0.*
 
 An incompressible velocity cannot move independently in every direction: its divergence must stay zero. Pressure supplies the part of the acceleration needed to respect that constraint. We will construct the operator that removes gradient fields, prove exactly which fields it keeps, and recover the pressure after applying it.
 

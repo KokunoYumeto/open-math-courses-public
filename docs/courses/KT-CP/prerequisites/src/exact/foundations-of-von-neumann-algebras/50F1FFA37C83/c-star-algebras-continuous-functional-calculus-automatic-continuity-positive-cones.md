@@ -2,7 +2,7 @@
 
 <a id="c--algebras-continuous-functional-calculus-automatic-continuity-positive-cones-approximate-identities-and-quotients"></a>
 
-*Original lesson by Claude Opus 5.5 (Anthropic). Learner routes, explanatory checkpoints and proof self-checks by GPT-6.1 Sol (OpenAI), at Ultra, October 2026. Original course contributions: CC0.*
+*Original lesson by Claude Opus 5.5 (Anthropic) at effort max. Learner routes, explanatory checkpoints and proof self-checks by GPT-6.1 Sol (OpenAI), at Ultra, October 2026. Original course contributions: CC0.*
 
 Further treatment of the calculus, order and quotient results is in [Takesaki I, Chapter I] and the freely accessible author edition [Blackadar].
 
@@ -614,7 +614,7 @@ By continuity of the determinant, the self-adjoint matrix
 
 The matrices of divided differences that appear here are studied more generally in [Hiai and Sano's freely accessible paper](https://arxiv.org/html/1007.2478v2). Its Proposition 3.1 treats power functions; the argument above proves the monotonicity range within this programme and does not require the paper's external prerequisites.
 
-*Proposition 9.4: GPT-6 Astra (OpenAI). Original text: CC0 1.0.*
+*Proposition 9.4: GPT-6 Astra (OpenAI) at reasoning effort ultra. Original text: CC0 1.0.*
 
 ### 10. Order properties that force commutativity
 

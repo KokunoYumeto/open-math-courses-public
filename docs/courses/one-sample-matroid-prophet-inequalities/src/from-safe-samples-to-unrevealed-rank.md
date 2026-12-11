@@ -1,6 +1,6 @@
 # From safe samples to unrevealed rank
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [Reverse exposure and safe samples](reverse-exposure-and-safe-samples.md) showed that many revealed labels of a group are safe. But revealed labels are sacrificed and can never be accepted. This lesson transfers the safe count to rank among *unrevealed* labels: the statistic \(z_h\) of [Layers and a rank bound for every order](layers-and-a-rank-bound-for-every-order.md). A safe label is either spanned by a few unrevealed witnesses, and then the density inequality charges it to their rank, or it belongs to a residual set lying entirely in the revealed masks. Such a residual is chosen with knowledge of the masks, so a bound for one fixed set does not suffice. The marked-pivot count of [Marked pivots and sign patterns](marked-pivots-and-sign-patterns.md) provides a small family containing every possible residual, fixed before the masks of the group are drawn, and a union bound finishes the argument.
 

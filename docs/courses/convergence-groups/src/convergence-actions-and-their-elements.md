@@ -1,6 +1,6 @@
 # Convergence actions and their elements
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A group of homeomorphisms of a compact space is a *convergence group* if every infinite sequence of its elements has a subsequence that squeezes the whole space, apart from one point, into smaller and smaller neighbourhoods of another point. Groups of Möbius transformations acting on a sphere at infinity behave like this, and so do hyperbolic groups acting on their boundaries; the definition keeps only this dynamical behaviour.
 

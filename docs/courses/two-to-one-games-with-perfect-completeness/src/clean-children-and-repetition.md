@@ -1,6 +1,6 @@
 # Clean children and repetition
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The two decoders output bilinear forms \(F_L\) and \(F_R\), and with a fixed probability they agree on the projected space while \(F_L(x,y)=z(xy)\) has a bounded rank. This lesson shows that such an agreement is an unlikely event when the base game has a small value and the node \(D_i\) has many children. A form \(z(xy)\) of rank at most \(s\) with \(z(1)=1\) defines at every leaf a list of an odd number of at most \(s\) answers of the base game, and the agreement of the two forms makes the lists of the two sides fit together along the edge of the base game at this leaf. So the decoders play a game on lists at every projected leaf.
 

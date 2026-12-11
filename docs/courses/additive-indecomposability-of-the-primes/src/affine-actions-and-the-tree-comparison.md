@@ -1,6 +1,6 @@
 # Affine actions and the tree comparison
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Lesson 12 reduced the tree comparison (Lemma 1.2 of Lesson 12) to local estimates for a single bottom quartet: majorants \(B_\rho(y)\) for the squared Mellin coefficients of the quartet value in a moving coordinate, small for every single character \(\rho\) and summable over all \(\rho\). This lesson constructs them and proves the lemma. The key input is a uniform Mellin estimate (Proposition 1.1). A sum over all multiplicative characters of squared Fourier coefficients of the bottom-pair autocorrelations is small, because it is the norm of an average of the unitary operators \(F(t)\mapsto F(r-r^2t)\), and these affine maps of \(\mathbb F_q\) are spread out: each nonidentity affine map arises in at most two ways. The quartet estimates then split into cases according to which leaves move, and the hardest case is handled by a fourth-moment count of collisions among products \((a-b_1)(a-b_2)\).
 

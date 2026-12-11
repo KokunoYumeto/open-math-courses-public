@@ -1,6 +1,6 @@
 # Conjugate points and index forms
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A Riemannian metric has *no conjugate points* if no nonzero Jacobi field along a geodesic vanishes at two different times. Nonpositive sectional curvature implies this, and on closed surfaces the two conditions describe the same manifolds. This course proves the theorem of [OpenAI-NC] that in dimension three they do not: there is a closed three-manifold that carries a metric without conjugate points but no metric of nonpositive sectional curvature.
 

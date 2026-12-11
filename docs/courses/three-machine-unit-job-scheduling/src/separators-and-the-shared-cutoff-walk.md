@@ -1,6 +1,6 @@
 # Separators and the shared-cutoff walk
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The structural theorem of [Descriptions and a dynamic program](descriptions-and-a-dynamic-program.md) cuts a schedule at chosen slots. This lesson supplies the cut points. A *separator* is a slot such that every job before it that is "high" lies below the slot in the precedence order, and every job after it that is "low" lies above it. Such a slot gives a short description of the jobs scheduled before it. The main result, the *shared-cutoff walk*, shows that when the low set grows by one job at a time along a priority order, separators can be moved forward so that consecutive positions separate the *same* low set. The proofs use exchanges of two jobs in a lexicographically least schedule. Notation (frames, cones, upsets) is that of the second lesson.
 

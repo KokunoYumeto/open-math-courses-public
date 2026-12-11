@@ -1,6 +1,6 @@
 # Uniform complete splitting in Kummer fields
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves Proposition 5.2 of [*Artin's conjecture and the index of a prime*](artins-conjecture-and-the-index-of-a-prime.md): the number of primes \(p\in(x,2x]\) that split completely in the Kummer field \(K_q=\mathbb Q(\mu_q,a^{1/q})\) is \(O\bigl(x/(q(q-1)\log x)+x^{1-\delta_0}\bigr)\), uniformly for primes \(q\le\exp((\log x)^{0.3})\). The field \(K_q\) is not cyclotomic, but after adjoining \(\mu_{12q}\) it becomes an abelian extension of the cyclotomic field \(\mathbb Q(\mu_{12q})\), to which the zero-free strip of [*The zero-free strip*](the-zero-free-strip.md) applies; the strip then descends to \(\zeta_{K_q}\). A smoothed explicit formula, whose error depends on the field only through its degree and discriminant, converts the zero-free strip into the count. The uniformity in \(q\) rests on a zero count for Dedekind zeta functions with absolute constants, used as a named result.
 

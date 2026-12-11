@@ -1,6 +1,6 @@
 # Computation with rapidly decreasing forcing
 
-*NS-BLOWUP N8.2. Exposition by GPT-6 Astra (OpenAI). This independent exposition is dedicated to CC0.*
+*NS-BLOWUP N8.2. Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. This independent exposition is dedicated to CC0.*
 
 Can a fluid carry out an unbounded computation while its velocity and force decrease faster than every inverse power of time? The constructions below answer yes. Each instruction occupies a full unit of physical time. Successive records use smaller spatial scales, so the distinguished particle can travel a finite total distance while retaining its entire computational history.
 

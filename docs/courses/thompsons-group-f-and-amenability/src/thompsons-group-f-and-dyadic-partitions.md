@@ -1,6 +1,6 @@
 # Thompson's group F and dyadic partitions
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Thompson's group \(F\) is the group of piecewise linear homeomorphisms of \([0,1]\) whose breakpoints are dyadic rationals and whose slopes are powers of \(2\). Richard Thompson found it in the 1960s, and in 1979 Ross Geoghegan asked whether it is amenable. Two classical facts made the question hard: Brin and Squier showed that \(F\) has no free subgroup of rank two, so the free-subgroup obstruction to amenability is unavailable, and Chou showed that \(F\) is not elementary amenable, so \(F\) cannot be built from finite and abelian groups by the usual closure operations. The survey [Gu, Section 1] describes this history and the many partial results that followed. In September 2026 OpenAI proved that \(F\) is not amenable [OpenAI-F]. This course gives a complete proof.
 

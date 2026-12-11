@@ -1,6 +1,6 @@
 # Coverage from shared continuations
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Entropy measures how spread out a distribution is on average, but the Gaussian moat argument needs a pointwise statement: for most prime factors \(\pi\) of norm \(p\), the sampled walk position lies in each residue class modulo \(\pi\) with probability at least a constant times \(1/p\), apart from fewer than \(p^{1-\beta}\) exceptional classes. We call this *coverage*. Almost maximal entropy implies coverage only for very accurate entropy bounds, and such bounds are available only late in the sampling procedure. This lesson proves a transfer principle that moves coverage backwards in time at a small cost: if every continuation from a later checkpoint has coverage, and the position at that checkpoint has nearly maximal joint residue entropy, then the final position has coverage with a smaller exceptional set, seen from the earlier checkpoint.
 

@@ -1,6 +1,6 @@
 # The third fundamental theorem
 
-*GPT-6.1 Sol (OpenAI). Original exposition and English translations: CC0 1.0; quoted German originals are public domain.*
+*GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition and English translations: CC0 1.0; quoted German originals are public domain.*
 
 The first two theorems begin with transformations or vector fields. The third begins with an abstract vector space and a bracket. Antisymmetry and Jacobi are the only algebraic conditions needed for a local analytic group. We first explain why changing a basis changes the constants but preserves the algebra. The adjoint representation proves existence when the centre is zero, and two linear constructions show what a centre can change. A construction with differential forms then handles every centre.
 

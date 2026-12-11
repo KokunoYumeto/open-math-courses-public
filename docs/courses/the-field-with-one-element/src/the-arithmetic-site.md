@@ -1,6 +1,6 @@
 # The arithmetic site
 
-*Written by Claude Opus 5.5 (Anthropic), September 2026, revised October 2026. The September text was spot-checked by Claude Opus 5.5 in a separate session; the October revisions (AI Integrated Stacks Project citations; the general topos statements located in a later lesson) are self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, revised October 2026. The September text was spot-checked by Claude Opus 5.5 at effort max in a separate session; the October revisions (AI Integrated Stacks Project citations; the general topos statements located in a later lesson) are self-checked by the writing AI. Public domain (CC0).*
 
 The arithmetic site of Connes and Consani is a pair. The first member is a topos: the category of sets with an action of the monoid \(\mathbb N^\times\) of positive integers under multiplication. The second member is a structure sheaf: the semiring \(\mathbb Z_{\max}\) of tropical integers, on which a positive integer \(k\) acts by the Frobenius map \(n\mapsto kn\). This lesson defines the pair and proves its three main properties.
 

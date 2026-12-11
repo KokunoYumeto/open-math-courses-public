@@ -1,6 +1,6 @@
 # Threshold functions and a one-sided coupling
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 On the cube \(\Omega=\{-1,1\}^n\), the *average sensitivity* (or *total influence*) of \(f\colon\Omega\to\{-1,1\}\) is
 \[

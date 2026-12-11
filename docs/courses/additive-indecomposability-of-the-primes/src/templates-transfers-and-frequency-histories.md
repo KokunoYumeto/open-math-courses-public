@@ -1,6 +1,6 @@
 # Templates, transfers and frequency histories
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Lesson 7 ended with a lower bound \(|\eta_0|\ge e^{-B_0m}\) for the distinct-prime part of a positive statistic. This lesson writes \(\eta_0\) as a sum over a dual frequency of explicit phases, and then defines a sequence of amplitudes \(\eta_1,\dots,\eta_k\) by *transfers*. A transfer applies Cauchy–Schwarz over the residues of one group of primes (the *pivot*), extends that group to arbitrary integers, and expands the square. The result is a new amplitude of the same shape with twice as many copies of the word, plus a diagonal term:
 \[

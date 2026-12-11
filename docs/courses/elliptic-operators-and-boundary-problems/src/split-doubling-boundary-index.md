@@ -975,4 +975,4 @@ in Section 8.
 
 The arguments, examples, figure, and exercises in this lesson are independently written.
 
-Written and dedicated to the public domain by Codex under CC0 1.0.
+Written and dedicated to the public domain by Codex at reasoning effort ultra under CC0 1.0.

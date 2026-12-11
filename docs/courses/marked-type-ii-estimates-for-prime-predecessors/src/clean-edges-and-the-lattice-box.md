@@ -1,6 +1,6 @@
 # Clean edges and the lattice box
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An edge operation is **clean** if it stores no label and promotes no particle: the memory passes through unchanged, and every new label is drawn freshly. This lesson proves that the clean part of every edge has operator norm at most \(L^{-G}\), for any prescribed \(G\), once the major arcs are defined with a large enough exponent \(A_0\). The source of cancellation is the minor-arc kernel: after the shared labels are fixed, the positions of an edge lie in a two-dimensional lattice, the edge sees them only through a determinant, and on a balanced box the matrix \(e(\vartheta\det(\mathbf h,\mathbf l))\) has small norm when \(\vartheta\) is far from fractions with small denominators. Test (G1) of the good positions is what keeps the box balanced.
 

@@ -1,6 +1,6 @@
 # Marked pivots and sign patterns
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The eighth lesson must control a set of labels that the rule's own random masks select. A union bound over all sets that *could* be selected works only if there are few of them. This lesson proves the counting statement behind that union bound. Take a fixed sequence of labels, each carrying a mark \(0\) or \(1\), and insert a few further labels anywhere, with any marks. Each label of a set \(V\) becomes spanned at some point of the combined sequence, and we record the mark found there. However long the fixed sequence is, the number of resulting mark vectors is bounded in terms of \(|V|\) and the number of insertions alone. The proof turns mark vectors into sign patterns of affine functions and counts these by a classical bound on hyperplane arrangements.
 

@@ -1,6 +1,6 @@
 # A transform with a piecewise-linear phase
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Order finding in Shor's algorithm prepares the superposition \(\sum_x|x\rangle|a^x\bmod m\rangle\) and applies the quantum Fourier transform modulo a power of two \(Q\), whose matrix entries \(Q^{-1/2}e^{-2\pi ikx/Q}\) involve phases that the gate set \(\mathcal G\) of [Exact circuits and dyadic probabilities](exact-circuits-and-dyadic-probabilities.md) cannot produce exactly [Shor 1997]. This lesson replaces the exponential by its piecewise-linear interpolation \(g\) at the quarter-integers. A circuit over \(\mathcal G\) realizes the matrix \(Q^{-1/2}g(kx/Q)\) on a designated success outcome, by controlled shifts of an auxiliary register in the manner of the phase kickback of Cleve, Ekert, Macchiavello and Mosca [CEMM 1998]; the auxiliary register is not an eigenvector of the shifts, and the success test is part of the probability. The outputs are then decoded into fractions by continued fractions, and the probabilities of order sampling become explicit sums [OpenAI-EQF, Section 3].
 

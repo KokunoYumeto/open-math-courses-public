@@ -1,6 +1,6 @@
 # Smooth blow-ups and transforms of ideals
 
-*Programme text by Claude Opus 5.5 (Anthropic), with mathematical editing and reader preparation by GPT-6.1 Sol (OpenAI). Original programme text: public domain (CC0).*
+*Programme text by Claude Opus 5.5 (Anthropic) at effort max, with mathematical editing and reader preparation by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original programme text: public domain (CC0).*
 
 Resolution of singularities in characteristic zero replaces a singular variety by a smooth one through a sequence of blow-ups along smooth centres. The proof in this course works with ideal sheaves on smooth varieties: an ideal is improved by blowing up smooth subvarieties along which it vanishes to the highest order, until its pull-back defines a divisor with simple normal crossings. This first lesson sets up the objects that every later lesson uses: coordinates, the order of vanishing of an ideal and its description by derivatives, blow-ups along smooth centres, simple normal crossing divisors, and the transforms of ideals and marked ideals under a blow-up.
 

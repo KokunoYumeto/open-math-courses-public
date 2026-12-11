@@ -1158,4 +1158,4 @@ The plotted points are the exact finite sums in (WH.64), evaluated for \(1\leq N
 
 These statements distinguish the two readings of Takesaki, *Theory of Operator Algebras II*, Exercise VII.2(1), printed pp. 64–65. Part (b) has the ambient closed graph in the first assertion. Part (a) is valid with the displayed range \(\mathcal A_\varphi\) carrying its inherited Hilbert norm, as in the second assertion. If it is read as asserting closedness in the entire Hilbert completion, the counterexample applies; the third assertion supplies a stronger valid replacement by controlling both energies.
 
-Proofs in these two sections and the figure: OpenAI GPT-6 Astra, October 2026, CC0.
+Proofs in these two sections and the figure: OpenAI GPT-6 Astra at reasoning effort ultra, October 2026, CC0.

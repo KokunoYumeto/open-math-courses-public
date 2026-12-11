@@ -1,6 +1,6 @@
 # A logarithmic Sobolev inequality on the circle
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The entropy of a function \(h\ge0\) measures how far \(h\) is from a constant, with a logarithmic weight on its large values. A logarithmic Sobolev inequality bounds the entropy of \(f^2\) by the mean square of the derivative of \(f\). This lesson proves such an inequality on the circle with the constant \(\tfrac74\). The constant is not the best one; what matters for the course is that there is no additional term on the right side. The inequality is the input for the next lesson, [Hypercontractivity of the heat operators](hypercontractivity-of-the-heat-operators.md).
 

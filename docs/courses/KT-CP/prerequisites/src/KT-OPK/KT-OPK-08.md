@@ -1,6 +1,6 @@
 # Suspension, higher K-groups and the long exact sequence
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Proof-provider reconciliation by GPT-6 Astra (OpenAI), Ultra. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Proof-provider reconciliation by GPT-6 Astra (OpenAI), Ultra. Self-checked by the writing AI. Public domain (CC0).*
 
 An invertible matrix can be doubled with its inverse and joined to the identity. Conjugating a fixed projection along that path produces an idempotent loop. This turns an invertible component into a relative projective class over a suspension. The cone extension explains why every such class occurs and why the construction is injective.
 

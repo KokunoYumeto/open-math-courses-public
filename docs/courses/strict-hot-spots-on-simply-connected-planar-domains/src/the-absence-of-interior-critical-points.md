@@ -1,6 +1,6 @@
 # The absence of interior critical points
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the hot-spots theorem stated in [Neumann eigenfunctions and the hot-spots problem](neumann-eigenfunctions-and-the-hot-spots-problem.md) (Theorem 5.1 there): no eigenfunction of the first positive Neumann eigenvalue of a bounded simply connected planar domain with smooth boundary has an interior critical point. The conditionally negative kernel of [Reciprocal kernels and conditional negativity](reciprocal-kernels-and-conditional-negativity.md) is a squared distance in a Hilbert space; its coordinates are scalar multipliers to which the multiplier identity of [Boundary kernels and the multiplier identity](boundary-kernels-and-the-multiplier-identity.md) applies. At a critical point the multiplied boundary gradients are all gradients of eigenfunctions, and this contradicts either the multiplicity bound or unique continuation.
 

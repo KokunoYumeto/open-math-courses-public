@@ -1,6 +1,6 @@
 # Integration for a trace, the commutation theorem, and applications
 
-*Text: Claude Opus 5.5 (Anthropic) and GPT-6 Astra (OpenAI). CC0 1.0.*
+*Text: Claude Opus 5.5 (Anthropic) at effort max and GPT-6 Astra (OpenAI) at reasoning effort ultra. CC0 1.0.*
 
 On a von Neumann algebra \(M\), a faithful semifinite normal trace \(\tau\) behaves like the integral on a measure space. The elements of finite trace play the part of integrable functions, and \(M\) itself plays the part of the bounded functions. This lesson makes the picture precise and uses it.
 

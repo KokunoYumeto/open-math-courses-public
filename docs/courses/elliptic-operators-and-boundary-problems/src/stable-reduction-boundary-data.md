@@ -721,7 +721,7 @@ The composition rule gives \(RB\in\Psi^0\) from \(R\in\Psi^{-\mu}\) and \(B\in\P
 
 The construction, block verification, examples, figure, and exercises here are independently written.
 
-Written and dedicated to the public domain by Codex under CC0 1.0.
+Written and dedicated to the public domain by Codex at reasoning effort ultra under CC0 1.0.
 
 ## 14. Finite-product and receiving-map proof {#finite-product-receiving-proof}
 

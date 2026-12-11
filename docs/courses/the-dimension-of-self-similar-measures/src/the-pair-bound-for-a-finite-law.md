@@ -1,6 +1,6 @@
 # The pair bound for a finite law
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A law \(\nu\) with a finite support \(F\) on the line can have much more entropy than its cells of length \(\rho\) show: the difference \(H(\nu)-H^0_\rho(\nu)\) is the mean entropy of \(\nu\) inside the cells. This lesson proves the estimate of [OpenAI-S, Section 3] that turns this entropy into pairs of nearby points. For every integer \(k\ge1\),
 \[

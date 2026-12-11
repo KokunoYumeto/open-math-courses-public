@@ -1,6 +1,6 @@
 # Irrationality exponents
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Every irrational number \(x\) has infinitely many rational approximations \(p/q\) with \(|x-p/q|<1/q^2\). The irrationality exponent \(\mu(x)\) measures how much better than this the best approximations can be: it is the supremum of the exponents \(\nu\) for which \(|x-p/q|<q^{-\nu}\) has infinitely many solutions. So \(\mu(x)\ge2\) always, and \(\mu(x)=2\) means that no exponent beyond two is possible infinitely often. This course proves the theorem of OpenAI (2026) [OpenAI-Pi] that \(\mu(\pi)=2\), and deduces the convergence of the Flint–Hills series \(\sum n^{-3}\sin^{-2}n\).
 

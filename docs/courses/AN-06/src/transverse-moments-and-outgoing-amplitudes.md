@@ -1,7 +1,7 @@
 # Transverse moments and outgoing amplitudes
 
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 
 **Working question: Why begin with a transverse moment if the final amplitude is unweighted?** A transverse moment controls the error caused by removing the phase and makes the amplitude Cauchy for a dense class of data. The uniform energy bound then extends that limit to arbitrary square-integrable initial data and integrable forcing. Density without a common bound would not justify passing the limiting amplitude to all states.

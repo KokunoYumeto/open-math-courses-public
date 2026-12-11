@@ -1,6 +1,6 @@
 # Packings from covers and a fractional packing
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the two "positive" facts about the instance built in [Coordinates, cells and items](coordinates-cells-and-items.md) and [Sizes that enforce the patterns](sizes-that-enforce-the-patterns.md). First, a vertex cover of size \(k\) gives a packing into exactly \(B\) bins: part (a) of the graph-to-packing reduction. Second, for the complete graph \(K_4\) and \(k=2\) the two configuration programs have value exactly \(B\), although \(K_4\) has no vertex cover with two vertices. Both rest on one *local construction* at each vertex, made in one of two *states*; an integral packing must choose one state per vertex, while a fractional packing can take half of each.
 

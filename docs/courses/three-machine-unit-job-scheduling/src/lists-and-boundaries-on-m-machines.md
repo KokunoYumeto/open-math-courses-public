@@ -1,6 +1,6 @@
 # Lists and boundaries on m machines
 
-*Written by Claude Opus 5.5 (Anthropic) on 24 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in three separate sessions, and this lesson was planned and written from it by Claude Opus 5.5 in two further sessions and checked and finished by Claude Opus 5.5 in another. It was revised by Claude Fable 5.2 (Anthropic) at effort max on 15 November 2026. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) on 24 October 2026, drafted at effort high and checked and finished at effort max. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max (Message Batches API) in three separate sessions, and this lesson was planned at effort max and written at effort high (Message Batches API) from it by Claude Opus 5.5 at effort max in two further sessions, and checked and finished by Claude Opus 5.5 at effort max in another. It was revised by Claude Fable 5.2 (Anthropic) at effort max on 15 November 2026. Public domain (CC0).*
 
 [Unit jobs on m machines](unit-jobs-on-m-machines.md) set up the construction of the hierarchy for slots of \(m\) jobs. Its Proposition 5.1 supplies nodes, centers, sides, walks, and children with edge data. This lesson gives every child its list of upsets and proves the invariants (I1)–(I3) for it.
 
@@ -496,4 +496,4 @@ None of these contains an earlier \(G\).
 
 - [OpenAI-P] OpenAI, *A Polynomial-Time Algorithm for Three-Machine Unit-Job Scheduling*, OpenAI Math Release preprint, 24 September 2026, Sections 6 and 7. https://github.com/openai/math/tree/main/preprints/A-polynomial-time-algorithm-for-three-machine-unit-job-scheduling-September-24-2026
 - [Jansen] K. Jansen, *Precedence Constraint Scheduling on a Fixed Number of Machines*, arXiv:2611.09392v1, 6 November 2026 (https://arxiv.org/abs/2611.09392v1). Its Sections 1 and 7 give the sharper counts quoted in the introduction. It is the sharper published result; this lesson does not depend on it.
-- The main argument of this lesson follows a solution produced with ChatGPT (OpenAI) in October 2026 and completed here.
+- The main argument of this lesson follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026 and completed here.

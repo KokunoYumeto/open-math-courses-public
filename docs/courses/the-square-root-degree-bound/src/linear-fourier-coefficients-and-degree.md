@@ -1,6 +1,6 @@
 # Linear Fourier coefficients and degree
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A Boolean function \(f:\{-1,1\}^n\to\{-1,1\}\) correlates with the sum of its inputs by \(\sum_i\widehat f(\{i\})=\mathbb E[f(X)(X_1+\dots+X_n)]\), the sum of its linear Fourier coefficients. By Cauchy–Schwarz this is at most \(\sqrt n\), with equality for majority. Gopalan and Servedio conjectured, around 2009, that \(\sqrt n\) can be replaced by \(\sqrt{\deg f}\), where \(\deg f\) is the degree of the multilinear polynomial representing \(f\); the conjecture is listed in O'Donnell's problem list [OD] and appears as a conjecture in the work of Filmus, Hatami, Keller and Lifshitz [FHKL]. A sharper proposal compares with majority on \(\deg f\) bits; Jha gave reformulations [Jha], Wang proved the cases \(\deg f=1\) and \(\deg f=n-1\) [Wan], and Kudin and Pašalić proved the cases of degree \(2\) and \(3\) and refuted this sharper form in degree \(4\). This course presents OpenAI's disproof of the square-root conjecture, even up to any constant factor [OpenAI-SR]:
 

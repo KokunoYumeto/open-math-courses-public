@@ -1,6 +1,6 @@
 # Entropy of finite random variables
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The proof of the uniform component bound for Gaussian primes measures how widely the residues of a randomly sampled walk position are spread, and how much a short word of later steps reveals about them. The measure is Shannon entropy. This lesson develops the finite theory that the course uses: entropy, conditional entropy and mutual information with their chain rules; relative entropy, Pinsker's inequality and a continuity bound; an entropy bound for short lists of candidates, in the spirit of Fano's inequality; and averages of entropies over random sets of coordinates, which are concave in the number of coordinates.
 

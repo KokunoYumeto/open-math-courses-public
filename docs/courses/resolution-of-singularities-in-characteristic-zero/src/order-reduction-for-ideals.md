@@ -1,6 +1,6 @@
 # Order reduction for ideals
 
-*Programme text by Claude Opus 5.5 (Anthropic), with mathematical editing and reader preparation by GPT-6.1 Sol (OpenAI). Original programme text: public domain (CC0).*
+*Programme text by Claude Opus 5.5 (Anthropic) at effort max, with mathematical editing and reader preparation by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original programme text: public domain (CC0).*
 
 This lesson proves the first half of the inductive step: if marked ideals can be reduced in order in every dimension below \(n\), then every ideal on an \(n\)-dimensional smooth scheme can be reduced below its maximal order by blow-ups of that order. The proof restricts the problem to a hypersurface of maximal contact, solves it there by induction, and pushes the solution back by going up. Before restricting, the snc divisor carried along must be made transversal to the hypersurface, and this is done by the same method one divisor at a time. The uniqueness of maximal contact makes the result independent of the hypersurface, and the local constructions glue to a functor on all triples.
 

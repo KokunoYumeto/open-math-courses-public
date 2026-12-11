@@ -1,6 +1,6 @@
 # Reflection and the Dirichlet boundary coefficient
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Why does a wall change the count by a quarter of tangential phase volume?** Odd extension subtracts a reflected kernel from the free one. Its diagonal correction oscillates in normal distance, so its contribution must be integrated through a fixed observation window. Shrinking that window at the wavelength scale samples a different quantity. The primitive calculation identifies the coefficient and the next frozen-model moment without assuming an absolutely integrable first moment of the profile.
 

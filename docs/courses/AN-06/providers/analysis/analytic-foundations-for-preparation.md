@@ -1,6 +1,6 @@
 # Analytic foundations for preparation
 
-*Written by GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 An analytic function that has finite order in one coordinate can be separated into a nonvanishing factor and a monic polynomial in that coordinate. We construct this factorization by solving a convergent coefficient equation. We then recover the polynomial from contour integrals, which also give bounds for division of bounded analytic functions. Both constructions allow repeated roots and real analytic data.
 

@@ -1,6 +1,6 @@
 # Localizing analytic sources without analytic cutoffs
 
-*Original exposition and proofs: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Original exposition and proofs: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 An analytic function cannot be a nontrivial compact cutoff. Nevertheless, an analytic functional carried by a union of real compact sets can be divided into pieces carried by those sets. The construction takes place one dimension higher: multiply its harmonic field by a smooth cutoff, then solve an equation to remove the resulting Laplacian. A second use of harmonic approximation lets us assemble data whose differences eventually concentrate near a smaller carrier, even when their sizes grow without bound.
 

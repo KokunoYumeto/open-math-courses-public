@@ -1,6 +1,6 @@
 # Separated bands and equivariant traces
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The projection of the course is the spectral projection of a self-adjoint operator onto a part of its spectrum that is separated from the rest. Such a projection is a continuous function of the operator, so it stays in every \(C^*\)-algebra containing the operator. Its size is measured by an *identity trace*: the sum of the diagonal coefficients at the identity of the group, for operators that commute with a right action of the group. This lesson proves the properties of that trace and two Hilbert-space estimates used at the end of the course: cutting a separated band by a projection that almost contains it, and moving a separated band by a small perturbation [OpenAI-KK, Lemmas 8.4, 10.1 and 10.2].
 

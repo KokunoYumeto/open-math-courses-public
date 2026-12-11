@@ -1,6 +1,6 @@
 # A common solution of the tiling equations
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson constructs one graph that satisfies all the tiling equations of [Encoding symbols by tiling equations](encoding-symbols-by-tiling-equations.md) and [Forcing activity and excluding periodicity](forcing-activity-and-excluding-periodicity.md) at once [OpenAI-PT, Section 5]. In every ordinary channel \(i\) the useful output at \(x\) depends on exactly one input digit, the digit labelled by the symbol \(f(L_i(x))\) of the last-nonzero-digit model. The high coordinates record positions inside labelled blocks and move them along as \(x_1\) changes; this absorbs the shifts of the activation tiles. A labelling of the residue set \(S\) lets the two seed equations share the single coordinate \(z\). With Proposition 5.1 of [Forcing activity and excluding periodicity](forcing-activity-and-excluding-periodicity.md), this proves that the system has a common solution but no fully periodic one.
 

@@ -33,7 +33,7 @@ parts += [text(30,43,'A finite Cartan identity determines the actual jet action'
  text(45,771,'∃ L and invariant U⊂Eᴸ: every point of every complete higher inverse image is covered.',22),
  text(45,810,'A_L = F_L[∇^α f_b : |α|>0]; affine quotients and finite/formal geometric separation.',22),
  text(30,884,'Proof: Theorem 4.45, (4.116)–(4.120).  Context: Kruglikov–Lychagin, arXiv:1111.5480v3.',17),
- text(30,908,'GPT-6.1 Sol (OpenAI). CC0 1.0.',16),'</g></svg>']
+ text(30,908,'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.',16),'</g></svg>']
 cartan_svg='\n'.join(parts)+'\n'
 
 svg=cartan_svg

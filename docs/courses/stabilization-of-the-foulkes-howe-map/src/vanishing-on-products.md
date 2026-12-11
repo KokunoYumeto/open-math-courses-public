@@ -1,6 +1,6 @@
 # Vanishing on products
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 By the diagonal criterion (Proposition 3.1 of [Symmetric powers and the Foulkes–Howe map](symmetric-powers-and-the-foulkes-howe-map.md)), Theorem A follows from a vanishing statement for symmetric multilinear forms. This lesson proves it by induction on the number of slots, following OpenAI [OpenAI-FH, Section 4]. Two sequences of directional derivatives do the work, and each is undone by the injectivity lemma of [A differential injectivity lemma](a-differential-injectivity-lemma.md): the first frees one slot from a common factor, and the second, after the induction has made the other slots independent, removes the common power that remains. The second sequence raises the degree of one variable \(r^2\) times, which is where the quadratic bound comes from. Section 3 derives the equivariant embedding of Corollary B.
 

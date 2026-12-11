@@ -1,6 +1,6 @@
 # Realization in a polar product
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson assembles the proof. For a strip body \(K=\{x:|\langle b_j,x\rangle|\le1\}\) and a large integer \(k\), the functions \(f_j(z)=g(\langle b_j,z\rangle)^k\) satisfy the hypotheses of Theorem 4.1, so the domain \(V=\{\sum_j|f_j|^2<1\}\) with the form \(\omega=dd^c(|z|^2+\sum_j|f_j|^2)\) contains balls of every capacity below \(\pi k\). An explicit map, whose momentum coordinates are the slice integrals of [The uniform slice estimate](the-uniform-slice-estimate.md), carries \((V,\omega)\) symplectically into \(\operatorname{int}K\times S\operatorname{int}K^\circ\) with \(S\) close to \(\pi k/4\) (Proposition 7.1). Rescaling gives balls of every capacity below \(4\); the polar approximation of [Polar bodies and the volume product](polar-bodies-and-the-volume-product.md) passes to arbitrary bodies, and volume preservation gives the Mahler inequality. The construction is OpenAI's [OpenAI-SB, Sections 4 and 5].
 

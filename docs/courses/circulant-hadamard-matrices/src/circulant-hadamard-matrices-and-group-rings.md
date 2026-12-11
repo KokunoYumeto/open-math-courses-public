@@ -1,6 +1,6 @@
 # Circulant Hadamard matrices and group rings
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A real *Hadamard matrix* of order \(n\) is an \(n\times n\) matrix \(H\) with entries \(\pm1\) and \(HH^{\mathsf T}=nI\): its rows are pairwise orthogonal. It is *circulant* if each row is the cyclic shift of the one above, \(H_{ij}=h_{j-i\bmod n}\) for signs \(h_0,\dots,h_{n-1}\). The matrices \((1)\) and the circulant matrix with first row \((1,1,1,-1)\) are examples. The *circulant Hadamard conjecture*, usually attributed to Ryser (1963), says that there are no others: a circulant Hadamard matrix has order \(1\) or \(4\). Turyn proved in 1965 that any other order must be \(4u^2\) with \(u\) odd and not a prime power [Turyn], and many later restrictions followed; before 2026, the orders \(4<n\le4\cdot10^{30}\) had been excluded except for \(4\,489\) candidates. OpenAI proved the conjecture in September 2026 [OpenAI-H]:
 

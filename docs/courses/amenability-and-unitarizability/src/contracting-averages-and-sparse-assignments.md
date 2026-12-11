@@ -1,6 +1,6 @@
 # Contracting averages and sparse assignments
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson extracts from the nonamenability of a countable group \(G\) a combinatorial structure on which the construction of the course rests [OpenAI-U, Section 3]. Fix a finite set \(S\subseteq G\) whose right translation average has norm \(\rho<1\) on \(\ell^2(G)\) (Lemma 1.2), list the \(n=d^\ell\) products of \(\ell\) elements of \(S\), \(d=|S|\), and draw an edge from each \(x\in G\) to each \(xs_i\). Every vertex is then the start of \(n\) edges and the end of \(n\) edges. Proposition 3.2 assigns each edge to one of its two endpoints so that every vertex receives at most \(r=\lceil n\rho^\ell\rceil\) edges, a vanishing fraction of the \(n\) edges at it. The proof checks Hall's condition through the operator norm of the average and passes from finite to countable families by a compactness argument.
 

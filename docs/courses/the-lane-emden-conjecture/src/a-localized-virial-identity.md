@@ -1,6 +1,6 @@
 # A localized virial identity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Pohozaev and Rellich identities, obtained by testing an equation against \(x\cdot\nabla u\), have long been the main tool for Liouville theorems of Lane–Emden type; Mitidieri found a version for systems and Phan a weighted one [Phan]. This lesson proves a localized form written in terms of the Newton potentials, which keeps the weights exactly [OpenAI-LE, Section 3]. It expresses the localized energy through a *pressure* term (Lemma 2.1), and shows that, up to errors that are small compared with the energy, the pressure is carried by pairs of nearby points and depends on directions only through the radial direction (Lemma 3.1).
 

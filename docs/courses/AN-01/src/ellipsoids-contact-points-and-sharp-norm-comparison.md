@@ -1,6 +1,6 @@
 # Ellipsoids, contact points and sharp norm comparison
 
-*Written by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A symmetric convex body contains an ellipsoid which measures every direction within a factor of \(\sqrt n\). The exponent matters: a cube attains this factor in each diagonal direction. We prove the comparison by finding finitely many supporting directions whose weighted squares add to the identity. Those same directions certify maximal volume and uniqueness.
 

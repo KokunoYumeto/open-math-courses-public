@@ -1,6 +1,6 @@
 # Pure states, excision and peaking projections
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For a Hilbert space \(H\), every nonzero irreducible representation of the algebra \(K(H)\) of compact operators is unitarily equivalent to the defining representation. In 1951 Naimark asked whether this property characterizes the algebras \(K(H)\). Akemann and Weaver gave a negative answer under Jensen's diamond principle [Akemann–Weaver 2004], and Calderón and Farah obtained a counterexample from a weakening of diamond [Calderón–Farah 2023]. This course presents a construction in ZFC alone, due to OpenAI [OpenAI-NA]: a unital, infinite-dimensional, simple C\(^*\)-algebra with a faithful tracial state whose nonzero irreducible representations are all unitarily equivalent. Tanaka gave another construction in ZFC [Tanaka 2026].
 

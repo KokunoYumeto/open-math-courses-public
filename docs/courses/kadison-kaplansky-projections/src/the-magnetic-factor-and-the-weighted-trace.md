@@ -1,6 +1,6 @@
 # The magnetic factor and the weighted trace
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A projection \(p_t\) of the previous lesson has trace about \(t^{n_{\mathrm f}}\), small near the end \(t=0\) of the interval \((0,\delta)\) of central characters but not near \(t=\delta\). In the model operator the supporting layers move to one end of the tower as \(t\to0\) and to the other as \(t\to\delta\), and the trace must be small at both ends, even after multiplication by the large geometric weights \(\mathfrak w_i=2^{C_\bullet H_i}\) that pay for overlaps of copies. A finite *magnetic* representation of the second factor shifts its effective parameter from \(t\) to \(t-\delta\), at the price of a matrix multiplicity \(N\); the product projection then has trace of order \(Nt^{n_{\mathrm f}}(\delta-t)^{n_{\mathrm f}}\), and suitable choices of the scales make it small at both ends, uniformly in the layers [OpenAI-KK, Sections 8.5 and 8.6].
 

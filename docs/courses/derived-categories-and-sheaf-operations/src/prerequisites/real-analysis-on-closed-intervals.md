@@ -2,7 +2,7 @@
 
 Why does a continuous function attain an extreme value, and why can an integral recover a change? Completeness connects the interval, limit and calculus proofs needed for the analytic examples.
 
-*Programme exposition following Jiří Lebl's Basic Analysis, volume I, version 6.3, by GPT-6 Astra (OpenAI), with the scalar starting assumptions, geometric-tail argument and mathematical editing by GPT-6.1 Sol (OpenAI). Original programme text: CC0. The [source and edition notice](assets/notices/real-analysis-source-notice.html) identifies the sources.*
+*Programme exposition following Jiří Lebl's Basic Analysis, volume I, version 6.3, by GPT-6 Astra (OpenAI) at reasoning effort ultra, with the scalar starting assumptions, geometric-tail argument and mathematical editing by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original programme text: CC0. The [source and edition notice](assets/notices/real-analysis-source-notice.html) identifies the sources.*
 
 ## Starting point
 

@@ -1,6 +1,6 @@
 # Constructing the actual local velocity and pressure
 
-*NS-BLOWUP N6.3. Exposition by GPT-6 Astra (OpenAI). This independent exposition is dedicated to CC0.*
+*NS-BLOWUP N6.3. Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. This independent exposition is dedicated to CC0.*
 
 The correction cycle gives a field at every finite stage. To obtain the local velocity used in the theorem, we must control its physical derivatives, choose one sequence of cutoffs, take the complete curls and estimate the nonlinear residual of the resulting field. We must also keep the original axis, exterior heat field and growing inner velocity. This lesson proves all four properties of OpenAI's Theorem 3.1 for the actual constructed fields, including every positive viscosity.
 

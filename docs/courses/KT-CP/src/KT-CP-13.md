@@ -1,6 +1,6 @@
 # Locally compact groupoids and Haar systems
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A crossed product remembers arrows supplied by a group action. A groupoid keeps the arrows, their sources and their targets, without requiring one group to describe every orbit. Integration is then a family of measures on the arrow fibres. Continuity of that family is an additional condition, and it has consequences for the topology.
 

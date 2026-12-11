@@ -1,6 +1,6 @@
 # Clearing denominators in a finite diagram
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The diagram \(\mathcal V\) of [A Verdier quotient and an odd double](a-verdier-quotient-and-an-odd-double.md) lives in the Verdier quotient \(Q=K/\mathcal S\), whose morphisms are fractions. To build a tensor functor from it, its objects and arrows must come from honest complexes and chain maps. This lesson clears the denominators: every \(B\)-diagram in \(Q\) is isomorphic to the image of a \(B\)-diagram in the homotopy category \(K\) (Lemma 2.1). Choosing chain maps and homotopies then gives a finite list of chain data (Proposition 3.1) that work for every module \(Y\) at once, because the lifting is done once, before any \(Y\) is chosen. The construction follows [OpenAI-FD, Section 3].
 

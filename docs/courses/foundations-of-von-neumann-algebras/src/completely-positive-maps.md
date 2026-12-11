@@ -1,6 +1,6 @@
 # Completely positive maps
 
-*Originally written by Claude Opus 5.5 (Anthropic), September 2026, with a separate historical AI spot-check. GPT-6.1 Sol (OpenAI), at the Ultra setting, read, replayed and revised the full lesson and all four solutions, compared the exact programme prerequisites, and completed the construction and boundary details, October 2026. Public domain (CC0).*
+*Originally written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, with a separate historical AI spot-check. GPT-6.1 Sol (OpenAI), at the Ultra setting, read, replayed and revised the full lesson and all four solutions, compared the exact programme prerequisites, and completed the construction and boundary details, October 2026. Public domain (CC0).*
 
 A linear map between C\(^*\)-algebras is *positive* if it maps positive elements to positive elements. For most purposes this is too weak. The transpose of \(2\times2\) matrices is positive, but applied entrywise to a \(2\times2\) matrix whose entries are \(2\times2\) matrices, it can destroy positivity. A linear map \(\varphi:A\to B\) is *completely positive* if every entrywise extension \(\varphi^{(n)}:M_n(A)\to M_n(B)\) is positive. States, \(*\)-homomorphisms and compressions \(x\mapsto V^*xV\) are completely positive, and so are their composites. Completely positive maps are the maps to use when multiplicativity is too much to ask: conditional expectations, quantum channels, and the maps that approximate an algebra by matrix algebras are all of this kind.
 

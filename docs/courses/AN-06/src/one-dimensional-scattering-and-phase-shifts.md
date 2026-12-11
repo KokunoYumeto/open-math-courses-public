@@ -1,6 +1,6 @@
 # One-dimensional scattering and phase shifts
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Which of the two momenta is incoming on each end of the line?** For \(p(\xi)=\xi^2\), the group velocity is \(2\xi\). A positive momentum is incoming on the left and outgoing on the right. This fixes the channel order before any transfer matrix is multiplied. The barrier also has a zero interior wave number at its top, where the apparent trigonometric quotient must be taken by its actual limit.
 

@@ -1,6 +1,6 @@
 # Patching extended modules
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A module \(M\) over a polynomial ring \(A[T]\) is **extended** from \(A\) if \(M\cong N\otimes_AA[T]\) for some \(A\)-module \(N\). This lesson proves Quillen's local–global principle: a finitely presented \(A[T]\)-module which is extended after localizing at every maximal ideal of \(A\) is extended. The global isomorphism is assembled from local ones. Two local isomorphisms on comaximal localizations differ by an automorphism of \(N[T]\) congruent to the identity modulo \(T\), and such an automorphism splits into a factor defined over each localization after the variable \(T\) is rescaled. The argument is organized as Quillen induction, a principle that later lessons of this course apply to projective modules and to algebras.
 

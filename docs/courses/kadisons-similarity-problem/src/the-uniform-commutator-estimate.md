@@ -1,6 +1,6 @@
 # The uniform commutator estimate
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The previous lesson bounded matrix commutators for a II\(_1\) factor acting on finitely many copies of its standard space. This lesson removes every restriction on the von Neumann algebra and its representation [OpenAI-288, Section 7]. The result is the uniform commutator estimate: there is one numerical constant \(C\) such that, for every von Neumann algebra \(P\subseteq B(K)\), every \(Y\in B(K)\) and every matrix \(X\in M_h(P)\),
 \[

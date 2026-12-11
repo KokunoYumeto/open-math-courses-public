@@ -23,4 +23,4 @@ Figures use their declared paths and alternative text. CSS, MathJax, software li
 
 ## Software provenance
 
-The renderer originates in the Open Research Courses R5C renderer, dated 21 September 2026 and written in Codex. The package contains its rendering utilities and the course adapter. Licence terms are given in `../LICENCE.txt` and the accompanying notices.
+The renderer originates in the Open Research Courses R5C renderer, dated 21 September 2026 and written in Codex at reasoning effort ultra. The package contains its rendering utilities and the course adapter. Licence terms are given in `../LICENCE.txt` and the accompanying notices.

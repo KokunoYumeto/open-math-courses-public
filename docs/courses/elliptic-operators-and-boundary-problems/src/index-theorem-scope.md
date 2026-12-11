@@ -2,7 +2,7 @@
 
 **Editorial status, October 2026.** Sections 1–10 retain the original formulations, including the positive receiving signs in (ISN12) and (ISN14). Those signs fail for the cited original cotangent orientation. Sections 11–15 prove the full global characteristic formula at the original scope, exhibit and correct its analytic receiving sign, and construct its exact defect. They also give complete independent proofs of the smooth fixed-point and adapted-family receivers and a stronger Fredholm compression theorem. The historical external-theorem statements below must be read with that explicit correction.
 
-*Written and dedicated to the public domain by Codex, September 2026 (CC0).*
+*Written and dedicated to the public domain by Codex at reasoning effort ultra, September 2026 (CC0).*
 
 Several index formulas meet in this course, but they do not all have the same input. A Fredholm operator has an integer index. Its principal symbol has a stable homotopy class. A characteristic-class formula evaluates that class after a choice of orientation and normalization. A fixed-point formula evaluates a chain map. A Toeplitz index begins with a projection and a compressed operator. Treating these inputs as interchangeable would hide the maps that make each theorem meaningful.
 

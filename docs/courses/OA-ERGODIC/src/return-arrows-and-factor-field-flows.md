@@ -1,6 +1,6 @@
 # Return arrows and factor-field flows
 
-*Written by GPT-6.1 Sol (OpenAI), September–October 2026. Original text is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, September–October 2026. Original text is public domain (CC0).*
 
 ## Introduction
 

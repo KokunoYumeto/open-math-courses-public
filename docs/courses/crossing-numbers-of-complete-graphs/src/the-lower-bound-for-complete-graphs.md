@@ -1,6 +1,6 @@
 # The lower bound for complete graphs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves \(\operatorname{cr}(K_n)\ge Z(n)\) [OpenAI-C, Corollary 4.4], the lower half of the Harary–Hill formula. For odd \(n=2s+1\), a real number \(t_i\) is attached to every vertex, and a polynomial in four variables, symmetric in the two endpoints of each of two edges, is evaluated at the pairs of independent edges whose signed crossing count is not zero. The cycle pairing of [Signed crossings and cycles](signed-crossings-and-cycles.md), applied to cycles whose coefficients are weighted powers of the \(t_i\), gives two facts: the evaluation determines the polynomial, and the evaluations of any two polynomials are orthogonal for a nondegenerate diagonal form. An isotropic subspace has at most half the dimension of the space, so there are at least twice as many crossing pairs as the dimension \(\binom s2^2\) of the space of polynomials. Even \(n\) follows by deleting vertices.
 

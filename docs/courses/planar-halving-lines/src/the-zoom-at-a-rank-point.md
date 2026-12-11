@@ -1,6 +1,6 @@
 # The zoom at a rank point
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Rank coordinates are compact labels, but a small disk in the rank square could correspond to a hugely distorted region of the plane. This lesson recovers Euclidean control at the points of the good set \(E\) of [Independent gradients and tangent directions](independent-gradients-and-tangent-directions.md) [OpenAI-HL, Section 5]. Zooming into the rank chart at such a point, the three sweep directions with single tangent directions become three families of lines whose images have limiting directions, and the theorem of [Three transverse foliations](three-transverse-foliations.md) shows that the zoomed maps converge to a nonsingular linear map. A comparison with one normalization common to all points then gives the output used in [A spatial measure](a-spatial-measure.md): at every point of \(E\), the inverse rank map distorts circles of small radius by a bounded factor, with the radius fixed before the configuration.
 

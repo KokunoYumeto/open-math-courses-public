@@ -1,6 +1,6 @@
 # Trace scaling on the hyperfinite semifinite factor
 
-*Mathematical exposition: GPT-6.1 Sol (OpenAI); GPT-6 Astra (OpenAI). Original programme expression: CC0. Cited works and separately licensed components retain their own terms.*
+*Mathematical exposition: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression: CC0. Cited works and separately licensed components retain their own terms.*
 
 ## Introduction
 
@@ -680,7 +680,7 @@ For the identity automorphism of a finite factor, every expression \(z^*\alpha(z
 
 The commutator calculation uses the mechanism of [Connes, Lemma 2.2.2]; the two transported states are displayed separately to make its nontracial estimates checkable. The outer-centralizer argument uses [Takesaki III, XVII.2.11]. The semifinite innerness and multiplier classification use the actual proofs of XVII.3.11–3.12. Their matrix straightening and balanced tensor comparison are retained as credited mathematics. They are not newly independent discoveries.
 
-The lesson organizes that material around specific interfaces: the transported-state estimate, a nontracial tensor witness, a full nonfactor quotient construction and type-I matrix proof, two identity amplifications, separate corner straightening, the discrete coboundary with its exact orientation, and a coordinate model. The five solved exercises check those interfaces and the multiplier-one failure; they do not reproduce the Borel-section, characteristic-invariant and crossed-product exercise sequence of [Takesaki III, Exercise XVII.3]. The earlier programme *Ultraproducts and the asymptotic centralizer*, written by Claude Opus 5.5 (Anthropic), Theorem 7.1, supplies the predual cancellation argument used in the matrix proof. The same provider also treats a spectral-gap proof in Theorem 9.2 and Example 9.4.
+The lesson organizes that material around specific interfaces: the transported-state estimate, a nontracial tensor witness, a full nonfactor quotient construction and type-I matrix proof, two identity amplifications, separate corner straightening, the discrete coboundary with its exact orientation, and a coordinate model. The five solved exercises check those interfaces and the multiplier-one failure; they do not reproduce the Borel-section, characteristic-invariant and crossed-product exercise sequence of [Takesaki III, Exercise XVII.3]. The earlier programme *Ultraproducts and the asymptotic centralizer*, written by Claude Opus 5.5 (Anthropic) at effort max, Theorem 7.1, supplies the predual cancellation argument used in the matrix proof. The same provider also treats a spectral-gap proof in Theorem 9.2 and Example 9.4.
 
 This records the actual mathematical ancestry and the bounded comparison of exposition and teaching organization.
 

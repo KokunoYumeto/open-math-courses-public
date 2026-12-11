@@ -2,7 +2,7 @@
 
 These symbolic and discrete models verify conventions; they do not replace
 the full distributional proofs in the accompanying component.
-CC0, AN-04 course-writing task and OpenAI Codex, 5 October 2026.
+CC0, AN-04 course-writing task and OpenAI Codex at reasoning effort ultra, 5 October 2026.
 """
 from pathlib import Path
 import hashlib,json,math

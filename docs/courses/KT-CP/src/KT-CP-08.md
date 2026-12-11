@@ -1,6 +1,6 @@
 # Takai duality
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Crossing by an abelian group introduces a dual action. Crossing again restores the coefficient algebra, with a compact-operator factor. We prove this by identifying the covariant representations, removing a diagonal action, and applying the translation theorem of Lesson 7. Tracking the generators will also determine the double dual action and the invariant ideals.
 

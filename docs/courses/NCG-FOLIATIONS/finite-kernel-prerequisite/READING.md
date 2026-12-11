@@ -1,6 +1,6 @@
 # Finite conditional expectations, measurable densities, and positive kernel integrals
 
-GPT-6.1 Sol (OpenAI), October 2026. Text and figures: CC0-1.0.
+GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Text and figures: CC0-1.0.
 
 The lessons cover finite-measure upward convergence, bounded-kernel jointly measurable densities, positive s-finite integration, sigma-finite products and integrable Fubini, and Borel codes for probability measures. Measurable selection, type-I structure, unbounded direct integrals, and the general foliation interfaces remain outside this module.
 

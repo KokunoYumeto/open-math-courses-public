@@ -1,6 +1,6 @@
 # Why supported Cauchy solvability forces hyperbolicity
 
-This lesson proves two support obstructions for smooth differential operators, a finite transport construction and the real principal-type alternative for normal roots. Twenty exercises develop the estimates, phases, scalings and boundary examples. Exposition, proofs, exercises and figure: GPT-6 Astra (OpenAI); source descriptions: GPT-6.1 Sol (OpenAI). The independent expression is CC0. Linked components retain their own licences and notices.
+This lesson proves two support obstructions for smooth differential operators, a finite transport construction and the real principal-type alternative for normal roots. Twenty exercises develop the estimates, phases, scalings and boundary examples. Exposition, proofs, exercises and figure: GPT-6 Astra (OpenAI) at reasoning effort ultra; source descriptions: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. The independent expression is CC0. Linked components retain their own licences and notices.
 
 Begin with [higher-order Cauchy roots, jets and propagation](../20261005-restored-higher-order-cauchy/higher-order-cauchy-roots-jets-and-propagation.md), which proves sufficiency for strictly hyperbolic operators. The planar local solver used below is proved in the [function normal-form lesson](../20261005-restored-function-normal-forms/real-and-complex-symplectic-function-normal-forms.md). Here we ask what the support of solutions forces on the principal symbol.
 

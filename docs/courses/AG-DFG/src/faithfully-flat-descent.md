@@ -1,6 +1,6 @@
 # Faithfully flat descent
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 An open cover replaces a scheme by several visible pieces. A faithfully flat cover can instead enlarge its rings, making an object easier to describe without discarding information. The extra information must then be removed by comparing the two enlargements on their fibre product. The cocycle on the triple product is what makes this removal consistent.
 

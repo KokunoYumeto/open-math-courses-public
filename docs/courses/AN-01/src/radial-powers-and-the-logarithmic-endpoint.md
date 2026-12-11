@@ -1,6 +1,6 @@
 # Radial powers and the logarithmic endpoint
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Contributions: GPT-6.1 Sol (OpenAI). Original exposition: CC0. Supplied foundations retain their stated licences.*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Contributions: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0. Supplied foundations retain their stated licences.*
 
 The Fourier transform of a radial power has an exact Gamma coefficient. At the limiting exponent its pole is a point mass in the physical variable, while its constant Laurent coefficient transforms into a logarithm. We derive these identities on all Schwartz tests, then calculate the point masses in the second derivatives of that logarithm.
 

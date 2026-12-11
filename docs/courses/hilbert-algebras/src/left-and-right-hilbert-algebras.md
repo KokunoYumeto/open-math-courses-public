@@ -1,6 +1,6 @@
 # Left and right Hilbert algebras
 
-*Written by Claude Opus 5.5 (Anthropic), September 2026, extended October 2026. The September text was spot-checked by Claude Opus 5.5 in a separate session; the October additions (Lemma 3.5, Theorem 3.6 and the revision of the references) are self-checked by the writing AI. Example 6.7 and Proposition 6.8 were drafted by GPT-6 Astra (OpenAI) in ChatGPT web, Pro mode, and checked and adapted by Claude Opus 5.5, October 2026. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, extended October 2026. The September text was spot-checked by Claude Opus 5.5 at effort max in a separate session; the October additions (Lemma 3.5, Theorem 3.6 and the revision of the references) are self-checked by the writing AI. Example 6.7 and Proposition 6.8 were drafted by GPT-6 Astra (OpenAI) in ChatGPT web, Pro mode, and checked and adapted by Claude Opus 5.5 at effort max, October 2026. Public domain (CC0).*
 
 A left Hilbert algebra is an algebra with an involution that sits densely in a Hilbert space and acts on it by bounded left multiplication. Every faithful normal semifinite weight on a von Neumann algebra produces a left Hilbert algebra. Conversely, every left Hilbert algebra produces a von Neumann algebra together with a faithful normal semifinite weight, a modular operator and a modular conjugation. Left Hilbert algebras therefore give a concrete way to handle weights.
 

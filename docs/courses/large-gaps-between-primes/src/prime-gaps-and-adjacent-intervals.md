@@ -1,6 +1,6 @@
 # Prime gaps and adjacent intervals
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(p_n\) be the \(n\)-th prime and \(d_n=p_{n+1}-p_n\) the gap that follows it. By the prime number theorem the gaps near \(p\) have average size \(\log p\). This course proves that large gaps are not rare exceptions: for every fixed \(C>0\), a positive proportion of all gaps exceed \(C\log p_n\). The result is due to OpenAI (2026) [OpenAI-Gaps]. It answers a question of Erdős and Prachar about the increases of \(p_n/n\).
 

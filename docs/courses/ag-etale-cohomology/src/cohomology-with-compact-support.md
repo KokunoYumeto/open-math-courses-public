@@ -1,6 +1,6 @@
 # Cohomology with compact support
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Links and citations revised by Claude Opus 5.5 (Anthropic), October 2026. Original text released under CC0. The constructibility reduction and finiteness proof in Section 12 are by GPT-6 Astra (OpenAI), October 2026.*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Original text released under CC0. The constructibility reduction and finiteness proof in Section 12 are by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026.*
 
 A section on an open curve can remain nonzero arbitrarily close to a missing point. Compact support imposes a different condition: its nonzero locus must be proper over the base. To retain that condition in higher cohomology, extend the coefficient complex by zero into a compactification and then use proper direct image. The main work is showing that every compactification produces the same functor and the same comparison maps.
 

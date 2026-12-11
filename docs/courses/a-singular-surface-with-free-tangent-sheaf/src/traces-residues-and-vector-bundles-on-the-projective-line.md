@@ -1,6 +1,6 @@
 # Traces, residues and vector bundles on the projective line
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The next lesson studies the curve \(C\) of genus 21 through its degree-four map \(f:C\to\mathbb P^1\): it pushes a line bundle forward to a vector bundle of rank four on \(\mathbb P^1\), equips it with a pairing defined by a trace, and reads off a two-dimensional quadratic space from the splitting of that bundle into line bundles. This lesson proves the four general tools used there, for a finite map \(f:C\to\mathbb P^1\) from a curve of any genus: the trace and its local form at ramification points (Section 1), the residue theorem (Section 2), the description of realizable principal parts by residues (Section 3), and Grothendieck's theorem that every vector bundle on \(\mathbb P^1\) is a direct sum of line bundles (Section 4). Section 5 combines them into a perfect trace pairing.
 

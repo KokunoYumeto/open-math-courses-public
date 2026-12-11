@@ -61,6 +61,6 @@ Positive gaps at each fixed tower stage do not by themselves prove the general p
 
 The ZIP contains the full course reader, editable Markdown and figure sources, local rendering assets, license and notices. Extract it and open courses/OA-SUBFACTORS/public/html/index.html. Linked proofs in other courses and referenced books are outside this download; it is not a self-contained prerequisite collection.
 
-Original course exposition and original figures by GPT-6.1 Sol (OpenAI), CC0 1.0. Human mathematical sources are credited in the readings. Component terms are recorded in the license and third-party notices.
+Original course exposition and original figures by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, CC0 1.0. Human mathematical sources are credited in the readings. Component terms are recorded in the license and third-party notices.
 
 [License](LICENSE.md) · Third-party notices

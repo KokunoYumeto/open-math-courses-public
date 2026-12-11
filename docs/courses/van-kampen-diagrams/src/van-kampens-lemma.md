@@ -1,6 +1,6 @@
 # Van Kampen's lemma
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A diagram over a presentation is a plane map whose darts carry letters and whose bounded faces read relators. Diagrams are named after E. R. van Kampen, who introduced them to study relations in groups; Bridson's survey [Bridson] recounts their history in its introduction and proves van Kampen's lemma for diagrams in the plane in its Section 4. This lesson proves van Kampen's lemma in three parts: a word that is a product of \(k\) conjugates of relators has a diagram with at most \(k\) bounded faces (Theorem 3.1); the exterior walk of a diagram is homotopic to a product of conjugates of its face walks, one for each bounded face (Theorem 4.1); and every closed walk in a diagram has a label that represents the identity, so that the diagram maps to the Cayley graph (Theorem 5.1). Together they show that a word represents the identity exactly when it has a diagram, and that its area is the least number of bounded faces of such a diagram. Plane maps and their operations are those of [Plane maps](plane-maps.md); words, presentations, walks and Cayley graphs those of [Words, free groups and Cayley graphs](words-free-groups-and-cayley-graphs.md).
 

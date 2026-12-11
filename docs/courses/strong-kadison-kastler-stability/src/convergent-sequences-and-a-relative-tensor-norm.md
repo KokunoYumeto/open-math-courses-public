@@ -1,6 +1,6 @@
 # Convergent sequences and a relative tensor norm
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Theorem 2.3 of [Close operator algebras](close-operator-algebras.md) shows that the main theorem of this course has no analogue for separable C\*-algebras. Two unital norm-separable C\*-algebras on a separable Hilbert space can be arbitrarily close, share their identity and their von Neumann closure, and still not be conjugate by any unitary, near the identity or not. This lesson and [A free-group deformation and close separable algebras](a-free-group-deformation-and-close-separable-algebras.md) prove the theorem [OpenAI-289b].
 

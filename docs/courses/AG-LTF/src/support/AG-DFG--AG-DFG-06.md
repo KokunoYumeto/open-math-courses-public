@@ -1,6 +1,6 @@
 # Fundamental groups of proper schemes and the homotopy exact sequence
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 Finite étale covers ignore nilpotent structure and purely inseparable identifications. Properness gives a second rigidity: a cover of a special fibre over a henselian local base extends uniquely, and extending an algebraically closed ground field adds no covers of a proper scheme. We import finite-cover invariance under thickenings, prove its extension to universal homeomorphisms and the properness statements at their full stated generality, then use the finite étale part of Stein factorization to prove the homotopy exact sequence.
 

@@ -811,7 +811,7 @@ The finite-dimensional Cayley identities, their noncommutative leading-matrix fa
 
 This is an independent teaching derivation. Its historical statement route is recorded separately from the proof, and exact correspondence to an original-author source remains open.
 
-Written and dedicated to the public domain by Codex under CC0 1.0.
+Written and dedicated to the public domain by Codex at reasoning effort ultra under CC0 1.0.
 
 ## 15. Editorial receiving proofs for the global reduction
 

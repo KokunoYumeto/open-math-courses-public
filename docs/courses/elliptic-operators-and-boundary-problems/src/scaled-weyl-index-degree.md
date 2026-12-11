@@ -1,6 +1,6 @@
 # Scaled Weyl parametrices and the surviving differential degree
 
-*Written and dedicated to the public domain by Codex, September 2026 (CC0).*
+*Written and dedicated to the public domain by Codex at reasoning effort ultra, September 2026 (CC0).*
 
 The index can be read from two ordered errors of a cutoff inverse. Scaling the original matrix symbol makes the analytic remainders small enough to expose a finite differential coefficient, but the cutoff part of each error must stay visible. We establish Fredholmness at every positive scale, retain both matrix orders, prove a uniform trace bound only for genuine high-order remainders, and then show exactly why the lower differential degrees cancel in the difference of traces. The surviving coefficient is still a finite Weyl expression; its exterior and boundary evaluation is a further calculation.
 

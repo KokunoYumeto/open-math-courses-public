@@ -1,6 +1,6 @@
 # Bézout's inequality for isolated zeros
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(g_1,\dots,g_n\) be polynomials in \(n\) variables of degrees at most \(d_1,\dots,d_n\). Their common zero set may have positive-dimensional components, but each isolated zero \(P\) carries a finite multiplicity \(\mu_P\), the dimension of the local algebra \(\mathcal O_P/(g_1,\dots,g_n)\). Bézout's inequality says that the multiplicities of all isolated zeros add up to at most \(d_1\cdots d_n\). This lesson proves it by deforming the system into one with exactly \(d_1\cdots d_n\) solutions: the local algebra at an isolated zero becomes, after completion, a free module of rank \(\mu_P\) over the power series ring in the deformation parameter, and these free modules embed into the generic fibre of the deformation. A weighted version, for polynomials of bounded weighted degree, follows by a substitution. The weighted version is an input to the zero estimates in the course on the irrationality exponent of \(\pi\).
 

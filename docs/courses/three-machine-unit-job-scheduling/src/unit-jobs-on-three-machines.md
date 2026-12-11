@@ -1,6 +1,6 @@
 # Unit jobs on three machines
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A finite set of jobs has to be run on three identical machines. Every job takes one unit of time, and some pairs of jobs are related by precedence: the first job must be finished before the second one starts. How soon can all jobs be finished? This course proves OpenAI's theorem (2026) that a deterministic algorithm finds a shortest schedule in polynomial time. The complexity of this problem had been open since the 1970s. This lesson states the problem precisely, replaces it by an equivalent problem about *full schedules*, proves two elementary facts used throughout, and outlines the proof.
 

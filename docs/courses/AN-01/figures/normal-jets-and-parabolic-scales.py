@@ -1,6 +1,6 @@
 """Normal jets, directional uniqueness and exact parabolic scaling.
 
-Original figure by GPT-6 Astra (OpenAI), October 2026. CC0.
+Original figure by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.
 Reproduce with Python, NumPy and Matplotlib; outputs are written beside this file.
 The distribution markers are support/degree labels, not values of a function.
 """

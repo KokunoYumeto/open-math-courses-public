@@ -1,6 +1,6 @@
 # Haagerup's criterion for a trivial bicentralizer
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(\varphi\) be a faithful normal state on a type III factor \(M\), and \(a\) an element of its bicentralizer. Every bounded sequence that asymptotically commutes with \(\varphi\) asymptotically commutes with \(a\). To show that \(a\) is a scalar, it therefore suffices to produce, for the vector \(\eta=(a-\varphi(a))\xi_\varphi\), projections \(p\) that commute with \(\varphi\) as closely as we like and yet fail to commute with \(\eta\) by a fixed proportion of \(\|\eta\|\). Haagerup found a way to produce such projections from a weaker, local supply of elements, and used it to prove that the bicentralizer of an injective factor of type III₁ is trivial [Haagerup]. Ando, Haagerup, Houdayer and Marrakchi isolated the local condition as a criterion in its own right [AHHM, Theorem 7.2]. This lesson proves that criterion, Theorem 5.2 below. It is the analytic input of the triviality theorem proved in the last lesson of this course.
 

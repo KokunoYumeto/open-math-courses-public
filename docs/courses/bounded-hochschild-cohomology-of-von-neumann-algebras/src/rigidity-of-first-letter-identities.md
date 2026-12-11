@@ -1,6 +1,6 @@
 # Rigidity of first-letter identities
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves a rigidity theorem about a bounded linear map \(R\) on a finite von Neumann algebra. Suppose that on all words in a free family of Haar unitaries with pairwise distinct indices, \(R\) acts as left multiplication by \(a\) when the first letter is a generator and by \(b\) when it is the inverse of one. Then \(a=b\). The theorem is the decisive step in the Liouville theorem of a later lesson, which in turn produces the bounded primitives for Hochschild cocycles. Its proof is self-contained apart from basic facts about tracial von Neumann algebras: a norm estimate of Haagerup for free groups (Section 1), an expansion of block products with repeated indices discarded (Section 2), the computation of a polar unitary through Catalan numbers (Section 3), and a spectral argument with bounded sine sums (Section 4).
 

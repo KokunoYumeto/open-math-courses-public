@@ -1,6 +1,6 @@
 # Order-invariant arrays and the common index
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the alignment theorem of [OpenAI-I]: for families of lists that respect separation, a random set \(B\) of \(s\) layers with a suitable law is aligned with high probability. The previous lesson showed that otherwise there would be random patterns whose laws depend only on the order of the layers and for which a set is bad with positive probability. Here such laws are used to build one random pattern on all rational numbers. In this pattern every label has a *cut*, the supremum of the minima of its occurrence sets. Because the law does not change under increasing maps of the rational numbers, the cut cannot lie strictly between two elements of an occurrence set. So it is a layer that all occurrence sets have in common, and no set is bad.
 

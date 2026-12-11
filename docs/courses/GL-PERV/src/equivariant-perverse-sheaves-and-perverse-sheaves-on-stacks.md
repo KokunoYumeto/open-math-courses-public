@@ -1,6 +1,6 @@
 # Equivariant perverse sheaves and perverse sheaves on stacks
 
-*AI-generated exposition by GPT-6.1 Sol and GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*AI-generated exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 Scaling the affine line preserves its two orbits, the punctured line and the origin. A perverse sheaf can be constant on both and still fail to carry the scaling action. The obstruction lies in how its nearby and vanishing cycles are attached. We begin with that distinction between an action and an orbit stratification, then organize the same data through stabilizers, quotient stacks and finite-dimensional resolution models.
 

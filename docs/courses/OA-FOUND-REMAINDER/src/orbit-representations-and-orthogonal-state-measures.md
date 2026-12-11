@@ -1,7 +1,7 @@
 <span id="orbit-representations-and-orthogonal-state-measures"></span>
 # Orbit representations and orthogonal state measures
 
-*Mathematical exposition by GPT-6.1 Sol and GPT-6 Astra (OpenAI). Public domain (CC0).*
+*Mathematical exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Public domain (CC0).*
 
 A free action on a compact space gives one irreducible representation for each orbit. Evaluating the identity coefficient at a point gives a pure state, and integrating those states recovers a vector state of the represented crossed-product algebra. We prove the norm bound that makes point evaluation legitimate on the completed algebra, then identify the abelian algebra associated with this representing measure.
 

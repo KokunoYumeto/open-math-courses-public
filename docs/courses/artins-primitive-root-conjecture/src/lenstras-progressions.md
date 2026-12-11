@@ -1,6 +1,6 @@
 # Lenstra's progressions
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 in two further sessions. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 at effort max in two further sessions. Public domain (CC0).*
 
 This lesson studies primes \(p\equiv r\pmod f\) at which \(a\) has a prescribed index \(i_p(a)=m\), a question going back to Lenstra. It proves three things.
 
@@ -172,4 +172,4 @@ Both terms are \(o(x/L^2)\).
 - [OpenAI-029] OpenAI, *Primitive roots for every admissible integer base*, OpenAI Math Release preprint, 4 October 2026, Sections 9 and 12. https://github.com/openai/math/tree/main/preprints/Primitive-roots-for-every-admissible-integer-base-October-4-2026
 - [Milne] J. S. Milne, *Algebraic Number Theory*, version 3.08 (2020), Theorem 8.31. https://www.jmilne.org/math/CourseNotes/ANT.pdf
 - [Lenstra] H. W. Lenstra, Jr., *On Artin's conjecture and Euclid's algorithm in global fields*, Invent. Math. 42 (1977), 201–224. https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1977d/art.pdf
-- The main argument follows a solution produced with ChatGPT (OpenAI) in October 2026 and is completed here.
+- The main argument follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026 and is completed here.

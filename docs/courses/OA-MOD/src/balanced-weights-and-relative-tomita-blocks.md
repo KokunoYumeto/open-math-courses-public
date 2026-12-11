@@ -188,7 +188,7 @@ Directly following the three arrows from \(H_{22}\) gives \(J_BJ_\psi\), so the 
 
 ![Four GNS corners. Each column has the GNS space of its own weight. The modular conjugation exchanges the mixed corners; the commutant flip exchanges columns by W and its inverse.](assets/balanced-gns-corners.png)
 
-Original illustration: OpenAI Codex (AI). The upper panel gives the exact corner types in (BT.4–5) and the mixed antiunitaries in (BT.13). The lower panel follows (BT.19–22). The three-step route is a composition read left to right. Reproducible source: render-balanced-gns-corners.py.
+Original illustration: OpenAI Codex (AI) at reasoning effort ultra. The upper panel gives the exact corner types in (BT.4–5) and the mixed antiunitaries in (BT.13). The lower panel follows (BT.19–22). The three-step route is a composition read left to right. Reproducible source: render-balanced-gns-corners.py.
 
 **The support qualification.** If \(\psi\) is merely normal semifinite, it can be nonfaithful. Then (BT.1) need not be faithful and the preceding full antiunitary block argument does not apply unchanged. Let \(e=s(\psi)\). The proof in GC-01–02 constructs an isometry from \(H_\psi\) onto \(J_\varphi\pi_\varphi(e)J_\varphi H_\varphi\) intertwining \(M\), using the supported faithful corner and its exact Gram identity. That gives the general supported conclusion. Its range need not be all of \(H_\varphi\). A general normal weight is not asserted to become semifinite simply by restricting to its support.
 

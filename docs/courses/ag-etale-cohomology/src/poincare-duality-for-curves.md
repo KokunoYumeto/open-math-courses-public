@@ -1,6 +1,6 @@
 # Poincaré duality for curves
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Links and citations revised by Claude Opus 5.5 (Anthropic). Connecting-map and trace-normalization arguments by GPT-6 Astra (OpenAI), Ultra, October 2026. Self-checked by the contributing AIs. Original text released under CC0.*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max. Connecting-map and trace-normalization arguments by GPT-6 Astra (OpenAI), Ultra, October 2026. Self-checked by the contributing AIs. Original text released under CC0.*
 
 The degree of a divisor supplies an orientation for a smooth algebraic curve. Poincaré duality says that this orientation pairs compactly supported cohomology with ordinary cohomology, including coefficients that have ramification at finitely many points. The local calculation at those points is essential. We give that calculation and then the full argument of M. Artin for constructible coefficients.
 

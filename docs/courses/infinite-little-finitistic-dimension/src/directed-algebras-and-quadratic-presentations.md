@@ -1,6 +1,6 @@
 # Directed algebras and quadratic presentations
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A finitely presented algebra \(R\) is usually infinite-dimensional, while the counterexample needs a finite-dimensional algebra. This lesson encodes a presentation of \(R\) in a finite-dimensional algebra \(B\) with three vertices: an \(R\)-module \(Y\) becomes the \(B\)-module \(M(Y)\) with \(Y\) at each vertex, and the arrows record the action of the generators (Section 3). The encoding is the homogenization principle that Neeman, Ranicki and Schofield use for universal localization [NRS, Section 1]; we only need its elementary part. The algebra \(B\) has global dimension at most two (Proposition 2.2), which later splits a complex with cohomology in two degrees three apart. The construction follows [OpenAI-FD, Section 3].
 

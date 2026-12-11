@@ -1,6 +1,6 @@
 # Polish spaces and the Effros Borel structure
 
-*Mathematical exposition by Claude Opus 5.5 (Anthropic), self-checked by the writing AI. CC0 1.0. Independent review of this edition is not asserted.*
+*Mathematical exposition by Claude Opus 5.5 (Anthropic) at effort max, self-checked by the writing AI. CC0 1.0. Independent review of this edition is not asserted.*
 
 This chapter develops Polish subspaces, Borel refinements, and the standard Borel structures of closed sets and closed linear subspaces.
 

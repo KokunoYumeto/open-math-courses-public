@@ -1,6 +1,6 @@
 # Idèles, ideals and ray class groups
 
-*Original independently authored material written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; the exact sequence of unit and class groups by Claude Opus 5.5 (Anthropic). Self-checked by the writing AI. Original text: [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
+*Original independently authored material written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026; the exact sequence of unit and class groups by Claude Opus 5.5 (Anthropic) at effort max. Self-checked by the writing AI. Original text: [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
 An idèle specifies a nonzero element at every completion. Its valuations form a fractional ideal; its unit components carry congruence information that the ideal forgets. A ray class group remembers a prescribed finite amount of this information, together with prescribed signs at real embeddings. We will construct these groups as finite discrete quotients of the idèle class group and prove that they detect every open subgroup.
 

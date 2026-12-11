@@ -1,6 +1,6 @@
 # Globular theories and their models
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In *Pursuing Stacks* Grothendieck proposed an algebraic definition of \(\infty\)-groupoids: globular sets equipped with operations — compositions, units, inverses and all higher coherence cells — chosen by freely adjoining fillers to globular pasting diagrams. A *coherator* records these choices. The *homotopy hypothesis* asserts that the resulting \(\infty\)-groupoids describe the homotopy theory of spaces. Henry reduced this hypothesis to a single statement: freely adjoining to a cellular \(\infty\)-groupoid a new cell parallel to a given one, together with a cell joining the two, does not change the homotopy type. This course proves that statement for every coherator, following OpenAI's 2026 proof, derives the canonical semi-model structure, and explains how the comparison with spaces follows.
 

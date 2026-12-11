@@ -59,4 +59,4 @@ A diffeomorphism preserving the distribution sends plaques locally into plaques 
 
 The characteristic geometry is developed in Lars Hörmander, *The Analysis of Linear Partial Differential Operators III*, §21.2, printed pp. 283–286 in the [2007 reprint of the 1994 edition](https://doi.org/10.1007/978-3-540-49938-1). The arguments above use the linked finite-coordinate flow, differential-form and linear-algebra constructions for their stated local hypotheses and domains.
 
-*AI-assisted exposition: GPT-6.1 Sol and GPT-6 Astra (OpenAI). Original programme text, solved exercises and coordinate illustrations: CC0 to the extent rights exist. Cited human works and separately identified components retain their own terms.*
+*AI-created exposition: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme text, solved exercises and coordinate illustrations: CC0 to the extent rights exist. Cited human works and separately identified components retain their own terms.*

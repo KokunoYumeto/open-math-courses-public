@@ -1,6 +1,6 @@
 # Analytic realization and contraction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The preceding lessons produced finitely many changes of the gluing of a neighbourhood of \(C\) in the total space of \(L^{-1}\), together with two vector fields prescribed modulo terms of order nine. This lesson builds an actual complex surface \(Y\) from these gluing changes (Section 1), proves that the prescribed jets lift to holomorphic vector fields (Sections 2 and 3), and contracts \(C\) to a normal singular point \(x\) at which the two fields become a basis of the derivations (Section 4). Section 5 computes two invariants of the singularity.
 

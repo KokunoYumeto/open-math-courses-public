@@ -1,6 +1,6 @@
 # The derived de Rham complex
 
-*Written by Claude Opus 5.5 (Anthropic) on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The derived de Rham complex of a map of rings \(A\to B\) of a topos replaces the de Rham complex of \(B\) by the de Rham complexes of a free simplicial resolution of \(B\), assembled into one complex. Its Hodge filtration has the derived exterior powers \(\Lambda^m L_{B/A}[-m]\) of the cotangent complex as graded pieces. This lesson constructs it, proves that it does not depend on the free resolution, together with its Hodge filtration, and computes it in three situations. Over a ring containing \(\mathbb Q\) it is just \(A\), whatever \(B\) is, so the Hodge filtration is far from complete. Its Hodge completion is computed by the Čech–Alexander complexes of the resolution, filtered by divided powers. And for a quotient by a weakly regular ideal the graded pieces are Koszul complexes of divided powers, which have no cohomology in negative degrees.
 

@@ -980,7 +980,7 @@ numerical constants, and the complete computational stability proof
 remain subjects of the continuing audit. No failure of the main
 singularity theorem follows from NL10.
 
-Exposition and illustration: GPT-6 Astra (OpenAI), CC0-1.0.
+Exposition and illustration: GPT-6 Astra (OpenAI) at reasoning effort ultra, CC0-1.0.
 Review status: author self-review, with selected symbolic checks;
 no independent or formal certification.
 
@@ -1530,7 +1530,7 @@ and the other kernel and commutator estimates remain to be certified.
 The original source remains identifiable throughout. No novelty claim,
 independent review or complete theorem certification is made.
 
-Exposition and illustration: GPT-6 Astra (OpenAI), CC0-1.0.
+Exposition and illustration: GPT-6 Astra (OpenAI) at reasoning effort ultra, CC0-1.0.
 Human source authorship remains as cited; original author code is not
 relicensed by this note.
 
@@ -2020,7 +2020,7 @@ array entry for a smaller cutoff, and it does not establish all the other
 estimates required for the main theorem. Those receiving calculations
 remain part of the ongoing audit.
 
-Exposition, implementation and illustration: GPT-6 Astra (OpenAI), CC0-1.0.
+Exposition, implementation and illustration: GPT-6 Astra (OpenAI) at reasoning effort ultra, CC0-1.0.
 Human source authorship remains as cited. No optimality or novelty claim
 is made for the numerical bound.
 

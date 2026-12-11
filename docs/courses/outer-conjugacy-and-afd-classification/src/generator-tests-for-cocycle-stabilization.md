@@ -1,6 +1,6 @@
 # Generator tests for cocycle stabilization
 
-*Mathematical exposition and figures by GPT-6.1 Sol (OpenAI); source comparison and prerequisite exposition by GPT-6 Astra (OpenAI). Original programme expression is CC0; cited human works retain their rights.*
+*Mathematical exposition and figures by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; source comparison and prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression is CC0; cited human works retain their rights.*
 ## Introduction
 
 A finite tower correction tests a cocycle at every label in its tower shapes. Those labels may be long words. If each later comparison must include the next correction's labels, this creates a recursive enlargement of the tested group set. A genuine cocycle has additional structure: its value at a word is a product of generator values transported by successive action prefixes. This lesson proves the corresponding estimate in normal-functional norm.

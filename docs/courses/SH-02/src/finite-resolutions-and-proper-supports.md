@@ -1,6 +1,6 @@
 # Finite resolutions and proper supports on locally compact spaces
 
-*Written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. CC0 1.0.*
 
 A kernel operator integrates along a fibre, so the bound needed for its construction is a compact-support bound on that fibre. No manifold coordinates are necessary when this bound is already known. We establish the resolution criterion, retain the actual proper-support comparisons, and construct the bounded-below right adjoint at this general scope.
 

@@ -37,7 +37,7 @@ ax.set(xlim=(-.56, .82), ylim=(6.6, .35), yticks=range(1, 7),
 ax.text(-.53, 6.47, "Actual widths also depend on the data.", fontsize=9, color="#4a4a4a")
 for ax in axes:
     ax.spines[["top", "right"]].set_visible(False)
-fig.savefig(out / "normal-jet-scales.png", dpi=160, metadata={"Software": "Matplotlib; GPT-6 Astra (OpenAI)"})
+fig.savefig(out / "normal-jet-scales.png", dpi=160, metadata={"Software": "Matplotlib; GPT-6 Astra (OpenAI) at reasoning effort ultra"})
 svg = out / "normal-jet-scales.svg"
-fig.savefig(svg, metadata={"Date": None, "Creator": "GPT-6 Astra (OpenAI)"})
+fig.savefig(svg, metadata={"Date": None, "Creator": "GPT-6 Astra (OpenAI) at reasoning effort ultra"})
 svg.write_text("\n".join(line.rstrip() for line in svg.read_text(encoding="utf-8").splitlines()) + "\n", encoding="utf-8", newline="\n")

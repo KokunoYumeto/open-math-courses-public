@@ -1,6 +1,6 @@
 # Thin diagrams and hyperbolicity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The strict angle excess at the original vertices of \(K\) makes reduced diagrams uniformly thin. Angular Gauss–Bonnet bounds the number of vertices mapping to original vertices inside a simple geodesic polygon of a reduced diagram; since every triangle of the barycentric subdivision has such a corner, no point of the polygon is far from its boundary, and a level arc turns this into thinness of geodesic triangles (Lemma 1.1). A form of the classical stability lemma compares paths whose subarcs are not much longer than the distance of their endpoints with shortest paths (Lemma 2.1). Expanding the sides of a triangle in a Cayley graph into loops of \(K\) and filling the result by a reduced diagram then shows that \(\pi_1(K)\) is word-hyperbolic (Proposition 3.2). This is part 3 of the triangle complex criterion, Theorem 2.1 of [Triangle complexes and their links](triangle-complexes-and-their-links.md).
 

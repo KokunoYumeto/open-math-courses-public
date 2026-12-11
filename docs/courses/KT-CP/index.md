@@ -26,4 +26,4 @@ The [supporting readings](prerequisites.html) give the precise prerequisite proo
 
 Download the reader and editable sources · [Sources, authorship and component terms](sources.html) · Result and source records
 
-Written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. Original course text: CC0 1.0.
+Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. Original course text: CC0 1.0.

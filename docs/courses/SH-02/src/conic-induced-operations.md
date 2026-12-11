@@ -1,6 +1,6 @@
 # Operations on orbits with their induced topology
 
-*Written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. CC0 1.0.*
 
 A positive-real action has two orbit topologies. The image \(b_x\subset X\) can carry its induced subspace topology, or it can be viewed through the parameter map \(o_x:\mathbb R_{>0}\to X\), \(t\mapsto a(x,t)\). Write \(I(F)\) when every cohomology sheaf of \(F\) restricts to a locally constant sheaf on every induced orbit, and \(P(F)\) when every \(o_x^{-1}\mathcal H^q(F)\) is locally constant. All complexes considered below are globally bounded below; the internal-Hom first argument is also bounded above. The coefficient ring is commutative with finite global dimension, and the spaces and maps used for proper supports are locally compact Hausdorff.
 

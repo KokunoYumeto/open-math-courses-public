@@ -1,6 +1,6 @@
 # The coefficient family and the plan of the zero-free argument
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson defines the sums \(B_m(Z)\) on which the proof of the zero-free strip rests, states the two estimates that the following lessons prove, and proves the final step: a power saving for one inverse Mellin integral excludes zeros of \(L_F(s,\eta)\) from a half-plane. The sums \(B_m(Z)\) are smoothed series over ideals \(\mathfrak A=\mathfrak c\mathfrak n^3\) of cubic Gauss sum coefficients twisted by the sextic symbol \(\chi_{\mathfrak A}(m)\). Lessons 6–10 bound their mean square over a box of rows \(m\). Lessons 11–14 insert them into an additive average, the probe, and evaluate that average by Poisson summation; its main term contains \(1/L^S(s,\eta)\). Comparing the upper bound with the evaluation gives the power saving.
 

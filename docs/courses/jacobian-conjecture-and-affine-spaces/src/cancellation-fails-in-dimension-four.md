@@ -1,6 +1,6 @@
 # Cancellation fails in dimension four
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The previous lesson, [A fourfold whose cylinder is affine space](a-fourfold-whose-cylinder-is-affine-space.md), constructed an algebra \(A=P/(H)\) with \(A[w]\cong k^{[5]}\). This lesson proves that \(A\) is not a polynomial ring in four variables. So Zariski's cancellation problem has a negative answer in dimension four over every field of characteristic zero.
 

@@ -1,6 +1,6 @@
 # The quartic upper bound and the optimal exponent
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For a Boolean function that is defined on all inputs, a quantum algorithm cannot be arbitrarily much faster than a deterministic one: \(D(f)\le C\,Q(f)^4\). This lesson proves it. The proof has three parts. A quantum algorithm with few queries cannot distinguish many pairs of inputs that differ in few places; this bounds two combinatorial numbers of \(f\), the block sensitivity and the largest eigenvalue of the sensitivity graph, by powers of \(Q(f)\). The degree of \(f\) as a polynomial is at most the square of that eigenvalue; this is Huang's theorem on induced subgraphs of the cube. And a deterministic algorithm needs at most block sensitivity times degree queries. With the functions \(F_{k,m}\) of the earlier lessons, the exponent \(4\) is the best possible.
 

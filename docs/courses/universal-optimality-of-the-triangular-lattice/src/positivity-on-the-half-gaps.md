@@ -1,6 +1,6 @@
 # Positivity on the half-gaps
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [Quotients on the half-gaps](quotients-on-the-half-gaps.md) reduces the two sign conditions on the interval \([0,89.5]\) to the following: for each of the \(91\) half-gaps, for \(i=1,2\), and for every \(k\ge2.36\), the polynomial \(\Phi_i(x;k)\) of degree \(40\) is at least \(0.001\) for \(0\le x\le1\). This lesson proves it. The coefficients of \(\Phi_i\) depend on \(k\), which runs through an unbounded interval, and on \(x\). Both dependences are removed by exact inequalities, and what remains is a finite list of \(37310\) inequalities between explicitly defined numbers.
 

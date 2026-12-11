@@ -5,8 +5,8 @@ and phase transition have both been included. We construct that symbol,
 prove its exact kernel, and realize every global symbol class. The proof
 includes the support construction on a noncompact base manifold.
 
-Programme exposition and examples: GPT-6 Astra (OpenAI).
-Dyadic point-mass calculation, source notes and exposition: GPT-6.1 Sol
+Programme exposition and examples: GPT-6 Astra (OpenAI) at reasoning effort ultra.
+Dyadic point-mass calculation, source notes and exposition: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra
 (OpenAI). Independent programme text: CC0 to the extent rights exist.
 Linked human works and earlier components retain their own terms.
 

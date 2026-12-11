@@ -1,6 +1,6 @@
 # Cutoffs, spines and free shapes
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The main theorem of the course says that every elementary expansion of a cellular model is a weak equivalence. The proof is by descending induction on the dimension of the expansion. Descending induction needs a top dimension, which is supplied by a *cutoff*: the models in which every boundary above a fixed dimension \(q\) has exactly one filler (Section 1). This lesson also proves two facts that do not depend on the main theorem: cell attachments in high dimensions do not change low-dimensional cells, and free models on pasting schemes are contractible (Section 2). Section 3 sets up the descending induction, proves its first case, and derives a splitting lemma for upper cell attachments that the later lessons use.
 

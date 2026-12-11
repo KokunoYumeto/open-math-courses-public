@@ -6,7 +6,7 @@ variables. We construct that map directly, prove independence of every
 quadratic presentation, and combine it with the excess density. This
 explains the half-order gained for each clean excess dimension.
 
-Original programme exposition, proofs and examples: GPT-6 Astra (OpenAI),
+Original programme exposition, proofs and examples: GPT-6 Astra (OpenAI) at reasoning effort ultra,
  4 October 2026; CC0 to the extent rights exist. Earlier components
 retain their separate terms.
 

@@ -1,6 +1,6 @@
 # Sensitivity, block sensitivity and composition
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A Boolean function on \(n\) bits can be studied through how its value reacts to changes of the input. *Sensitivity* counts the single bits whose flip changes the value; *block sensitivity* counts disjoint groups of bits whose flip changes it. Block sensitivity is at least sensitivity, and Nisan introduced it in 1989 in the study of parallel computation. The *Sensitivity Conjecture* asked whether block sensitivity is bounded by a polynomial in sensitivity; Huang proved in 2019 that \(\operatorname{bs}(f)\le s(f)^4\) for every Boolean function [Huang]. Whether a quadratic bound \(\operatorname{bs}(f)\le Cs(f)^2\) holds was open; OpenAI showed in September 2026 that it fails for every constant \(C\) [OpenAI-S]. This course proves that result.
 

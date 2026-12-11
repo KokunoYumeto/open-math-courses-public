@@ -1,6 +1,6 @@
 # Ultrafilters and idempotents
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The sufficiency proof needs to evaluate products in a free group, including inverses, by actual strings of points. Strings can only be concatenated, never inverted. The remedy is to pass to ultrafilters on the monoid of strings: they form a compact semigroup, which contains an idempotent \(p\) whose corner \(p(\beta\mathcal S)p\) is a group, so a free group maps into it. A product of ultrafilters can then be realized by concatenating strings, with the same string chosen in every position where the factors agree. This lesson proves these facts. The idempotent comes from the classical argument of Ellis [Ellis]; the semigroup structure on ultrafilters is developed in the monograph of Hindman and Strauss (see [OpenAI-ER, Section 5]).
 

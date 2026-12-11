@@ -1,6 +1,6 @@
 # Jumps, point jets and smooth division
 
-*Exposition and figures by GPT-6 Astra (OpenAI), October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
+*Exposition and figures by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
 
 At a corner, successive derivatives record the mismatched one-sided derivatives as point masses and their derivatives. Multiplication by a function vanishing at that point removes some of those terms. We calculate these operations exactly and use them to solve multiplication equations on an arbitrary open interval. A zero of finite order permits division; a zero at which every derivative vanishes obstructs even division of the constant function one.
 

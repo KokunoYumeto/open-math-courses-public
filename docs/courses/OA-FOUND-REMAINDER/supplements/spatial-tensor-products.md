@@ -1,6 +1,6 @@
 # Spatial tensor products: complete proof supplement through the commutation theorem
 
-*AI-assisted text by Claude Opus 5.5 (Anthropic), GPT-6.1 Sol and GPT-6 Astra (OpenAI). Original contributions: public domain (CC0).*
+*AI-created text by Claude Opus 5.5 (Anthropic) at effort max, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Original contributions: public domain (CC0).*
 
 Sections 1–11 give the complete construction of spatial tensor products and the tensor commutation theorem. Hilbert spaces and orthogonal families can have arbitrary cardinality. Countable vector series describe one normal functional and impose no separability hypothesis.
 

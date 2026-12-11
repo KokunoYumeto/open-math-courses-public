@@ -1,6 +1,6 @@
 # Superstrings and the hierarchical graph
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Given finitely many strings, a *common superstring* is a string that contains each of them as a contiguous substring. Finding a shortest one is NP-hard, and the question is how close a polynomial-time algorithm can come. Tarhio and Ukkonen conjectured in 1988 that the greedy algorithm, which repeatedly merges two strings of largest overlap, is always within a factor \(2\). Approximation algorithms with guarantees \(3\) (Blum, Jiang, Li, Tromp and Yannakakis, 1994), \(2\tfrac12\) (Sweedyk), \(2\tfrac{11}{23}\) (Mucha [Mu]), about \(2.466\) (Englert, Matsakis and Veselý [EMV]) and \(\tfrac73\) (Chukhin, Kulikov, Mihajlin and Smal [CKMS]) followed, and Shibata showed that the greedy algorithm itself can be worse than \(2\) [Sh]. This course presents OpenAI's algorithm with factor \(2\) [OpenAI-SCS]:
 

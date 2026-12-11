@@ -1,6 +1,6 @@
 # Conditioning on a tested set
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Fix a strategy for the \(k\)-fold repetition and a set \(C\) of tested coordinates that are all won with probability \(p>0\). This lesson describes what the players' state looks like at an untested coordinate after conditioning on that event. For each untested coordinate it builds a vector, from the shared state and averaged answer operators, together with local measurements that reproduce the conditional answers exactly. The vector depends on both players' questions at that coordinate; two approximations that depend on only one of them are constructed, and an entropy telescope bounds their average squared error by \(p\tau\), where \(\tau=\tau(C)\) is the conditioning cost. A last section bounds how much conditioning changes the law of the questions.
 

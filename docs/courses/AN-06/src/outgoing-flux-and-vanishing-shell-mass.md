@@ -1,6 +1,6 @@
 # Outgoing flux and vanishing shell mass
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 
 **Working question: Can a flux observation force every persistent derivative tail to vanish?** The normalized amplitude uses free velocity, while the forcing pairing determines the imaginary flux. A radial commutator connects them. If that flux is zero, positivity removes the persistent shell part, but the argument must still transfer this conclusion to every derivative through the operator's full order.

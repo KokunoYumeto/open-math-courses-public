@@ -1,6 +1,6 @@
 # PSD factorizations and semidefinite lifts
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The perfect matching polytope \(P_n\) of the complete graph \(K_n\) is the convex hull of the indicator vectors of its perfect matchings. Edmonds described the convex hull of the matchings of a graph by linear inequalities [Edmonds 1965]; for the perfect matchings of \(K_n\) his description consists of the nonnegativity of the coordinates, one equation for each vertex and one inequality for each set of vertices of odd size. There are exponentially many odd sets, and one may ask whether \(P_n\) is the projection of a simpler convex set in a higher dimension. Yannakakis related the projections of polyhedra onto a polytope to nonnegative factorizations of a matrix of slacks (see [Braun–Pokutta 2015, Section 2.2.3]), and Rothvoss proved that every polyhedron projecting onto \(P_n\) has \(2^{\Omega(n)}\) facets [Rothvoss 2017]. Semidefinite lifts, which are projections of affine slices of the cone of positive semidefinite matrices, can be much smaller than polyhedral ones. Gouveia, Parrilo and Thomas related them to factorizations by positive semidefinite matrices [GPT 2013], and Lee, Raghavendra and Steurer proved the first exponential lower bounds for semidefinite lifts, for the cut, traveling salesman and stable set polytopes, through sums of squares [LRS 2015].
 

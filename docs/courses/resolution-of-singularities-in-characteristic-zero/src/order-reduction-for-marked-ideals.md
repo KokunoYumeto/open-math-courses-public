@@ -1,6 +1,6 @@
 # Order reduction for marked ideals
 
-*Programme text by Claude Opus 5.5 (Anthropic), with mathematical editing and reader preparation by GPT-6.1 Sol (OpenAI). Original programme text: public domain (CC0).*
+*Programme text by Claude Opus 5.5 (Anthropic) at effort max, with mathematical editing and reader preparation by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original programme text: public domain (CC0).*
 
 This lesson proves the second half of the inductive step and closes the induction. A marked ideal \((\mathcal I,m)\) may have order \(\ge m\) along exceptional divisors created earlier, where the ordinary order reduction of the previous lesson does not see it. We split \(\mathcal I\) into a monomial part, supported on the divisor \(E\), and a remaining part; reduce the remaining part with the previous lesson; separate it from the high-order locus; and finally treat the monomial part by an explicit combinatorial procedure that uses the ordering of \(E\).
 

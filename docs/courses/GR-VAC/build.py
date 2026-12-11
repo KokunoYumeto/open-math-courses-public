@@ -74,7 +74,7 @@ def page(title, body, nav):
 <script>window.MathJax={tex:{inlineMath:[['\\\\(','\\\\)']],displayMath:[['\\\\[','\\\\]']],tags:'ams',tagSide:'right'},options:{enableMenu:false},chtml:{displayAlign:'center'},startup:{typeset:true}};</script>
 <script defer src="assets/mathjax/tex-chtml-full.js"></script></head>
 <body><main><p class="eyebrow">Appendix to the forced Navier–Stokes blowup argument</p>'''+nav+body+'''
-<footer>Lessons and diagrams written with GPT-6 Astra. Mathematical sources are cited in the lessons. <a href="README.md">Appendix contents and downloads</a>.</footer>
+<footer>Lessons and diagrams written with GPT-6 Astra at reasoning effort ultra. Mathematical sources are cited in the lessons. <a href="README.md">Appendix contents and downloads</a>.</footer>
 </main></body></html>'''
 
 def main():

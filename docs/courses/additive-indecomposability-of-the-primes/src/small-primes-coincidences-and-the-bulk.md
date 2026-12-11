@@ -1,6 +1,6 @@
 # Small primes, coincidences and the bulk
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 After Lesson 15 the two top giants are ideal: each is a real logarithmic coordinate together with a uniform residue modulo \(M_*=c_{\rm sm}dQ_f\prod_bb^2\). By the Chinese remainder theorem, these residues split into independent coordinates modulo each factor. This lesson integrates them out at all the small primes. At the regular small primes \(c_{\rm sm}\) the integral is an explicit constant (Lemma 1.1). At an internal compensation prime \(b\), every occurrence of \(b\) imposes a linear congruence on the two giants, and the integral is a *line probability* \(1/(b-1)\), \(1/b\) or \(0\) (Lemma 1.2). For the signed comparison, these probabilities must not depend on accidental congruences among the bulk primes; a polynomial identity test shows that they almost never do (Section 2). After that, nothing ties the bulk primes to any modulus except the spectators and \(Q_f\), and the bulk primes themselves can be made ideal (Proposition 3.1).
 

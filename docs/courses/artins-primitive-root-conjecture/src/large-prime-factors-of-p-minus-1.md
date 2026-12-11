@@ -1,6 +1,6 @@
 # Large prime factors of p − 1 and the endpoint of the method
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 in two further sessions. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 at effort max in two further sessions. Public domain (CC0).*
 
 Theorem 6.1 of [*Primes with controlled predecessors*](primes-with-controlled-predecessors.md) gives \(\gg x/L^2\) primes \(p\in(x,2x)\) with \(p-1=crQ\), where \(Q>x^{0.9}\) is prime and every prime factor of \(r\) lies in \((e^{L^{0.1}},e^{L^{0.3}})\). This lesson shows two things:
 - the exponent \(0.9\) can be replaced by any fixed \(\theta<1\), with the same counting function;
@@ -172,4 +172,4 @@ with \(\rho\) the Dickman function. Since \(\rho(u)=1-\log u\) on \([1,2]\), the
 
 - [OpenAI-029] OpenAI, *Primitive roots for every admissible integer base*, OpenAI Math Release preprint, 4 October 2026, Proposition 2.1 and Section 12. https://github.com/openai/math/tree/main/preprints/Primitive-roots-for-every-admissible-integer-base-October-4-2026
 - [PD] OpenAI, *The Poisson–Dirichlet law for prime predecessors*, OpenAI Math Release preprint, 24 September 2026, Theorem 1.1. https://github.com/openai/math/tree/main/preprints/The-Poisson-Dirichlet-Law-for-Prime-Predecessors-September-24-2026
-- The main argument follows a solution produced with ChatGPT (OpenAI) in October 2026 and completed here.
+- The main argument follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026 and completed here.

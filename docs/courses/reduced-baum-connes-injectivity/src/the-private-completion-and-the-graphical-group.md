@@ -1,6 +1,6 @@
 # The private completion and the graphical group
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The covering graph of the pruned tower, with its sampled voltages, is now turned into a group. First a *private completion* adds long paths and two loops, each edge with its own new letter, so that the covering graph becomes connected while its local girth and the uniqueness of long words survive. Then the labels of all closed walks of the covering graph are imposed as relators. The group \(\Gamma\) obtained in this way contains the covering graph as an embedded subgraph of its Cayley graph, and its deck group \(\mathsf H\) as a subgroup; the translates of the embedded copy are the *sheets* used in the rest of the course. The proof is a curvature argument on a minimal diagram: coincident projected edges can be cancelled, all other boundary arcs are short by the uniqueness of long words, so every face has at least seven arcs, which Euler's formula forbids [OpenAI-BCI, Sections 6.1-6.4, Lemmas 6.1-6.3, Proposition 6.4].
 

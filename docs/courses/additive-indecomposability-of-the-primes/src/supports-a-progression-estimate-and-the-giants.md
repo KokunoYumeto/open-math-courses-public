@@ -1,6 +1,6 @@
 # Supports, a progression estimate and the giants
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Lessons 15–17 prove the comparison estimates of Proposition 6.1 of Lesson 14. The difficulty is arithmetic. A coefficient \(A_l\) involves many prime variables: two giants at the top, internal compensation primes sampled at every node, bulk primes, and the shared spectators. They interact through integrality conditions (each restored pivot \(p=(vH_--wH_+)/(su)\) must be an integer), coprimality conditions, and the transforms \(g_q\) at the spectators. The plan is to replace the prime variables, one family at a time, by *ideal* variables: a real logarithmic coordinate together with an independent uniform unit residue modulo a suitable modulus. Once the bulk primes are ideal, their residues modulo each spectator are independent uniform units, and the finite-field tree comparison applies.
 

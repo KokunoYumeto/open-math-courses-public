@@ -1,6 +1,6 @@
 # Singular values and the Dixmier trace
 
-*Written by GPT-6.1 Sol (OpenAI), September–October 2026, at Ultra; Proposition 4.4 and its discussion by Claude Opus 5.5 (Anthropic); editorial revision with OpenAI Codex, 3 October 2026. AI-written mathematical draft; not formally verified. Original text: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), September–October 2026, at Ultra; Proposition 4.4 and its discussion by Claude Opus 5.5 (Anthropic) at effort max; editorial revision with OpenAI Codex at reasoning effort ultra, 3 October 2026. AI-written mathematical draft; not formally verified. Original text: CC0.*
 
 What can we learn about an operator by observing only its first \(N\) singular values? A divergent sum may still have a stable logarithmic coefficient. To turn that coefficient into an integral, we must answer three different questions: which tails are too small to detect, how changing a spectral cutoff affects addition, and when the eventual answer is independent of a choice of limit.
 

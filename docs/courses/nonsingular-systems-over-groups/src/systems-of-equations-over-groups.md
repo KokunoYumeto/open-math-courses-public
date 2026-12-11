@@ -1,6 +1,6 @@
 # Systems of equations over groups
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An equation over a group \(G\) is a word in unknowns and elements of \(G\), and solving it may require enlarging \(G\). For a single equation in one unknown whose exponent sum is \(\pm1\), [The Kervaire conjecture](course:the-kervaire-conjecture/equations-over-groups-and-the-kervaire-conjecture) proves that a solution always exists in an overgroup. Howie conjectured much more: a finite system of equations in several unknowns is solvable over every group as soon as its matrix of exponent sums has full row rank over \(\mathbb Q\). OpenAI proved this in October 2026 [OpenAI-NS, Theorem 1]. This course proves it. This lesson states the theorem and its consequences, recalls what was known, and lays out the proof.
 

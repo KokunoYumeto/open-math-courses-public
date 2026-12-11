@@ -1,6 +1,6 @@
 # Folding pairs and lifting cycles
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The induction of [The linear bound](the-linear-bound.md) saves vertices by identifying pairs. If a set of vertices of low degree is paired up and every pair is identified, the graph loses a third of these vertices or more; the smaller *quotient* graph is decomposed by induction, and its cycles are lifted back. A quotient cycle may enter a pair at one of its two vertices and leave at the other; a connecting path through an expanding *router* then joins the two, and the [routing theorem](routing-in-graphs-with-cut-expansion.md) supplies all these paths at once. This lesson proves the two statements that make this work: the pair folding lemma, which bounds the edges lost when pairs are identified, and the batch resolution lemma, which carries out the folding and the lifting for many overlapping vertex sets together.
 

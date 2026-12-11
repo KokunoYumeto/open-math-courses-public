@@ -1,6 +1,6 @@
 # Incoming phase neighborhoods for Dirichlet waves
 
-*Written by GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 <a id="diffractive-phase-neighborhoods"></a>
 

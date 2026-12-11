@@ -1,6 +1,6 @@
 # Nonvanishing at prime scales
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The arithmetic lower bound of [Denominators at the odd primes](denominators-at-the-odd-primes.md) concerns determinants \(\Delta_N\) that are not zero; a vanishing determinant gives no information. This lesson proves, still under the hypothesis that Catalan's constant \(G\) is rational, that \(\Delta_p\ne0\) for every sufficiently large prime \(p\), with the exact valuation
 

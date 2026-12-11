@@ -1,6 +1,6 @@
 # Densities and planar tangent measures
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The previous lessons produced a positive current \(P\) and a square integrable anti-invariant correction \(Q\) with \(P+Q\) closed, together with two estimates: quadratic growth of the trace measure ([Quadratic mass growth](quadratic-mass-growth.md)) and the angular bound ([Regularization and angular control](regularization-and-angular-control.md)). The decisive step of the proof is that the part of \(P\) carried by points of positive two-dimensional density is closed by itself. This lesson states that theorem in a general form and proves its two geometric ingredients: the density exists at every point, and at almost every point of positive density the current looks, at small scales, like a constant multiple of a complex line. The last lesson deduces the theorem from these two facts.
 

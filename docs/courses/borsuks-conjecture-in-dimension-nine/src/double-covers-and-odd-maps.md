@@ -1,6 +1,6 @@
 # Double covers and odd maps
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A map between spheres is *odd* if it commutes with the antipodal maps. This lesson proves the two facts about odd maps that the Borsuk counterexample needs: an odd map from a sphere to itself has degree one modulo two, so there is no odd map from a sphere to a sphere of smaller dimension (the Borsuk–Ulam theorem); and a map from a product \(L\times\mathbb{RP}^{h-1}\) that is induced by a map odd in the sphere variable has degree zero modulo two when \(\dim L\ge1\) (Proposition 5.1). Both follow from one exact sequence with coefficients \(\mathbb F_2\): the *transfer sequence* of a double cover (Section 2). For a textbook account of the transfer and of the Borsuk–Ulam theorem see [Hat, Section 2.B].
 

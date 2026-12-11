@@ -1,6 +1,6 @@
 # Angular curvature, closed paths and torsion
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In a reduced filling, the angles around each vertex add up to at least \(2\pi\) at interior vertices, because the link condition bounds the length of reduced closed link walks. An angular form of the Gauss–Bonnet formula shows that the angle deficits of a planar diagram add up to \(2\pi\). Together they show that a closed edge path whose turns are all at least \(\pi\) cannot bound a filling (Proposition 2.2). Shortest loops in free homotopy classes are local geodesics, whose turns are at least \(\pi\); so no nontrivial element has finite order (Proposition 3.1). These are parts 1 and 2 of the triangle complex criterion, Theorem 2.1 of [Triangle complexes and their links](triangle-complexes-and-their-links.md).
 

@@ -1,6 +1,6 @@
 # Continuing the spherical kernel
 
-*Written by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 The spherical representation of a distribution becomes a local tool only after its kernel is understood away from the real boundary point being studied. We prove the kernel's complex continuation, its exponential decrease in separated complex directions, and its exact leading boundary growth. A final localization statement shows why a distribution supported away from a point contributes a holomorphic remainder there.
 

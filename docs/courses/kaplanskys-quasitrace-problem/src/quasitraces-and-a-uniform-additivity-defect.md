@@ -1,6 +1,6 @@
 # Quasitraces and a uniform additivity defect
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A *tracial state* on a unital C\*-algebra is a positive linear functional \(\tau\) with \(\tau(1)=1\) and \(\tau(x^*x)=\tau(xx^*)\). A *quasitrace* keeps the positivity and the identity \(\tau(x^*x)=\tau(xx^*)\), but it is required to be linear only on commutative C\*-subalgebras. The *quasitrace problem*, going back to Kaplansky's question on \(AW^*\)-factors, asks whether every normalized \(2\)-quasitrace is linear, that is, a tracial state. [OpenAI-QT] answers it in the negative: there are a separable unital C\*-algebra \(A\) and positive contractions \(a,b\in A\) such that every normalized \(2\)-quasitrace \(\tau\) on \(A\) satisfies
 \[

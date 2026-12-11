@@ -1,6 +1,6 @@
 # The cube complex and its universal cover
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A right-angled Artin group acts freely on a contractible cube complex: the universal cover of a union of coordinate subtori of a torus, one subtorus for each clique of the commutation graph. This complex was used by Bestvina and Brady to study the kernels of height homomorphisms [OpenAI-EG, Lemma 4.3]. This lesson constructs it, describes its cubes, and proves that it is contractible. The contractibility gives the upper bound \(\operatorname{gd}G\le3\) of the main theorem, and the acyclicity is the starting point for the level complex of the next lesson. The proof of acyclicity is algebraic: the cellular chains form a complex of free modules over the group ring, and deleting one vertex of the commutation graph gives a short exact sequence of complexes whose connecting map is the boundary map of a tree, by the splitting of [Right-angled Artin groups and residual finiteness](right-angled-artin-groups-and-residual-finiteness.md).
 

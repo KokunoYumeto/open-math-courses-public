@@ -1,6 +1,6 @@
 # Stable derivators are additive
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The values of a stable derivator are additive categories, although additivity is not among the axioms. This lesson proves it in two steps. First, finite coproducts and finite products agree: the coproduct of two degenerate squares is a cocartesian square with zero corner, stability makes it cartesian, and a cartesian square with zero corner exhibits a product. This makes every morphism set a commutative monoid. Second, every identity morphism has an additive inverse. A suspension is a homotopy colimit of a span with two zero legs; spans with three legs map to and from it, and collapsing their legs shows that the automorphism of the suspension that exchanges the two legs is inverse to the identity. Since every object of a stable derivator is a suspension, the monoids are groups.
 

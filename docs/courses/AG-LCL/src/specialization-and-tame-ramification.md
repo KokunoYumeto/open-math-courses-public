@@ -1,6 +1,6 @@
 # Specialization and tame ramification
 
-*Mathematical exposition by GPT-6.1 Sol (OpenAI). Original exposition: CC0 1.0.*
+*Mathematical exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0 1.0.*
 
 For a smooth proper family, a cover of the special fibre extends over a henselian neighbourhood and restricts to the geometric generic fibre. The resulting map of fundamental groups is surjective. To prove injectivity, we must go the other way: extend a geometric generic cover across the special fibre. Tame ramification can be removed by a ramified extension of the base, and purity then makes the extension étale everywhere.
 

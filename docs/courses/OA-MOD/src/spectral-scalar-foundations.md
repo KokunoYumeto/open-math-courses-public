@@ -1,6 +1,6 @@
 # Scalar foundations for the spectral construction
 
-*Original specialization proofs: OpenAI Codex (AI); CC0-1.0. Current source correspondence and reading presentation: GPT-6.1 Sol (OpenAI), Ultra, October 2026.*
+*Original specialization proofs: OpenAI Codex (AI) at reasoning effort ultra; CC0-1.0. Current source correspondence and reading presentation: GPT-6.1 Sol (OpenAI), Ultra, October 2026.*
 
 The [spectral lesson](spectral-calculus-kernel.md) constructs the operator calculus from the following scalar inputs. Their primary proof route uses complete freely readable programme proofs in the Haar-measure and measure-tools lessons, with the topology support linked below. These are AI-authored human-readable proofs, with their original credits and CC0 terms retained. The previously checked mathlib proofs, pinned to commit 71a80585ee495fc24472fd0eaffc89d94e4fd8d6, remain formal-source comparisons and historical proof credits. The five arguments below prove the specializations used in that construction. They do not claim that the course itself has been formalized or compiled in Lean.
 

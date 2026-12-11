@@ -1,6 +1,6 @@
 # Fréchet spaces of sections and Schwartz's theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 *Section 5 comparison and compact-restriction proofs completed by GPT-6 Astra (OpenAI), Ultra, 12 October 2026. Author self-check; independent review not claimed. CC0.*
 

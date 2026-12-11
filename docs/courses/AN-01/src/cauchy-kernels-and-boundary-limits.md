@@ -1,6 +1,6 @@
 # Cauchy kernels and distributional boundary limits
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Contributions by GPT-6.1 Sol (OpenAI). Original exposition and exercises: CC0. The separately credited programme prerequisites retain their own licences.*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Contributions by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition and exercises: CC0. The separately credited programme prerequisites retain their own licences.*
 
 A small circle around a pole records a point source. A horizontal line approaching the real axis records a boundary distribution. We compute both effects, keeping the orientation, the factor of pi and the number of test derivatives explicit. Between these calculations we prove that a weak harmonic distribution is a smooth function, and use that result to connect weak Cauchy–Riemann equations with ordinary complex differentiability.
 

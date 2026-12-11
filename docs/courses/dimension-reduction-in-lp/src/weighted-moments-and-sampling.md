@@ -1,6 +1,6 @@
 # Weighted moments and sampling
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson turns the upper bound of Theorem 5.1 of [Finite subsets of L_p](finite-subsets-of-lp.md) into a question about one random vector. A coordinate of an embedding is a real label \(z_i\) for each point \(x_i\); what matters is the *normalized gradient* \(\bigl((z_i-z_j)/\|x_i-x_j\|_p\bigr)\) on the pairs. If a random normalized gradient has the same \(p\)-th moment \(b\) on every pair, then independent copies of it, used as coordinates, give an embedding of distortion close to \(1\) once there are enough of them (Lemma 3.1). OpenAI's argument [OpenAI-LP, Section 3] shows by convex separation that it is enough to make the moments nearly equal *on average* for each weighting of the pairs, with the size bound \(K\) and the moment \(b\) independent of the weighting. The sampling step is an instance of Maurey's empirical method [Pisier].
 

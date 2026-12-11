@@ -1,6 +1,6 @@
 # Scalar tests and the anchor obstruction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the theorem on blocks, with the tools of the lesson on signed measures. An operator of finite rank and norm at most \(p\) that is close to the identity at all anchors gives signed measures \(\mu_x\) on a finite set \(S\) of states. For every oriented edge \(e\colon x\to y\) of a suitable graph we build a real function \(f_e\) with Lipschitz constant at most \(1\) that agrees with the bump \(b_x\) on most of \(S\) as seen from \(x\), and with \(-b_y\) on most of \(S\) as seen from \(y\). Integrating \(f_e\) against \(\mu_x-\mu_y\) gives a number of at least about \(\tfrac32L\), minus a loss on the states that were given up. The norm of the operator bounds the same number by \(2p\). On average over all edges the loss is small, and \(\tfrac32L=15p\) is larger than \(2p\). This is the contradiction.
 

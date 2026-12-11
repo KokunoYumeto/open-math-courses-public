@@ -1,6 +1,6 @@
 # Compressed spectral measures and symbol distributions
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Does an observable's mean determine its spectral distribution?** The two-point distribution equally supported at \(-1\) and \(1\) has mean zero, as does the point mass at zero, but their second moments differ. A compressed observable therefore needs more than a first trace. Comparing powers of the compressed matrix with compressed powers of the operator, and controlling leakage through the energy cutoff, recovers the full limiting law.
 

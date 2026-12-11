@@ -1,6 +1,6 @@
 # Mapping a pretree to the completion of a subset
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(M\) be a pretree and \(T\) a subset, for example a connected Hausdorff space \(M\) with a set \(T\) of cut points ([Cut points of a connected space](cut-points-of-a-connected-space.md)). The subset \(T\) is a pretree, and it has a completion \(\Phi(T)\), the pretree of its flows ([The completion of a pretree](the-completion-of-a-pretree.md)). Every point \(x\) of \(M\) defines a flow of \(T\): the flow towards \(x\), seen from the points of \(T\). This gives a map
 \[

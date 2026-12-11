@@ -1,5 +1,5 @@
 """Exact functions in Weighted cancellation for complex phases, W16/W21/W22.
-Original figure by GPT-6 Astra (OpenAI), CC0. Numerical samples are illustrations,
+Original figure by GPT-6 Astra (OpenAI) at reasoning effort ultra, CC0. Numerical samples are illustrations,
 not proof or numerical verification of the integral theorem.
 Run with Python, NumPy and Matplotlib; outputs are beside this source.
 """

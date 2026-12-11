@@ -1,6 +1,6 @@
 # Automorphisms, forms and parabolic subgroups
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Original content dedicated to the public domain under CC0.*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original content dedicated to the public domain under CC0.*
 
 A root datum determines a pinned split reductive group, but it does not remove the geometry of its subgroups or the possibility of descent. This lesson treats both. Parabolic subgroups provide the geometry needed to move Borel pairs; the pinned isomorphism theorem then determines all automorphisms; torsors record how these local descriptions descend.
 

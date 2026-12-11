@@ -1,6 +1,6 @@
 # Fundamental solutions, continuation and approximation
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A point-source inverse turns a differential equation into convolution. A kernel smooth away from its source gives local regularity. If that kernel is analytic there, it also supplies a common complex continuation domain, approximation across suitable complements, and solutions for arbitrary distributional forcing. We prove the approximation and existence assertions for disconnected and unbounded open sets as well.
 

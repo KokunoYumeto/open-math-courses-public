@@ -1,6 +1,6 @@
 # Sources, authorship and component terms
 
-The seventeen lessons and solutions were written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. Included supporting readings state their own authorship. The original course text uses [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The independently written elliptic-analysis readings and original course figures also carry CC0 1.0, with their exact sources, credits and component records retained. The supporting reading records identify the terms of each component.
+The seventeen lessons and solutions were written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. Included supporting readings state their own authorship. The original course text uses [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The independently written elliptic-analysis readings and original course figures also carry CC0 1.0, with their exact sources, credits and component records retained. The supporting reading records identify the terms of each component.
 
 S. Sundar’s continuous-isometry construction is adapted in Lesson 10, Theorem 10C.1, under CC0 1.0. The adaptation completes the dilation and endpoint arguments, corrects the signs and range intersections, and relates the construction to Green imprimitivity. The supplied [original TeX fragment](components/sundar-cooper-source.tex) and [component notice](component-notices.json) accompany the proof.
 

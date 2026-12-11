@@ -1,6 +1,6 @@
 # Dirty edges
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An edge is **dirty** if it stores a label or promotes a particle. Its signed kernel need not cancel, and the absolute bounds of [*Truncation, adjoints and absolute bounds*](truncation-adjoints-and-absolute-bounds.md) give only a power of \(L\). This lesson shows that every dirty piece is nevertheless small, by a weighted Schur test in which one of the two sides is small and the other is bounded *without* the factor \(B^K\) that counts choices of particles. The smallness has two sources. For the raw part \(\mathbf 1_{t=b-a}\), a promoted prime determines the target modulo itself, and test (G2) of the good positions then allows only one choice of the labels omitted at the source; the source symmetrization makes that choice cost \(M^{-K}\). For the comparison part, a promoted prime imposes one linear congruence on the lattice box of the clean analysis, which is satisfied by a proportion \(O(1/p+Y^{-0.1})\) of its points.
 

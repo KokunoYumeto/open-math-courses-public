@@ -1,6 +1,6 @@
 # From a kernel relation to a solution
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves Theorem 2.1 of [Systems of equations over groups](systems-of-equations-over-groups.md): for a nonsingular system \(w_1,\ldots,w_m\in G*F_n\), no element \(g\ne1\) of \(G\) lies in the normal closure of the \(w_i\) [OpenAI-NS, Section 5]. A product of conjugates of the relators and their inverses equal to \(g\) gives a map of a disk with holes into a space whose fundamental group is \(G*F_n\). Its \(n\) circle coordinates, made piecewise affine, have level sets made of arcs that join the occurrences of each unknown in pairs, and arcs for different unknowns are disjoint. Thickening the arcs gives bands, and with the holes they form disk-and-band surfaces for the system. Their components are removed from the inside out: each time, all inner boundary words are trivial, so the planar boundary obstruction of [The planar boundary obstruction](the-planar-boundary-obstruction.md) makes the outer one trivial as well, and the map extends over the whole component. At the end the loop reading \(g\) bounds a disk in a space with fundamental group \(G\), so \(g=1\). The construction is that of [From a relation to a planar surface](course:the-kervaire-conjecture/from-a-relation-to-a-planar-surface) for several unknowns and several relators at once.
 

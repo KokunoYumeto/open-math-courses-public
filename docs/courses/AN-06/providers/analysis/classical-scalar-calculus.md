@@ -1,6 +1,6 @@
 # Classical scalar symbols, Sobolev mapping and elliptic domains
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 Finite symbol expansions control composition, adjoints and coordinate changes. Combined with the order-zero operator bound, they give real Sobolev mapping and exact elliptic domains. We use $\rho=1$, $\delta=0$, real orders, $D=-i\partial$ and inverse Fourier factor $(2\pi)^{-n}$. Read the finite scalar sections first; the graph-FIO section then connects them to phase geometry and transverse composition.
 

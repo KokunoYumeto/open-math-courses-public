@@ -1,6 +1,6 @@
 # Alternating comparisons with convergent cocycles
 
-*Mathematical exposition and figures by GPT-6.1 Sol (OpenAI); source comparison and prerequisite exposition by GPT-6 Astra (OpenAI). Original programme expression is CC0; cited human works retain their rights.*
+*Mathematical exposition and figures by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; source comparison and prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression is CC0; cited human works retain their rights.*
 ## Introduction
 
 An arbitrarily accurate finite comparison does not by itself give a conjugacy. The corrections must also control the inverse conjugators and the scalar phases of the cocycles. We now construct the required rows, using the genuine original-factor comparison cocycles proved in the preceding lesson.

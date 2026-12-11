@@ -1,6 +1,6 @@
 # Limiting absorption and point spectrum
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: What obstructs taking the perturbed resolvent to real energy?** An eigenvector creates a pole, while a regular free shell creates a radiating boundary value. They are different phenomena. The Fredholm factor identifies the finite-dimensional obstruction, and the radiation estimates turn its kernel into rapidly decreasing eigenfunctions. The set of good energies must exclude both the free thresholds and this perturbed point spectrum.
 

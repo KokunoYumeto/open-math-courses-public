@@ -1,6 +1,6 @@
 # Image graphs and multiplicity stages
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The geometric safeguards of the construction, root separation and torsion-freeness, will both be reduced to one probabilistic statement: with high probability the random graphs carry no system of a bounded number of paths, of total length comparable to \(\log n\), whose positions are almost all paired by comparisons of their words. This lesson states that bounded-pattern estimate and begins its proof [OpenAI-KZ, Section 3]. The proof continues in [Aligned blocks and word counts](aligned-blocks-and-word-counts.md) and ends in [The bounded-pattern estimate](the-bounded-pattern-estimate.md). Here we show that the image of such a system in the graph consists of boundedly many long chains, that every edge is traversed boundedly often, and that sorting the edges by how often they are traversed gives stages whose vertex and edge counts balance.
 

@@ -1,6 +1,6 @@
 # Corners of free group factors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson computes the corner of a free group factor cut down by a projection of trace \(\frac12\), and deduces the main theorem of [OAI].
 

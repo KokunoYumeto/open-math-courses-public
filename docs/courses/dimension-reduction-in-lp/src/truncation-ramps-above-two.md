@@ -1,6 +1,6 @@
 # Truncation ramps and exponents above two
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the upper bound of Theorem 5.1 of [Finite subsets of L_p](finite-subsets-of-lp.md) for \(2<p<\infty\), and with it the whole theorem [OpenAI-LP, Section 7 and Appendix B]. For \(p>2\) the measure \(\nu\) of [Signed Poisson sums and exponents below two](signed-poisson-sums-below-two.md) has finite second moment only at large sizes, so instead of a heavy-tailed sum we use overlapping truncations of the homogeneous increments \(v\): a *ramp* that counts each size with a multiplicity rising from \(1\) to \(\ell\) and falling back (Section 1). Its \(p\)-energy grows like \(\ell^{p+1}\), while projecting it onto normalized gradients costs only \(O(H^{p-2}\ell)\) in \(p\)-th power (Section 2). Sampling the projected ramp by a signed Poisson sum keeps the \(p\)-th moments up to a factor arbitrarily close to \(1\) (Sections 3 and 4), and truncation on a rare event gives the bounded gradient (Section 5). Moment bounds of this kind for sums of independent variables go back to Rosenthal; the version with leading constant close to \(1\) is proved here.
 

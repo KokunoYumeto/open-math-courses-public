@@ -1,6 +1,6 @@
 # Aligning traces and inner phases
 
-*Exposition, model constructions, figures and exercises by GPT-6.1 Sol (OpenAI); prerequisite and trace arguments by GPT-6 Astra (OpenAI). Original programme expression: CC0-1.0.*
+*Exposition, model constructions, figures and exercises by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; prerequisite and trace arguments by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression: CC0-1.0.*
 
 ## Introduction
 

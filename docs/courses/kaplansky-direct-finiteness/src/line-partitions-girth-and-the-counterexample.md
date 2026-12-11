@@ -1,6 +1,6 @@
 # Line partitions, girth and the counterexample
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 With the holes and the random slabs fixed, each slab is partitioned into lines, the line through its hole being the axis in the direction \(d_j\). The local trades of [Direction spaces and compatible holes](direction-spaces-and-compatible-holes.md) then remove every line through a hole and keep every other degree equal to \(D\). Every short cycle of the resulting incidence graph would be one of the polygons excluded in [Random slabs and the local lemma](random-slabs-and-the-local-lemma.md), so the girth is at least \(12\). This proves the theorem on line systems. A finite search then fixes the field, the incidence data, the vectors, the group and the two elements, and the criterion of the earlier lessons gives Kaplansky's counterexample, a nonsurjunctive automaton and a nonsofic group.
 

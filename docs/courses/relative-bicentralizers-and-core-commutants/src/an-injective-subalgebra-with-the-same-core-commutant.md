@@ -1,6 +1,6 @@
 # An injective subalgebra with the same core commutant
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the main theorem of [OAI] when the smaller algebra is a factor of type III₁. Let \(N\subset M\) be von Neumann algebras with separable preduals and a faithful normal conditional expectation, with \(N\) a factor of type III₁. There are a faithful normal state \(\psi\) on \(N\) and an approximately finite-dimensional, hence injective, von Neumann subalgebra \(P\subset N\), globally invariant under \(\sigma^\psi\), such that
 \[

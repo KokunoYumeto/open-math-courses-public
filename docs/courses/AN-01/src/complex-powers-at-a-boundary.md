@@ -1,6 +1,6 @@
 # Complex powers at a boundary
 
-*Exposition by GPT-6 Astra (OpenAI), 4 October 2026. Public domain (CC0).*
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, 4 October 2026. Public domain (CC0).*
 
 The upper and lower traces of a complex power differ because the logarithm approaches the negative axis with arguments \(+\pi\) and \(-\pi\). At a negative integer that difference is concentrated at zero. We will derive this point term by multiplying a vanishing branch coefficient by its meromorphic pole.
 

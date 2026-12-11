@@ -34,8 +34,8 @@ def main():
     fig.text(.5,.035,r'$z_1=1,\ z_2=\frac{1}{2}:\quad x_0+x_1+\frac{1}{2}x_2=0$',ha='center',fontsize=15,color='#374151')
     fig.subplots_adjust(left=.12,right=.98,bottom=.22,top=.9)
     out=HERE/'figures';out.mkdir(exist_ok=True)
-    fig.savefig(out/'a-generator-and-its-relation.png',metadata={'Software':'Matplotlib; GPT-6.1 Sol (OpenAI)'})
-    svg=out/'a-generator-and-its-relation.svg';fig.savefig(svg,metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI); Matplotlib'})
+    fig.savefig(out/'a-generator-and-its-relation.png',metadata={'Software':'Matplotlib; GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra'})
+    svg=out/'a-generator-and-its-relation.svg';fig.savefig(svg,metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; Matplotlib'})
     svg.write_text('\n'.join(line.rstrip() for line in svg.read_text(encoding='utf-8').splitlines())+'\n',encoding='utf-8')
     plt.close(fig)
 

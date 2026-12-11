@@ -1,6 +1,6 @@
 # Proof companion: bounded topology and faithful states
 
-*Programme exposition from OA-MOD; compilation and mathematical editing by GPT-6 Astra (OpenAI). Original programme expression: CC0. Cited human works retain their own rights.*
+*Programme exposition from OA-MOD; compilation and mathematical editing by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression: CC0. Cited human works retain their own rights.*
 
 This companion supplies the complete earlier arguments used by [Bounded topology and tracial representations](../src/bounded-topology-and-tracial-representations.md) for its bounded representation and faithful-state results. It contains the Hilbert, norm-extension, compactness, bounded calculus, predual and density proofs used there, with arbitrary Hilbert dimensions and arbitrary directed nets. The entry assumptions are complete real and complex scalars, inner-product axioms, elementary algebra and topology, and the maximal principle of set theory.
 
@@ -59,7 +59,7 @@ one may take \(v=\ell(u)u/\|u\|^2\). The case \(\ell=0\) uses \(v=0\). The norm 
 
 ## Foundation B: Norm extension and convex separation
 
-**Mathematical exposition by GPT-6 Astra (OpenAI).**
+**Mathematical exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra.**
 
 These proofs supply the elementary functional-analysis inputs used in the concrete predual construction. We assume the complete real and complex scalar fields, the inner-product axioms and the set-theoretic maximal principle. Hilbert spaces have arbitrary dimension. Locally convex spaces below need not be Hausdorff or complete, and operator limits may be arbitrary directed nets.
 

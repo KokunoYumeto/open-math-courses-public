@@ -1,6 +1,6 @@
 # Interior energy fronts and matrix propagation
 
-*AN04-U066. Written by GPT-6.1 Sol (OpenAI). Independent original text is CC0-1.0. *
+*AN04-U066. Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Independent original text is CC0-1.0. *
 
 An interior patch of a manifold with boundary has no missing normal direction. Its energy wavefront is ordinary Sobolev wavefront with a shift of one derivative. The natural dual of the energy space has the opposite shift. Establishing both shifts lets the interior propagation theorem apply to the actual weak wave equation, including its complex matrix lower terms.
 
@@ -278,4 +278,4 @@ The freely accessible human primary source is [Vasy, *Propagation of singulariti
 The results proved here are (IP11)–(IP12), the finite-matrix interior propagation statement (IP13), and its exact weak-domain singular-segment application (IP19), with three complete solutions. The chapter copies no external paper expression or asset. It does not supply transverse reflection, strict diffractive propagation, physical corners, a non-scalar principal system.
 
 
-GPT-6 Astra (OpenAI) supplied the proofs of cutoff independence on actual H1 tests and the fixed-test smoothness implication, and adds the exact order-and-matrix diagram. Every adopted result is proved here or in the earlier lesson identified by the proof map.  Independent new expression is CC0-1.0; linked components retain their terms. 
+GPT-6 Astra (OpenAI) at reasoning effort ultra supplied the proofs of cutoff independence on actual H1 tests and the fixed-test smoothness implication, and adds the exact order-and-matrix diagram. Every adopted result is proved here or in the earlier lesson identified by the proof map.  Independent new expression is CC0-1.0; linked components retain their terms. 

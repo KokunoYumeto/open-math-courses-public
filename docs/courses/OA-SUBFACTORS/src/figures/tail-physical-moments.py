@@ -1,6 +1,6 @@
 """Finite normal moments, physical corner energy and a partition obstruction.
 
-Exposition and figure by GPT-6.1 Sol (OpenAI). CC0-1.0.
+Exposition and figure by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0-1.0.
 Proof locators: general-tail-supports-and-controlled-tunnels, TP.7–TP.10.
 Scholarly context: S. Popa, Classification of amenable subfactors of type II,
 Theorem 4.3.1, printed pp. 217–219. Matrix coordinates below are exact;

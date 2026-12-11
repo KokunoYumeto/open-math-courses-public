@@ -1,6 +1,6 @@
 # Closedness of the density part and the proof
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the closedness theorem of [Densities and planar tangent measures](densities-and-planar-tangent-measures.md) (Theorem 1.1 there) and then the main theorem of the course. The positive-density part \(\mathbf 1_EP\) is approached by currents \(b(f_r)P\), where \(f_r\) is a smoothed density at scale \(r\). Closedness of \(T=P+Q\) moves the derivative of the cutoff onto the current; against \(Q\) its size is controlled by square integrability, and against \(P\) only its derivative along the complex line of the current matters. Closedness of \(T\) converts that tangential derivative into normal derivatives paired with mixed forms. The normal derivatives are controlled by the transverse moment, which is \(o(r)\) in the mean, and the mixed forms by the angular bound, which is \(O(r^2)\); the product beats the normalization \(r^{-3}\).
 

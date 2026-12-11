@@ -24,7 +24,7 @@ colimits of module sheaves. The required sequential derived colimit is
 constructed below by a mapping telescope, rather than assumed from a
 general unbounded derived-category existence theorem.
 
-*Written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. CC0 1.0.*
 
 The injective mapping complexes give full faithfulness, and a mapping telescope realizes every sheaf with the stated lower section bound.
 

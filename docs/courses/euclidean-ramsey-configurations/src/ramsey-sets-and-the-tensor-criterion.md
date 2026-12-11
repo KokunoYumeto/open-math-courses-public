@@ -1,6 +1,6 @@
 # Ramsey sets and the tensor criterion
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Colour every point of a Euclidean space with one of finitely many colours. Which finite shapes are forced to appear with all their points of one colour, at their original size, once the dimension is large enough? This course proves the complete answer found by OpenAI [OpenAI-ER]: an exact algebraic condition on the coordinates of the shape.
 

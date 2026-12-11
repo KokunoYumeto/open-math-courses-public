@@ -1,6 +1,6 @@
 # Ordered copies and tree matrices
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Removal lemmas say that an object far from having a property contains many small witnesses against it. For binary matrices whose rows and columns carry a fixed order, the witnesses are ordered copies of a fixed pattern. Alon, Fischer and Newman raised the question of efficient bounds for ordered matrices after treating the unordered case; Alon and Ben-Eliezer asked whether polynomial bounds always hold [AB, Problem 1.4]; and Gishboliner and Shapira stated the polynomial removal conjecture for a single ordered pattern in their survey [GS]. Alon, Ben-Eliezer and Fischer proved that some bound exists for every fixed distance [ABF]. This course presents OpenAI's construction showing that no polynomial bound exists, already for one fixed \(66\times66\) pattern [OpenAI-OM]:
 

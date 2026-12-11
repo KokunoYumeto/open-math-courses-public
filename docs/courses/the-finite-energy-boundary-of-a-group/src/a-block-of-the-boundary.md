@@ -1,6 +1,6 @@
 # A block of the boundary
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The boundary \(B\) of the earlier lessons is a compact connected metric space of dimension at most one. If it has cut points, they form the vertices of a tree on which the group acts ([The tree of cut points](course:convergence-groups/the-tree-of-cut-points)). This lesson uses the tree to cut out of \(B\) a piece without cut points. Fix a vertex \(r\) of the tree that is not a cut point, let \(R\) be the set of cut points next to \(r\) in the tree, and \(L\) the closure of \(R\) in \(B\). The results:
 

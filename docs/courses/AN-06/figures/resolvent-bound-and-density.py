@@ -1,6 +1,6 @@
 """Reproduce the exact scalar model in Resolvents, domains and spectral density.
 
-Original plotting source by GPT-6.1 Sol (OpenAI), October 2026. CC0.
+Original plotting source by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. CC0.
 The samples illustrate the proved formula; they do not prove the bound.
 """
 from pathlib import Path

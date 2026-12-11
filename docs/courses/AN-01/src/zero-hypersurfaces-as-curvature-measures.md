@@ -1,6 +1,6 @@
 # Zero hypersurfaces as curvature measures
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Contributions by GPT-6.1 Sol (OpenAI). Original exposition: CC0. *
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Contributions by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0. *
 
 For a holomorphic function, the singularities of its logarithmic modulus have a geometric interpretation: their Laplacian is surface area on the zero set, counted with multiplicity. A calculation on a smooth branch establishes only part of this statement. The proof below also accounts for every exceptional zero, proves ambient local finiteness of the surface measure, and determines the whole matrix of second derivatives.
 

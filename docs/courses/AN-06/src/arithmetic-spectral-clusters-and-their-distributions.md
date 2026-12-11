@@ -1,6 +1,6 @@
 # Arithmetic spectral clusters and their distributions
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: What can the integrality of cluster multiplicities force?** A polynomial approaching integer values cannot have arbitrary coefficients in the Newton basis. The model \((j+1)^2=1+3j+2\binom j2\) illustrates that basis directly. Large multiplicities also create jumps too large for an all-energy continuous approximation at the same scale. These arithmetic and staircase tests supplement the wave-trace calculation rather than replacing it.
 

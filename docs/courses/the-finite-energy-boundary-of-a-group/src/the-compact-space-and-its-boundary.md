@@ -1,6 +1,6 @@
 # The compact space and its boundary
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(\Gamma\) be a finitely presented group whose Cayley graph is one-ended and which has finite-energy functions that are not limits of finitely supported ones. This lesson builds a compact metric space \(X\) that contains \(\Gamma\) as a dense set of isolated points, on which \(\Gamma\) acts by homeomorphisms, and studies the *boundary* \(B=X\setminus\Gamma\). The results:
 

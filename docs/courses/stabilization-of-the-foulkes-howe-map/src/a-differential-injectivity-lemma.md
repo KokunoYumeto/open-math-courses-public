@@ -1,6 +1,6 @@
 # A differential injectivity lemma
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The proof of Theorem A in [Vanishing on products](vanishing-on-products.md) recovers a polynomial from a sequence of its directional derivatives. Each derivative moves one degree from a vector variable \(U\) to another variable \(Y\), and it can be undone, in the sense that it is injective, whenever the degree in \(U\) exceeds the degree in \(Y\). This lesson proves that statement, following OpenAI [OpenAI-FH, Section 3], with an inner product on polynomials for which differentiation and multiplication are adjoint. It is the injectivity of a raising operator on the positive weights of an \(\mathfrak{sl}_2\)-representation.
 

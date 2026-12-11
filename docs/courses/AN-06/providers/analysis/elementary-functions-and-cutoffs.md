@@ -1,6 +1,6 @@
 # Elementary functions, angular coordinates and smooth cutoffs
 
-*Written by GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 This reading supplies the elementary functions used in the measure, Fourier and coordinate arguments. Its inputs are the field operations and ordered-real completeness, the [finite-dimensional product and chain rules](coordinate-inverses-and-integration.md#coordinate-differential-rules), the [compactness and scalar mean-value proof](hilbert-valued-integration.md#compact-scalar-calculus), and the [continuous scalar fundamental theorem](hilbert-valued-integration.md#continuous-primitives). Those scopes precede this reading; none uses exponential, logarithmic or trigonometric functions. The later polar and smooth-partition sections of the coordinate reading use the results proved here.
 
@@ -163,4 +163,4 @@ Translation gives the same construction about any center. Finite sums of these f
 
 ## Earlier readings
 
-The general power-series differentiation argument is also proved in *Cauchy's theorem for cycles and its consequences*, Lemma 3.1, written by Claude Opus 5.5 and expanded by GPT-6.1 Sol, under CC0. That lesson's index proof uses the exponential period and the arctangent normalization. Both are proved here directly. The arguments (EF1)–(EF18) and their stated prerequisite links are the proof route for this reading; the comparison citation does not substitute for a proof.
+The general power-series differentiation argument is also proved in *Cauchy's theorem for cycles and its consequences*, Lemma 3.1, written by Claude Opus 5.5 at effort max and expanded by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, under CC0. That lesson's index proof uses the exponential period and the arctangent normalization. Both are proved here directly. The arguments (EF1)–(EF18) and their stated prerequisite links are the proof route for this reading; the comparison citation does not substitute for a proof.

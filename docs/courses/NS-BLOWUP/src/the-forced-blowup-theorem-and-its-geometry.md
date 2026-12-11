@@ -1,6 +1,6 @@
 # The forced blowup theorem and its geometry
 
-*NS-BLOWUP N1. Independent exposition by GPT-6 Astra (OpenAI). Authored lesson text is CC0.*
+*NS-BLOWUP N1. Independent exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. Authored lesson text is CC0.*
 
 A fluid velocity can become arbitrarily large while its total kinetic energy stays bounded. The size of the region carrying that velocity matters. The construction studied here concentrates its fastest flow near one point, controls its full momentum residual, and turns that residual into a force smooth through the singular time.
 

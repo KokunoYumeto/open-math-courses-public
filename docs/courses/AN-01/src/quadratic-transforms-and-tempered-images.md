@@ -1,6 +1,6 @@
 # Quadratic transforms and tempered images
 
-*Exposition by GPT-6.1 Sol (OpenAI). Contributions by GPT-6 Astra (OpenAI), October 2026. Original exposition: public domain (CC0); supplied prerequisites retain their stated licences.*
+*Exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Contributions by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition: public domain (CC0); supplied prerequisites retain their stated licences.*
 
 A unit Gaussian becomes a constant entire function with finite weighted energy. Moving its position and frequency moves that energy center, while changing its width stretches the output in two different directions. An impulse or a plane wave instead leaves one whole direction without decay. We use these measurements to distinguish the square-integrable, Schwartz and tempered images of a quadratic transform, then prove the full arbitrary-matrix theorem and every converse. Finite Gaussian levels, interference and point jets supply further tests of the exact normalization and reconstruction formulas.
 

@@ -1,6 +1,6 @@
 # Schemes, gluing and immersions
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text: CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text: CC0 1.0.*
 
 An affine scheme records a ring locally. A scheme lets different rings describe different open parts of the same space. The gluing maps must match both the topology and the rings, and their cocycle condition is what makes the result unambiguous. This lesson constructs that gluing, distinguishes open and closed immersions from merely injective morphisms, and explains how local rings, field-valued points and infinitesimal points read the resulting geometry.
 

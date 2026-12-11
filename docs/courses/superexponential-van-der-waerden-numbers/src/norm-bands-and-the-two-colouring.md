@@ -1,6 +1,6 @@
 # Norm bands and the two-colouring
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The outer colouring \(c_0\) of [A balanced colouring and the dichotomy](a-balanced-colouring-and-the-dichotomy.md) still has monochromatic progressions. This lesson removes all of them by a sparse random perturbation (Theorem 3.1) and deduces the main theorem (Theorem 4.1). Each element of \(G\) receives a *key*: its second-system box together with the integer part of a scaled squared norm. One random bit per key, equal to \(1\) with the small probability \(p=k^{-1/20}\), is added to \(c_0\). A key occurs at most four times along a progression (Lemma 1.1), by the equal-norm geometry of Behrend's construction [Beh]: a thin band around a sphere meets a line in two short pieces. Progressions rich in both outer colours would need many rare flips; affine progressions are so few that a union bound over their *signatures* suffices (Lemma 2.1). Notation is that of [Coordinates, meshes and label counts](coordinates-meshes-and-label-counts.md).
 

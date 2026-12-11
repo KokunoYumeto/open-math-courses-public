@@ -1,6 +1,6 @@
 """Exact order-three affine fibre and symbol pivots of Example 4.33.
 
-GPT-6.1 Sol (OpenAI), CC0 1.0.
+GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, CC0 1.0.
 """
 from pathlib import Path
 from html import escape

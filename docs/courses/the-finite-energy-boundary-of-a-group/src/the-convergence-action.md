@@ -1,6 +1,6 @@
 # The convergence action
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The compact space \(X=\Gamma\cup B\) of [The compact space and its boundary](the-compact-space-and-its-boundary.md) carries an action of \(\Gamma\) by homeomorphisms. This lesson shows what that action looks like far out in the group. If group elements \(g_n\) converge, as points of \(X\), to a boundary point \(a\), and their inverses converge to a boundary point \(b\), then the maps \(g_n\) push all of \(X\) except a neighbourhood of \(b\) into any given neighbourhood of \(a\) (Theorem 3.1). So \(\Gamma\) acts on its boundary as a convergence group in the sense of [Convergence actions and their elements](course:convergence-groups/convergence-actions-and-their-elements) (Corollary 3.2), and every element of infinite order is parabolic or loxodromic on \(B\).
 

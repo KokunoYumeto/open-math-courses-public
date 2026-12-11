@@ -1,6 +1,6 @@
 # Encoders and the recursion
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A matrix with few nonzero entries in each row can be applied by slots: prepare each column while keeping its input index, then erase the index, conditionally on the output row, with an amplitude that depends only on the maximal row size, and amplify the result by reflections. When the matrix is nearly isometric, all its singular directions need nearly the same amplification angle (Lemma 1.1). Applied to the field maps of the previous lesson this gives two encoders (Proposition 2.1). One call of a circuit for the smaller unitaries \(F(z)\), between the two encoders, synthesizes \(V\) (Lemma 3.1), and the recursion over the dimension gives a programmable circuit of polynomial size for every family of unitaries, with error below \(1/100\) (Proposition 4.1).
 

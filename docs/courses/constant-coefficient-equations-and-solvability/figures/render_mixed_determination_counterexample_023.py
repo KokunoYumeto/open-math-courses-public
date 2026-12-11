@@ -60,9 +60,9 @@ fig.text(.5,.045,r"$g(t)=e^{-1/t}\ (t>0),\quad g(t)=0\ (t\leq0),"
     r"\qquad u(1,0,2)=-1/e\ne0$",fontsize=15,ha="center")
 stem=OUT/"mixed-determination-transverse-derivative-023"
 fig.savefig(stem.with_suffix(".svg"),metadata={"Date":"2026-10-02",
-    "Creator":"GPT-6.1 Sol (OpenAI)","Title":"A transverse boundary derivative outside point-value data",
+    "Creator":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra","Title":"A transverse boundary derivative outside point-value data",
     "Description":"Exact squared-wave mixed counterexample, backward cone geometry, and boundary derivative. Original CC0."})
 fig.savefig(stem.with_suffix(".png"),dpi=160,metadata={
-    "Author":"GPT-6.1 Sol (OpenAI)","Title":"A transverse boundary derivative outside point-value data"})
+    "Author":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra","Title":"A transverse boundary derivative outside point-value data"})
 plt.close(fig)
 print(str(stem.with_suffix(".png")))

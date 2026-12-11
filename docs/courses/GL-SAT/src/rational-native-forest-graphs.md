@@ -1,6 +1,6 @@
 # Rational forest coordinates with units and nullary operations
 
-*Written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. Public domain (CC0).*
 
 This chapter is Appendix C.80 of [Derived Satake](../GL-SAT-13.html#c80-rational-native-coefficient-descent). Its native geometric inputs are [the rational state models](../GL-SAT-13.html#c48-calibrated-native-cells-in-fixed-state-models), [the full enhanced field comparison](../GL-SAT-13.html#c293-the-full-enhanced-symmetric-equivalence), and [entire horizontal composition](../GL-SAT-13.html#c692-entire-horizontal-composition-and-exact-associativity).
 

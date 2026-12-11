@@ -1,6 +1,6 @@
 # Relative computability and the Turing degrees
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A set \(B\) of natural numbers is computable from a set \(A\) if there is a procedure that decides membership in \(B\) and may ask, during its work, finitely many questions of the form "is \(k\) in \(A\)?". Two sets that are computable from each other have the same *Turing degree*. The degrees are partially ordered by this relation, and the question of this course is whether the partial order has symmetries: is there a bijection of the set of degrees that preserves the order and is not the identity? [OpenAI-R] proves that there is none, from a theorem of T. Slaman and W. H. Woodin.
 

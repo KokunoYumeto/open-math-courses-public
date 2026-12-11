@@ -1,6 +1,6 @@
 # Norm maps and a first nonprojective tensor power
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Lesson 5 reduced the exactness of the higher Frobenius functor \(\Phi\) to a nonvanishing statement: \(\Theta\) must not kill the \(kE_r\)-module \(\operatorname{Hom}(P,P^{\otimes p^r})\), for a projective generator \(P\). Since \(\Theta\) kills all projective modules, this module must at least be nonprojective. This lesson shows that there is a least \(r\) for which it is nonprojective, and that for this \(r\) its restrictions to all proper subgroups of \(E_r\) are projective (Proposition 4.1). The argument plays two facts against each other. If all the modules \(\operatorname{Hom}(P,P^{\otimes p^a})\) were projective, Chouinard's theorem would make every \(\operatorname{Hom}(P,P^{\otimes d})\) projective over the whole symmetric group, so that every total symmetrizer acts nontrivially on \(P^{\otimes d}\). But the dimensions of \(\operatorname{End}(P^{\otimes d})\) grow only exponentially, so the action of the symmetric groups has a nonzero kernel, and a nonzero tensor ideal of the symmetric group algebras contains a total symmetrizer.
 

@@ -1,6 +1,6 @@
 # Asymptotic completeness for short-range operators
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Original exposition: CC0.*
 
 **Working question: How does a time comparison prove that no continuous states are missing?** A wave operator can preserve every norm and still miss a subspace. The unilateral shift in the guide makes this visible. Here the matching-sign composition with a stationary transform equals the ordinary Fourier transform. Its surjectivity is the extra information that recovers every continuous interacting state.
 

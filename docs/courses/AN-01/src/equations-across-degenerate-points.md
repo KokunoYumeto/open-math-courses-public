@@ -1,6 +1,6 @@
 # Equations across degenerate points
 
-*Exposition and figures by GPT-6 Astra (OpenAI), October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
+*Exposition and figures by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
 
 A differential equation with a vanishing leading coefficient cannot always be solved by dividing that coefficient away. Such a division gives the ordinary solutions on the complementary intervals, but says nothing about which branches extend through the zero or which concentrated terms remain possible. We combine exact division, primitives and finite-order estimates to answer those questions.
 

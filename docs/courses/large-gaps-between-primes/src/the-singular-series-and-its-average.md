@@ -1,6 +1,6 @@
 # The singular series and its average
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A finite set \(\mathcal H\) of shifts carries an arithmetic weight \(\mathfrak S(\mathcal H)\), the singular series. It compares how often the integers \(m+h\), \(h\in\mathcal H\), avoid each prime with what independent random integers would do. In Hardy and Littlewood's conjecture on prime tuples, \(\mathfrak S(\mathcal H)\,x/(\log x)^{|\mathcal H|}\) is the predicted number of \(m\le x\) for which all \(m+h\) are prime. That conjecture is not used here. In this course the singular series appears as a factor in correlations of divisor sums, proved in [Correlations of smooth divisor sums](correlations-of-smooth-divisor-sums.md), and it must be summed over the shifts in the blocks \(I\) and \(J\) of [Prime gaps and adjacent intervals](prime-gaps-and-adjacent-intervals.md).
 

@@ -1,6 +1,6 @@
 # Moment coordinates and their adjoints
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The variance bound of [OpenAI-L] is proved in new coordinates. A probability density \(Z^{-1}e^{-V(x)}\) on \(\mathbb R^n\) is written as the image of a density \(e^{-\varphi(z)}\) under the gradient map \(x=\nabla\varphi(z)\) of the same convex function \(\varphi\). In these *moment coordinates* the Hessian \(\tau=D^2\varphi\) turns integration by parts against \(x\) into a first-order expression, and it defines a second-order operator \(A\) with \(A1=0\) and \(Ax_j=x_j\).
 

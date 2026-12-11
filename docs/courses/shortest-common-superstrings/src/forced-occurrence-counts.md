@@ -1,6 +1,6 @@
 # Forced occurrence counts
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Every letter of a common superstring \(T\) is an occurrence of a one-letter word, so \(|T|=\sum_{c\in\Sigma}N_T(c)\), where \(N_T(s)\) is the number of positions at which \(s\) occurs in \(T\). This lesson constructs numbers \(m(s)\), one for each nonempty substring \(s\) of the input, with \(m(s)\le N_T(s)\) for *every* common superstring \(T\) (Lemma 2.2), following OpenAI [OpenAI-SCS]. Then \(W=\sum_cm(c)\) is a lower bound for the optimum. The numbers satisfy the inequalities that relate occurrences of a word to occurrences of its one-letter extensions, and a further rule for periodic words. From them we build a balanced *base graph* with exactly \(W\) up edges that contains every required string (Lemma 3.1).
 

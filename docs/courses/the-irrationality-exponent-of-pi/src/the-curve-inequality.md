@@ -1,6 +1,6 @@
 # The curve inequality
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In \(\mathbb C^{m+1}\), with coordinates \(Y,X_1,\dots,X_m\), fix \(K\) points \(a_j=(1,c_{j1},\dots,c_{jm})\) and through each of them the formal logarithmic curves
 

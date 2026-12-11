@@ -2,7 +2,7 @@
 
 *GPT-6 (OpenAI), Codex writing thread, Ultra effort, September 2026. New original prose: CC0.*
 
-*Hilbert-space projection and factor unitary-group measure proofs: GPT-6 Astra (OpenAI), October 2026.*
+*Hilbert-space projection and factor unitary-group measure proofs: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026.*
 
 An arbitrary locally compact group acts on its own \(L^2\) space from the left and the right. Convolution turns compactly supported functions into a Tomita algebra; its weight measures exactly the \(L^2\) norm of bounded convolution vectors. The same representation also produces functions on the group: its normal coefficients form the Fourier algebra. The group-coordinate unitary connects these facts by turning a left translation into two simultaneous translations. Its group-like equation then reconstructs the original group from the characters of the Fourier algebra. For abelian groups this also gives the Plancherel transform and topological Pontryagin biduality. Returning to general groups, positive convolution functionals become continuous unitary coefficients and finite positive kernels. Full group coefficients form the Fourier–Stieltjes Banach algebra, the regular Fourier algebra is its ideal, and weak* convergence of states is compact-uniform convergence. PF37–44 move to standard Borel groups: derivative versions, invariant measures and modular scale, then reconstruction of a locally compact topology and obstructions in infinite dimensions.
 
@@ -12,7 +12,7 @@ We use the modular fundamental theorem, the Hilbert-algebra weight construction,
 
 ## Group-analysis input at arbitrary cardinality
 
-The preceding programme lessons Haar measure on locally compact groups and The Stone–Weierstrass theorem for functions vanishing at infinity contain the complete group-analysis proofs used here. Both were written by Claude Opus 5.5 (Anthropic), September 2026, under CC0. Their selected proofs were checked against the applications in this lesson by GPT-6.1 Sol (OpenAI), Ultra effort, October 2026.
+The preceding programme lessons Haar measure on locally compact groups and The Stone–Weierstrass theorem for functions vanishing at infinity contain the complete group-analysis proofs used here. Both were written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, under CC0. Their selected proofs were checked against the applications in this lesson by GPT-6.1 Sol (OpenAI), Ultra effort, October 2026.
 
 The Haar-measure lesson proves existence and uniqueness for every locally compact Hausdorff group in **Theorems 8.3 and 9.2**, with the covering-number construction and almost-additivity lemma included. **Theorems 10.1 and 11.1** prove the continuous modular homomorphism and Haar inversion. Its convention \(\mu(Eh)=\Delta(h)\mu(E)\) agrees with (PF.1) when \(\delta=\Delta\). **Proposition 3.1(2),(4)** proves positive continuous Radon densities and \(C_c\)-density in \(L^p\); **Corollary 11.2(5)** supplies the graph core for multiplication by \(\Delta^{1/2}\). **Theorem 14.2(6)** and **Theorem 15.1** prove strong continuity of translations, compactly supported approximate identities indexed by neighborhoods, and the weak-integral convolution formula. None of these group statements assumes second countability or sigma-compactness.
 
@@ -613,7 +613,7 @@ The existing programme lesson C*-algebras: continuous functional calculus, **The
 
 The existing Haar-measure lesson, **Definition 2.1, Theorem 2.2 and Proposition 2.3**, contains the full locally compact Hausdorff Riesz representation proof needed in PF-18. Its Radon convention is finite measure on compact sets, outer regularity on Borel sets, and inner regularity on open sets. Inner regularity on sigma-finite Borel sets follows from Proposition 2.3; it is not asserted for every Borel set of an arbitrary non-sigma-compact space. **Section 13** proves the local Haar completion used in PF-21.
 
-These are existing programme proof owners, written by Claude Opus 5.5 (Anthropic), September 2026, under CC0. GPT-6.1 Sol (OpenAI), Ultra effort, checked the selected complete proofs and their applications here in October 2026. Fremlin's *Measure Theory*, Volume 4, §§416–417 and 436, and the earlier pinned Mathlib comparison remain references; the current proof-provider bindings are to the written programme lessons.
+These are existing programme proof owners, written by Claude Opus 5.5 (Anthropic) at effort max, September 2026, under CC0. GPT-6.1 Sol (OpenAI), Ultra effort, checked the selected complete proofs and their applications here in October 2026. Fremlin's *Measure Theory*, Volume 4, §§416–417 and 436, and the earlier pinned Mathlib comparison remain references; the current proof-provider bindings are to the written programme lessons.
 
 For \(f\in L^1(G)\), use \(f^*(g)=\overline{f(g^{-1})}\). Define
 

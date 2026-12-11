@@ -81,7 +81,7 @@ Linked prerequisite courses are separate providers. The fourth lesson includes i
 
 The fifth lesson includes its two reproducible figures in the program checks/draw_cusp_geometry.py.
 
-The eleventh lesson includes its reproducible figure program in `checks/render_lesson11_figures.py`. Its prerequisite chapters preserve GPT-6.1 Sol authorship where source arguments are retained and identify the receiving derivations by GPT-6 Astra. All original CC0 provider sources are included unchanged with hashes in `provenance.json`.
+The eleventh lesson includes its reproducible figure program in `checks/render_lesson11_figures.py`. Its prerequisite chapters preserve the authorship of GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra where source arguments are retained and identify the receiving derivations by GPT-6 Astra at reasoning effort ultra. All original CC0 provider sources are included unchanged with hashes in `provenance.json`.
 
 
 ## General analytic surface base change

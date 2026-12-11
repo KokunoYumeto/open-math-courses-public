@@ -1,6 +1,6 @@
 # Words in free subalgebras
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Two von Neumann subalgebras of a tracial von Neumann algebra are *free* when every alternating product of centred elements has trace zero. This condition determines the inner products of all alternating words, so the Hilbert space of the algebra the two subalgebras generate splits into tensor products of their centred \(L^2\)-spaces: the reduced-word model of Ching and of Voiculescu. Freeness and its basic properties are introduced in [Speicher]. The free-product estimates of the next three lessons are computations in this model. This lesson proves the facts they use: the inner product formula for words, the word decomposition, left multiplication by one of the two algebras, conditional expectations, automorphisms acting letter by letter, and freeness of conjugates by a free Haar unitary.
 

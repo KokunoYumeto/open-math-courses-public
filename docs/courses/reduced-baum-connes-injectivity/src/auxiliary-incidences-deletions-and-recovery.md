@@ -1,6 +1,6 @@
 # Auxiliary incidences, deletions and recovery
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The edge equations of [Streams, coefficient pools and universal corrections](streams-coefficient-pools-and-universal-corrections.md) are now solved. At each pair of heights a slightly modified *auxiliary* rule gives exactly one edge at every slot, and the solution identifies a uniform endpoint with independent uniform bits. Two kinds of deletions make the auxiliary graph satisfy the universal equations and separate different heights. On the remaining graph, two occurrences of one long label word recover each other's states, even at different heights, and the result is a folded labelled tower in which every long word occurs at most once [OpenAI-BCI, Sections 2.4-2.7].
 

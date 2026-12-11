@@ -1,6 +1,6 @@
 # The finite plus construction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(B\) be a finite complex of dimension two and \(K\) a normal subgroup of its fundamental group \(P\). Attaching cells of dimension two kills \(K\), but it changes the homology. If \(K\) is perfect, the change can be undone by cells of dimension three. The result is a complex \(X\) of dimension three with the fundamental group \(P/K\) and with the same homology as \(B\), for all coefficients that come from \(P/K\). This is Quillen's plus construction, in a finite form. This lesson proves that \(X\) satisfies the condition D(2).
 

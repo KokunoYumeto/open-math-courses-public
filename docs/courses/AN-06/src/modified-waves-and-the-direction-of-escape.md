@@ -1,6 +1,6 @@
 # Modified waves and the direction of escape
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Which spatial cone corresponds to the chosen time direction?** A packet of velocity \(v\) follows \(x\approx tv\). When \(t<0\), that ray points toward \(-v\), so decay imposed only near the positive-velocity cone can miss the packet entirely. The modifier must cancel the phase along the rays selected by its sign before its residual is integrated.
 

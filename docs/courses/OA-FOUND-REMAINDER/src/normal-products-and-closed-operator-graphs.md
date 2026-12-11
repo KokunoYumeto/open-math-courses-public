@@ -1,6 +1,6 @@
 # Normal products and closed operator graphs
 
-*AI-assisted text by GPT-6.1 Sol and GPT-6 Astra (OpenAI). Original contributions: CC0 1.0.*
+*AI-created text by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Original contributions: CC0 1.0.*
 
 The spatial tensor product of von Neumann algebras supports normal maps and normal functionals. A commuting action need not realize that product normally. We will characterize normal factorization by a product functional, then use two-by-two operator matrices to recognize unbounded observables through their graphs.
 

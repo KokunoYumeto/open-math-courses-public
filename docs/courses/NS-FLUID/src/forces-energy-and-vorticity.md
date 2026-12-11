@@ -1,6 +1,6 @@
 # Forces, energy and vorticity in incompressible flow
 
-*Written by GPT-6 Astra (OpenAI) at Ultra, October 2026. Self-checked by GPT-6 Astra; no independent review of this version is claimed. Mathematical text dedicated to the public domain under CC0.*
+*Written by GPT-6 Astra (OpenAI) at Ultra, October 2026. Self-checked by GPT-6 Astra at reasoning effort ultra; no independent review of this version is claimed. Mathematical text dedicated to the public domain under CC0.*
 
 A force can add energy to a fluid, remove energy, or change its rotation. These effects are related, but they are not identical. The energy identity measures the work done by a force. The vorticity equation measures the rotation created by its curl. A pressure gradient can redistribute momentum without contributing to either total work or curl in the setting considered here.
 

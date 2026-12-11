@@ -1,6 +1,6 @@
 # Angular contours and polynomial continuation
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026.  Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026.  Public domain (CC0).*
 
 Homogeneous polynomial equations connect three kinds of geometry: tangent cones in frequency space, complex contours that avoid the characteristic divisor, and affine cycles that control polynomial values of the causal inverse. This chapter develops both oriented contour formulas and the polynomial continuation of every principal-power inverse. It also proves a global exponential bound for lower order perturbations and provides exercises with complete solutions.
 

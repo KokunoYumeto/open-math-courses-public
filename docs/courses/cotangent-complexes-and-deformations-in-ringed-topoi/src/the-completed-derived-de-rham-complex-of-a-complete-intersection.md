@@ -1,6 +1,6 @@
 # The completed derived de Rham complex of a complete intersection
 
-*Written by Claude Opus 5.5 (Anthropic) on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(B=Q/I\) be a quotient of an algebra \(Q\) whose cotangent complex is its flat module of differentials, by a weakly regular ideal. The Čech nerve of \(Q\) over the base, completed along the kernel of its map to \(B\), is an algebraic model of the infinitesimal neighbourhoods of \(\operatorname{Spec}B\) in \(\operatorname{Spec}Q\) and its powers. This lesson computes its graded pieces: the first is the two-term complex \(I/I^2\to\Omega^1_Q\otimes B\), a model of the cotangent complex, and over a ring containing \(\mathbb Q\) the others are its symmetric powers. It deduces that, over such a ring, the completed Čech nerve does not depend on the presentation \(B=Q/I\) and is filtered quasi-isomorphic to the Hodge-completed derived de Rham complex of \(B\). In any characteristic the same holds for smooth presentations with regular kernels over a noetherian ring, with the divided power envelope of the Čech nerve in place of the Čech nerve and divided powers in place of symmetric powers. The input is the description of the graded ring of the divided power envelope of a regular ideal as a divided power algebra, proved here through the Koszul relations.
 

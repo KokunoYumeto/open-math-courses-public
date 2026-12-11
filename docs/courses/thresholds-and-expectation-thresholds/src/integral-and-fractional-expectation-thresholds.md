@@ -1,6 +1,6 @@
 # Integral and fractional expectation thresholds
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A nontrivial increasing family \(\mathcal F\) on a finite set \(X\) has two expectation thresholds, defined in Section 2 of [Random sets, covers and expectation thresholds](random-sets-covers-and-expectation-thresholds.md). The integral threshold \(q(\mathcal F)\) uses covers: families \(\mathcal G\) such that every member of \(\mathcal F\) contains a member of \(\mathcal G\). The fractional threshold \(q_f(\mathcal F)\) uses fractional covers: weights on subsets of \(X\) summing to at least \(1\) below every member of \(\mathcal F\). Every cover is a fractional cover, so \(q(\mathcal F)\le q_f(\mathcal F)\). In 2010 Talagrand conjectured that the two thresholds agree up to a universal constant factor [Tal]. This lesson presents OpenAI's proof of the conjecture [OpenAI-IF]:
 

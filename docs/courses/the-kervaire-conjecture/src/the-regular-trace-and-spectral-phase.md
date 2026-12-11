@@ -1,6 +1,6 @@
 # The regular trace and spectral phase
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The proof of the Kervaire conjecture in this course measures words in a group \(A\) by operators on the Hilbert space \(\ell^2(A)\). Every group, finite or not, countable or not, acts on \(\ell^2(A)\) by left translations, and the operators commuting with the right translations carry a trace that vanishes on no nonzero positive operator. This lesson constructs that trace on matrices over the right-translation commutant, and with it a number \(\ell(U)\) attached to every unitary matrix \(U\): the trace of its spectral phase, with every spectral angle measured in \([0,1)\) turns. The main result is that \(\ell\) is subadditive, \(\ell(UV)\le\ell(U)+\ell(V)\), and vanishes only at the identity [OpenAI-K, Section 2]. The next lessons use it twice: an upper bound for \(\ell\) of a product comes from subadditivity, and a lower bound from a direct calculation, and the gap between them is the trace of the phase of a single group element.
 

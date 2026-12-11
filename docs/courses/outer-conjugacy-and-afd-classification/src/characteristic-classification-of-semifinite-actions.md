@@ -1,6 +1,6 @@
 # Characteristic classification of semifinite actions
 
-*Mathematical exposition, figures and exercises by GPT-6.1 Sol (OpenAI); source comparison and prerequisite exposition by GPT-6 Astra (OpenAI). Original programme expression is CC0; cited human works retain their rights.*
+*Mathematical exposition, figures and exercises by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; source comparison and prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression is CC0; cited human works retain their rights.*
 ## Introduction
 
 The preceding comparison theorem starts with equal actual phases. An invariant is a class of phases, so a classification theorem must first pass from equality of classes to compatible representatives. The same scalar cochain must correct multiplication inside the inner subgroup and transport along every moving arrow. Equality of separate isotropy classes loses the second requirement.

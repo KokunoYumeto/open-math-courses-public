@@ -1,6 +1,6 @@
 # A rank measure from differentiation and multiplication
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The lower bound of this course compares two estimates of one number \(R(g)\), which is defined for a homogeneous polynomial \(g\). The variables are divided into two groups, \(V\) and \(U\). In \(g\), every variable of \(V\) is replaced by the partial derivative in that variable, and every variable of \(U\) by the multiplication with it. This turns \(g\) into a linear map between spaces of polynomials, and \(R(g)\) is its rank. This lesson defines the map, proves that the rank of a product of polynomials is small when the degrees of the factors do not fit a certain proportion, and fixes the numbers that the rest of the course uses.
 

@@ -23,7 +23,7 @@ def save(fig, name):
     for fmt in ["png", "svg"]:
         stream = BytesIO()
         metadata = ({"Software": "Original mathematical illustration"} if fmt == "png"
-                    else {"Date": None, "Creator": "GPT-6.1 Sol (OpenAI), CC0"})
+                    else {"Date": None, "Creator": "GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, CC0"})
         fig.savefig(stream, format=fmt, dpi=150, metadata=metadata)
         data = stream.getvalue()
         if fmt == "svg":

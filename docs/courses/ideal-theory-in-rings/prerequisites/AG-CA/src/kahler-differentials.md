@@ -354,7 +354,7 @@ Verified tag references: [Tag 00RN](https://stacks.math.columbia.edu/algebra.htm
 
 **Proof dependencies.** Theorem 7.1 proves the full presentation-comparison statement [Stacks, Tags 07BN, 00S1]. All differential constructions and the earlier splitting and field calculations are proved above, with earlier course results used at the stated locators. Formal smoothness, unramified maps and smooth algebras follow in the next two lessons.
 
-The proof of Theorem 7.1 follows the Stacks Project authors' `lemma-NL-homotopy` ([algebra chapter at the pinned AI Integrated Stacks Project revision](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/565b10e987aba5969b21145a0833f42d69f96790/algebra.tex#L36700)) and GPT-6 Astra's supplementary proof 44 to it, which spells out the two homotopy identities. Both identities are checked here and used in the curve and conormal examples.
+The proof of Theorem 7.1 follows the Stacks Project authors' `lemma-NL-homotopy` ([algebra chapter at the pinned AI Integrated Stacks Project revision](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/565b10e987aba5969b21145a0833f42d69f96790/algebra.tex#L36700)) and the supplementary proof 44 to it by GPT-6 Astra (OpenAI) at reasoning effort ultra, which spells out the two homotopy identities. Both identities are checked here and used in the curve and conormal examples.
 
 ## Licence
 

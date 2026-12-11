@@ -1,6 +1,6 @@
 # Trigonometric polynomials and the heat operators on a torus
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This course proves a theorem of T. Austin [Austin]: a function of many variables that is Lipschitz for the sup distance is close to a function of a bounded number of the variables, and the bound does not depend on the number of the variables. The proof uses the heat operators on a torus and one inequality for them, hypercontractivity, which the course proves from a logarithmic Sobolev inequality on the circle.
 

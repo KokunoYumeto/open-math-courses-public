@@ -1,6 +1,6 @@
 # Finite subsets of L_p
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The Johnson–Lindenstrauss lemma places any \(n\) points of a Hilbert space into a Euclidean space of dimension \(O_D(\log n)\) with distortion at most \(D\), for every \(D>1\). Johnson and Lindenstrauss asked what happens in other spaces; for the spaces \(L_p\) the question is how many coordinates of \(\ell_p\) are needed to represent \(n\) points of \(L_p\) with small distortion [Naor]. This course presents OpenAI's answer [OpenAI-LP]: for every fixed \(1<p<\infty\) and \(D>1\), a number of coordinates that grows more slowly than every power of \(n\) suffices, while exact representation needs a number of order \(n^2\).
 

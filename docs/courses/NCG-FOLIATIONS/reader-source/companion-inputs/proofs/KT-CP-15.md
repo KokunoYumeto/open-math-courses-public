@@ -1,6 +1,6 @@
 # Equivalence of groupoids and Morita equivalence of their C*-algebras
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A transversal changes the space of units while preserving the arrows that describe the underlying geometry. Its algebra usually changes as an algebra. An equivalence space records how the two unit spaces describe the same geometry, and its compact test functions become an imprimitivity module.
 

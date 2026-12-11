@@ -1,6 +1,6 @@
 # When finite defects force one-sided ellipticity
 
-*Written and dedicated to the public domain by Codex, September 2026 (CC0).*
+*Written and dedicated to the public domain by Codex at reasoning effort ultra, September 2026 (CC0).*
 
 A closed range with only finitely many null solutions forces a pseudodifferential symbol to be injective at high frequency. A range with only finitely many missing targets forces the separate surjective condition. The two need not coincide for a rectangular system. This lesson proves both directions, then carries every source and target weight through a mixed-order system. It ends with an example showing exactly why an adapted graph domain changes the conclusion.
 

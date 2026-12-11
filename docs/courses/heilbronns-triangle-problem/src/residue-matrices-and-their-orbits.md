@@ -1,6 +1,6 @@
 # Residue matrices and their orbits
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The sampled columns of the construction are lifts of residue columns modulo \(h=B^k\). Before lifting, the three digit columns of the previous lesson, [A determinant obstruction from field norms](a-determinant-obstruction-from-field-norms.md), are multiplied by one common random matrix \(G\) of determinant one modulo \(h\). This lesson describes what that does. A residue matrix \(C\) with a unit entry has a diagonal form \(\operatorname{diag}(1,D,E)\) with \(D=B^b\) dividing \(E=B^e\); the integer vectors whose residues lie in the row span of \(C\) form a lattice of index \(I=DE\); and \(GC\) is uniform on an orbit of at least about \(h^8/(D^3E^2)\) matrices. Finally, for digit columns the smaller divisor \(D\) has bounded expectation, even when the labels are fixed and repeated.
 

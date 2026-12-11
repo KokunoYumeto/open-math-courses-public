@@ -1,6 +1,6 @@
 # A cancelling sum over pairs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For a pair \((r,s)\) of states, let \(Q_s\) consist of the edge opposite \(s(t)\) in every black face \(t\). [Two induced trees and a Hamiltonian cycle](two-induced-trees-and-a-hamiltonian-cycle.md) turns a pair for which \(Q_s\) is a forest into the two induced trees that give a Hamiltonian cycle. This lesson proves that such a pair exists whenever any pair exists (Proposition 4.2). The argument evaluates one finite exponential sum over all pairs in two ways. Fixing \(s\), the pairs with a cycle in \(Q_s\) cancel in sign-reversed couples (Lemma 2.2). Grouping the pairs instead by the edges joining \(r(t)\) to \(s(t)\), the sum has a nonzero Taylor coefficient (Proposition 4.2). Both computations rest on a *disk identity*: a directed cycle of chosen edges encloses a fixed signed number of black and white triangles (Lemma 1.1). The regrouping by union cycles resembles the double-dimer expansion of Kenyon [Ken], and the passage between face–vertex matchings and plane trees is related to Temperley's correspondence as extended by Kenyon, Propp and Wilson [KPW]; neither is used as an input.
 

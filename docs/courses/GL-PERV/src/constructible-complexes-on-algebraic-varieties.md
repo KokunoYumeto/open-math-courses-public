@@ -1,6 +1,6 @@
 # Constructible complexes on algebraic varieties
 
-*AI-generated exposition by GPT-6.1 Sol and GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*AI-generated exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A point of a singular space has two different kinds of local data. A stalk records what a sheaf assigns at the point. A costalk also records how that value attaches to the surrounding punctured space. We will calculate that attachment in three examples, then show how finite stratifications and duality organize the answers. The puncture contributes a monodromy operator, a node contributes a diagonal map between branch values, and a cone contributes the cochains of a circle bundle.
 

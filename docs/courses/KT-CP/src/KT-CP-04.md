@@ -1,6 +1,6 @@
 # Amenability and the equality of full and reduced crossed products
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The full norm tests every covariant representation. The reduced norm tests a regular model. Almost invariant vectors provide a way to compare these tests: after tensoring a covariant representation with the left regular representation, compression to those vectors recovers its original integrated operators in norm.
 

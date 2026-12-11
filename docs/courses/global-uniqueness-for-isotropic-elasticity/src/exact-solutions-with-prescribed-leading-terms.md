@@ -1,6 +1,6 @@
 # Exact solutions with prescribed leading terms
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Solutions of \(Lu=0\) of the form \(u=e^{\tau\theta\cdot x}\bigl(a_0+O(\tau^{-1})\bigr)\), with a complex vector \(\theta\) satisfying \(\theta\cdot\theta=0\), are complex geometrical optics solutions, which Sylvester and Uhlmann introduced for the conductivity equation (see the introduction of [Tan–Liu 2023]). For the comparison of two elastic media, the actual divergence of the displacement matters as much as the displacement itself. This lesson shows that the leading pair \((a_0,b_0)\) of displacement and divergence satisfies a first-order transport equation on a three-dimensional space of vectors, and that every solution of it on a cylinder, in particular every frame of three solutions, is the leading pair of exact solutions, with control of the weighted first derivatives [OpenAI-EL, Section 4].
 

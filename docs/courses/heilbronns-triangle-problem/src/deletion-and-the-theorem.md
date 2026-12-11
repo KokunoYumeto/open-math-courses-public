@@ -1,6 +1,6 @@
 # Deletion and the theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The previous lessons bound the probability that two samples have the same projected point (Lemma 1.1 of [Sampling integer columns](sampling-integer-columns.md)) and that three samples form a bad triple, with distinct projections and a determinant of absolute value at most \(\tau\) (Corollary 3.2 there). This lesson takes about \(2n\) samples with \(n\approx r\sqrt{N^3/\tau}\), deletes one sample from every bad pair or triple, and keeps \(n\) points whose triangles all have area at least \(\tau/(16N^3)\). Comparing \(n\) with this area gives \(n^2\Delta\geq r^2/64\); since every parameter is a fixed power of the prime \(r\) up to constants, \(r^2\) is a fixed power of \(n\). A prime in an interval then passes from these special \(n\) to every large \(n\). This proves Theorem 1.3 of [Small triangles and the plan](small-triangles-and-the-plan.md).
 

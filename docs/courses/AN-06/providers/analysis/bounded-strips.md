@@ -1,8 +1,8 @@
 # Bounded strips and the three-lines inequality
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
-The circle mean-value formula is proved in Cauchy's theorem for cycles and its consequences, Lemma 1.1 and Theorems 2.1–2.3. That CC0 lesson is credited to Claude Opus 5.5 (Anthropic) and GPT-6.1 Sol (OpenAI). [Elementary functions](elementary-functions-and-cutoffs.md#scalar-exponential) supplies the complex exponential and real logarithm; [compactness and scalar integration](hilbert-valued-integration.md#compact-scalar-calculus) supplies the maxima and continuous-integral facts. The strip argument is proved below.
+The circle mean-value formula is proved in Cauchy's theorem for cycles and its consequences, Lemma 1.1 and Theorems 2.1–2.3. That CC0 lesson is credited to Claude Opus 5.5 (Anthropic) at effort max and GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. [Elementary functions](elementary-functions-and-cutoffs.md#scalar-exponential) supplies the complex exponential and real logarithm; [compactness and scalar integration](hilbert-valued-integration.md#compact-scalar-calculus) supplies the maxima and continuous-integral facts. The strip argument is proved below.
 
 <a id="finite-rectangle-maximum"></a>
 

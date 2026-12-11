@@ -1,6 +1,6 @@
 # Alternation and the index under linear phase changes
 
-*Written and dedicated to the public domain by Codex, September 2026 (CC0).*
+*Written and dedicated to the public domain by Codex at reasoning effort ultra, September 2026 (CC0).*
 
 For matrix symbols, reversing an ordered product is different from changing the sign of an exterior trace. We first prove the graded trace identity and expand the full alternating matrix word in the original phase coordinates. We then follow an actual symbol through an invertible real linear change, preserving its metric class and exterior inverse, and determine precisely how its analytic index changes. The result uses the original matrix index formula with its complete coefficient and outward orientation.
 

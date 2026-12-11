@@ -1,6 +1,6 @@
 # Punctured lines and the complex
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The group of this course is the fundamental group of a finite triangle complex \(K\) with three vertices. Its edges and triangles are indexed by an incidence structure of punctured affine lines over a finite field: many lines, each with a marked point removed, such that the incidence graph has no short cycles while almost every point lies on many lines. This lesson constructs the incidence structure (Lemma 1.2), the complex (Section 2), checks the link condition of the triangle complex criterion (Lemma 3.1), and proves that certain words of length four, the rectangular words, are nontrivial in the fundamental group (Proposition 4.2). The next lesson, [The rank obstruction](the-rank-obstruction.md), shows that every homomorphism to a finite group kills one of them.
 

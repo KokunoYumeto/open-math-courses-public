@@ -3188,6 +3188,6 @@ The chart sum is not claimed to retain the sharp Euclidean minimum norm.
 The construction uses the ordinary trace threshold in (GF7E) and does not
 identify \(\mathcal C^r\) with an arbitrary maximal graph-trace space.
 
-Written and dedicated to the public domain by Codex under CC0 1.0.
+Written and dedicated to the public domain by Codex at reasoning effort ultra under CC0 1.0.
 
 ![The three disjoint original supports, the retained normal-diagonal kernel, and all four exactly cancelling contributions. Proof ML1--ML5; the corrected full-input estimate is ML8. Reproducible source: ../figures/mixed_localization_counterexample_167.py.](../figures/mixed_localization_counterexample_167.png)

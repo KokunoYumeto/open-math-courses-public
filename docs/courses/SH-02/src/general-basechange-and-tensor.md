@@ -7,7 +7,7 @@ small colimits; wherever actual coefficient-valued sheaves are used, it also
 has all small limits. Presentability, constructibility, boundedness, finite
 cohomological dimension and a countable exhaustion are not required.
 
-*Written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. CC0 1.0.*
 
 The mathematical sources are Jacob Lurie's *Higher Topos Theory*, Sections
 7.3.1–7.3.4, and Marco Volpe's published *The six operations in topology*,

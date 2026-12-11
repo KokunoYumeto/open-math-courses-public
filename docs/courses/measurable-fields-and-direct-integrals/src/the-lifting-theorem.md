@@ -1,6 +1,6 @@
 # The lifting theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An element of \(L^\infty(\mu)\) is a class of functions that agree almost everywhere. A *lifting* chooses one representative of every class, all at once, so that sums, products and complex conjugates of representatives are again the chosen representatives. This lesson proves that liftings exist on every complete strictly localizable measure space of positive measure (Theorem 6.2, the lifting theorem of von Neumann and Maharam), in the form of a Boolean homomorphism from the measure algebra into the measurable sets, and deduces the form used for \(L^\infty\) (Corollary 6.3).
 

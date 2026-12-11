@@ -1,6 +1,6 @@
 # The null conic and the recovery of the moduli
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For each point \(x\), the comparison field \(G(x,\cdot)\) of [Matching the transports](matching-the-transports.md) is a holomorphic endomorphism field of the bundle \(\mathcal E=H\oplus\mathbb C\) over the null conic \(\mathcal C\). The bundle \(H\) of planes \(H_\theta=\theta^\perp\) has no holomorphic sections other than zero, and together with the transport equation this forces \(G=\mathrm{Id}\) [OpenAI-EL, Section 6]. The two transport equations then coincide. Their last entries determine the ratio \(k/\ell\), and their bottom rows give a second-order equation for \(\log\mu_1-\log\mu_2\) whose solutions are determined by their values on an open set. This proves Theorem 4.1 of [The displacement-to-traction map](the-displacement-to-traction-map.md).
 

@@ -1,6 +1,6 @@
 # Coordinates, meshes and label counts
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson sets up the cyclic group on which the two-colouring of the main theorem of [Van der Waerden numbers](van-der-waerden-numbers.md) is built, and proves the counting estimates that make a random colouring work. Each element of the group is read through \(2D\) circle coordinates, and each coordinate circle is cut into small intervals; the tuple of intervals containing the coordinates of an element is its *label*. A colouring of labels induces a colouring of the group. Two counts drive the proof: the number of label words along all progressions is only \(e^{o(k^{1/2})}\) (Lemma 4.1), and the number of local patterns through a fixed label is at most \((CDh)^{6D}\), independently of how fine the intervals are (Lemma 4.3). The tools are those of [Arrangements, tails and the local lemma](arrangements-tails-and-the-local-lemma.md).
 

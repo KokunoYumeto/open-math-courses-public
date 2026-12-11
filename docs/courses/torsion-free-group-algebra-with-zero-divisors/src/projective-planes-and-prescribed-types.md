@@ -1,6 +1,6 @@
 # Projective planes and prescribed types
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The two graphs of [Group algebras and zero divisors](group-algebras-and-zero-divisors.md) are random, but the sets of letters at their vertices are prescribed in advance. This lesson fixes the alphabet and the prescriptions [OpenAI-KZ, Section 2.1–2.2]. The letters are the points of the projective plane over the field with \(128\) elements and three further letters; the outgoing letters of a vertex are a line of the plane together with some of the extra letters. Two lines meet in one point or coincide, so they share an odd number of points, and the extra letters are arranged so that they add an even number. This gives the odd intersections that Proposition 3.2 of that lesson needs, before any random choice is made. The same prescriptions control how often a word of letters can be read along a random path, through a decay estimate for squared word weights proved at the end of the lesson.
 

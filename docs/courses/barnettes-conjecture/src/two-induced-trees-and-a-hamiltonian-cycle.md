@@ -1,6 +1,6 @@
 # Two induced trees and a Hamiltonian cycle
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson completes the proof of Barnette's conjecture. A Hamiltonian cycle of a cubic sphere map corresponds to a partition of the vertices of the dual triangulation into two sets, each of which induces a tree; *induces* means that the tree contains every edge of the triangulation between its vertices. This dual formulation goes back to Stein's partition of regions [Ste], and Alt, Payne, Schmidt and Wood state it in the form used here [APSW]. Theorem 5.1 proves the partition for every coloured sphere triangulation, with the vertices of one prescribed face split in a prescribed way. For triangulations without separating triangles, the pair of states with a forest \(Q_s\) from [A cancelling sum over pairs](a-cancelling-sum-over-pairs.md) is converted into a tree on the white faces (Section 2), which selects one edge in every face (Section 3); the edges not selected are dual to one long cycle, whose two sides are the two trees (Section 4). Separating triangles are removed by cutting and gluing (Section 5), and Section 6 deduces the Hamiltonian cycle.
 

@@ -1,6 +1,6 @@
 # A deterministic primality test
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The factoring process of [Factoring with verifiable auxiliary data](factoring-with-verifiable-auxiliary-data.md) checks the factorizations that it produces, and for this it needs to decide exactly whether a given number is prime, by a classical algorithm with a polynomial bound on its running time. Agrawal, Kayal and Saxena gave the first such algorithm [AKS 2004]. This lesson proves a variant of their test with simpler bounds [OpenAI-EQF, Appendix A]: the auxiliary modulus is a prime \(s\le n^8\), and the tested residues are \(1\le a\le8s\). The original test uses an auxiliary modulus of size at most about \((\log_2m)^5\) and far fewer congruences, so its running time is a much smaller polynomial; the variant needs only elementary estimates.
 

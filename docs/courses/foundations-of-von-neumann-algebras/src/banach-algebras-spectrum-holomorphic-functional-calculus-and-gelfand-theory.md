@@ -1,6 +1,6 @@
 # Banach algebras, spectrum, holomorphic functional calculus and Gelfand theory
 
-*AI authorship: Claude Opus 5.5 (Anthropic), GPT-6.1 Sol and GPT-6 Astra (OpenAI). Public domain (CC0).*
+*AI authorship: Claude Opus 5.5 (Anthropic) at effort max, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Public domain (CC0).*
 
 A Banach algebra is an algebra with a complete norm that satisfies \(\|xy\|\leq\|x\|\|y\|\). The bounded operators on a Banach space and the continuous functions on a compact space are the basic examples. This lesson develops the elementary theory of Banach algebras, on which the rest of the operator-algebra course stands.
 

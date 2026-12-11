@@ -1,6 +1,6 @@
 # Stability of finite factors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves strong Kadison–Kastler stability for finite factors on separable Hilbert spaces, with a modulus that does not depend on the factors (Theorem 2.1). The proof has two halves. In common tracial position, the boundary of the earlier lessons turns approximate multiplicativity of nearby unitaries into an exact isomorphism close to the identity in operator norm (Proposition 1.1). The cocycle correction, the averaged intertwiner, the diagonal comparison and double ergodicity are used in turn, and Herstein's lemma fixes the orientation. Back in the original representation, the uniform commutator estimate upgrades the operator norm bound to a completely bounded one, and close representations are conjugate by a unitary near the identity [OpenAI-289, Section 5].
 

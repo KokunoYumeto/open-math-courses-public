@@ -1,6 +1,6 @@
 # Irreducible polynomials and characteristic-zero separability
 
-*Written by GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 A derivation on a rational function field must respect every algebraic relation when it is extended to a larger field. We build the polynomial and field tools that make that requirement explicit. Fields are nonzero commutative rings in which each nonzero element has an inverse. The polynomial, quotient and fraction rings below are those constructed in [Noetherian polynomial rings and finite-type algebras](noetherian-permanence.md#algebra-rings-and-fractions).
 

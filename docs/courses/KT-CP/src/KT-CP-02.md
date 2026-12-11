@@ -1,6 +1,6 @@
 # Reduced crossed products and Fell's absorption principle
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The full crossed product records every covariant representation of an action. The reduced crossed product records a regular one: coefficients act differently at each group coordinate, and the group translates those coordinates. This gives a concrete norm on a Hilbert space. Fell's absorption principle explains why tensoring any covariant representation with the left regular representation produces this regular model.
 

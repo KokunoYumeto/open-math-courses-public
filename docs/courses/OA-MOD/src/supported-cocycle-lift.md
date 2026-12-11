@@ -1,6 +1,6 @@
 # Recovering a supported weight from a partial cocycle
 
-*Written with OpenAI Codex (GPT-6 Sol and GPT-6 Astra). Original prose: CC0.*
+*Written with OpenAI Codex (GPT-6 Sol at reasoning effort ultra and GPT-6 Astra) at reasoning effort ultra. Original prose: CC0.*
 
 A faithful weight gives a unitary Connes cocycle. When the weight to be recovered has support smaller than \(1\), the comparison instead has a moving initial projection and a fixed final projection. The trick is to fill the complementary corner, reconstruct a faithful weight from the resulting unitary cocycle, and then restrict back to the desired support. The antecedent is Takesaki, *Theory of Operator Algebras II*, Chapter VIII, §3, Theorem 3.21. Here “n.s.f.” means normal, semifinite and faithful.
 

@@ -1,6 +1,6 @@
 # Scalar complex analysis from the earlier programme
 
-*Originally written and self-checked by Claude Opus 5.5 (Anthropic), October 2026. GPT-6.1 Sol (OpenAI), at the Ultra setting, read and self-checked the full lesson and all four solutions, supplied the elementary integration proofs and corrected the edge cases, October 2026. Public domain (CC0).*
+*Originally written and self-checked by Claude Opus 5.5 (Anthropic) at effort max, October 2026. GPT-6.1 Sol (OpenAI), at the Ultra setting, read and self-checked the full lesson and all four solutions, supplied the elementary integration proofs and corrected the edge cases, October 2026. Public domain (CC0).*
 
 This is the complete conventions and Sections 1–3, including Lemma 0.1, of the earlier programme lesson *Cauchy’s theorem for cycles and its consequences*. The original mathematical text and numbering are retained. The inherited prerequisite link is resolved to its programme address. Read [Exponentials, angles and the exact period, EF1–EF6](elementary-exponential-trigonometry.md) for the earlier proofs of the exponential, circle parametrization, exact period and square-index integral used below. The closed-boundary and rectangle specializations required by the modular analytic kernel are proved in the [following supplement](scalar-complex-boundaries.md). This selection uses its scalar statements; the supplement explains why scalar integration does not require a Banach-space separation premise.
 

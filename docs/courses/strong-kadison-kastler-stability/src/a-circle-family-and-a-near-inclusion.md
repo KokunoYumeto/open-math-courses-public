@@ -1,6 +1,6 @@
 # A circle family and a near inclusion
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 If a unitary \(u\) satisfies \(uMu^*\subseteq N\), then every contraction \(x\in M\) lies within \(2\|u-I\|\) of the element \(uxu^*\) of \(N\), so \(\gamma(M,N)\le2\|u-I\|\). Theorem 2.4 of [Close operator algebras](close-operator-algebras.md) says that the converse fails without a uniform rate: one-sided gaps can tend to \(0\) while every implementing unitary stays far from \(I\). For an injective source algebra \(M\) the converse holds with a linear bound: if \(\gamma(M,N)<\gamma<1/100\), Christensen's theorem gives a unitary \(u\) with \(uMu^*\subseteq N\) and \(\|u-I\|\le150\gamma\) (Theorem 3.1 of [Averaging and the completely positive criterion](averaging-and-the-completely-positive-criterion.md)). This lesson and [Almost commuting matrices and small embeddings](almost-commuting-matrices-and-small-embeddings.md) prove Theorem 2.4 [OpenAI-289c].
 

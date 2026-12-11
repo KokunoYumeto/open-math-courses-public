@@ -767,4 +767,4 @@ The mathematical antecedents are Takesaki, *Theory of Operator Algebras II*, The
 
 Character normalization and topological circle splitting both remove the symmetric scalar multiplier. The exact-kernel conclusion has two proofs: the fixed-implementer implication in CN4 and the cocycle-invariance argument in CK. Both use the complete earlier proofs linked in the setting.
 
-Original lesson exposition and diagram: CC0-1.0 to the extent of rights held. Mathematical exposition by Codex (OpenAI), with character-normalization exposition and illustration by GPT-6.1 Sol (OpenAI). DejaVu font components retain their accompanying font terms.
+Original lesson exposition and diagram: CC0-1.0 to the extent of rights held. Mathematical exposition by Codex (OpenAI) at reasoning effort ultra, with character-normalization exposition and illustration by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. DejaVu font components retain their accompanying font terms.

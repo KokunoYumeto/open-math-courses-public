@@ -1,6 +1,6 @@
 # Closed subschemes and scheme-theoretic images
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text: CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text: CC0 1.0.*
 
 A closed subset records which points are present. A closed subscheme also records which functions vanish, including how many orders of vanishing survive. Images therefore have two different descriptions: closure of the points that occur, and the equations forced by the morphism. They agree topologically under a useful finiteness hypothesis, but their scheme structures retain more information.
 

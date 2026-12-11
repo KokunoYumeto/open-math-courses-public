@@ -1,6 +1,6 @@
 # Connecting the layers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [Periodic layers](periodic-layers.md) rewrote the base graph as layers: closed walks, each running once along a periodic text of least period \(p\), with cost \(p\) and a budget \(p\); the budgets add up to \(W\). This lesson adds closed walks of total cost at most \(W\) that connect every layer to the empty word \(\varepsilon\) (Theorem 4.3), and with it proves the factor-\(2\) theorem (Section 5), following OpenAI [OpenAI-SCS]. The construction processes the layers group by group in increasing order of period. Layers of one text that are close together are joined cheaply among themselves. When they are not, the periodic count rule of [Forced occurrence counts](forced-occurrence-counts.md) forces a shorter word to occur on a layer with a different text, which provides a place to attach a connection (Section 3). Some connections may form directed cycles; opening each cycle at a lexicographically extremal place frees exactly the budget needed (Section 4).
 

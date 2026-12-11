@@ -1,6 +1,6 @@
 # Finite covers of punctured polydiscs
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Near a point of a divisor with simple normal crossings, the complement of the divisor looks like a product of punctured discs and discs. This lesson analyses the finite coverings of such a product and shows that every one of them extends, in a canonical way, to the whole polydisc as a finite cover whose sheaf of functions is locally free. The extension is defined by a growth condition: we keep the holomorphic functions on the cover that stay bounded near the divisor. The next lesson glues these local extensions over a smooth compactification and algebraizes the result.
 

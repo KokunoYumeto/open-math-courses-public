@@ -1,6 +1,6 @@
 # The heavy list and the two decoders
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A labeling that satisfies the test of the game with a probability of at least \(\varepsilon\) leads, by the lesson on two accepted levels, to an inequality: on an event \(J\), the upper value of the answer of the right player at the lower level \(i\) is the vector \(Mz_0+\hat y^*\) more often than a fixed fraction of the time. This lesson turns the inequality into two procedures, the *decoders*. The left decoder sees the functions on the original questions; the right decoder sees the functions on the projected questions and one bit less of the array at \(D_i\). Each outputs a bilinear form, and the two forms agree on the projected space with a probability that depends only on \(\varepsilon\) and on the number of rows at the upper level.
 

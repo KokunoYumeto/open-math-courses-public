@@ -1,6 +1,6 @@
 # Exact interpolation
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The interpolation system of [Gaussian damping and Fourier pairs](gaussian-damping-and-fourier-pairs.md) asks for two coefficient lists such that the functions \(H_1,H_2\) built from them have the right values and first derivatives at all nodes. [The reference lists](the-reference-lists.md) are explicit finite lists that solve it approximately. This lesson proves that the system has an exact solution with the same extra entries, that this solution is unique, and that it differs from the reference lists by less than \(2\cdot10^{-8}\).
 

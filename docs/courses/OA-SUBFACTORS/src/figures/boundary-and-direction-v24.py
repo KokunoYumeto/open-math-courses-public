@@ -1,6 +1,6 @@
 """Exact finite checks and Figure WBR/DNP.
 
-Code and diagram: GPT-6.1 Sol (OpenAI), October 2026. CC0-1.0.
+Code and diagram: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. CC0-1.0.
 Requires Python, SymPy and Matplotlib. No external data or private files.
 """
 from pathlib import Path

@@ -1,6 +1,6 @@
 # Free independence in ultraproducts
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(Q\subseteq M\) be a II₁ factor inside a tracial von Neumann algebra, with \(Q'\cap M=\mathbb C1\). This lesson proves Popa's free independence theorem for such inclusions: in a tracial ultraproduct, given countably many centred elements, there is a Haar unitary of the ultraproduct of the \(Q\)'s such that every alternating word in these elements and nonzero powers of the unitary has trace zero. The unitary is assembled from pieces. Each piece is a partial isometry that commutes with its adjoint, added inside the complement of the previous pieces; the traces of all words up to a fixed length stay small relative to the size of the support. Words that use the new piece twice are controlled by local quantization in a corner, and words that use it once by the decay of correlations of a Haar unitary. In an ultraproduct the word length and the precision can grow along the sequence, which makes the traces vanish exactly, and an exhaustion fills the whole unit.
 

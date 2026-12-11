@@ -1,6 +1,6 @@
 # A product of two simplices
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Two facts combine here. The functional \(R\) is multiplicative on products (Proposition 4.1 of [Projection bodies of polytopes](projection-bodies-of-polytopes.md)), and every \(d\)-dimensional simplex has the value \(c_d=(d+1)d^d/d!\) (Proposition 2.2 of [The simplex value](the-simplex-value.md)). So a product of simplices of dimensions \(r\) and \(s\) has the value \(c_rc_s\), to be compared with \(c_{r+s}\). This lesson proves Theorems A and B of OpenAI [OpenAI-PB, Section 4], and shows that dimension twenty is the first in which a product of simplices exceeds the simplex value.
 

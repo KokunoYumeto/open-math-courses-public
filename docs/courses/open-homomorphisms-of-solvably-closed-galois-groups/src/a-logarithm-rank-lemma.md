@@ -1,6 +1,6 @@
 # A logarithm rank lemma
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The next lesson shows that an additive \(\ell\)-adic character of the absolute Galois group of a number field is determined by its values at Frobenius elements of infinitely many primes of degree one. Through class field theory, this comes down to one statement about \(\ell\)-adic logarithms of algebraic numbers: logarithms of enough points of a torus whose coordinates are multiplicatively independent span the whole space. This lesson proves that statement with an interpolation determinant: a determinant of values of exponential functions that is an algebraic integer, very small \(\ell\)-adically, and not too large at the archimedean places, which the product formula forbids. The zero estimate that makes the determinant nonzero is the component bound of [Counting irreducible components](counting-irreducible-components.md). The statement is a special case of the \(\ell\)-adic rank theorem of Waldschmidt and Masser, treated in [Dasgupta 2023, Section 5]; the determinant method is Laurent's [Laurent 1991].
 

@@ -39,7 +39,7 @@ parts=['<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBo
  text(627,723,'The dashed ray is not one H-orbit.',22,'bold'),
  text(45,820,'Example 4.41: full normalization and affine quotient tower, (4.109)–(4.111).',22),
  text(45,856,'Lemma 4.42 and Proposition 4.43: the rational constant field and failure of orbit separation.',21),
- text(45,895,'Scope context: Kruglikov–Lychagin, arXiv:1111.5480v3 §0.1.  GPT-6.1 Sol (OpenAI). CC0 1.0.',17),
+ text(45,895,'Scope context: Kruglikov–Lychagin, arXiv:1111.5480v3 §0.1.  GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.',17),
  '</g></svg>']
 svg='\n'.join(parts)+'\n'
 if __name__=='__main__':

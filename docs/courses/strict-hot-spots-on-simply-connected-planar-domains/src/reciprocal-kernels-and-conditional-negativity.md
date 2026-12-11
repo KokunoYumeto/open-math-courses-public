@@ -1,6 +1,6 @@
 # Reciprocal kernels and conditional negativity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the kernel theorem behind the hot-spots theorem: for every interior point \(p\) of the disc, the kernel \(K(p,s)K(p,t)/N(s,t)\) on the circle is conditionally negative semidefinite. The kernels \(K\) and \(N\) are those of [Boundary kernels and the multiplier identity](boundary-kernels-and-the-multiplier-identity.md), built from any bounded nonnegative potential satisfying the subcritical inequality (2.1) there. The proof works with matrices that have at most one positive eigenvalue: it regularizes the Green function of the disc, adds integration nodes one at a time by rank-one updates, and passes to the singular kernel and then to the boundary by monotone limits.
 

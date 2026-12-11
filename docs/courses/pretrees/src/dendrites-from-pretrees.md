@@ -1,6 +1,6 @@
 # Dendrites from pretrees
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A *dendrite* is a locally connected compact connected metric space that contains no simple closed curve ([Dendrites and cut points](course:continua-arcs-and-cut-points/dendrites-and-cut-points)). This lesson gives a way to recognize dendrites without looking for curves. Suppose a compact space with a countable dense subset carries a betweenness relation that makes it a complete dense median pretree, and suppose the relation is compatible with the topology in one respect: for \(x\ne y\), the set of points that are not "beyond \(y\) as seen from \(x\)" is open. Then the space is a dendrite, and the interval \([x,y]\) of the pretree is the only arc from \(x\) to \(y\) (Theorem 5.1).
 

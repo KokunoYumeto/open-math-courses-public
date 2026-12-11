@@ -69,7 +69,7 @@ right.grid(alpha=.16)
 fig.text(.5,.068,"Proof: SC13-SC14. Rectangle bound: SC19.  The radius r is the validated small radius from SC8, not a universal numeric radius.",
     ha="center",fontsize=14,color="#354555")
 fig.savefig(OUT/(STEM+".png"),dpi=120,metadata={"Software":"AN02 original reproducible mathematical figure"})
-fig.savefig(OUT/(STEM+".svg"),metadata={"Date":None,"Creator":"GPT-6.1 Sol (OpenAI)",
+fig.savefig(OUT/(STEM+".svg"),metadata={"Date":None,"Creator":"GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra",
     "Title":"Constant-strength inverse causal support inclusion"})
 plt.close(fig)
 geometry={"schema":"exact-constant-strength-support-geometry/v1",

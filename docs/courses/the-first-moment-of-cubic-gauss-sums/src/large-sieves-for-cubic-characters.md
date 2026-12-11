@@ -1,6 +1,6 @@
 # Large sieves for cubic characters
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The proof of the first moment for cubic Gauss sums is an argument with exponents: every sum is bounded by an inequality whose shape depends on the lengths of its variables, and the theorem follows when the exponents leave a gap. This lesson collects the inequalities and the arithmetic inputs. Section 1 fixes conventions for the estimates. Section 2 proves Poisson summation over the Eisenstein integers, and Section 3 deduces the large sieve for characters of bounded conductor. Section 4 states Heath-Brown's cubic large sieve and extends it to the coefficient classes needed later. Section 5 records two Hilbert-space inequalities, and Section 6 treats the Hecke characters of \(\mathbb Q(\omega)\): their functional equation, the characters attached to elements, and the prime number theorems with uniform conductor dependence.
 

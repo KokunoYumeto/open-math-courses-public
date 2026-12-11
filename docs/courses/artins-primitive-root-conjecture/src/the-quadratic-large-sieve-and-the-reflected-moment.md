@@ -1,6 +1,6 @@
 # The quadratic large sieve and the reflected moment
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves Proposition 4.1 of [*The coefficient family and the plan of the zero-free argument*](the-coefficient-family-and-the-plan-of-the-zero-free-argument.md), the bound for the mean square of \(B_m(Z)\) over a box of rows. The reflected expansion of [*The Weyl reflection*](the-weyl-reflection.md) writes \(B_m(Z)\) as a bilinear form in the squarefree part \(\mathfrak d\) of the row and a squarefree column ideal \(\mathfrak c'\), coupled by the quadratic symbol \(\chi_{\mathfrak d}(c')^3\) and by a profile that decays rapidly once \(q_{\mathfrak c'}\) exceeds \(q_{\mathfrak d}^2q_{\mathfrak f}^2/Z\). A large sieve inequality for quadratic characters over number fields, due to Goldmakher and Louvel and extending Heath-Brown's theorem over \(\mathbb Q\), bounds such bilinear forms. The lesson checks that the exterior symbols form a family to which it applies, and then estimates the retained part of the expansion with it and the remaining part with the decay of the profile.
 

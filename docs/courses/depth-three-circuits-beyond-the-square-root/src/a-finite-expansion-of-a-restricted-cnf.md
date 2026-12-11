@@ -1,6 +1,6 @@
 # A finite expansion of a restricted CNF
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The first structural step of the proof outlined in [Depth-three circuits and the square-root barrier](depth-three-circuits-and-the-square-root-barrier.md) compares a CNF of large width \(k\) with CNFs of a small width \(b\). After a random restriction, some clauses keep more than \(b\) live variables, and their number is not bounded. This lesson writes the restricted CNF *exactly* as a finite signed combination of terms indexed by *paths*: sequences of clauses that are wide when chosen. The next lesson, [Path weights and backward counting](path-weights-and-backward-counting.md), shows that each term is a positive multiple of an average of width-\(b\) CNFs, and that the total weight has bounded expectation, independently of the number of clauses.
 

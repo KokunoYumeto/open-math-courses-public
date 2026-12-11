@@ -1,6 +1,6 @@
 # Polygonal drawings
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Edges of a drawing are arbitrary simple arcs, which may wind and wiggle in complicated ways. This lesson shows that a drawing can be replaced by a polygonal one, straight near every vertex and every crossing point, in which edges with a common endpoint do not cross, without increasing the number of crossing points [OpenAI-B, Lemma A.1], [OpenAI-C, Lemma A.1]. Every lower bound of the course is proved for such *normal* drawings, and by Corollary 4.3 this suffices. The tools are compactness, polygonal paths in open sets, and the removal of loops from polygonal walks.
 

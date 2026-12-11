@@ -1,6 +1,6 @@
 # Taming, compatibility and a separating current
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An almost complex structure \(J\) on a manifold is a smooth field of linear maps \(J_x\colon T_xX\to T_xX\) with \(J_x^2=-1\). A two-form \(\omega\) *tames* \(J\) if \(\omega(v,Jv)>0\) for every nonzero tangent vector \(v\); it is *compatible* with \(J\) if it tames \(J\) and in addition \(\omega(Ju,Jv)=\omega(u,v)\). A taming form is nondegenerate, so a closed taming form is symplectic. Donaldson asked whether, on a closed four-manifold, an almost complex structure that is tamed by a symplectic form admits a compatible symplectic form [Donaldson, Section 5.2, Question 2]. [OpenAI-TC] answers this affirmatively. This course gives the proof.
 

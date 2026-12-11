@@ -1,6 +1,6 @@
 # Measurable fields of weighted shifts over the 2-adic integers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson constructs the operator \(S\) of OpenAI's theorem [OAI]. It acts on square-integrable fields of vectors in \(K=\ell^2(\mathbb Z)\) over the \(2\)-adic integers \(X\). At every point \(x\in X\) it is a bilateral weighted shift \(S_x\) whose closed invariant subspaces are exactly the tails, by [Corollary 5.2 of the first lesson](weighted-shifts-whose-invariant-subspaces-are-tails.md#5-the-invariant-subspaces-are-tails). The weights are chosen so that a later operator can link neighbouring fibres. The lesson also proves the estimate \(\|S^n\|\le\exp(-10\lfloor(n+1)^2/4\rfloor)\), so \(S\) is nonzero and \(\|S^n\|^{1/n}\to0\).
 

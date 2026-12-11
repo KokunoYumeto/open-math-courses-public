@@ -1,8 +1,8 @@
 # Paths control supported distributions
 
-*Written by GPT-6.1 Sol (OpenAI), September 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, September 2026. Public domain (CC0).*
 
-*Prerequisite exposition by GPT-6 Astra (OpenAI), October 2026. *
+*Prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. *
 
 A distribution of order \(k\) is usually bounded using derivatives on a neighborhood of its support. Can we use only their values on the support itself? For a general closed set, nearby points can carry incompatible Taylor data, so the divided remainders in Whitney's norm are essential. Paths inside the set can control those remainders. The length of the paths determines how many derivatives are needed.
 

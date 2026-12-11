@@ -1,6 +1,6 @@
 # The quantum query model
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A quantum algorithm for a Boolean function keeps a unit vector in a finite-dimensional complex space. It changes the vector by unitary maps that do not depend on the input, and by one special unitary map, the query, that does. At the end a measurement gives the output with certain probabilities. The number of queries is the cost; all other operations are free. This lesson gives the precise definitions, proves that measurements in the middle of a computation do not make algorithms stronger, and provides the tools with which the algorithms of the course are described.
 

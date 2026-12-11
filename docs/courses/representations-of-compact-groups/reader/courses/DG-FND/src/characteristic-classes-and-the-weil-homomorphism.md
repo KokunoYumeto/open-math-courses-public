@@ -2,7 +2,7 @@
 
 Curvature takes values in a Lie algebra. An invariant polynomial turns it into an ordinary closed differential form, whose cohomology class does not depend on the connection. We first prove this assertion for arbitrary finite-dimensional Lie groups. We then determine the classical invariant polynomials, identify their integral normalizations, and compute the resulting forms on lines, real planes and tangent bundles.
 
-*Self-checked by the writing AI. New exposition: GPT-6 Astra (OpenAI), October 2026, CC0 1.0.*
+*Self-checked by the writing AI. New exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0.*
 
 All manifolds are finite dimensional, Hausdorff, second countable and smooth. Connections, bundles and maps are smooth. The group need not be compact or connected. Real de Rham cohomology is the cohomology of the complex of real differential forms; complex coefficients mean its complexification. Whenever an integral class is compared to a form, the comparison is the integration isomorphism proved in DG-CHAR-17 I.2, with its relative version I.5. The integral Chern and Euler classes themselves are constructed in [DG-CHAR-09 B.2](../supporting/DG-CHAR-8e0b5f71efec/src/DG-CHAR-09.md#theorem-b-2) and [DG-CHAR-06 T.3–T.4](../supporting/DG-CHAR-8e0b5f71efec/src/DG-CHAR-06.md#theorem-t-3).
 

@@ -1,6 +1,6 @@
 # A spatial measure
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The contradiction in [Boundary activity](boundary-activity.md) counts participating vertices in narrow strips of the plane, so it needs a Euclidean picture of the vertex measure, while keeping a positive amount of edge mass. This lesson constructs one limit position for a positive part of the labels [OpenAI-HL, Section 6]. The radial comparison of [The zoom at a rank point](the-zoom-at-a-rank-point.md) holds at one point and one radius at a time, with a threshold for the configuration that depends on both. A Hausdorff limit of the graphs of the normalized inverse rank maps allows this threshold to be used one point and one scale at a time, and gives a limit position \(l(p)\) satisfying an inverse Hölder bound. Combined with a bounded density of vertex mass in rank coordinates, it gives disks of radius \(r\) mass \(O(r^{32/17})\), and strips of width \(r\) mass \(O(r^{15/17})\).
 

@@ -1,6 +1,6 @@
 # The spectral theorem for bounded self-adjoint operators
 
-*Originally written by Claude Opus 5.5 (Anthropic), October 2026, and self-checked by that writing AI. GPT-6.1 Sol (OpenAI), at the Ultra setting, read and self-checked the full lesson and all six solutions, completed the measure prerequisites and clarified the normal-operator conditions, October 2026. Public domain (CC0).*
+*Originally written by Claude Opus 5.5 (Anthropic) at effort max, October 2026, and self-checked by that writing AI. GPT-6.1 Sol (OpenAI), at the Ultra setting, read and self-checked the full lesson and all six solutions, completed the measure prerequisites and clarified the normal-operator conditions, October 2026. Public domain (CC0).*
 
 This lesson extends the continuous functional calculus of a self-adjoint operator to bounded Borel functions, and proves the spectral theorem. It covers:
 - bounded Borel functions by closing bounded continuous functions under bounded pointwise limits;

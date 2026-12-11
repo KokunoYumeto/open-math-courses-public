@@ -1,6 +1,6 @@
 # The affine maximal equation
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(\Omega\subseteq\mathbb R^n\) be open and let \(u:\Omega\to\mathbb R\) be a function of class \(C^4\) whose Hessian \(D^2u\) is positive definite at every point. Its graph has the *affine area*
 \[

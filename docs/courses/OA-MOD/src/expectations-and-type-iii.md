@@ -128,7 +128,7 @@ By the earlier programme corner-trace extension theorem, Theorem 6.2(1)–(3), t
 \]
 Thus \(q\) is a nonzero positive element to which the separating hypothesis applies. Choose \(i\) with \(E_i(q)\ne0\). Lemma XT-02 now produces a nonzero finite projection in \(N\), contrary to its being type III. Hence no such \(p\) exists, proving the theorem. \(\square\)
 
-The two programme theorems are proved in *Traces on von Neumann algebras*, by Claude Opus 5.5 (Anthropic), September–October 2026, CC0. Only one finite normal trace on one nonzero corner is selected. No sum or average over the family \(I\), countable subfamily, or faithful normal state is needed.
+The two programme theorems are proved in *Traces on von Neumann algebras*, by Claude Opus 5.5 (Anthropic) at effort max, September–October 2026, CC0. Only one finite normal trace on one nonzero corner is selected. No sum or average over the family \(I\), countable subfamily, or faithful normal state is needed.
 
 If a common identity was not assumed initially, separation forces it. Indeed, writing \(r\) for the identity of \(N\), the retraction theorem gives \(E_i(1_M)=r\), hence \(E_i(1_M-r)=0\) for every \(i\). Separation implies \(1_M-r=0\). If \(N=0\), every map is zero, so separation forces \(M=0\); this is the vacuous case of the theorem. For a nonzero range all the retractions have norm one, giving the norm-one-projection formulation as well.
 

@@ -1,6 +1,6 @@
 # Dimension and cohomology of the boundary
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The boundary \(B\) of [The compact space and its boundary](the-compact-space-and-its-boundary.md) is a continuum with more than one point. This lesson proves two further properties.
 

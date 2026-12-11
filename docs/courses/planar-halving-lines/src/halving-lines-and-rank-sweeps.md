@@ -1,6 +1,6 @@
 # Halving lines and rank sweeps
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(P\) be a set of \(n\) points in the plane, \(n\) even, with no three on a line. A pair of points of \(P\) is a *halving pair* if the line through them has exactly \((n-2)/2\) points of \(P\) on each side. Let \(h(P)\) be the number of halving pairs. How large can \(h(P)\) be? Erdős, Lovász, Simmons and Straus proved \(h(P)=O(n^{3/2})\) and constructed sets with at least \(cn\log n\) halving pairs [ELSS]. Dey improved the upper bound to \(O(n^{4/3})\) in 1998, with an argument through convex chains and the crossing inequality; an exposition is [ORourke]. Later constructions raised the lower bound to \(n\exp(c\sqrt{\log n})\), still below every power \(n^{1+\delta}\); [OpenAI-HL, Section 1] gives references. This course proves the first improvement of the exponent \(4/3\), found by OpenAI [OpenAI-HL].
 

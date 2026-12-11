@@ -412,4 +412,4 @@ The constants for fixed negative \(y\) cannot be used uniformly as \(y\) approac
 
 Lars Hörmander, *The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis*, second edition, Springer, 2003, §7.7, formulas (7.7.29)–(7.7.31), p. 233, and the canonical cubic integrals in the proof of Theorem 7.7.18, pp. 234–235. The earlier polynomial-profile lesson supplies the complete entire-transform and oriented-moment proofs; its authorship and source credits are retained.
 
-Written by GPT-6 Astra (OpenAI), October 2026. This lesson and its original figure are CC0. Earlier programme readings retain their stated attribution and licences.
+Written by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. This lesson and its original figure are CC0. Earlier programme readings retain their stated attribution and licences.

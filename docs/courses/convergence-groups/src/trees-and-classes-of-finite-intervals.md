@@ -1,6 +1,6 @@
 # Trees and classes of finite intervals
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(\Gamma\) be a convergence group acting minimally on a compact connected metric space \(M\), and \(T\) a nonempty invariant set of cut points. By [Supports and fixed points in the completion](supports-and-fixed-points-in-the-completion.md), \(\Gamma\) fixes no point of the completion \(\Phi(T)\). The dendrite quotient of \(M\) is obtained from \(\Phi(T)\) by identifying points, and the question is whether \(\Gamma\) can fix a point after the identification. This lesson treats the first identification, in which two points are identified when the interval between them is finite. A class of this relation is a tree, and the group acts on it. The result (Theorem 3.1) is that no class is invariant, provided that:
 

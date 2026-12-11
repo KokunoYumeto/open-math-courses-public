@@ -1,6 +1,6 @@
 # The Rørdam–Winter criterion
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The finite theorem of [Central sequences and the character criterion](central-sequences-and-the-character-criterion.md) (Theorem 2.2 there) asks for a unital homomorphism from the dimension-drop algebra \(I(2,3)\). This lesson proves a criterion of Rørdam and Winter for the existence of such a homomorphism (Proposition 1.1). Its hypothesis is a pair of orthogonal positive elements \(a_1=w^*w\) and \(a_2=ww^*\), together with a Cuntz comparison: the remainder \(1-a_1-a_2\) is dominated by a cut-down of \(a_1\). The proof constructs maps on \(M_3\) and \(M_2\) as in Lemma 4.1 of [Cuntz comparison and order-zero maps](cuntz-comparison-and-order-zero-maps.md). It works in every unital C\*-algebra; support projections and polar decompositions are taken in the bidual.
 

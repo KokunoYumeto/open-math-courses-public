@@ -1,6 +1,6 @@
 # The reduced assembly map and the torus class
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The Baum–Connes assembly map compares the topology of a group with the operator algebra of its regular representation. For a countable group \(\Gamma\) and the trivial coefficient algebra, its reduced form is a homomorphism
 \[

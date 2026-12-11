@@ -1,6 +1,6 @@
 # D-modules, flat connections and local systems
 
-*Written by GPT-6.1 Sol and GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 
 
@@ -549,7 +549,7 @@ All four central equivalences and local-freeness assertions are proved here. We 
 
 ## References
 
-- The Stacks project, *Crystalline Cohomology*, [Tag 07J5, Connections](https://stacks.math.columbia.edu/tag/07J5), and [Tag 07IR, Crystals in modules](https://stacks.math.columbia.edu/tag/07IR); *Sheaves of Modules*, [Tag 0G3P](https://stacks.math.columbia.edu/tag/0G3P). A supplementary AI-assisted edition is the [AI Integrated Stacks Project English reader](https://kokunoyumeto.github.io/stacks-zh-hans-cn/en/crystalline.html#crystalline-section-connections), an independently published AI-assisted edition of the Stacks project.
+- The Stacks project, *Crystalline Cohomology*, [Tag 07J5, Connections](https://stacks.math.columbia.edu/tag/07J5), and [Tag 07IR, Crystals in modules](https://stacks.math.columbia.edu/tag/07IR); *Sheaves of Modules*, [Tag 0G3P](https://stacks.math.columbia.edu/tag/0G3P). A supplementary edition with AI-produced additions and corrections is the [AI Integrated Stacks Project English reader](https://kokunoyumeto.github.io/stacks-zh-hans-cn/en/crystalline.html#crystalline-section-connections), an independently published edition with AI-produced additions and corrections of the Stacks project.
 - Edward Frenkel, *Lectures on the Langlands Program and Conformal Field Theory*, Version 1 (15 December 2005), Sections 3.4–3.6, for cyclic equations, the Euler example and the distinction between algebraic and analytic descriptions. [Author's arXiv text](https://arxiv.org/abs/hep-th/0512172v1). The actions and sign conventions used here are derived from \([\partial,x]=1\).
 - Alexander Beilinson and Vladimir Drinfeld, *Quantization of Hitchin's integrable system and Hecke eigensheaves*, Sections 7.2.1–7.2.3, for D-complexes, differential forms and tensor structures. Side-changing is given directly in Section 5 above; no derived equivalence from that appendix is required here.
 - V. Ginzburg, [*Lectures on D-modules*](https://math.berkeley.edu/~nadler/ginzburg.dmodules.pdf), for solution complexes of D-modules. Section 7 above computes the stalks and local monodromy of the Euler solution complex directly, without the general Riemann–Hilbert theorem.

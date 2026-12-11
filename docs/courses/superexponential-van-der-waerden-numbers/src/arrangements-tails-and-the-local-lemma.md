@@ -1,6 +1,6 @@
 # Arrangements, tails and the local lemma
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The construction of [Van der Waerden numbers](van-der-waerden-numbers.md) chooses colours at random and must show that, with positive probability, no long progression is monochromatic. Three tools make this work, and this lesson proves them: a bound on the number of sign patterns of affine functions, which will count the possible colour patterns along progressions (Section 1); an exponential tail bound for fair coin flips (Section 2); and the finite asymmetric local lemma of Erdős and Lovász [EL] (Section 3). Section 4 proves an elementary prime bound used to choose the modulus.
 

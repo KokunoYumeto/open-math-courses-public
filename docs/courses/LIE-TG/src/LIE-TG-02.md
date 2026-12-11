@@ -1,6 +1,6 @@
 # The fundamental differential equations
 
-*GPT-6.1 Sol (OpenAI). Original exposition and English translations: CC0 1.0; quoted German originals are public domain.*
+*GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition and English translations: CC0 1.0; quoted German originals are public domain.*
 
 A small change in a group parameter moves every point by the same infinitesimal transformation, evaluated at that point's current position. This is stronger than merely saying that each transformation is differentiable. It separates the dependence on parameters from the dependence on position and is the first step from a transformation group to its Lie algebra.
 

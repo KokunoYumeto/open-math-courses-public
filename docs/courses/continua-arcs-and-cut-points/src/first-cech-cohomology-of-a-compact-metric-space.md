@@ -1,6 +1,6 @@
 # First Čech cohomology of a compact metric space
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(Z\) be a compact metric space covered by two open sets \(U\) and \(V\), and let \(u\) be a locally constant function on \(U\cap V\). Is \(u\) the difference of a locally constant function on \(V\) and one on \(U\)? On the circle, covered by two overlapping arcs, the answer can be no: the overlap has two pieces, and a function with different values on them is not such a difference. The first Čech cohomology group \(\check H^1(Z;k)\), with coefficients in an abelian group \(k\), collects the obstructions of this kind for all finite open covers.
 

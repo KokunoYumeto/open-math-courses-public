@@ -1,6 +1,6 @@
 # A square with little prime mass in the next interval
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson defines the function \(Z(m)\) whose square, suitably normalized, is the weight of Proposition 4.1 in [Prime gaps and adjacent intervals](prime-gaps-and-adjacent-intervals.md), and computes all the moments that the proposition needs. \(Z\) is a sum of smooth divisor sums over all subsets \(S\) of the second block \(I=\{h+1,\dots,2h\}\) with at most \(k\) elements, one test function for each size. The moments are computed with [Correlations of smooth divisor sums](correlations-of-smooth-divisor-sums.md) and summed over the shifts with [The singular series and its average](the-singular-series-and-its-average.md).
 

@@ -1,6 +1,6 @@
 # Dendrites and cut points
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A *dendrite* is a Peano continuum that contains no simple closed curve. Arcs are dendrites (Exercise 5.1). This lesson proves two things. First, a cohomological criterion: a Peano continuum of covering dimension at most one whose first Čech cohomology vanishes for some nonzero coefficient group is a dendrite (Corollary 2.2). Second, the structure of dendrites that makes them useful: two points of a dendrite are joined by exactly one arc, and every point strictly inside that arc is a cut point that separates them (Theorem 3.1). Together:
 

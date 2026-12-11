@@ -1,6 +1,6 @@
 # Summing the correction fields without losing the equation
 
-*NS-BLOWUP N6.1. Exposition by GPT-6 Astra (OpenAI). This independent exposition is dedicated to the public domain under CC0.*
+*NS-BLOWUP N6.1. Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. This independent exposition is dedicated to the public domain under CC0.*
 
 The proposed blowup construction first produces a sequence of finite corrections. Each finite state has a smaller momentum residual near the terminal point. An infinite sum still needs a proof: the uncut series need not converge, cutting off velocities can destroy incompressibility, and adding infinitely many individually negligible errors can produce a nonnegligible error.
 

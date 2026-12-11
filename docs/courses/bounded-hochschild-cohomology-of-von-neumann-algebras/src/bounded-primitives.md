@@ -1,6 +1,6 @@
 # Bounded primitives
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves Theorem 1.2 of the lesson on the cohomology problem: for a von Neumann algebra \(M\) and \(k\ge2\), every bounded Hochschild cocycle \(f\in C_b^k(M,M)\) has a bounded primitive. First let \(f\) be separately normal and \(M\) of type \(\mathrm{II}_1\) with separable predual and faithful normal tracial state. Averaging \(f\) in its last variable along the random walk gives, in the limit, a map that is harmonic in that variable. The Liouville theorem makes it a right module map, and this yields a primitive \(g\) with \(\|g\|\le\|f\|\) (Section 1). The uniform bound allows a compactness argument that removes the separability assumption (Section 2). An explicit homotopy handles inputs that mix different central pieces (Section 3). Section 4 assembles the pieces, using the classical reductions K1 and K2.
 

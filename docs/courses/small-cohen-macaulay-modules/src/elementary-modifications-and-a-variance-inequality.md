@@ -1,6 +1,6 @@
 # Elementary modifications and a variance inequality
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A small Cohen–Macaulay module over a completed cone gives, by [Completed cones over surfaces](completed-cones-over-surfaces.md), a torsion-free sheaf \(P\) on the exceptional surface \(X\), and a sheaf \(f_*P\) on the plane that is the restriction of a sheaf trivial away from the plane. This lesson proves two facts about this situation.
 

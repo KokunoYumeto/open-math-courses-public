@@ -1,6 +1,6 @@
 # Affine-space fibrations that are not locally trivial
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(R\) be a ring. An **\(\mathbb A^n\)-fibration** over \(R\) is a finitely generated flat \(R\)-algebra \(B\) such that \(B\otimes_R\kappa(\mathfrak p)\) is a polynomial ring in \(n\) variables over the residue field \(\kappa(\mathfrak p)\) for every prime \(\mathfrak p\) of \(R\). Geometrically, \(\operatorname{Spec}B\to\operatorname{Spec}R\) is flat and each of its fibres is affine \(n\)-space over the residue field of its point. Locally trivial bundles with fibre \(\mathbb A^n\) have these properties. A question going back to Dolgachev and Weisfeiler asks for a converse, in the form recorded in [Gupta-survey, Question 3]: if \(R\) is a regular noetherian domain, is every \(\mathbb A^n\)-fibration over \(R\) the symmetric algebra of a projective \(R\)-module, and in particular a polynomial ring when \(R\) is a regular local ring? For \(n=1\) the answer is yes, and for \(n=2\) and a discrete valuation ring containing \(\mathbb Q\) it is yes by a theorem of Sathaye [Gupta-survey, Section 4].
 

@@ -1,6 +1,6 @@
 # Cut points of a connected space
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The pretrees of the earlier lessons were sets of vertices of trees, ordered sets, and structures built from them. This lesson gives the example for which the theory is used: a connected Hausdorff space \(M\) is a pretree, when "\(z\) lies between \(x\) and \(y\)" means that removing the point \(z\) separates \(x\) from \(y\). The points that lie between two others are the cut points of \(M\).
 

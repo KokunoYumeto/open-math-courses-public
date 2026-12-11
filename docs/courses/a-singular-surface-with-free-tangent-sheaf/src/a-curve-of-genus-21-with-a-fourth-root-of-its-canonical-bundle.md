@@ -1,6 +1,6 @@
 # A curve of genus 21 with a fourth root of its canonical bundle
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson constructs a smooth curve \(C\subset\Sigma=\mathbb P^1\times\mathbb P^1\) of bidegree \((8,4)\) through the six points \(q_1,\ldots,q_6\) of the elliptic curve \(\Gamma\) of the preceding lesson, with contact of order exactly four with \(\Gamma\) at each of them. The curve has genus \(21\), and the line bundle \(L=H+Z\), where \(H\) is the restriction of \(\mathcal O(1,0)\) and \(Z=q_1+\cdots+q_6\), satisfies \(4L\cong K_C\) through a normalized isomorphism. Contact of order four makes the subschemes of length at most four at the marked points the same on \(C\) and on \(\Gamma\); this reduces the dimension counts on \(C\) to counts on the curve of genus one. Proposition 3.3 collects the output used in the rest of the course.
 

@@ -53,6 +53,6 @@ for col,sgn,title,color in [(1,1,r'(b) $E_{12}$ coefficient','#146b8a'),
     ar.text(0,-1.4,r'$4^{it_*}=i$' if sgn==1 else r'$4^{-it_*}=-i$',
             ha='center',va='top',fontsize=13,color=color)
 fig.suptitle(r'Exact matrix model: $\rho=\mathrm{diag}(4,1)$ and $t_*=\pi/(2\log4)$',fontsize=16)
-fig.savefig(D/'bounded-modular-commutant.svg',metadata={'Date':None,'Creator':'OpenAI Codex; exact MC8 model'})
-fig.savefig(D/'bounded-modular-commutant.png',dpi=160,metadata={'Software':'OpenAI Codex; exact MC8 model'})
+fig.savefig(D/'bounded-modular-commutant.svg',metadata={'Date':None,'Creator':'OpenAI Codex at reasoning effort ultra; exact MC8 model'})
+fig.savefig(D/'bounded-modular-commutant.png',dpi=160,metadata={'Software':'OpenAI Codex at reasoning effort ultra; exact MC8 model'})
 

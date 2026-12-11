@@ -1,6 +1,6 @@
 # Spectral shift maps
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The previous lesson proved the binormal identity for states of \(B(L^2(M))\) concentrated at modular energy zero. This lesson moves the energy. For each \(s\in\mathbb R\) we construct a unital completely positive map \(\theta_s\) of \(B(L^2(M))\), in general not normal, that fixes the Jones projection and the right action of \(M\), acts on the left action of \(M\) by the relative bicentralizer flow composed with the expectation onto the relative bicentralizer, and translates the modular energy by \(s\) [M2, Lemma 2.2]. Composing a state concentrated at energy \(s\) with \(\theta_s\) gives a state concentrated at energy zero, and the binormal identity becomes \(\Phi(\gamma_s(a)\rho(b))=\langle a\xi b,\xi\rangle\) (Corollary 5.1).
 

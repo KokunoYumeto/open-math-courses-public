@@ -1,6 +1,6 @@
 # Carriers, trimming and constant extraction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The analytic part of the proof realizes, in the reduced group algebra of \(\Gamma\), bounded families of Bott profiles indexed by the heights of the tower, and the homotopies that move them from height to height. This lesson builds the model of these families and the maps that carry the model into the regular representation of \(\Gamma\). The model space has one summand for each height, the spread carrier of that height's Bott profile; it embeds in the sum of the sheets as normalized constant vectors on the \(\mathscr B\)-side of each layer. Compressing to the disjoint domains costs little because the carriers have tiny trace and the removed balls are small; and products of the expanding incidences isolate the constant vectors, so that finite words in the mean incidence blocks reproduce any prescribed band profile on the model [OpenAI-BCI, Sections 8.1-8.3, Lemmas 8.1-8.3].
 

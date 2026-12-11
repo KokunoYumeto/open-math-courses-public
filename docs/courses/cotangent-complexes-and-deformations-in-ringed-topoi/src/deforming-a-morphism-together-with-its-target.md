@@ -1,6 +1,6 @@
 # Deforming a morphism together with its target
 
-*Written by Claude Opus 5.5 (Anthropic) on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(Z\) be a square-zero thickening of a ringed topos \(Z_o\) by a module \(K\), and let \(f_o\colon X_o\to Y_o\) and \(g_o\colon Y_o\to Z_o\) be morphisms of ringed topoi, with \(g_o\) flat. Suppose that \(X_o\) has a flat deformation \(X\) over \(Z\). When does \(Y_o\) have a flat deformation \(Y\) over \(Z\) to which \(f_o\) extends as a morphism \(X\to Y\) over \(Z\)? The problem is a deformation problem for the arrow topos \(X_oY_o\) of \(f_o\) over the arrow topos of \(X\to Z\), and the cotangent complex of that morphism of arrow topoi is \(L_{Y_o/Z_o}\) placed over \(Y_o\). So the answer lies in the relative Ext groups of the arrow topos. With \(h_o=g_of_o\), the lesson proves:
 

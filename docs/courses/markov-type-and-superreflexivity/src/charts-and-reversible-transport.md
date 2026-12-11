@@ -1,6 +1,6 @@
 # Charts and reversible transport
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The walk of the course lives on finite sequences, and its labels are differences of basis vectors \(b_i\). The positions \(i\) are assigned to finitely many marked points of the real line by an increasing map, a *chart*. When a homeomorphism moves the marked points, the chart should change so that each moved point keeps its position. This lesson constructs a random chart whose law hardly depends on which points are looked at, and from it a reversible chain of charts in which such changes happen at almost every step.
 

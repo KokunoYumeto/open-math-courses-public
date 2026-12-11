@@ -1,6 +1,6 @@
 # Fibred categories and descent data
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 A vector bundle can be described by vector bundles on open pieces and change-of-coordinate maps on their overlaps. The maps must agree after three pieces are compared. Two questions remain: does the local description produce a global bundle, and do compatible local maps produce a global map? Descent separates these questions and applies them to objects whose bases vary.
 

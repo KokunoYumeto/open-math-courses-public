@@ -1,6 +1,6 @@
 # Entangled games and threshold repetition
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In a two-player game a referee asks each player a question and accepts or rejects their answers; the players may share an entangled quantum state but cannot communicate. When the game is repeated \(k\) times in parallel, the players see all their questions at once and may coordinate their answers across the repetitions. Parallel repetition asks how fast their chance of winning every repetition decays; *threshold* repetition asks how fast their chance of winning more than a fraction \(v+\delta\) of the repetitions decays, where \(v\) is the value of one game.
 

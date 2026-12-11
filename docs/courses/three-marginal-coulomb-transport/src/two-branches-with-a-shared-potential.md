@@ -1,6 +1,6 @@
 # Two branches with a shared potential
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves that a Monge optimizer need not exist for three particles with a Riesz interaction (Theorem 4.2). Following [Couplings and supporting potentials](couplings-and-supporting-potentials.md), it suffices to construct a density \(\mu\) of the form \(\frac13\nu+\frac16\sum_jH_{j\#}\nu\) and a bounded potential whose contact set offers, above each central point \(x\), only the four branch points \(H_j(x)\) (Corollary 4.1 there). OpenAI builds the potential by local calculus near the two triples \((0,e_1,-e_1)\) and \((0,e_2,-e_2)\) [OpenAI-CM, Sections 3–5 and 7], which have the same cost and the same gradient in the central variable; this is what lets the two branches share one central potential.
 

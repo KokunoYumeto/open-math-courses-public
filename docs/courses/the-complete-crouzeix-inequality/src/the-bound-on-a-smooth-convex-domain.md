@@ -1,6 +1,6 @@
 # The bound on a smooth convex domain
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the complete Crouzeix inequality, Theorem A of [The numerical range and the Crouzeix inequality](the-numerical-range-and-the-crouzeix-inequality.md). For a matrix \(A\) whose numerical range lies in a smooth convex domain \(\Omega\), substituting \(A\) into the Faber expansion of [Faber polynomials and a positive kernel](faber-polynomials-and-a-positive-kernel.md) gives the matrix function
 \[

@@ -1,6 +1,6 @@
 # Five or more cells and the propeller bound
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the Gaussian propeller bound stated in [Gaussian first moments of partitions](gaussian-first-moments-of-partitions.md), using the bounds of the three lessons before it. We are in the standing setting (S1)–(S6) of that lesson: a hypothetical optimal partition with value \(C>9/(8\pi)\) and \(m\ge5\) active cells. The earlier lessons provide two kinds of information about the normalized lengths \(r_j\) and the cell measures \(P_j\).
 

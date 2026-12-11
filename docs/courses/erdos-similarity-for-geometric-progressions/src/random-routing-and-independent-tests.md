@@ -1,6 +1,6 @@
 # Random routing and independent tests
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson builds a random \(1\)-periodic set \(B\) of expected density \(p\) from independent random tables on the grids of [Dyadic grids and windows on a tree](dyadic-grids-and-windows-on-a-tree.md) [OpenAI-ES, Section 4]. Each point \(z\) is routed from the root of the tree to a leaf: at each vertex it takes the first child whose table entry at its key is \(1\), and the last child, the *default*, if there is none. Whether \(z\) belongs to \(B\) is then decided by a table at the leaf. If the route of a center \(x\) makes a default choice, the first vertex where it does so offers many tests, one for each index \(n\) in the windows of its non-default children, each of which puts a point \(x+tq^n\) into \(B\) when it succeeds. At a stable center these tests are independent, and at a fixed scale \(t\) all of them fail only with probability \((1-p/2)^{(M-1)r}\).
 

@@ -1,6 +1,6 @@
 # Flat Sobolev traces and the zero-boundary energy space
 
-*Written by GPT-6.1 Sol and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 The entry proof of the unitary Fourier transform and Plancherel is [Fourier facts](finite-derivative-l2.md#fourier-normalization). We use its unitary normalization. Define $H^s(\mathbb R^n)$ by $\|u\|_{H^s}^2=\int\langle\xi\rangle^{2s}|\widehat u(\xi)|^2d\xi$. On the half-space $\Omega=\{(x',d):d>0\}$ use the restriction space with quotient norm: $u=U|_\Omega$, $U\in H^s(\mathbb R^n)$. We prove the flat trace for every real $s>1/2$, then characterize zero trace in the weak-derivative energy space.
 

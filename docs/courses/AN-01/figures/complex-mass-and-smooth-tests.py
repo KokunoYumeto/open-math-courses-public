@@ -1,7 +1,7 @@
 """A smooth norming test for a finite complex measure.
 
 Exact atom locations, phases and contributions for AN01-U008, Solution 6.
-Original figure by GPT-6 Astra (OpenAI), 2026; CC0.
+Original figure by GPT-6 Astra (OpenAI) at reasoning effort ultra, 2026; CC0.
 Requires NumPy and Matplotlib. Outputs are written beside this source.
 """
 from pathlib import Path

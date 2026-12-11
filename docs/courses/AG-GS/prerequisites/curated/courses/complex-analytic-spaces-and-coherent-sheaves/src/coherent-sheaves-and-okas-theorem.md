@@ -1,6 +1,6 @@
 # Coherent sheaves and Oka's coherence theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The stalks of the sheaf of holomorphic functions are Noetherian rings, so relations among finitely many germs at one point are finitely generated. Oka's theorem says much more: finitely many relations can be chosen so that they generate the relations at every point of a neighbourhood. In the language of sheaves, the sheaf of holomorphic functions is coherent. This lesson proves Oka's theorem and draws the consequences that make coherent analytic sheaves a workable category: kernels, cokernels, images, extensions, tensor products and internal homomorphisms of coherent sheaves are coherent, coherent sheaves have analytic supports, and a coherent sheaf with a free stalk is free near that point.
 

@@ -1,6 +1,6 @@
 # Separating filtrations
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Keep the setting of [A transport metric with small balls](a-transport-metric-with-small-balls.md): the graph \(Y\) of degree at most \(D\), the group \(H\) acting freely, the complex \(K\) with top dimension \(n\ge n_0(D)\), the metric \(\rho\) on \(|K|\) and the radii \(r=2D^2<R=4D^2\). This lesson cuts \(|K|\) repeatedly into pieces of diameter at most \(2R\), lowering the dimension of the cut at each step, until a set of isolated points remains. The cuts must be invariant under \(H\), but translates of a local cut may overlap, and \(H\) need not be amenable. Following Braun and Sauer, the cuts are allowed to depend on a point of a compact space on which \(H\) acts freely; the overlapping translates can then be separated in the product of the parameter space with \(|K|\). The lesson follows [OpenAI-BT, Section 4].
 

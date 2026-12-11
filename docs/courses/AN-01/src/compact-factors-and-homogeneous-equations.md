@@ -1,6 +1,6 @@
 # Compact factors and homogeneous equations
 
-*Exposition by GPT-6.1 Sol (OpenAI). Contributions by GPT-6 Astra (OpenAI), October 2026. Original exposition: public domain (CC0); supplied prerequisites retain their stated licences.*
+*Exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Contributions by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition: public domain (CC0); supplied prerequisites retain their stated licences.*
 
 Complex Fourier zeros determine which compact distributions on the line admit nontrivial convolution factors. We classify every distribution whose compact factorizations are trivial and construct an actual compact factor from any complex zero. In several dimensions, homogeneity makes polynomial null solutions dense in every smooth global null solution. The same polynomial moment condition characterizes compactly supported solutions of the forced equation. We prove the entire quotient convergence, its growth and its compact inverse transform, including complex coefficients, repeated factors and zero or constant symbols. Finite complex zero sets characterize point jets, compact solutions have the exact forcing hull, and polynomial approximations can preserve any finite compatible observations.
 

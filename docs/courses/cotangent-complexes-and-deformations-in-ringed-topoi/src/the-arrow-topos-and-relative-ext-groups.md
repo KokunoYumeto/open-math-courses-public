@@ -1,6 +1,6 @@
 # The arrow topos and relative Ext groups
 
-*Written by Claude Opus 5.5 (Anthropic) on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A morphism of ringed topoi \(f\colon X\to Y\) is itself a ringed topos. Its arrow topos \(XY\) has as objects the triples of a sheaf \(E\) on \(X\), a sheaf \(F\) on \(Y\) and a map \(f^{-1}F\to E\); modules over it are pairs of modules with such a map. Derived Hom on \(XY\) combines derived Hom on \(X\) and on \(Y\). The relative Ext groups \(\operatorname{Ext}^i(Y/X;M,F)\) of complexes \(M\), \(F\) on \(Y\) are the Ext groups on \(XY\) from \(M\), placed over \(Y\), into the pair formed by \(Lf^*F\) and \(F\). They fit into a long exact sequence with \(\operatorname{Ext}^i(M,F)\) and \(\operatorname{Ext}^i(Lf^*M,Lf^*F)\), and for an open subspace they are the cohomology groups with supports in the closed complement. A commutative square of ringed topoi gives a morphism of arrow topoi whose cotangent complex restricts to the cotangent complexes of the two sides. The lesson proves:
 

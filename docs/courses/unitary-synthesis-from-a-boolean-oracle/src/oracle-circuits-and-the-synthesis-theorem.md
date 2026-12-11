@@ -1,6 +1,6 @@
 # Oracle circuits and the synthesis theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A unitary on \(n\) qubits is a \(2^n\times2^n\) matrix, so a classical description of it is exponentially long. Aaronson and Kuperberg asked whether every such unitary can nevertheless be performed in quantum polynomial time when a suitable classical description is available through coherent queries to a Boolean function [AK, Section 7, Problem (4)]. This course proves the theorem of [OpenAI-US]: in the constant-error form, the answer is yes. One circuit, generated in polynomial time from \(n\) alone, with polynomially many qubits, gates and oracle calls of polynomial length, approximates every \(n\)-qubit unitary within diamond-norm distance \(1/2\) once a suitable Boolean oracle is chosen. The oracle depends on the unitary, and the theorem does not say how to compute it.
 

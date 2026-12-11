@@ -1,6 +1,6 @@
 # Scales, cells and a positive statistic for higher characters
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Lessons 3–6 showed that translated quadratic characters do not bias the residue supports \(S_p\). This lesson and the next two prove the same for multiplicative characters of every order greater than \(2\), with the character also allowed to vary from prime to prime (Theorem 1.1). Lesson 9 combines both results into the *mixed flatness* of the normalized Fourier transforms of the supports, the form used in the rest of the course.
 

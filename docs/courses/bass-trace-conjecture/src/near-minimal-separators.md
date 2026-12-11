@@ -1,6 +1,6 @@
 # Near-minimal separators
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Keep the setting of [A transport metric with small balls](a-transport-metric-with-small-balls.md) and [Separating filtrations](separating-filtrations.md): the complex \(K\) of dimension \(n\ge n_0(D)\), the radii \(r<R\), the parameter space \((X,\mu)\), and admissible filtrations \((T_j,Z_j)_{j=0}^n\). This lesson chooses the filtration so that its last stratum \(Z_0\) has very few points on average over \(X\). At each stage the separator is chosen with area within \(\epsilon\) of the least possible. Cutting a ball open and inserting a level set is an admissible competitor, which bounds the area of each separator inside a ball by the area of a slice of the preceding stratum. Slicing relates these areas across dimensions, and after \(n\) steps the strict volume margin of the first lesson of this part forces the expected number of points of \(Z_0\) in a ball to be of order \(\epsilon\). The method is Papasoglu's comparison of a near-minimal separating set with a cut through a ball [Papasoglu, Section 2, Lemma 2.5], in the iterated and equivariant form of Alpert [Alpert, Lemmas 6, 7, 11, 12]; the lesson follows [OpenAI-BT, Section 5].
 

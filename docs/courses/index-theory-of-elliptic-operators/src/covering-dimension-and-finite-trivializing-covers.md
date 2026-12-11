@@ -1,6 +1,6 @@
 # Covering dimension and finite trivializing covers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A vector bundle over a compact manifold is trivial over each set of a finite open cover. This lesson proves the same for every manifold, compact or not, with a number of sets that depends only on the dimension: a vector bundle over an \(n\)-dimensional manifold is trivial over each of \(3(n+1)\) open sets that cover the manifold (Corollary 6.2). Consequently every vector bundle over a manifold is a direct summand of a trivial bundle of finite rank (Corollary 6.3), which extends the stable complements of the lesson on the Bott operator to bases that are not compact.
 

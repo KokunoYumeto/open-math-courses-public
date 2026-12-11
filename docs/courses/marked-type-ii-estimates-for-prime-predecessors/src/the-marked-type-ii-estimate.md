@@ -1,6 +1,6 @@
 # The marked Type II estimate
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Statistical questions about the factorization of \(p-1\), for primes \(p\), lead to sums over factorizations \(p-1=de\) and hence to primes in arithmetic progressions to moduli \(d\) comparable with \(p\). Distribution theorems for primes in progressions stop far below that range. A standard substitute is a bilinear estimate: one bounds sums \(\sum_{m,n}\alpha_m\beta_n\,f(mn)\) in which \(\alpha\) is built from the primes and \(\beta\) is arbitrary. This course proves a bilinear estimate of this kind for the predecessors \(mn-1\) of products, weighted by small prime divisors of \(mn-1\) taken from fixed bands of primes. The estimate and its proof are due to OpenAI [PD, Theorem 3.1]; it is one of the two analytic inputs of their proof that the normalized logarithms of the prime factors of \(p-1\) follow the Poisson–Dirichlet law with parameter one.
 

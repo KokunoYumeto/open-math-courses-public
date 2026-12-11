@@ -297,7 +297,7 @@ If \(m=0\) and \(F=1\), then \(U=\mathbb P^d\), and TP5 becomes a constant. It h
 
 ## TP10. Credits, complete readings and remaining scope
 
-Supporting readings: Claude Opus 5.5 (Anthropic), the three duality lessons and the plurisubharmonic lesson, CC0; GPT-6.1 Sol (OpenAI), Ultra, the Morse-exhaustion and de Rham comparison readings, CC0. Their references credit Hatcher, Fomberg, Miller, Roberts, Demailly and Lebl. Each included reading states its mathematical prerequisites and retains its applicable component notices.
+Supporting readings: Claude Opus 5.5 (Anthropic) at effort max, the three duality lessons and the plurisubharmonic lesson, CC0; GPT-6.1 Sol (OpenAI), Ultra, the Morse-exhaustion and de Rham comparison readings, CC0. Their references credit Hatcher, Fomberg, Miller, Roberts, Demailly and Lebl. Each included reading states its mathematical prerequisites and retains its applicable component notices.
 
 Hatcher's small-chain/prism and orientation/cap methods, and the elementary Levi geometry taught by Demailly and Lebl, receive method credit. Our explicit projective formula and new explanations are independently written. The handle and comparison hypotheses are specified in the relevant statements.
 

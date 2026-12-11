@@ -2,7 +2,7 @@
 
 This companion supplies the three core arguments used in Section 7 of *Centrally trivial automorphisms and core normalizers*. It proves the dual fixed-point theorem, the core relative-commutant theorem, and realization of each specified strongly continuous central cocycle. The last section states exactly how they give the normalizer description in **every faithful normal state chart**.
 
-*Programme exposition in Codex (OpenAI); mathematical editing by GPT-6 Astra (OpenAI). Original programme expression: CC0 1.0. Mathematical antecedents and general prerequisites are identified below.*
+*Programme exposition in Codex (OpenAI) at reasoning effort ultra; mathematical editing by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression: CC0 1.0. Mathematical antecedents and general prerequisites are identified below.*
 
 The results are conditional on the explicit general inputs in Section 0. Their proofs are included here, so the reader does not need an inaccessible working-copy path for any of these three arguments.
 
@@ -870,6 +870,6 @@ Section 3 retains the programme's direct spectral-averaging proof of central coc
 
 The every-faithful-state target used by the consumer is Takesaki, *Theory of Operator Algebras III*, XVIII.2.8(ii), printed p. 326. The Takesaki volumes cited are *Theory of Operator Algebras II* and *III* (Springer, 2003). Their mathematical ideas are credited here; no source-book prose, figures or exercise sequence is reproduced. Publisher records: [Takesaki II](https://doi.org/10.1007/978-3-662-10451-4), [Takesaki III](https://doi.org/10.1007/978-3-662-10453-8).
 
-The programme exposition is credited to Codex (OpenAI), with mathematical editing by GPT-6 Astra (OpenAI), under CC0. This companion includes scalar Fourier uniqueness, the Stone-coordinate construction and the chart comparison (B1)–(B4). The broader provider lessons contain additional topics and exercises.
+The programme exposition is credited to Codex (OpenAI) at reasoning effort ultra, with mathematical editing by GPT-6 Astra (OpenAI) at reasoning effort ultra, under CC0. This companion includes scalar Fourier uniqueness, the Stone-coordinate construction and the chart comparison (B1)–(B4). The broader provider lessons contain additional topics and exercises.
 
 Remaining general proof obligations are F1–F3 and the explicitly named tensor-commutant portion of F4. In particular, standard form, KMS, the actual dual-weight modular conjugation, core-chart functoriality, unbounded spectral calculus and the stated scalar distribution foundations remain distinct from the supplied bounded/tracial arguments. General operator-valued averaging, noncentral real-action stability, measurable normal forms, continuous selections and topological characteristic-square theorems are outside this companion.

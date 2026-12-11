@@ -1,6 +1,6 @@
 # Concentration and the discrete cube
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A sum of many independent or nearly independent random terms rarely strays far from its mean. This lesson proves the three forms of this principle that the Gaussian moat course uses: Chebyshev's inequality for a sum over a random subset of a fixed population, Hoeffding's inequality for sums of independent bounded variables, and an exponential bound for the lower tail of a binomial law. It also proves an isoperimetric inequality for the discrete cube \(\{0,1\}^r\), and deduces that neighbourhoods of small sets of vertices grow quickly. In the next lesson these facts show that reduction modulo a product of randomly chosen prime factors separates many lattice points at once.
 

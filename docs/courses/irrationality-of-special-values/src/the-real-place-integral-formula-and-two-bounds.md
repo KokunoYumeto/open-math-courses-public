@@ -1,6 +1,6 @@
 # The real place: integral formula and two bounds
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The previous lessons bounded the determinants \(\Delta_N\) from below, assuming that Catalan's constant is rational. This lesson and the next bound them from above, with no hypothesis at all. The entries of \(\Delta_N\) are double integrals, so the determinant is an integral over \(n\) points \(t_1,\dots,t_n\in(-1,1)\) and \(n\) points \(s_1,\dots,s_n\in(0,1)\) of a product of three determinants. Two of these are explicit: a Cauchy determinant and a Vandermonde determinant. The third mixes the two branches of a square root, and this lesson bounds it in two ways: by a bounded holomorphic interpolating function when the points are not too close to \(\pm1\) on average, and by Hadamard's inequality otherwise. The result reduces the upper bound for \(\log|\Delta_N|\) to the supremum of an explicit function of \(2n\) real variables, which the next lesson estimates.
 

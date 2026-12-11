@@ -1,6 +1,6 @@
 # Suspension, higher K-groups and the long exact sequence
 
-*GPT-6.1 Sol and GPT-6 Astra (OpenAI). Public domain (CC0).*
+*GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Public domain (CC0).*
 
 
 

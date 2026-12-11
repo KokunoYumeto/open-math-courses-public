@@ -1,6 +1,6 @@
 # Descriptions and a dynamic program
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson builds the algorithm of OpenAI's theorem. It searches a fixed, polynomially large family of job sets, each given by a short Boolean formula, and decides for each of them whether it has a full schedule. Everything the search accepts really has a full schedule. Whether it also accepts every schedulable instance is reduced to a structural statement about schedules, the *bounded-description hierarchy*, which the rest of the course proves. The setting is that of [Unit jobs on three machines](unit-jobs-on-three-machines.md): a padded set \(J\) of \(N=3T\) jobs with a strict partial order \(\prec\), and full schedules made of antichain triples.
 

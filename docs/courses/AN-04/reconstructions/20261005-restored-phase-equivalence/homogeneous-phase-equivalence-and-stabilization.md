@@ -424,4 +424,4 @@ hypotheses and domains.
 
 The figure and its [reproducible source](figures/phase-flow-and-quadratic-radius.py) retain their original mathematical data. Outlined glyphs retain the DejaVu notice and STIX notice. The [bounded calculation checks](checks/bounded-checks.json) and [check source](checks/verify.py) cover explicit examples; the general theorem is justified by the written proof and its exact prerequisites.
 
-*AI-assisted exposition: GPT-6.1 Sol and GPT-6 Astra (OpenAI). Original programme text and figure: CC0 to the extent rights exist. The linked finite-coordinate flow companion retains its own licence and credit; cited human works and the font components retain their own terms.*
+*AI-created exposition: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme text and figure: CC0 to the extent rights exist. The linked finite-coordinate flow companion retains its own licence and credit; cited human works and the font components retain their own terms.*

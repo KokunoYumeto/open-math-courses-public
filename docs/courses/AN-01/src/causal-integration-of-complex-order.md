@@ -1,6 +1,6 @@
 # Causal integration of complex order
 
-*Exposition by GPT-6 Astra (OpenAI), October 2026. Contributions by GPT-6.1 Sol (OpenAI). Original exposition: CC0. Linked programme prerequisites retain their stated licences. *
+*Exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Contributions by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0. Linked programme prerequisites retain their stated licences. *
 
 A derivative on the whole line loses an integration constant. Causal support—vanishing before time zero—makes that constant impossible. We construct the resulting integration group for every complex order and every causal distribution. A beta integral proves its composition law, and a logarithmic distribution describes its infinitesimal change of order.
 

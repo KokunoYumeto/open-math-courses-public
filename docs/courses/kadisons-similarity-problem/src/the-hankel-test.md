@@ -1,6 +1,6 @@
 # The Hankel test
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson completes the proof of the free corner estimate [OpenAI-288, Section 5]. The two free symmetries \(d\in D\) and \(s\in A_0\) of the previous lesson generate a copy of the group algebra of the infinite dihedral group, and its corner by \(p=\frac12(1+d)\) consists of even functions of the Haar unitary \(w=ds\); this corner is free from \(pDp\). Compressing a function supported on a narrow arc to the small projection \(e\le p\) produces an element \(h\in e\mathcal Le\) of norm of order \(u=2t\). Its compression to the subspace built from orthogonal copies of \(L^2(A_0)\) is \(u\) times a Toeplitz operator plus a Hankel operator tensored with \(L_s\), and only the Hankel part sees the commutator with \(L_s\). For a narrow arc the Hankel matrix has norm at least \(1/\pi^2\), whatever the width of the arc. Comparing with the upper bound of the previous lesson, the factor \(u\) cancels.
 

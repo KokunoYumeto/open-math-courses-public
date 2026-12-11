@@ -1,6 +1,6 @@
 # Principalization and resolution
 
-*Programme text by Claude Opus 5.5 (Anthropic), with mathematical editing and reader preparation by GPT-6.1 Sol (OpenAI). Original programme text: public domain (CC0).*
+*Programme text by Claude Opus 5.5 (Anthropic) at effort max, with mathematical editing and reader preparation by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original programme text: public domain (CC0).*
 
 The lessons [Order reduction for ideals](order-reduction-for-ideals.md) and [Order reduction for marked ideals](order-reduction-for-marked-ideals.md) prove order reduction in every dimension, compatibly with smooth morphisms, change of field and closed embeddings. This lesson derives the main theorems from it. Principalization turns an ideal sheaf into the ideal sheaf of a divisor with simple normal crossings by a sequence of smooth blow-ups that is compatible with smooth morphisms. Resolution of singularities follows by embedding a reduced scheme in a smooth one and stopping the principalization of its ideal at the step that blows up the strict transform of the scheme itself. At the end we derive the forms of these theorems used in other courses of this collection: a proper morphism from a smooth scheme that is an isomorphism over a dense open subset, smooth compactifications whose boundary is a divisor with simple normal crossings, and the elimination of indeterminacies of rational maps.
 

@@ -1,6 +1,6 @@
 # From the moment to the pairing
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The pairing \(\langle f,\mathcal Ag\rangle\) of [*Physical states and good positions*](physical-states-and-good-positions.md) involves vectors of size \((UV)^{1/2}\) and an operator whose norm we cannot bound directly by anything better than a power of \(L\). A high moment of \(\mathcal A\mathcal A^*\) does better: its trace, averaged over positions, is shown in Lessons 11–16 to decay like \(L^{-E_0N}\) with \(N\asymp L^{0.5}\). This lesson converts such a moment bound into the bound \(\langle f,\mathcal Ag\rangle\ll UVL^{-E_0+4C}\). Two features make the conversion lossless. The edges only connect positions with nearly equal slopes, so the problem splits into pieces with \(O(H)\) positions each; and the price of passing from a trace to a quadratic form, a factor \(H\), is reduced to \(H^{1/(2R)}=O(1)\) by the high moment.
 

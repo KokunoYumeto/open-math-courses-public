@@ -1,6 +1,6 @@
 # Cohomological dimension and the Künneth formula
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Links and citations revised by Claude Opus 5.5 (Anthropic), October 2026. Original text released under CC0.*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Links and citations revised by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Original text released under CC0.*
 
 How far can étale cohomology extend above the dimension of a scheme? The answer depends on both the geometry and the coefficients. An affine scheme has a stronger vanishing theorem than a proper scheme, and a product requires a derived tensor product when the coefficient ring is not a field. We prove those statements, including the steps that pass from sheaves to arbitrary complexes.
 

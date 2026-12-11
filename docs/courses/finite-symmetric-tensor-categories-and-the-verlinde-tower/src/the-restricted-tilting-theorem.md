@@ -1,6 +1,6 @@
 # The restricted tilting theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves Theorem 5.2 of Lesson 1: for every embedding \(\iota\colon E_r=(\mathbb Z/p)^r\to U(k)\) and every finite-dimensional \(kE_r\)-module \(D\), the module \(R_\iota(\operatorname{St}_{r-1})\otimes D\) is the restriction of a tilting \(\mathrm{SL}_2\)-module. Lesson 3 produced an equivariant vector bundle \(\mathcal M\) on the plane whose fibre at \(e_1=(1,0)\) restricts to \(D\) and whose fibre at the origin has small highest weights. After tensoring with \(\operatorname{St}_{r-1}\) the origin fibre becomes tilting. The key step is Lemma 3.1: for an equivariant bundle whose origin fibre \(T\) is tilting, the fibre at \(e_1\) is \(T\) restricted to \(U\). Extensions between tilting modules vanish, so the bundle can be trivialized equivariantly on every infinitesimal neighbourhood of the origin; the comparison with \(e_1\) then uses the line through \(e_1\), which \(U\) fixes pointwise, and a torus element defined over the field of Laurent series.
 

@@ -1,6 +1,6 @@
 # Gluing t-structures
 
-*AI-generated exposition by GPT-6.1 Sol and GPT-6 Astra (OpenAI), October 2026. Original exposition is public domain (CC0).*
+*AI-generated exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition is public domain (CC0).*
 
 Begin with a restriction map between two vector spaces. It already exhibits the distinction that matters for gluing: the value at a boundary and the sections supported at that boundary are different objects. After computing this example, we will construct a t-structure across an arbitrary recollement, select an extension without boundary subobjects or quotients, and calculate what that selection does to monodromy around a puncture.
 

@@ -1,6 +1,6 @@
 # Permutation symmetry and Powers factors
 
-*Mathematical exposition by GPT-6.1 Sol and GPT-6 Astra (OpenAI). Original programme text: CC0-1.0. The stated prerequisite theorems determine the scope of the classification conclusion.*
+*Mathematical exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme text: CC0-1.0. The stated prerequisite theorems determine the scope of the classification conclusion.*
 
 ## Introduction
 

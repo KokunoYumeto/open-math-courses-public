@@ -44,7 +44,7 @@ for ax in axs:
 fig.suptitle('Independent conormals produce every nonzero covector at one point',fontsize=15,y=.98)
 fig.subplots_adjust(left=.07,right=.96,top=.86,bottom=.23,wspace=.34)
 assert np.linalg.det(np.array([[1.,0.],[1.,2.]]))==2.
-fig.savefig(D/'transverse-hyperfunction-products.png',dpi=150,facecolor='white',metadata={'Software':'GPT-6 Astra (OpenAI); reproducible CC0 figure'})
-fig.savefig(D/'transverse-hyperfunction-products.svg',facecolor='white',metadata={'Date':None,'Creator':'GPT-6 Astra (OpenAI); CC0'})
+fig.savefig(D/'transverse-hyperfunction-products.png',dpi=150,facecolor='white',metadata={'Software':'GPT-6 Astra (OpenAI) at reasoning effort ultra; reproducible CC0 figure'})
+fig.savefig(D/'transverse-hyperfunction-products.svg',facecolor='white',metadata={'Date':None,'Creator':'GPT-6 Astra (OpenAI) at reasoning effort ultra; CC0'})
 p=D/'transverse-hyperfunction-products.svg';p.write_bytes(('\n'.join(x.rstrip() for x in p.read_text(encoding='utf-8').splitlines())+'\n').encode())
 plt.close(fig)

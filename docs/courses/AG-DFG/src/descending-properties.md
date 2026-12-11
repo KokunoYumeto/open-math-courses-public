@@ -1,6 +1,6 @@
 # Descending properties of schemes and morphisms
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 Descent has two different questions. If a morphism already exists over the base, can its properties be checked after a covering? If only an object with descent data exists over the covering, does an object over the base exist at all? Properness belongs to the first question. Quasi-affine and étale descent will lead us to the second. Permanence is not automatic for an arbitrary property: each assertion needs its own argument and its specified covering topology.
 

@@ -1,6 +1,6 @@
 # An arithmetic word rule with no vertical period
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Aperiodicity in this course comes from a finite rule for arrays \(W(n,m)\) with finitely many columns \(n\) and infinitely many rows \(m\). The rule prescribes, through a finite list of allowed words, what the array may look like along every line of integer slope. One array obeys the rule and has no constant column: the array whose entry in row \(m\) is the last nonzero digit of \(m\) in base \(p\). But no array that obeys the rule and has no constant column can have a vertical period. The rule is the two-digit \(p\)-adic Sudoku rule of Greenfeld and Tao [Greenfeld–Tao 2025, Definition 4.5], and the proof follows their structure theorems for it [Greenfeld–Tao 2025, Theorem 4.7, Lemma 4.8 and Section 4.2], in the form proved in [OpenAI-PT, Section 2]. The lessons [Encoding symbols by tiling equations](encoding-symbols-by-tiling-equations.md) and [Forcing activity and excluding periodicity](forcing-activity-and-excluding-periodicity.md) turn the rule into tiling equations.
 

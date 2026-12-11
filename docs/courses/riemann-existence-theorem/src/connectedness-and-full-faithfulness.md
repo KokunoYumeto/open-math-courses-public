@@ -1,6 +1,6 @@
 # Connectedness and full faithfulness
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A morphism between two finite étale covers is determined by its graph, which is an open and closed subscheme of their fibre product. So the full faithfulness of \(Y\mapsto Y(\mathbf C)\) comes down to one statement: the open and closed subsets of a scheme \(X\) of finite type over \(\mathbf C\) are the same as those of \(X(\mathbf C)\). In other words, a connected scheme has a connected space of complex points. For a smooth projective variety this follows from the algebraic computation \(H^0(X,\mathcal O_X)=\mathbf C\) and GAGA. The general case is reduced to that one by resolution of singularities and smooth compactification.
 

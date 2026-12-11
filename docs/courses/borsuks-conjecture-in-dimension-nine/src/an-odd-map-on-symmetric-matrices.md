@@ -1,6 +1,6 @@
 # An odd map on symmetric matrices
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An admissible map \(f:\mathbb P(V)\to\Delta^{m-1}\) of [Diameter covers and admissible maps](diameter-covers-and-admissible-maps.md) is defined on lines. This lesson extends it to all symmetric operators: first to positive semidefinite operators by averaging \(f\) over the directions of the operator's range (Section 2), then to all symmetric operators by subtracting the values on the positive and negative parts (Section 3). Because the ranges of the two parts are orthogonal, admissibility prevents any cancellation, and the result is an odd map between two spheres: the operators of trace norm one, of dimension \(N_k-1\), and the vectors of \(\ell^1\)-norm one in \(\mathbb R^m\), of dimension \(m-1\) (Section 4). The degree theory of [Double covers and odd maps](double-covers-and-odd-maps.md) applies to this map in [Supports at equality](supports-at-equality.md). The preprint [OpenAI-B9] averages over the unit sphere; we average against the Gaussian measure, which removes a dimension factor from the restriction formula.
 

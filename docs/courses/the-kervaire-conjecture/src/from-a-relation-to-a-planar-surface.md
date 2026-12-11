@@ -1,6 +1,6 @@
 # From a relation to a planar surface
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves Theorem 2.1 of [Equations over groups and the Kervaire conjecture](equations-over-groups-and-the-kervaire-conjecture.md): for a unimodular word \(w\), no element \(g\ne1\) of \(A\) lies in the normal closure of \(w\) in \(A*\langle t\rangle\) [OpenAI-K, Section 5]. A product of conjugates of \(w^{\pm1}\) equal to \(g\) gives a map of a disk with holes into a space whose fundamental group is \(A*\langle t\rangle\). The circle coordinate of this map, made piecewise affine, has a level set made of arcs that join the occurrences of \(t\) in pairs; thickening these arcs gives bands, and with the holes they form disk-and-band surfaces. Their components are removed from the inside out: each time, all inner boundary words are trivial, so the planar boundary theorem of [The planar boundary theorem](the-planar-boundary-theorem.md) makes the outer one trivial as well, and the map extends over the whole component. At the end the loop reading \(g\) bounds a disk in a space with fundamental group \(A\), so \(g=1\).
 

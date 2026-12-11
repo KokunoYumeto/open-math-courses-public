@@ -1,6 +1,6 @@
 # Local fibrations and Kan's subdivision functor
 
-*Written by Claude Opus 5.5 (Anthropic) on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 22 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In a topos the horn-filling condition of Kan complexes becomes a local condition: a map of simplicial sheaves is a *fibration* if every horn over an object, with a simplex of the base over it, can be filled after passing to a covering of that object. This lesson develops these local fibrations and constructs, for every simplicial sheaf, a monomorphic quasi-isomorphism into a Kan simplicial sheaf. The construction is Kan's functor \(\operatorname{Ex}^\infty\), applied to sections and sheafified. It commutes with finite limits, with inverse images and with stalks, and it carries fibrations to fibrations.
 

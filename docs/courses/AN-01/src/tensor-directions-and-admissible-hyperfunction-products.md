@@ -1,6 +1,6 @@
 # Tensor directions and admissible hyperfunction products
 
-*Original exposition and proofs: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Original exposition and proofs: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 A tensor can be singular while one of its covector components is zero. This occurs already for a singular object that is constant in an extra variable. Keeping those zero components gives the correct condition for restricting a tensor to the diagonal, and hence for multiplying hyperfunctions. We prove this construction and its calculus directly with holomorphic sides and the existing pullback.
 

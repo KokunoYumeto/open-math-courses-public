@@ -1,6 +1,6 @@
 # Equations over groups and the Kervaire conjecture
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Take a nontrivial group \(A\), add one new generator \(t\), and impose one relation \(w=1\), where \(w\) is any word in \(t\) and elements of \(A\). Can the resulting group be trivial? The *Kervaire conjecture* says that it cannot. It goes back to Kervaire's 1965 description of the fundamental groups of knotted spheres in high dimensions. OpenAI proved it in 2026, by showing that when the total exponent of \(t\) in \(w\) is \(\pm1\), no element of \(A\) other than \(1\) becomes trivial [OpenAI-K]. This course proves that theorem. This lesson states it, deduces the conjecture from it, explains what is known around it, and lays out the proof.
 

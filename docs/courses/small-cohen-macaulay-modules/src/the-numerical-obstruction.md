@@ -1,6 +1,6 @@
 # The numerical obstruction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the obstruction of the course: if the completed cone \(R(X,H)\) over a smooth projective surface has a small Cohen–Macaulay module, then \(K_X^2-2c_2(X)\le6H^2\). By [Elementary modifications and a variance inequality](elementary-modifications-and-a-variance-inequality.md), such a module gives a torsion-free sheaf \(P\) on \(X\) with Harder–Narasimhan slopes in an interval of length at most one, and with \(v(f_*P)\ge0\) for a finite map \(f\colon X\to\mathbb P^2\). Here the same quantity \(v(f_*P)\) is bounded from above: by Riemann–Roch it is computed from the Chern classes of the factors, and Bogomolov's inequality, the Hodge index theorem and Noether's formula bound it by \(\frac12-\frac{K_X^2-2c_2(X)}{12H^2}\).
 

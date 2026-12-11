@@ -1,6 +1,6 @@
 # Relative conormals at the zero fibre of an arbitrary holomorphic function
 
-*Written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. CC0 1.0.*
 
 <a id="RC0"></a>
 

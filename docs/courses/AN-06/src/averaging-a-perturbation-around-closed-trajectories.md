@@ -1,6 +1,6 @@
 # Averaging a perturbation around closed trajectories
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: What survives averaging a perturbation along a closed trajectory?** An orbit average records the part of the perturbation that commutes with the periodic model. The oscillating remainder is removed by a unitary conjugation with a controlled lower-order error. On the round sphere, exact harmonic multiplicities and the square-root phase provide a concrete check of the cluster normalization before the general averaged staircase is used.
 

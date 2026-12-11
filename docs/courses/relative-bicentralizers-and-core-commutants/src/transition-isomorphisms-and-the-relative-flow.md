@@ -1,6 +1,6 @@
 # Transition isomorphisms and the relative flow
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(N\subset M\) be an inclusion with a faithful normal conditional expectation \(E\), and suppose that \(N\) is a factor of type III₁ with separable predual. Conjugation by unitaries of \(N\) that move one faithful normal state \(\varphi\) of \(N\) closer and closer to another one \(\psi\) carries the relative bicentralizer of \(\varphi\) onto that of \(\psi\); partial isometries of \(N\) that scale \(\varphi\) by a factor \(\lambda\) define an action of \(\mathbb R_+^*\) on \(\mathrm B(N\subset M,\varphi)\), the *relative bicentralizer flow* of Ando, Haagerup, Houdayer and Marrakchi [AHHM, Theorem A]. This lesson constructs both, following the absolute case of [The bicentralizer flow](course:bicentralizers-of-type-iii1-factors/the-bicentralizer-flow#2-connes-isomorphism). Two facts specific to inclusions are added: the flow commutes with the modular group of \(\bar\varphi=\varphi\circ E\) (Theorem 3.1(6)), and the von Neumann algebra \(\mathrm B^\sharp=N\vee\mathrm B(N\subset M,\varphi)\) does not depend on \(\varphi\) (Theorem 4.1). The last section computes the relative bicentralizer of a matrix amplification.
 

@@ -1,6 +1,6 @@
 # Diameter covers and admissible maps
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 For a bounded set \(Y\) of positive diameter in a Euclidean space, let \(b(Y)\) be the least number of subsets of diameter strictly less than \(\operatorname{diam}Y\) that cover \(Y\). Borsuk asked in 1933 whether \(b(Y)\le d+1\) for every such \(Y\subset\mathbb R^d\). The \(d+1\) vertices of a regular simplex show that \(d+1\) sets can be necessary, and the answer is yes in dimensions at most three. Kahn and Kalai showed in 1993 that it is no in high dimensions [KK]; later constructions lowered the dimension of a counterexample to \(65\) [Bon], \(64\) [JB] and \(63\) [Gri]. A survey of the problem is [Kal]. This course proves the following theorem.
 

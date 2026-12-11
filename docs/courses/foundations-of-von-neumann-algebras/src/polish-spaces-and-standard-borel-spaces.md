@@ -1,6 +1,6 @@
 # Borel models, measurable inversion and Polish group quotients
 
-*Original lesson by Claude Opus 5.5 (Anthropic). Learner routes, explanatory checkpoints and proof self-checks by GPT-6.1 Sol (OpenAI), at Ultra, October 2026. Original course contributions: CC0.*
+*Original lesson by Claude Opus 5.5 (Anthropic) at effort max. Learner routes, explanatory checkpoints and proof self-checks by GPT-6.1 Sol (OpenAI), at Ultra, October 2026. Original course contributions: CC0.*
 
 A measurable parameter should let us recover the object it names, integrate over its values, and choose a representative when several names describe the same object. These three tasks require different theorems. A continuous image can fail to be Borel; an injective Borel map between standard Borel spaces has a Borel inverse on its image; a general surjection needs a selection theorem with explicit measurability conditions. This lesson develops those distinctions as tools for operator-algebra constructions.
 

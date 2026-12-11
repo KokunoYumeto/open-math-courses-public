@@ -1,6 +1,6 @@
 # Centers and measurable assembly
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson extends strong stability from factors to all von Neumann algebras on separable Hilbert spaces (Theorem 5.1). Close algebras have close centers, by Dixmier's approximation theorem (Theorem 1.2, proved here). Christensen's theorem then makes the two centers equal after a small unitary change (Lemma 2.1). For algebras with a common center, the central decomposition writes both as direct integrals of factors over one measure space. Their fibers are at most as far apart as the algebras (Lemma 3.1), the factor theorem conjugates the fibers, and a measurable selection assembles the fiberwise unitaries into one (Lemma 4.1). The uniformity of the factor theorem is what makes the assembly possible: one bound must hold for almost every fiber [OpenAI-289, Section 9].
 

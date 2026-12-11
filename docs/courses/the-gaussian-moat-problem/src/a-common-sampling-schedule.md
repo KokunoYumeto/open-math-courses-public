@@ -1,6 +1,6 @@
 # A common sampling schedule
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson builds one random procedure that samples a time on a fixed walk with bounded steps, and proves everything the final argument of the Gaussian moat course needs to know about it. The procedure applies the entropy enrichment transition of [Entropy enrichment](entropy-enrichment.md) at a decreasing sequence of scales, arranged in bands, and ends with a uniformly random time offset. We prove four kinds of estimates, uniformly over all walks: the time shift after any stage is controlled, and small translates of the final time have almost the same law; each batch of primes acquires a joint residue entropy of order \(T\) that survives to the end; at a sequence of checkpoints the residue entropy is almost maximal; and the final residues have coverage seen from every checkpoint. The last estimate is proved by backward induction with the transfer theorem of [Coverage from shared continuations](coverage-from-shared-continuations.md).
 

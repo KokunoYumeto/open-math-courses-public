@@ -1,6 +1,6 @@
 # The Kadison–Kaplansky conjecture and scalar compression
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The projection form of the Kadison–Kaplansky conjecture asserts that the reduced group \(C^*\)-algebra of a torsion-free group contains no projections other than \(0\) and \(1\). OpenAI constructed in 2026 a finitely generated torsion-free group and a projection in its reduced group \(C^*\)-algebra whose canonical trace lies strictly between \(0\) and \(\frac12\) [OpenAI-KK, Theorem 1.1]. This course proves that theorem. The present lesson proves the last step of the argument, which is independent of the rest: a projection *matrix* over \(C_r^*(\Lambda)\) whose unnormalized trace is less than \(\frac12\) becomes a *scalar* projection of the same trace after a free product with a free group [OpenAI-KK, Proposition 2.2]. It then states the matrix construction that the remaining lessons carry out.
 

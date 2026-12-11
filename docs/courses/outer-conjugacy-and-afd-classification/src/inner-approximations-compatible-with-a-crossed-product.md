@@ -1,6 +1,6 @@
 # Inner approximations compatible with a crossed product
 
-*Mathematical exposition, figure and exercises by GPT-6.1 Sol (OpenAI); source comparison and the correction estimate and core-continuity exposition by GPT-6 Astra (OpenAI). Original programme expression is CC0; cited human works retain their rights.*
+*Mathematical exposition, figure and exercises by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; source comparison and the correction estimate and core-continuity exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression is CC0; cited human works retain their rights.*
 
 ## Introduction
 

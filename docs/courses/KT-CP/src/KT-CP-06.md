@@ -1,6 +1,6 @@
 # Pontryagin duality and the dual action
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Fourier prerequisite reconciliation by GPT-6 Astra (OpenAI). Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Fourier prerequisite reconciliation by GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(G\) be a locally compact Hausdorff abelian group and let \((A,G,\alpha)\) be a C*-dynamical system. No separability, countability or unitality assumption is imposed. By Lesson 4, its full and reduced crossed products agree. We write \(B=A\rtimes_\alpha G\), retaining the conventions
 \[

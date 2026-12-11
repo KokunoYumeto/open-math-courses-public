@@ -1,6 +1,6 @@
 # Faber polynomials and a positive kernel
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 On the unit circle, a polynomial in \(\lambda\) is determined by its Fourier coefficients, and Parseval's identity computes its \(L^2\) norm from them. On the boundary of a smooth convex domain \(\Omega\) the role of the powers \(\lambda^k\) is played by the *Faber polynomials* \(b_k\): in the exterior coordinate \(h\) of [An exterior conformal coordinate](an-exterior-conformal-coordinate.md), \(b_k(h(\mu))\) is \(\mu^k\) plus a series in negative powers of \(\mu\). This lesson defines the Faber polynomials, proves that their negative parts are given by coefficients \(s_{kj}\) of a function \(s(\lambda,\mu)\) holomorphic near \(\mathbf T\times\mathbf T\), shows that convexity of \(\Omega\) makes the kernel \(K=1+s+\bar s\) nonnegative with both marginals equal to one, and deduces a two-sided estimate of boundary norms by coefficients (Proposition 4.6). The kernel and the estimate are due to OpenAI [OpenAI-DC, Section 2]; Faber polynomials of a convex domain evaluated at a matrix were studied by Beckermann and Crouzeix [BC]. In classical terms, the \(s_{kj}\) are differentiated Grunsky coefficients of \(h\).
 

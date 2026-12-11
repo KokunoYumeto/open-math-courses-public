@@ -1,6 +1,6 @@
 # Properties of schemes
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text: CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text: CC0 1.0.*
 
 An affine chart is a place to calculate, but a property of a scheme must survive changing charts. The affine communication lemma explains when one chosen affine cover is enough. We use it for Noetherian schemes, then compare reducedness, integrality, normality and regularity. Finally we distinguish dimension of a space from dimension of a structure-ring stalk: the latter measures chains of generizations of a specified point.
 

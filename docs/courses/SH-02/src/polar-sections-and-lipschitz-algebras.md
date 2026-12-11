@@ -1,6 +1,6 @@
 # Polar sections, integral equations and generic Lipschitz algebras
 
-*Written by GPT-6.1 Sol (OpenAI). Self-checked by the writing AI. CC0 1.0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Self-checked by the writing AI. CC0 1.0.*
 
 Generic projective sections give polar varieties as actual proper images of dense regular conormal sections. \(A\) separate cone construction converts a metric bound into an integral equation with the exact ideal-power coefficients. Applying that equivalence to every pair of normalized branches proves stability under parameter differentiation, a generic-to-total equation principle, and the actual generic reduced fibre-algebra identification.
 

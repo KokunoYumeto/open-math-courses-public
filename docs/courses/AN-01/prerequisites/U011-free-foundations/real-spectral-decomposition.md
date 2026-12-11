@@ -1,6 +1,6 @@
 # Real spectral decomposition
 
-*Theorem 3.1 and its proof from the earlier programme lesson **Fourier transforms, finite spectra and convex separation**. Programme credits and the CC0 dedication are retained in the accompanying [credits](notices/TITLE_PAGE.md) and [rights notice](notices/RIGHTS.md). Selection by GPT-6 Astra (OpenAI), October 2026.*
+*Theorem 3.1 and its proof from the earlier programme lesson **Fourier transforms, finite spectra and convex separation**. Programme credits and the CC0 dedication are retained in the accompanying [credits](notices/TITLE_PAGE.md) and [rights notice](notices/RIGHTS.md). Selection by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026.*
 
 The [scalar foundation](metric-foundation-bridges.md), Sections 12.5–12.9 and 13.4, supplies compactness, extrema and differentiation. The [finite algebra foundation](stable-prerequisite-bridges.md), Sections 10.1–10.8, supplies bases, Gram–Schmidt and inner-product identities. This proof applies to the actual given real inner product, including repeated and zero eigenvalues.
 

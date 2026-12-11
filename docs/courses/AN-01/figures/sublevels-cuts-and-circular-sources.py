@@ -1,6 +1,6 @@
 """Sublevel areas, logarithmic cuts and circular point sources.
 
-Original figure by GPT-6 Astra (OpenAI), October 2026. CC0.
+Original figure by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.
 Python, NumPy and Matplotlib reproduce the PNG and SVG beside this file.
 Level curves are evaluated from exact equations, not fitted numerical contours.
 """

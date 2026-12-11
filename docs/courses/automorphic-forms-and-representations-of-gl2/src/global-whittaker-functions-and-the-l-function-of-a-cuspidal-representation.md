@@ -768,4 +768,4 @@ The scope throughout is \(\mathrm{GL}_2/\mathbb Q\). The same global mechanism o
 * J. R. Getz and H. Hahn, [*An Introduction to Automorphic Representations*](https://sites.duke.edu/jgetz/files/2022/04/Graduate_Text.pdf), draft of 22 April 2022, §§11.3–11.7.
 * [Classical oldforms, newforms and Fricke operators](https://kokunoyumeto.github.io/open-math-courses-public/courses/LG-MF/LG-MF-10.html), LG-MF-10, Sections 1, 3.1 and 5.
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*

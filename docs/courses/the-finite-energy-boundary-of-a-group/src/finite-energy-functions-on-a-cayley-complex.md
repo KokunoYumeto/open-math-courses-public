@@ -1,6 +1,6 @@
 # Finite-energy functions on a Cayley complex
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(\Gamma\) be a group with a finite presentation. A real function \(F\) on \(\Gamma\) has an *energy*: the sum, over the edges of a Cayley graph, of the squares of the differences of \(F\) across the edges. The functions of finite energy form a Hilbert space \(\mathcal D\) of gradients. It contains the closed subspace \(\mathcal D_0\) spanned by the gradients of finitely supported functions, and the question whether \(\mathcal D_0=\mathcal D\) is a question about the group. For \(\mathbb Z\) the answer is yes; for a free group on two generators it is no (Exercises 5.2 and 5.3).
 

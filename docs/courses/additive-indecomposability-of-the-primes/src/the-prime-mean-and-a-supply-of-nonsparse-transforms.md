@@ -1,6 +1,6 @@
 # The prime mean and a supply of nonsparse transforms
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Lesson 10 assumed that the primes with sparse transforms carry most of the harmonic mass of the band, built from their sparse spectra a nonnegative weight \(W\), and proved that its average over pairs \((a,d)\in A_0\times D_0\) is small. This lesson computes the average of \(W\) over primes, \(\sum_p(\log p)\phi(p/X)W(p)\approx UX\int\phi\) (Proposition 3.2), by expanding \(W\) into Dirichlet characters of moderate conductor and using the zeros of their \(L\)-functions. Coverage then says that every large prime is a difference \(a-d\), which transfers the prime average to the pair average, and the two bounds are incompatible. This proves Theorem 1.1 of Lesson 10.
 

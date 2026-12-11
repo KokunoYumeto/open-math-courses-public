@@ -1,6 +1,6 @@
 """Exact U039 symbol-class defect and operator-ideal regimes.
 
-Written and dedicated to the public domain by Codex, October 2026 (CC0).
+Written and dedicated to the public domain by Codex at reasoning effort ultra, October 2026 (CC0).
 The complete programme proofs are RS30--RS34 of the associated lesson.
 """
 from pathlib import Path
@@ -69,7 +69,7 @@ ax.text(.5, .06,
         ha="center", fontsize=10.5, linespacing=1.3)
 fig.savefig(ROOT/"radial-symbol-class-defect.png", dpi=200)
 fig.savefig(ROOT/"radial-symbol-class-defect.svg",
-            metadata={"Date": None, "Creator": "Codex; reproducible CC0 programme proof diagram"})
+            metadata={"Date": None, "Creator": "Codex at reasoning effort ultra; reproducible CC0 programme proof diagram"})
 (ROOT/"radial-symbol-class-defect.parameters.json").write_text(json.dumps({
     "license": "CC0-1.0",
     "source": "Complete original programme proofs RS30--RS34.",

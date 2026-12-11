@@ -1,6 +1,6 @@
 # Scattering matrices at regular energies
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Can an eigenfunction change the stationary solution without changing scattering?** Adding a bound state changes the interior solution but leaves its two radiating amplitudes unchanged. Thus the scattering matrix acts on amplitudes rather than on a chosen representative of the solution. The weighted norm comes from the free velocity on the energy surface and must be preserved even where that weight becomes small.
 

@@ -1,6 +1,6 @@
 # Entropy at a scale
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A probability law on the line, looked at through a grid of intervals of length \(s\), becomes a law on the cells, and this law has an entropy. It tells how many bits are needed to say in which cell a random point lies. The entropy depends a little on the position of the grid; averaging over all positions removes this and gives a quantity \(\mathcal H_s\) with exact rules. The differences \(\mathcal H_s-\mathcal H_t\) measure the information between two scales. This lesson defines these quantities and proves their rules. They are the language of the proof of [OpenAI-S].
 

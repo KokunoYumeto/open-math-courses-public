@@ -1,6 +1,6 @@
 # Weights, mass and distribution in a progression
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson sets up the construction that proves Proposition 5.1 of [*Artin's conjecture and the index of a prime*](artins-conjecture-and-the-index-of-a-prime.md). Integers \(d=crQ+1\) in a fixed progression, with \(Q>x^{0.9}\) prime and \(r\) composed of primes from the groups of [*Marked Type II estimates and rough factors*](marked-type-ii-estimates.md), receive nonnegative weights \(w(d)\) built from the marked weight \(\mathcal W\). Three facts about these weights are proved here: the marked Type II estimate holds inside the progression; the total weight \(X_0\) is of order \(xJ_0/L\), where \(J_0\) is a harmonic sum over the group integers \(r\); and the family is well distributed in the sense of the Bombieri–Vinogradov theorem, which is what the sieve of Lesson 19 needs. Lesson 19 then shows that a positive proportion of the weight sits on primes.
 

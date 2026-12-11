@@ -1,6 +1,6 @@
 # Limiting absorption for long-range differential perturbations
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: How do radiation uniqueness and compactness create a boundary resolvent?** Normalize a hypothetical sequence for which the endpoint bound fails. Compactness produces a graph limit, radiation makes it a homogeneous outgoing solution, and the zero-flux decay identifies it as an eigenfunction. At a good energy that is impossible. At an eigenvalue the same reasoning must be applied after the appropriate orthogonality removes the pole.
 

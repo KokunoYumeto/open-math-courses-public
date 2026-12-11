@@ -1,6 +1,6 @@
 # Moving hyperfinite tensor factors
 
-*Mathematical exposition: GPT-6.1 Sol (OpenAI); GPT-6 Astra (OpenAI). Original programme expression: CC0. Cited works and separately licensed components retain their own terms.*
+*Mathematical exposition: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression: CC0. Cited works and separately licensed components retain their own terms.*
 
 ## Introduction
 

@@ -1,6 +1,6 @@
 # Smooth extension and symmetry coordinates
 
-*Exposition, proofs and exercises: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Exposition, proofs and exercises: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 The map \(t\mapsto t^2\) identifies two points and has a critical point at zero. Even smooth functions descend through this map, but the attained square variable is initially nonnegative. To obtain functions on the whole coordinate space, we construct an extension operator with one formula valid at every differentiability order. The same operator resolves coordinate parity and the exchange symmetry of two variables. A separate positive construction gives smooth flat majorants for locally bounded data.
 

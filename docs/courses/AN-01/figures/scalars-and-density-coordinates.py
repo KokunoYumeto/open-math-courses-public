@@ -1,4 +1,4 @@
-"""Coordinate change y=3 exp(x) and density 1/y. GPT-6 Astra; CC0."""
+"""Coordinate change y=3 exp(x) and density 1/y. GPT-6 Astra at reasoning effort ultra; CC0."""
 from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')

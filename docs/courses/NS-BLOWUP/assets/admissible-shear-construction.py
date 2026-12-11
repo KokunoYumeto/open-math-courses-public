@@ -51,7 +51,7 @@ txt(60,982,'Every original moment weight is retained. The nonlinear correction c
 txt(60,1012,'Small endpoint error controls the correction; radial derivatives of the modulation need not be small.',13)
 txt(40,1061,'Radial positions show order, not scale. Periodic averages are auxiliary phase averages, not physical angular averages.',11)
 txt(40,1086,'Source: OpenAI, Theorem 4.6 and Appendix C, pp.31–38,157–165. Full proofs: N2.5 V0–V8. Figure source: CC0.',11)
-fig.savefig(HERE/'admissible-shear-construction.svg',metadata={'Creator':'GPT-6 Astra (OpenAI)','Title':'Finite shear construction and exact moment restoration'})
+fig.savefig(HERE/'admissible-shear-construction.svg',metadata={'Creator':'GPT-6 Astra (OpenAI) at reasoning effort ultra','Title':'Finite shear construction and exact moment restoration'})
 fig.savefig(HERE/'admissible-shear-construction.png',dpi=100);plt.close(fig)
 p=HERE/'admissible-shear-construction.svg';t=p.read_text(encoding='utf8')
 assert 'width="1008pt" height="806.4pt"' in t

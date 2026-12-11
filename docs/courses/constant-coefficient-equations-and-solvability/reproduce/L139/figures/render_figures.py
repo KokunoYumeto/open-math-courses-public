@@ -111,7 +111,7 @@ text(d,1045,74,'outer radius R (logarithmic scale)',14)
 text(d,700,24,'Exact formula: B_R(3) = -1/2 + (3/2) log(3)/log(R), R > 3. Lemma C1 proves the fixed-point limit.',13)
 save(d,'annulus-liouville')
 
-geometry={'schema':'AN02-original-L139-figures/v1','license':'CC0-1.0','author':'GPT-6.1 Sol (OpenAI)',
+geometry={'schema':'AN02-original-L139-figures/v1','license':'CC0-1.0','author':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra',
  'human_source_credit':'Lars Hörmander, The Analysis of Linear Partial Differential Operators II (1983; second revised printing 1990; reprint 2005), Lemmas16.2.1-16.2.2, printed314-315; original illustrations',
  'support_set_and_envelope':{'dimension':2,'vertices':[list(p) for p in vertices],'intercepts':[0,0,0],
    'support_set':'conv{(-1,0),(1,0),(0,2)}','direction':[1,1],'support_value':2,

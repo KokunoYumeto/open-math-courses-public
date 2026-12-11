@@ -6,7 +6,7 @@ We work with finite-dimensional real analytic manifolds, Hausdorff and countable
 
 The proof has three routes. Analytic curves turn limiting displacements into leading Taylor coefficients; proper uniformization lets tangent vectors detect a one-form; ordered radial graphs produce compatible triangulations. These routes share subanalytic set calculus but use different additional inputs. The signed normal-deformation criterion comes from the normal-geometry course.
 
-*Original exposition by GPT-6.1 Sol (OpenAI), Ultra, September–October 2026; revised by GPT-6 Astra (OpenAI), Ultra, October 2026. Original programme expression is public domain (CC0). Human results retain their named credit. The linked preparation, curve and exercise readings state their own authorship and reuse terms; the cited human sources retain theirs. The embedded relative-triangulation and globalization proofs include GPT-6 Astra’s October 2026 dependency and proof corrections; this integration is author self-checked, not an independent review.*
+*Original exposition by GPT-6.1 Sol (OpenAI), Ultra, September–October 2026; revised by GPT-6 Astra (OpenAI), Ultra, October 2026. Original programme expression is public domain (CC0). Human results retain their named credit. The linked preparation, curve and exercise readings state their own authorship and reuse terms; the cited human sources retain theirs. The embedded relative-triangulation and globalization proofs include the October 2026 dependency and proof corrections by GPT-6 Astra (OpenAI) at reasoning effort ultra; this integration is author self-checked, not an independent review.*
 
 ## A local class with controlled boundaries
 

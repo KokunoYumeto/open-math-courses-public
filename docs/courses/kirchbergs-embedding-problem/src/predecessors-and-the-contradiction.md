@@ -1,6 +1,6 @@
 # Predecessors and the contradiction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves that the full C\*-algebra of the group \(G\) has no unital embedding into the norm ultrapower \(B^\omega\) of a nuclear C\*-algebra \(B\). Suppose there is one. Lifting the images of the group elements to sequences of unitaries of \(B\) gives, for every index \(n\), a tuple of unitaries of \(B\) and with it a finite set \(D_n\) of irreducible representations of the subgroup \(\Gamma\): those that the tuple matches approximately. The set is finite because \(B\) is nuclear. For most \(n\) it contains the representation \(\pi_*\). The element \(t\) of \(G\), which conjugates \(\Gamma\) onto a subgroup of index \(8\), forces every member \(\pi\) of \(D_n\) to have a *predecessor* \(\pi'\) in \(D_n\): a member with \(\pi\prec\pi'\circ\theta\). In a finite set, chains of predecessors must repeat, and this makes \(\pi_*\) equivalent to \(\pi_*\circ\theta^p\) for some \(p\ge1\), which is false.
 

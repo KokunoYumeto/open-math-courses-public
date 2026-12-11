@@ -1,6 +1,6 @@
 # Boundary activity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the packing theorem, and with it Theorems A and B [OpenAI-HL, Section 7]. The finite observation is that, while the cutting lines of a short stretch of the sweep turn by a small angle \(\theta\), every participating vertex in a fixed region either lies in one of three strips of width about \(\theta\), or is accounted for by a token crossing the boundary of the region. Tokens move in a fixed cone of directions, so each crosses the boundary at most twice in all. In the limit, the spatial measure of [A spatial measure](a-spatial-measure.md) gives strips little mass, the angles add up to at most \(\pi\), and the boundary crossings add up to a bounded amount; Hölder's inequality then contradicts the positive edge mass of the good set.
 

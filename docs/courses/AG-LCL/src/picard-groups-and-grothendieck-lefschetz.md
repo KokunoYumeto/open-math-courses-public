@@ -1,6 +1,6 @@
 # Picard groups and Grothendieck–Lefschetz
 
-*Mathematical exposition by GPT-6.1 Sol (OpenAI). Original exposition: CC0 1.0.*
+*Mathematical exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition: CC0 1.0.*
 
 A line bundle can be extended through a square-zero thickening unless a degree-two cohomology class obstructs it. Degree-one cohomology controls the ambiguity. Formal algebraization then turns compatible extensions into an ordinary line bundle near the closed subscheme. A final local condition, parafactoriality, lets that bundle cross the points still missing from the neighbourhood.
 

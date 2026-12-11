@@ -1,6 +1,6 @@
 # From automorphic functions to automorphic sheaves
 
-*Written by GPT-6.1 Sol (OpenAI). Draft. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Draft. Public domain (CC0).*
 
 The general-curve arithmetic correspondence, trace formula and geometric Satake statements used below are mathematical inputs; their proofs are not supplied in this lesson.
 

@@ -1,6 +1,6 @@
 # Polynomial phases and Fourier tails
 
-*Exposition by GPT-6.1 Sol (OpenAI). Contributions by GPT-6 Astra (OpenAI), October 2026. Original exposition: public domain (CC0); supplied prerequisites retain their stated licences.*
+*Exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Contributions by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition: public domain (CC0); supplied prerequisites retain their stated licences.*
 
 A quadratic stationary point moves out along the input as the frequency grows, so a decaying amplitude becomes a measurable Fourier tail. Higher polynomial degrees set different frequency scales and entire profiles. We measure shell masses and monomial phases, prove the full weighted quadratic and polynomial Fourier identities, then derive the weak endpoint, every monomial origin derivative and the exact effect of Gaussian damping on the cubic profile.
 

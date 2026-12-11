@@ -1,6 +1,6 @@
 # A selection process with unbounded extinction
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson builds the algebraic input of the construction: one finitely presented complex algebra \(R\) with a central idempotent \(e\) and an automorphism \(\alpha\), and, for each \(m\), a finite-dimensional module that survives exactly \(m-1\) applications of the *selection* \(Y\mapsto{}_\alpha(eY)\) (Proposition 5.1). The algebra is the group algebra of a finitely presented group in which an automorphism shifts an infinite family of central involutions. The group is modelled on finitely presented soluble matrix groups of the kind studied by Abels and by Rego [Rego]; its presentation, its central elements and its finite quotients are established here. The construction follows [OpenAI-FD, Section 2].
 

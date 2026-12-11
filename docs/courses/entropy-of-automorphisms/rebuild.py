@@ -1,7 +1,7 @@
 """Rebuild this one-lesson edition offline from its unchanged Markdown.
 
 Reader code: GPT-6 Astra (OpenAI), Ultra, October 2026, CC0 1.0.
-Mathematical exposition: Claude Opus 5.5 (Anthropic), with credit in the lesson.
+Mathematical exposition: Claude Opus 5.5 (Anthropic) at effort max, with credit in the lesson.
 Install requirements.txt separately, then run python rebuild.py.
 """
 from pathlib import Path

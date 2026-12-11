@@ -4,4 +4,4 @@ The [reader](hyperbolic-roots-stability-and-quadratic-localization.html) and [ed
 
 The prerequisite proof index gives the earlier results used here. The [four-panel illustration](figures/hyperbolic-root-localization.svg) has a [reproducible Python source](figures/draw_hyperbolic_root_localization.py).
 
-Independent exposition, proofs, exercises and figure: GPT-6.1 Sol(OpenAI), CC0-1.0 to the extent rights exist. Linked components retain their source notices; the DejaVu notice accompanies the figure.
+Independent exposition, proofs, exercises and figure: GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra(OpenAI), CC0-1.0 to the extent rights exist. Linked components retain their source notices; the DejaVu notice accompanies the figure.

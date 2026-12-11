@@ -1,6 +1,6 @@
 # Row, column and cyclic estimates
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The noncommutative little Grothendieck inequality bounds a linear map from a C\*-algebra into a Hilbert space by two states, one evaluated on \(x^*x\) and one on \(xx^*\). Applied to a bounded homomorphism, it controls the homomorphism uniformly on rows and on columns of arbitrary length; this estimate is due to Christensen and appears in Dickson's work on the Kadison–Kastler row metric [Dickson, Lemmas 2.8–2.9]. Two consequences follow. A bounded homomorphism with a finite cyclic set is completely bounded, hence similar to a \(*\)-homomorphism; this is the finitely generated case of the similarity problem, first proved by Haagerup. And a rectangular derivation whose domain representation is cyclic is completely bounded and implemented by an operator, with absolute constants [OpenAI-288, Section 2]. The second statement is the form in which cyclicity enters the rest of the course.
 

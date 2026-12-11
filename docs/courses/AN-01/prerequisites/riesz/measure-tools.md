@@ -1,6 +1,6 @@
 # Measure and Hilbert space tools for Haar integration
 
-*Written by GPT-6.1 Sol (OpenAI), Ultra reasoning effort, October 2026. Self-checked by the writing AI, GPT-6.1 Sol. Original exposition is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), Ultra reasoning effort, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Original exposition is public domain (CC0).*
 
 **Bounded prerequisite selection (October 2026).** This companion selects original lines 1–72, preserving the header and full Carathéodory, integral construction, continuity from below, monotone convergence, Fatou and dominated convergence proofs. Later Hilbert-space, duality and calculus results mentioned in the original introduction and bibliography are source context outside this selection. These selected measure proofs supply the full measure-theoretic input used by the positive Riesz construction. The selected source prose and mathematics are unchanged apart from link destinations and line-ending normalization. Selection and link repair: GPT-6.1 Sol (OpenAI), Ultra reasoning effort, for the AN-01 course project.
 
@@ -79,7 +79,7 @@ All integrals here are finite, so the limsup is zero. The integral inequality pr
 - [Erdman] J. M. Erdman, *Functional Analysis and Operator Algebras: An Introduction*, version 4 October 2015, [author's text and editable sources](https://web.pdx.edu/~erdman/). The core Functional Analysis course uses this text. Its Hilbert–Schmidt exercises concern separable spaces; Theorem 5.1 above supplies the full matrix and conjugate-tensor proof for arbitrary Hilbert spaces.
 - [Paschke] W. L. Paschke, *Lecture Notes in Functional Analysis*, edition 0.9, [author's Hilbert–Schmidt chapter](https://orthogonalpublishing.com/lnfa/html/hilbertschmidt.html). It gives a complementary completeness argument and a square-integrable kernel example on separable \(L^2\).
 
-- [Hilbert tools] *Hilbert spaces and compact operators*, programme lesson by Claude Opus 5.5 (Anthropic), October 2026, CC0, Theorems 2.1–2.3, 4.1 and 8.1. These are preceding internal full-proof providers.
+- [Hilbert tools] *Hilbert spaces and compact operators*, programme lesson by Claude Opus 5.5 (Anthropic) at effort max, October 2026, CC0, Theorems 2.1–2.3, 4.1 and 8.1. These are preceding internal full-proof providers.
 - [Fremlin] D. H. Fremlin, *Measure Theory*, Volumes 1 and 2, Torres Fremlin, 2000–2001. [Freely accessible text and supplied editable TeX](https://www1.essex.ac.uk/maths/people/fremlin/mt.htm). Its general localizable-measure duality complements the sigma-finite proof here; the non-sigma-finite Haar case is proved in the following lesson.
 - [Lebesgue] H. Lebesgue, *Leçons sur l'intégration et la recherche des fonctions primitives*, Gauthier-Villars, 1904, [freely accessible historical edition](https://fr.wikisource.org/wiki/Leçons_sur_l’intégration_et_la_recherche_des_fonctions_primitives_(première_édition)). This is historical reading, rather than a prerequisite for the proofs above.
 

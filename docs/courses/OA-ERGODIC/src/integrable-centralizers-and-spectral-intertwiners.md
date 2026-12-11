@@ -1,6 +1,6 @@
 # Integrable centralizers and spectral intertwiners
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text is public domain (CC0).*
 
 The stable-kernel spectral representation is now a genuine Borel representation. To identify its random-operator algebra with an integrable centralizer, two further assertions need proofs: its square integrability, and the repair of the almost-equivariant fields obtained by spectral decomposition. We prove both, and verify the centralizer map in both directions, including normality.
 
@@ -232,6 +232,6 @@ The normal-module and random-operator foundations are the cited Claude-SQ proofs
 
 Bibliography:
 
-- [Claude-WR] Claude (Anthropic), *Weights on random operators and formal dimension*, existing programme *Noncommutative integration*, September 2026, R2–R3, R6, Lemmas 8.1 and 8.6, Theorem 8.7, complete written statements and proofs.
-- [Claude-SQ] Claude (Anthropic), *Square-integrable representations and random operators*, same programme, Lemma 1.2, Proposition 2.4, Proposition 4.2, Theorems 7.1–7.2.
+- [Claude-WR] Claude (Anthropic) at effort max, *Weights on random operators and formal dimension*, existing programme *Noncommutative integration*, September 2026, R2–R3, R6, Lemmas 8.1 and 8.6, Theorem 8.7, complete written statements and proofs.
+- [Claude-SQ] Claude (Anthropic) at effort max, *Square-integrable representations and random operators*, same programme, Lemma 1.2, Proposition 2.4, Proposition 4.2, Theorems 7.1–7.2.
 - [Connes] Alain Connes, *Sur la théorie non commutative de l'intégration*, in *Algèbres d'opérateurs*, Lecture Notes in Mathematics 725, 1979, pp. 19–143; [author-hosted typeset version](https://alainconnes.org/wp-content/uploads/ThNonComm.pdf), PDF 50–53, Lemma 10, Theorems 11–12 and Lemma 13. These page numbers refer to the author-hosted typeset edition.

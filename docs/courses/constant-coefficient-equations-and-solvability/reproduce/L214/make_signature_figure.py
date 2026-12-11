@@ -1,6 +1,6 @@
 """Exact normalized cone source coefficients. Original code/data/figure, CC0.
 
-GPT-6.1 Sol (OpenAI), October2026.
+GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October2026.
 https://creativecommons.org/publicdomain/zero/1.0/
 """
 from pathlib import Path
@@ -48,10 +48,10 @@ def main():
     fig.savefig(OUT/'signature-and-cone-source-coefficients.png',dpi=160,
       metadata={'Software':'Exact quadratic signature source coefficients'})
     path=OUT/'signature-and-cone-source-coefficients.svg'
-    fig.savefig(path,metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI),October2026;CC0 1.0'})
+    fig.savefig(path,metadata={'Date':None,'Creator':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra,October2026;CC0 1.0'})
     path.write_bytes(('\n'.join(x.rstrip() for x in path.read_text(encoding='utf-8').splitlines())+'\n').encode())
     plt.close(fig)
-    data={'chapter':'Quadratic boundary kernels and signature phases','creator':'GPT-6.1 Sol (OpenAI),October2026',
+    data={'chapter':'Quadratic boundary kernels and signature phases','creator':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra,October2026',
       'license':'CC0-1.0','proof_locators':['Theorem1.1,equation1.5','Theorem4.1,equation4.5','Example7.2'],
       'normalization':'4*pi^((n-2)/2)*abs(det(A))^(-1/2)',
       'positive_cone_source':'sin(pi*p/2)','negative_cone_source':'-sin(pi*q/2)',

@@ -1,6 +1,6 @@
 # Cauchy's inequality and the determinant equation
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson removes the unknown function \(F\) from the marked bilinear form of [*The marked Type II estimate*](the-marked-type-ii-estimate.md). The marks are expanded into a sum over marking products \(b\mid mn-1\); invariance lets \(F\) depend only on the cofactor \(h=(mn-1)/b\); and Cauchy's inequality in \(h\) leaves a nonnegative square in which \(F\) is absent. For two coprime marking products \(a,b\), the condition that \((mn-1)/a=(rs-1)/b\) is a single linear relation \(bmn-ars=b-a\), the *determinant equation*. Its indicator is split by a circle integral into a major-arc part and a minor-arc part, and Theorem 2.2 of Lesson 1 is reduced to two estimates proved in Lessons 8–17.
 

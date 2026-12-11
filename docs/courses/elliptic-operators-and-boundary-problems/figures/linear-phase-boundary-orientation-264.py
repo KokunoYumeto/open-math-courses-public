@@ -86,7 +86,7 @@ fig.text(.5,.018,r'At $\theta=\pi/4$: $T\nu=(-\sqrt{2},\sqrt{2}/4)$, '
          r'(LG5--LG8).',ha='center',fontsize=11)
 for suffix in ['png','svg']:
     fig.savefig(D/f'linear-phase-boundary-orientation-264.{suffix}',dpi=200,
-                metadata={'Creator':'Codex','Description':'Original mathematical illustration of LG5--LG8; full coordinate sample retained.'})
+                metadata={'Creator':'Codex at reasoning effort ultra','Description':'Original mathematical illustration of LG5--LG8; full coordinate sample retained.'})
 plt.close(fig)
 (D/'linear-phase-boundary-orientation-264.json').write_text(json.dumps({
     'radius':2,'T':[[-2,0],[0,.5]],'determinant':-1,

@@ -1,6 +1,6 @@
 # Small linear forms and Apéry's theorem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A real number \(x\) is irrational as soon as there are integers \(a_n,b_n\) with \(a_n+b_nx\ne0\) and \(a_n+b_nx\to0\). Producing such linear forms is the whole difficulty: natural approximations to a constant come with denominators, and clearing them can destroy the decay. In 1978 Apéry showed that \(\zeta(3)=\sum_{k\ge1}k^{-3}\) is irrational, with an explicit recurrence whose denominators grow just slowly enough; shortly afterwards Beukers found a short proof by double and triple integrals. This lesson proves the irrationality of \(\zeta(2)\) and \(\zeta(3)\) along Beukers' lines. The argument is organized around two facts: zeta values are integrals of powers of a logarithm against \(dt/(1-t)\), and an involution of the unit interval transports Beukers' triple integral into a form whose size is easy to bound.
 

@@ -1,6 +1,6 @@
 # Compact operators, multipliers and the strict topology
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 An identity operator can be compact on a Hilbert module even when the module is an infinite-dimensional Banach space. For example, on a unital C*-algebra regarded as a module over itself, the identity is a single rank-one module operator. This observation changes the question we ask: which operators are built from the module's inner product, and which operators act as multipliers of that collection?
 

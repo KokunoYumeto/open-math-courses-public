@@ -1,6 +1,6 @@
 # A spectral test and nuclear finiteness
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(\Gamma\) be a group with property (T) and \(S\) a finite generating set. To a tuple \((z_s)_{s\in S}\) of unitaries in a C\*-algebra and a finite-dimensional representation \(\pi\) of \(\Gamma\) this lesson attaches a number \(d(\mathbf z,\pi)\ge0\). If the unitaries come from a representation \(\varrho\) of \(\Gamma\), the number is \(0\) when \(\pi\) occurs in \(\varrho\) and at least a fixed \(\kappa>0\) otherwise. The number is defined for every tuple of unitaries, also when the tuple satisfies none of the relations of the group. The main result is a finiteness statement: for a tuple of unitaries in a *nuclear* C\*-algebra, only finitely many irreducible representations \(\pi\) have \(d(\mathbf z,\pi)\) below a fixed threshold. In the next lesson this is applied to the coordinates of a representation in an ultrapower, which satisfy the relations of the group only approximately.
 

@@ -1,6 +1,6 @@
 # Kasparov's stabilization theorem
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A countably generated Hilbert module need not have an orthonormal basis, and its closed submodules need not be complemented. Stabilization provides a different way to use coordinates: after adding the standard module, every countably generated module becomes standard. The resulting embedding has an adjoint and an orthogonal complement. It is obtained from a carefully chosen dense-range operator, rather than from a general assertion that Hilbert-module operators have polar decompositions.
 

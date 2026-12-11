@@ -1,6 +1,6 @@
 # Deforming the target of a morphism of diagrams
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(Z\) be a first-order thickening of a diagram of schemes \(Z_o\), and let \(X_o\xrightarrow{f_o}Y_o\xrightarrow{g_o}Z_o\) be morphisms of diagrams with \(g_o\) flat. Suppose that \(X_o\) has a flat deformation \(X\) over \(Z\). When does \(Y_o\) have a flat deformation \(Y\) over \(Z\) to which \(f_o\) extends? For ringed topoi this is answered in [*Deforming a morphism together with its target*](deforming-a-morphism-together-with-its-target.md), by relative Ext groups of the arrow topos of \(f_o\). This lesson shows that the answer is the same for diagrams of schemes, and applies it, through nerves, to three problems:
 

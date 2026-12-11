@@ -1,6 +1,6 @@
 # Group algebras and zero divisors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The group algebra \(K[G]\) of a group \(G\) over a field \(K\) consists of the finite formal sums of group elements with coefficients in \(K\). If \(G\) has an element of finite order larger than one, \(K[G]\) has zero divisors. Kaplansky's zero-divisor conjecture asked whether removing this obstruction suffices: whether \(K[G]\) has no zero divisors when \(G\) is torsion-free. OpenAI disproved it in 2026 [OpenAI-KZ]: there are a finitely presented torsion-free group \(G\), which even has a finite two-dimensional classifying space, and nonzero elements \(\alpha,\beta\in\mathbb F_2[G]\) with \(\alpha\beta=0\). OpenAI's release contains a formalization of this statement in Lean [OpenAI-KZ-Lean]. This course proves the theorem. This lesson introduces group algebras and unique products, proves the cancellation mechanism that produces the zero divisors, and lays out the rest of the proof.
 

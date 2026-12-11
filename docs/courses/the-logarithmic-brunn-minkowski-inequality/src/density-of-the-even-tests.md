@@ -1,6 +1,6 @@
 # Density of the even tests
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The tensor estimate is an inequality for the functions \(u=A(A-1)f\), where \(f\) is a test function. To use it for other functions one must know which functions are limits of such \(u\). The operator \(A(A-1)\) annihilates the affine functions, and by its symmetry every \(u\) is orthogonal to them. This lesson proves that there is no other restriction: if the pair is even and the Hessian \(\tau\) is bounded, the functions \(A(A-1)f\) with \(f\) even are dense in the space of the even square-integrable functions with mean zero. Evenness removes the linear functions, and the mean zero removes the constants.
 

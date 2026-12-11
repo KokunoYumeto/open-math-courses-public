@@ -1,6 +1,6 @@
 # Root residues
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The moment of [*From the moment to the pairing*](from-the-moment-to-the-pairing.md) is a sum over closed paths that start at a position \(P\), the *root*. Divisibility of the first coordinates along the path by group primes depends only on \(P\) modulo those primes, once the path is written in coordinates adapted to \(P\). This lesson proves that, as \(P=(u,v)\) varies over a box, the integer matrix completing \(P\) to an element of \(\mathrm{SL}_2(\mathbb Z)\) is equidistributed modulo every squarefree \(S\) up to \(\exp(L^{0.99})\), jointly with the archimedean data \(u/U\), \(v/V\) and the ratio \(r_P\). The arithmetic input is a fourth-moment bound for Kloosterman sums, from which an elementary pointwise bound \(m^{3/4+\epsilon}\) follows; this weak bound suffices because the moduli are tiny compared with the box.
 

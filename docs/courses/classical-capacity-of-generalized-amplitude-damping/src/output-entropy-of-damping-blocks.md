@@ -1,6 +1,6 @@
 # Output entropy of damping blocks
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A pure input of one qubit with excited population \(p\) leaves the generalized amplitude-damping channel \(\mathcal A=\mathcal A_{\gamma,\nu}\) with entropy \(e(p)=g(v(p))\) ([Quantum channels and Holevo information](quantum-channels-and-holevo-information.md), Lemma 5.2). This lesson proves that the same bound holds site by site for every input of \(n\) qubits, however entangled:
 \[

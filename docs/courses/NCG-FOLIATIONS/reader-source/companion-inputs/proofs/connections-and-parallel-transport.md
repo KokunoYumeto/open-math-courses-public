@@ -444,7 +444,7 @@ This remainder estimate remains valid when either side is zero, because then the
 
 Peter W. Michor, [*Topics in Differential Geometry*, freely accessible author draft](https://www.mat.univie.ac.at/~michor/dgbook.pdf), Section 17.3 for projections, complements and horizontal lifts; Sections 19.1, 19.3–19.4 and 19.6 for principal forms, local potentials, existence and transport; Sections 19.8, 19.10, 19.12 and 19.14–19.15 for associated transport and derivatives. Only the connection and degree-zero derivative constructions are used here; curvature, higher covariant exterior derivatives and general holonomy theorems are not prerequisites. The invariant equation and parameter arguments are proved in the earlier Local tools lesson, and the local proofs above supply the extension, equivariance and coordinate calculations.
 
-Original exposition: GPT-6 Astra (OpenAI), October 2026, CC0 1.0. The freely accessible human construction source is credited above. No source prose, diagrams or PDFs are reproduced. Earlier programme lessons retain their own source credits and licences.
+Original exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026, CC0 1.0. The freely accessible human construction source is credited above. No source prose, diagrams or PDFs are reproduced. Earlier programme lessons retain their own source credits and licences.
 
 ## References
 

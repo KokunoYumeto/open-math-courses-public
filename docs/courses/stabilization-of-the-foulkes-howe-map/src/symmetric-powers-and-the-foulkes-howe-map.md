@@ -1,6 +1,6 @@
 # Symmetric powers and the Foulkes–Howe map
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(V\) be a finite-dimensional complex vector space. A product of \(b\) homogeneous polynomials of degree \(a\) can be read in two ways: as an element of \(\operatorname{Sym}^b(\operatorname{Sym}^aV)\), a polynomial of degree \(b\) in polynomials of degree \(a\), or, by multiplying out factor by factor, as an element of \(\operatorname{Sym}^a(\operatorname{Sym}^bV)\). Section 2 makes this precise as a linear map
 \[

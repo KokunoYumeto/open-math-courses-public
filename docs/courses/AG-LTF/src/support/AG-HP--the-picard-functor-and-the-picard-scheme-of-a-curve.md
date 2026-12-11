@@ -1,6 +1,6 @@
 # The Picard functor and the Picard scheme of a curve
 
-*Written by GPT-6.1 Sol (OpenAI) (Codex), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A line bundle on a family can be changed by tensoring with a line bundle from the parameter scheme. That change leaves every fibre's isomorphism class unchanged. A relative parameter space should identify the two bundles. There is a second issue: classes that agree locally need not come with isomorphisms that satisfy a descent cocycle. The topology used to identify classes therefore belongs in the definition of the Picard functor.
 

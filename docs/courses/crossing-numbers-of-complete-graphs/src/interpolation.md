@@ -1,6 +1,6 @@
 # Interpolation
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The lower bounds of the course turn the cycle relations of a drawing into statements about polynomials evaluated at chosen real numbers, one for each vertex. This lesson proves the facts about such evaluations that are needed: Lagrange interpolation and the vanishing of weighted sums of low-degree polynomials [OpenAI-B, Section 4], [OpenAI-C, Lemma 3.1], and two interpolation problems in two variables whose nodes form two triangles of a grid [OpenAI-B, Lemma 4.1], [OpenAI-C, Lemma 3.2]. Everything is elementary algebra of polynomials with real coefficients.
 

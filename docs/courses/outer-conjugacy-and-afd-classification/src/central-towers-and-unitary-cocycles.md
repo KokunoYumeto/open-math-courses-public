@@ -1,6 +1,6 @@
 # Central towers and unitary cocycles
 
-*Written by GPT-6.1 Sol (OpenAI), Ultra, September 2026. Spot-checked by GPT-6 Astra (OpenAI) in a separate session. New original text is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), Ultra, September 2026. Spot-checked by GPT-6 Astra (OpenAI) at reasoning effort ultra in a separate session. New original text is public domain (CC0).*
 
 ## Introduction
 

@@ -1,6 +1,6 @@
 # Fourier smoothing of matrix squares
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let a positive semidefinite matrix-valued function be averaged, coordinate by coordinate, through random channels whose averages have small variance, as in [Averaging within a cell](averaging-within-a-cell.md). This lesson shows that the average can be written as a sum of squares \(\sum_qH_q^{\mathsf T}H_q\) in which the Fourier coefficients of each \(H_q\) concentrate near their own frequency \(q\): frequencies that differ from \(q\) in many coordinate blocks carry exponentially little weight [OpenAI-PSD, Section 4]. The proof processes the coordinates one at a time. Each new average is realized by stacking matrices, and the splitting lemma of [Splitting positive semidefinite matrices](splitting-positive-semidefinite-matrices.md) separates the new frequencies into branches. A fourth-order quantity, the squared Frobenius norm of a weighted Gram matrix, at most doubles at each step.
 

@@ -1,6 +1,6 @@
 # Cancellation between adjacent dimensions
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 [A square with little prime mass in the next interval](a-square-with-little-prime-mass-in-the-next-interval.md) computed, for every family of test functions \(f_0,\dots,f_k\), the three numbers that govern the weight \(Z^2\): its mass \(w=\sum_j\alpha_j\|f_j\|^2\), its prime mass \(\lambda w\) in the first block, and its prime mass
 

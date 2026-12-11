@@ -1,6 +1,6 @@
 # Carried and pruned lists
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In [Centers, sides and edge cutoffs](centers-sides-and-edge-cutoffs.md) every node received a center, two sides, and children with edge cutoffs. Each child must now receive a list of upsets whose qualifiers inside the child are exactly its high jobs, and the list must stay short at every depth. This lesson defines the two ways a child's list is formed from its parent's, proves that the qualifiers come out right, and proves that a list never has more than five entries. That last bound is where the machine count enters: each extra entry has to be witnessed by a different job of a three-job slot.
 

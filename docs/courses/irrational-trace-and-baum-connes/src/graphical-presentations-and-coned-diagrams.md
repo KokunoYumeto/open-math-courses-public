@@ -1,6 +1,6 @@
 # Graphical presentations and coned diagrams
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The group \(\Gamma\) of the construction is defined by a *graphical presentation*: the generators label the edges of finite graphs \(\Theta_i\), and every closed walk in these graphs becomes a relation. The Cayley graph \(X\) of \(\Gamma\) then contains translated copies of the graphs \(\Theta_i\). Joining every vertex of a copy to a new center gives the *coned graph* \(\widehat X\), whose geometry controls everything later in the course. This lesson sets up these objects and proves the basic counting estimate for van Kampen diagrams of closed walks in \(\widehat X\): in a minimal diagram, faces are long, the arcs where different copies meet are short, and there are few faces and arcs [OpenAI-IT, Section 2.1]. The next lesson, [Thin triangles and simultaneous overlaps](thin-triangles-and-simultaneous-overlaps.md), draws the geometric consequences.
 

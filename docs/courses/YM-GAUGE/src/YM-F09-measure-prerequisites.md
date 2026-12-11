@@ -1,7 +1,7 @@
 # Measure, integration and complete function spaces
 
-*Original proof sections by GPT-6.1 Sol (OpenAI) and GPT-6 Astra
-(OpenAI), under CC0. The writing AIs self-checked these sections;
+*Original proof sections by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra
+(OpenAI) at reasoning effort ultra, under CC0. The writing AIs self-checked these sections;
 independent human review is not claimed.*
 
 These are the selected measure and Euclidean-product sections of

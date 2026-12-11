@@ -1,6 +1,6 @@
 # Spectral transforms and completeness of modified waves
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 
 **Working question: How can a modified wave operator be proved onto?** Time construction provides an isometry following a real long-range phase. A stationary transform supplies the additional bandwise observation needed to recover its preimage. The short-range comparison in the reconstruction part suggests the Hilbert-space argument, but the long-range proof must first establish flux normalization and stability under truncated coefficients.

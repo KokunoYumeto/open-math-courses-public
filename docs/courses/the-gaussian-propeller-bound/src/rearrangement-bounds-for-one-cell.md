@@ -1,6 +1,6 @@
 # Rearrangement bounds for one cell
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 We work in the standing setting (S1)–(S6) of [Gaussian first moments of partitions](gaussian-first-moments-of-partitions.md), Section 4: an optimal partition with \(m\ge5\) active cells, cones \(K_i\) in \(V\cong\mathbb R^{m-1}\), moments \(z_i\), cell measures \(P_i\) and normalized lengths \(r_i=|z_i|/\sqrt C\), under the hypothesis \(C>B^2=9/(8\pi)\). A cell with a long moment must carry a lot of mass, because mass far out in one direction is limited. This lesson proves (Proposition 2.4): with \(A=0.929\) if \(m=5\) and \(A=0.884\) if \(m\ge6\), every cell satisfies
 \[

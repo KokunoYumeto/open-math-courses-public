@@ -1,6 +1,6 @@
 # A Pfaffian cocycle
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Keep the data of [Path sums of an idempotent](path-sums-of-an-idempotent.md) and [Exterior chains and sparse cycles](exterior-chains-and-sparse-cycles.md): a finitely generated group \(G\), an idempotent \(e\), an element \(g\) of infinite order, \(J=C_G(g)\), \(H=J/\langle g\rangle\) acting freely on the graph \(Y=\langle g\rangle\backslash G\), the path sums \(v_k\) with total weight \(\lambda\), and the cycles \(z_{2m}\in(E_{2m})_H\). This lesson constructs, for every \(m\ge1\), an invariant cocycle \(\psi_m\) on \(E_{2m}\) with
 \[

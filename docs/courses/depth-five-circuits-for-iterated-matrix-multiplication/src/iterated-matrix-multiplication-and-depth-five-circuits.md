@@ -1,6 +1,6 @@
 # Iterated matrix multiplication and depth-five circuits
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The entry of a product of \(n\) matrices of size \(n\times n\) is a polynomial in the \(n^3\) entries of the matrices. It can be computed with about \(n^4\) additions and multiplications, by multiplying the matrices one after the other; but this computation has \(n\) layers of multiplications. How many operations are needed if the computation may have only a bounded number of layers? [OpenAI-D] answers this for five layers that alternate between sums and products, under the condition that every gate computes a homogeneous polynomial: about \(n^{\sqrt n}\) gates are necessary, and also sufficient.
 

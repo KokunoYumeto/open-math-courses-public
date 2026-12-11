@@ -1,6 +1,6 @@
 # S-integers and sixth-power classes
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Lessons 2–14 prove Theorem 5.3 of [*Artin's conjecture and the index of a prime*](artins-conjecture-and-the-index-of-a-prime.md): a zero-free strip of fixed width for every finite-order Hecke \(L\)-function over a cyclotomic field \(F\) containing \(\mu_{12}\). The proof sums over ideals of \(F\) while using generators of those ideals in local fields, and it needs residue symbols that satisfy reciprocity with no correction factors. This lesson builds the ring in which that is possible. A finite set \(S\) of places is fixed so that the ring of \(S\)-integers \(R\) is a principal ideal domain whose additive group is a self-dual lattice. The group of sixth-power classes at \(S\) carries an alternating pairing from Hilbert symbols; the \(S\)-units form a self-orthogonal subgroup, and a complementary isotropic subgroup \(B\) selects one generator of every ideal up to sixth powers of units.
 

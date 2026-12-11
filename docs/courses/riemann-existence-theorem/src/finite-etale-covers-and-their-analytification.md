@@ -1,6 +1,6 @@
 # Finite étale covers and their analytification
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The Riemann existence theorem says that for a scheme \(X\) of finite type over \(\mathbf C\), the finite étale covers of \(X\) are the same as the finite covering spaces of the topological space \(X(\mathbf C)\). For a smooth projective curve this contains the classical statement that every compact Riemann surface covering it is algebraic. This course proves the theorem in general, without any normality hypothesis on \(X\).
 

@@ -1,6 +1,6 @@
 # Tensor products and C*-correspondences
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A tensor product can change the coefficient algebra of a Hilbert module. It can also turn a module into a Hilbert space, compose two bimodules, or combine modules over unrelated algebras. These constructions share a positivity mechanism, but their balancing relations are different. Keeping those relations visible prevents a common mistake: an operator on the second factor does not automatically act on an interior tensor product.
 

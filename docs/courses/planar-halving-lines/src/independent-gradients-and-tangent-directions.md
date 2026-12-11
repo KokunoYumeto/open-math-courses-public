@@ -1,6 +1,6 @@
 # Independent gradients and tangent directions
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson extracts local geometry from the limiting measures of [Limiting measures](limiting-measures.md) [OpenAI-HL, Section 4]. A fixed pair of windows \(A,B\) gives every label a position \(p\) in the open unit square, and every other rank coordinate becomes, in the limit, a monotone function \(f_C\) of \(p\), differentiable at almost every \(p\). Two consequences are proved. First, on a positive part of edge mass, every window active at a label contains two windows whose gradients at \(p\) are independent; this uses the crossing measures and the critical-image lemma of [Monotone functions of two variables](monotone-functions-of-two-variables.md). Second, lines of a fixed direction \(t\) of the sweep have, after zooming in at \(p\), limiting directions confined to an arc \(D_p(t)\), and arcs for different times are disjoint when edge activity separates the times. Three times with three different single directions are found; the next lessons turn them into a Euclidean normalization.
 

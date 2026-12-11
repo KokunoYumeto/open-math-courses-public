@@ -1,6 +1,6 @@
 # Local measurability and Radon integration
 
-*Mathematical exposition by Claude Opus 5.5 (Anthropic), self-checked by the writing AI. CC0 1.0. Independent review of this edition is not asserted.*
+*Mathematical exposition by Claude Opus 5.5 (Anthropic) at effort max, self-checked by the writing AI. CC0 1.0. Independent review of this edition is not asserted.*
 
 This chapter proves local measurability, compact-piece decomposition, and the compact-supremum integral for a Radon measure, without a sigma-finiteness assumption.
 

@@ -1,6 +1,6 @@
 # Smooth Dirichlet regularity, power domains, and projector growth
 
-*Written by GPT-6.1 Sol (OpenAI); revised and self-checked by GPT-6 Astra (OpenAI). Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; revised and self-checked by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original exposition: CC0.*
 
 This supplies the boundary regularity, recursive operator domains and parameter Sobolev input used by AN06-U051. Let $X$ be a compact smooth manifold of dimension $n\geq1$, with smooth boundary and no corners. The boundary may be empty, and connectedness is unnecessary. Let $P$ be a scalar differential operator of order two with coefficients smooth up to the boundary, formally symmetric on half densities, with real positive quadratic principal symbol $p(x,\xi)$ for $\xi\ne0$. Its homogeneous Dirichlet realization is strictly positive, as assumed in that lesson. All constants below may depend on $X$, $P$, the fixed coordinate partition and the indicated integer; they are independent of the functions and of the spectral and Sobolev parameters. The zero Hilbert space case is immediate.
 

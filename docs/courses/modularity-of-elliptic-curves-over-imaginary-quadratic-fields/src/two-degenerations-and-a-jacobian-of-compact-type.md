@@ -1,6 +1,6 @@
 # Two degenerations and a Jacobian of compact type
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The family of cyclic covers \(C_{m,R}\colon Y^m=f_R(Z)\) over the moving point \(R\in E\) degenerates where branch points collide. Two such collisions are useful. When \(R\) tends to the origin, all four special points collide at once, and after one blow-up the cover breaks into \(m\) copies of \(E\) attached to a rational curve. The Jacobian then extends across this parameter with fibre \(E^m\), and the deck transformations permute the factors. When \([n]R\) tends to a nonzero \(2\)-torsion point, only the two branch points collide, and the cover acquires \(m\) nodes, each with the simplest possible local equation. The first degeneration controls integral homology and local reduction types (Lessons 4 and 6); the second produces explicit monodromy (Lesson 4).
 

@@ -664,4 +664,4 @@ the formula is exact with zero error.
 
 The Gaussian-symbol companion develops the intrinsic graph-to-zoom normalization and the global Gaussian/Maslov bundle connection in Z1–Z6. Its source links give the earlier intrinsic graph, localization, phase and principal-symbol arguments.
 
-*AI-assisted exposition: GPT-6 Astra (OpenAI). Original programme text, exercises and illustrations: CC0 to the extent rights exist. Cited human works and separately identified components retain their own terms.*
+*AI-created exposition: GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme text, exercises and illustrations: CC0 to the extent rights exist. Cited human works and separately identified components retain their own terms.*

@@ -42,5 +42,5 @@ ax.text(.055,.105,'Functoriality would force the same mass to equal both 1 and 2
 ax.text(.055,.052,'The ordinary composite c q has mass 1 on λ and mass 2 on 2λ.  No extension of c can satisfy both.',fontsize=16,color='#45566d')
 for ext in ['png','svg']:
     fig.savefig(HERE/('borel-functor-obstruction.'+ext),dpi=125,
-                metadata={'Creator':'GPT-6.1 Sol (OpenAI)', **({'Date':None} if ext=='svg' else {})})
+                metadata={'Creator':'GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra', **({'Date':None} if ext=='svg' else {})})
 plt.close(fig)

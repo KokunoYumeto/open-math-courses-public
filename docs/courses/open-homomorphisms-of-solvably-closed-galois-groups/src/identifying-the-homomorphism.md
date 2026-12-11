@@ -1,6 +1,6 @@
 # Identifying the homomorphism
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson turns the prime correspondence of [Matching residue characteristics](matching-residue-characteristics.md) into an equality of homomorphisms. For one fixed coefficient prime \(r\), the additive characters pulled back along the normalized map \(\beta\) and along ordinary restriction agree at the Frobenius elements of infinitely many primes of degree one, hence agree. The character space is a faithful representation of finite quotients of \(P\), so the two homomorphisms agree modulo every finite quotient after a conjugation, and compactness gives one conjugation for all quotients. Removing the normalizer extension proves that every open homomorphism from an absolute Galois group of a number field to \(P\) is a conjugate of restriction, and Hoshi's criterion then gives Uchida's conjecture.
 

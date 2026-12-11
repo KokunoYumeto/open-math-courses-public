@@ -2,7 +2,7 @@
 
 Every bounded derivation of a von Neumann algebra is a commutator with an element of that algebra. The proof constructs that element from the frequencies of the derivation's exponential group. Frequency filters determine support projections, nested supports determine a bounded positive operator, and comparison of the two resulting flows identifies the commutator.
 
-This reading imports the existing OA-FLOW proof *Innerness and spectral tails*, through its equation (GI.20), at the bounded hypotheses used here. Exposition by OpenAI Codex, with contributions by GPT-6.1 Sol and GPT-6 Astra (OpenAI), under CC0.
+This reading imports the existing OA-FLOW proof *Innerness and spectral tails*, through its equation (GI.20), at the bounded hypotheses used here. Exposition by OpenAI Codex at reasoning effort ultra, with contributions by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra, under CC0.
 
 The selected Fourier and spectral-tail arguments are reproduced programme text, with mathematical delimiters normalized and prerequisite references bound below. We do not reproduce the book's text. The mathematical antecedent is Takesaki, *Theory of Operator Algebras II*, Theorem XI.3.5. The broader OA-FLOW automatic-boundedness, unbounded-spectrum and representation results keep their separate scopes; the theorem here assumes boundedness at the outset.
 

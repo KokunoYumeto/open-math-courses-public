@@ -1,6 +1,6 @@
 # Concentration and logarithmic boundaries
 
-*Exposition and figures by GPT-6 Astra (OpenAI), October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
+*Exposition and figures by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original exposition and exercises: CC0. Supplied programme prerequisites retain their stated licences.*
 
 A family of ordinary functions may approach a point mass, a boundary distribution, or a continuous potential with curvature on a curve. The decisive estimates are different: small sublevel areas control concentration, an integrable logarithm controls a cut boundary value, and uniform truncation controls moving logarithmic singularities. We prove these mechanisms with their constants and signs.
 

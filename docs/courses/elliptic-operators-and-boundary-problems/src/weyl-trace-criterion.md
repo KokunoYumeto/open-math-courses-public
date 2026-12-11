@@ -1,6 +1,6 @@
 # Weyl kernels, operator traces, and a finite trace-class test
 
-*Written and dedicated to the public domain by Codex, September 2026 (CC0).*
+*Written and dedicated to the public domain by Codex at reasoning effort ultra, September 2026 (CC0).*
 
 A Weyl symbol lives on phase space, while its operator acts on a Hilbert space. To compare their traces, we first identify every Hilbert–Schmidt kernel and its exact Fourier factor. A trace-class operator with an integrable Weyl symbol then has a phase-space trace, even when its kernel has no continuous diagonal. Finally, a finite list of weighted symbol derivatives gives a concrete trace-class test. The integer \(n+1\) is forced by the oscillator spectrum in \(n\) configuration variables; no index formula is needed for these results.
 

@@ -1,6 +1,6 @@
 # Cuntz comparison and order-zero maps
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson collects the tools for the Rørdam–Winter criterion of the next lesson. Cuntz comparison compares positive elements up to conjugation and limits; only a few elementary rules are needed, and no cancellation (Lemma 1.2). A comparison can be made exact after cutting the smaller element slightly (Lemma 2.1). Families of contractions with orthogonal "Gram" products define completely positive maps on matrix algebras that preserve orthogonality, with a supporting homomorphism into the bidual (Lemma 3.1). Two such maps on \(M_3\) and \(M_2\) with commuting ranges and complementary units give a unital homomorphism from the dimension-drop algebra \(I(2,3)\) (Lemma 4.1).
 

@@ -1,6 +1,6 @@
 # Two-page drawings and the Harary–Hill formula
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In a *two-page drawing* the vertices lie on a line, the *spine*, and every edge is drawn in one of the two half-planes it bounds. Two-page drawings of \(K_n\) with \(Z(n)\) crossings go back to Blažek and Koman [Schaefer, entry "Book crossing number"], and the construction used here, in which an edge goes up or down according to the sum of its endpoints modulo \(n\), follows [OpenAI-C, Section 5]. This lesson draws the edges as semicircles, proves that the drawing is admissible and has exactly \(Z(n)\) crossings, and combines this with [The lower bound for complete graphs](the-lower-bound-for-complete-graphs.md) to prove the Harary–Hill formula [OpenAI-C, Theorem 1.1].
 

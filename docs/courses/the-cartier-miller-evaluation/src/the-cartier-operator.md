@@ -1,6 +1,6 @@
 # The Cartier operator
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 In characteristic \(p\) the derivative of a \(p\)-th power is zero. So a function on a curve cannot be recovered from its derivative, and a differential \(g\,dw\) need not be the differential of a function. The Cartier operator \(\mathcal C\) measures the obstruction: it reads off the part of \(g\) that stands at \(w^{p-1}\), where a derivative can never have a term, and takes a \(p\)-th root. This lesson constructs \(\mathcal C\) on the function field of a curve \(v^2=f(w)\) and proves its three basic properties (Theorem 4.1):
 

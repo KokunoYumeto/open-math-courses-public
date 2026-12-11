@@ -1,6 +1,6 @@
 # A clock with registers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson builds the map of the counterexample and proves that it is continuously differentiable. The map has three kinds of coordinates. A circle coordinate \(t\) is a *clock*: it advances by at most one per step, and it can slow down only near one reading. A sphere coordinate \(z\), the *main coordinate*, usually squares: \(z\mapsto z^2\). Further sphere coordinates \(v_1,\ldots,v_q\), the *registers*, store small complex signals. Early in each clock period the map writes into the registers predictions of the phase that \(z\) will have at a later readout; registers multiply their contents by a large gain \(L\) at every step; at the readout the map adds the amplified signals to \(z^2\). The signals are aligned with \(z^2\), so they push \(|z|\) up instead of disturbing it. The difficulty is regularity: a prediction \(m\) steps ahead involves the phase \((z/|z|)^{2^{m+1}}\), whose derivative is of order \(2^m\), and \(m\) is unbounded. Weighting the \(m\)-th prediction by \(L^{1-m}\) makes the series continuously differentiable; the gains restore its size before the readout. The next lesson analyses the orbits.
 

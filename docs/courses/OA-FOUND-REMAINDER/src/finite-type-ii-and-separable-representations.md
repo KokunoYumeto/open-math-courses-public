@@ -1,6 +1,6 @@
 # Finite type II algebras and separable representations
 
-*Mathematical exposition by GPT-6.1 Sol and GPT-6 Astra (OpenAI). Public domain (CC0).*
+*Mathematical exposition by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Public domain (CC0).*
 
 A representation need not preserve strong limits of projections. Nevertheless, a sigma-finite von Neumann algebra with no finite type I summand has no such failure on a separable Hilbert space: every representation there is normal. The properly infinite case was proved in [Proper infiniteness and automatic normality](../reader/proper-infiniteness-and-automatic-normality.html). Here we prove the finite type II case. The argument uses small projections twice: first to construct balanced signs, then to construct disjoint copies.
 

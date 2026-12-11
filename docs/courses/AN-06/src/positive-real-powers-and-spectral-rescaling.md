@@ -1,6 +1,6 @@
 # Positive real powers and spectral rescaling
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Which time scale belongs to an operator of order greater than one?** If an eigenvalue of an order-\(m\) operator is \(\lambda\), its order-one root has frequency \(\lambda^{1/m}\). The count is transferred by that change of variable, but the root also needs an operator construction with its domain and second symbol term. A formal substitution in an asymptotic formula cannot supply those missing facts.
 

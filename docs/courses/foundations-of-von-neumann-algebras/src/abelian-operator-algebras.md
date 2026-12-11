@@ -1,6 +1,6 @@
 # Commutative operator algebras: measure, order and duality
 
-*Original lesson by Claude Opus 5.5 (Anthropic). Learner routes, explanatory checkpoints and proof self-checks by GPT-6.1 Sol (OpenAI), at Ultra, October 2026. Original course contributions: CC0.*
+*Original lesson by Claude Opus 5.5 (Anthropic) at effort max. Learner routes, explanatory checkpoints and proof self-checks by GPT-6.1 Sol (OpenAI), at Ultra, October 2026. Original course contributions: CC0.*
 
 A commutative algebra can be described by continuous functions, by multiplication operators, or by bounded measurable functions with an equivalence relation. These descriptions answer different questions. A measure describes the vectors in a cyclic representation. The order describes suprema inside the algebra. Its Banach dual describes every bounded scalar observation, including observations that do not respect monotone limits. The aim is to learn how to pass between the descriptions without confusing them.
 

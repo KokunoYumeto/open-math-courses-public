@@ -1,6 +1,6 @@
 # Expansion of the realized incidence
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The previous lesson bounded the *mean* incidence of a pair, averaged over the random table of its marked block. This lesson chooses an actual table. A tail bound for the number of edges leaving a fixed set, summed over all sets, would bring in the number of vertices of the layer, which grows without bound; instead the bad events are indexed by connected sets in a graph of bounded degree, and the Lovász local lemma, whose proof is included, finds a table that avoids all of them. A discrete Cheeger argument then turns the edge expansion into a spectral bound, uniform in the layers [OpenAI-KK, Lemma 5.3 and Proposition 5.4].
 

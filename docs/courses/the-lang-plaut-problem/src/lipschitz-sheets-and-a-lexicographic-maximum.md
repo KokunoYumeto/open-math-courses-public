@@ -1,6 +1,6 @@
 # Lipschitz sheets and a lexicographic maximum
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Suppose that the set \(S\) of [Doubling spaces and coloured strips](doubling-spaces-and-coloured-strips.md) had a bi-Lipschitz embedding \(f\) into \(\mathbb R^k\). Restricted to the copy of an open subset of the plane formed by the points \((p,w)\) with \(w\) fixed, \(f\) gives a Lipschitz map of that open set into \(\mathbb R^k\), a *sheet*. Lipschitz maps of the plane are differentiable almost everywhere. This lesson collects the facts about such maps that the argument uses: good points, where the derivative is approached in mean square (Lemma 1.1); integration of the derivative along lines (Lemma 1.2); and a compact set \(K\) recording the squared lengths of the two derivative columns of all sheets at all good points. Maximizing first one coordinate and then the other over \(K\) gives two numbers \(A,B\), and Lemma 3.1 says what happens near this lexicographic maximum. The proof of the theorem, in [Two energy estimates](two-energy-estimates.md) and [Crossings and the Lang–Plaut problem](crossings-and-the-lang-plaut-problem.md), works near the point \((A,B)\) [OpenAI-L, Section 3].
 

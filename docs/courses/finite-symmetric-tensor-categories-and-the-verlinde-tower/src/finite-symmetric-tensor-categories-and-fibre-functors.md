@@ -1,6 +1,6 @@
 # Finite symmetric tensor categories and fibre functors
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The lesson *Tannakian categories* reconstructs an affine group scheme from a rigid symmetric tensor category together with a fibre functor to finite-dimensional vector spaces. Many symmetric tensor categories have no such functor. In characteristic zero, Deligne proved that every symmetric tensor category in which the lengths of the tensor powers of each object grow at most exponentially admits a fibre functor to super vector spaces [Del]. In characteristic \(p>0\) super vector spaces are too small a target even for finite categories: the Verlinde category \(\operatorname{Ver}_p\) of Section 4 contains an object of Frobenius–Perron dimension \(2\cos(\pi/p)\), which is not an integer when \(p\ge5\) (Exercise 8.3). Ostrik proved that every semisimple finite symmetric tensor category admits a fibre functor to \(\operatorname{Ver}_p\) [Ost, Theorem 1.5]. Benson, Etingof and Ostrik constructed a tower
 \[

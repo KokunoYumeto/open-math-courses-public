@@ -1,6 +1,6 @@
 # Lifting representations of elementary abelian groups to the plane
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson and the next prove the restricted tilting theorem, Theorem 5.2 of Lesson 1. Fix \(r\ge1\), put \(q=p^r\) and \(E_r=(\mathbb Z/p)^r\), and fix an injective homomorphism \(\iota\colon E_r\to U(k)\). Given a representation \(D\) of \(E_r\), we construct an \(\mathrm{SL}_2\)-equivariant vector bundle on the affine plane whose fibre at \((1,0)\) restricts to \(D\) along \(\iota\), and whose fibre at the origin, a representation of all of \(\mathrm{SL}_2\), has all highest weights below \(q\) (Proposition 4.2). The two fibres need not be related on restriction to \(E_r\); Lesson 4 compares them after tensoring with a Steinberg module.
 

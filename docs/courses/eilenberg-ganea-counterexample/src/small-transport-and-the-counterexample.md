@@ -1,6 +1,6 @@
 # Small transport and the counterexample
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves the second statement of [Cohomological and geometric dimension](cohomological-and-geometric-dimension.md), Section 4, and with it the last step of the proof of its Theorem 4.1: the group \(G\) has cohomological dimension two and geometric dimension three [OpenAI-EG, Section 5 and the conclusion].
 

@@ -1,6 +1,6 @@
 # Joint spectral charts and measurable intertwiners
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Original text is public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Original text is public domain (CC0).*
 
 A spectral theorem in each Hilbert space does not by itself choose measurable spectral coordinates across a family. This lesson constructs those coordinates together. The construction uses one abelian algebra on the full Hilbert integral, then takes scalar densities on the product of the original base and the real line. It also proves joint measurability of the fields carrying bounded intertwiners. These are the two assertions of the measurable spectral input (B6) in the existing programme proof of Connes' integrable centralizer theorem.
 
@@ -247,6 +247,6 @@ Bibliography and exact programme references:
 - [OA-MOD-DC] *Central decomposition*, existing programme OA-MOD, DC-05–06 and DC-10, with the stated prerequisites.
 - [OA-MOD-DF] *Measurable Hilbert fields and their diagonal commutant*, existing programme OA-MOD, DF-01,06–08, including the exact two-space block construction.
 - [OA-MOD-SK] *Spectral calculus with its domains retained*, existing programme OA-MOD, SK-02–05 and the unbounded spectral domain construction used by DC and (2.10).
-- [Claude-WR] Claude (Anthropic), *Weights on random operators and formal dimension*, existing programme *Noncommutative integration*, September 2026, input (B6), Lemma 8.6 and Theorem 8.7. Its complete proofs retain the distinct explicit (B1) and (B7) inputs.
+- [Claude-WR] Claude (Anthropic) at effort max, *Weights on random operators and formal dimension*, existing programme *Noncommutative integration*, September 2026, input (B6), Lemma 8.6 and Theorem 8.7. Its complete proofs retain the distinct explicit (B1) and (B7) inputs.
 
 

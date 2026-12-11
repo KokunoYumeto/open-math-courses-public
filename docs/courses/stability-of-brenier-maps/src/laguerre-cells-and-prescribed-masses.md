@@ -1,6 +1,6 @@
 # Laguerre cells and prescribed masses
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The upper bound of the theorem of [Optimal maps of finite affine maxima](optimal-maps-of-finite-affine-maxima.md) is first proved for finite targets. A finite target with sites \(y_1,\dots,y_N\) and masses \(m_1,\dots,m_N\) is the image of \(\rho\) under the gradient of a finite affine maximum, and the problem is to choose intercepts whose cells have the prescribed masses. This lesson computes how the masses and first moments of the cells change when the intercepts and the sites move, and proves that intercepts realizing prescribed positive masses exist, are unique up to normalization, and depend differentiably on the sites.
 

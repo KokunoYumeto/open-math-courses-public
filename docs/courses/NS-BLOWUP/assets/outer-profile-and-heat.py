@@ -60,7 +60,7 @@ text(793,942,'The physical factors stay explicit',14,blue,weight='bold')
 text(793,978,r'$T_\nu=\nu q_\nu^{-A-1/2}\mathcal{T}_0(X_\nu,\eta_\nu)$',17)
 text(793,1018,'The positive common factor preserves the ratio and direction.',12)
 text(35,1089,'Source: OpenAI, Appendix A, pp. 129–144. Complete independent derivation: N2.2 O0–H7 and X0. CC0 figure.',11)
-fig.savefig(HERE/'outer-profile-and-heat.svg',metadata={'Title':'Outer profile, heat moments and endpoint stress','Creator':'GPT-6 Astra (OpenAI)'})
+fig.savefig(HERE/'outer-profile-and-heat.svg',metadata={'Title':'Outer profile, heat moments and endpoint stress','Creator':'GPT-6 Astra (OpenAI) at reasoning effort ultra'})
 fig.savefig(HERE/'outer-profile-and-heat.png',dpi=100)
 plt.close(fig)
 p=HERE/'outer-profile-and-heat.svg'

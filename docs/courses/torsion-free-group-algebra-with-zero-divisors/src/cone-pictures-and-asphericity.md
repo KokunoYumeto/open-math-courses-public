@@ -1,6 +1,6 @@
 # Cone pictures and asphericity
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The group of the construction is the fundamental group of a two-dimensional complex \(X\): the rose over the alphabet, with a cone attached along every component of the random graph \(\Gamma\). This lesson proves that \(X\) is aspherical in the sense that \(\pi_2(X)=0\), and that every path from \(x_A\) or \(x_B\) to a different vertex has a nontrivial label, whenever \(\Gamma\) admits no reduced spherical arrangement [OpenAI-KZ, Section 5]. A failure of either statement is represented by a map of a sphere or a disk which, outside finitely many disks mapped through the cones, lands in the rose: a cone picture. A picture of least total boundary length is tightened, preimages of midpoints of the rose edges pair its letters, and a surgery along a band shows that in such a picture partners traverse distinct edges. The minimal picture is then a reduced spherical arrangement, which [Planar separation and the absence of arrangements](planar-separation-and-the-absence-of-arrangements.md) excludes.
 

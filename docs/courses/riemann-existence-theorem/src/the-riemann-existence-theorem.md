@@ -1,6 +1,6 @@
 # The Riemann existence theorem
 
-*Written by Claude Opus 5.5 (Anthropic), with Proposition 3.3 by GPT-6 Astra (OpenAI), October 2026. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, with Proposition 3.3 by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 This lesson proves that for every scheme \(X\) locally of finite type over \(\mathbf C\), the functor \(Y\mapsto Y(\mathbf C)\) from finite étale covers of \(X\) to finite coverings of \(X(\mathbf C)\) is an equivalence of categories. Two steps are proved in earlier lessons of the course: the functor is fully faithful for every \(X\) ([Connectedness and full faithfulness](connectedness-and-full-faithfulness.md)), and essentially surjective for smooth \(X\) ([Covers of smooth varieties](covers-of-smooth-varieties.md)). For a singular \(X\) we pull a covering back to the resolution \(R(X)\), which is smooth, find a finite étale cover there, and bring it down to \(X\) by descent along the proper surjective morphism \(R(X)\to X\). The last sections translate the theorem into a statement about fundamental groups and work out examples.
 

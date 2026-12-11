@@ -1,6 +1,6 @@
 # Hamilton trajectories under a long-range force
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
 **Working question: Can position drift be large while the change of momentum stays small?** For \(P_0(\xi)=\xi\) and a potential depending only on position, the exact ray is \(x(t)=t+Tw\), while momentum changes by a difference of potential values. Dividing position by time exposes a decaying relative displacement even when an accumulated phase grows. This is why trajectory data and time-derivative estimates need their own scaling.
 

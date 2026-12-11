@@ -2,7 +2,7 @@
 
 The plots show a proved mass interval and open domains, not sampled density
 values or values of an unspecified holomorphic function.
-Original figure by GPT-6 Astra (OpenAI), 2026; CC0.
+Original figure by GPT-6 Astra (OpenAI) at reasoning effort ultra, 2026; CC0.
 Requires NumPy and Matplotlib; output is written beside this source.
 """
 from pathlib import Path

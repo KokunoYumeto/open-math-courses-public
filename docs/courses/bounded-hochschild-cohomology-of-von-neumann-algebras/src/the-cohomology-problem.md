@@ -1,6 +1,6 @@
 # The cohomology problem
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A von Neumann algebra \(M\) acts on itself by left and right multiplication, and the bounded multilinear maps \(M^k\to M\) form a complex, the bounded Hochschild complex. In degree one its cocycles are the derivations, and the theorem of Kadison and Sakai that every derivation of a von Neumann algebra is inner says that the first cohomology vanishes. Kadison and Ringrose asked whether all higher cohomology groups vanish as well. This course gives the proof, found by OpenAI in 2026, that they do: every bounded Hochschild cocycle of degree at least two is the coboundary of a bounded cochain.
 

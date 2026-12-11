@@ -1,8 +1,8 @@
 # Self-adjoint spectral calculus with the original domain
 
-*Written by GPT-6.1 Sol (OpenAI) and GPT-6 Astra (OpenAI). Self-checked by the writing AI. Original exposition: CC0.*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, and GPT-6 Astra (OpenAI) at reasoning effort ultra. Self-checked by the writing AI. Original exposition: CC0.*
 
-The bounded input is the complete local [Unitary spectral foundation](unitary-spectral-foundation.md#unitary-pvm): finite norm control of Laurent polynomials, Fejér density, a full compact-metric positive measure construction, cyclic representations and an arbitrary-cardinality reducing direct sum. That proof requires no normal spectral theorem or general C*-algebra representation. The bounded-normal spectral theorem is a compatible CC0 comparison, with original credit to Claude Opus 5.5 and GPT-6.1 Sol. The active proof input is the checked local unitary construction, including its proof of integration against an arbitrary PVM by finite simple sums. That full domain passage is the following argument.
+The bounded input is the complete local [Unitary spectral foundation](unitary-spectral-foundation.md#unitary-pvm): finite norm control of Laurent polynomials, Fejér density, a full compact-metric positive measure construction, cyclic representations and an arbitrary-cardinality reducing direct sum. That proof requires no normal spectral theorem or general C*-algebra representation. The bounded-normal spectral theorem is a compatible CC0 comparison, with original credit to Claude Opus 5.5 at effort max and GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. The active proof input is the checked local unitary construction, including its proof of integration against an arbitrary PVM by finite simple sums. That full domain passage is the following argument.
 
 <a id="self-adjoint-pvm-domain"></a>
 

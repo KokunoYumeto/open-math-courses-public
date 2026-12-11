@@ -1,6 +1,6 @@
 # Unramified representations of GL₂(F) and Satake parameters
 
-*Written by GPT-6.1 Sol (OpenAI), October 2026. Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra, October 2026. Public domain (CC0).*
 
 A spherical vector records an irreducible local representation through two numbers: the eigenvalues of a nearest-neighbor Hecke operator and of a central translation. The Satake transform turns these into an unordered pair of nonzero complex numbers. We will identify the representation belonging to every pair, including the exceptional pairs for which the induced representation is reducible, and derive the precise comparison with a classical Fourier coefficient.
 

@@ -1,6 +1,6 @@
 # Dirac classes and the cotangent Dolbeault element
 
-*Written by GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 Fix the Fourier convention in which the principal symbol of \(-i\partial_j\) is \(\xi_j\). Clifford multiplication by a real covector is self-adjoint and has square its squared norm. The compactly supported smooth sections of a finite-rank Hermitian bundle are denoted \(C_c^\infty\). All manifolds here are smooth and second countable.
 

@@ -1,6 +1,6 @@
 # A positive statistic and its binary-tree transfers
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The last part of the proof of Theorem 5.1 of Lesson 1 begins here. All the preparatory results are in place: square-root sizes and collision stability (Lesson 2), mixed flatness of the normalized transforms \(g_p\) (Lesson 9), a large supply of primes whose transforms have \(L^1\) norm bounded below (Lesson 10), and the finite-field tree comparison (Lessons 12–13). This lesson builds a nonnegative statistic from the nonsparse transforms. A *giant* prime from a well-chosen cell is combined with bulk primes, *spectator* primes and cells of medium primes, and the statistic is forced to be large by collision stability (Section 2). Poisson summation turns it into an amplitude \(\eta_0\) with \(|\eta_0|\ge e^{-B_*m}\) (Proposition 3.1). The transfers of Lessons 7–9 then produce amplitudes \(\eta_1,\dots,\eta_k\) with
 \[

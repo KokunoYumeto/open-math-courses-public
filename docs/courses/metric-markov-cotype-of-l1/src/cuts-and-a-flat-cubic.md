@@ -1,6 +1,6 @@
 # Cuts and a flat cubic
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson provides the two tools of the proof in [A stopped walk and the cotype of ℓ₁](a-stopped-walk-and-the-cotype-of-l1.md) [OpenAI-C, Sections 2 and 3]. First, finitely many points of \(\ell_1\) are written as *weighted cuts*: binary vectors \(z_i\) indexed by subsets of the points, with weights, such that \(\ell_1\)-distances become weighted Hamming distances, and with an affine map back into \(\ell_1\) that does not increase distances (Lemma 1.1). Since a weighted Hamming distance between binary vectors is also the square of a weighted Euclidean distance, squared \(\ell_1\)-distances become fourth powers of Hilbert distances. Second, the cubic \(\phi(r)=3r^2-2r^3\), applied to each coordinate of \([0,1]\)-valued vectors, is *flat* at the binary points: its derivative vanishes at \(0\) and \(1\). Lemma 2.1 bounds the squared size of its increments by the second-order remainder of a fourth-power Hilbert potential, and Lemma 3.1 sums these bounds along a harmonic function of a Markov chain, where the first-order terms cancel.
 

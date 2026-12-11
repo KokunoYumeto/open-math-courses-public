@@ -1,6 +1,6 @@
 # A random walk with asymptotically free products
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 Let \(M\) be a von Neumann algebra of type \(\mathrm{II}_1\) with separable predual and faithful normal tracial state \(\tau\); its centre may be nontrivial. This lesson constructs one symmetric probability measure \(\mu\) on the unitary group \(\mathcal U(M)\), with countably many atoms, whose long products behave like free Haar unitaries. If \(G_1,\ldots,G_r\) are independent products of \(n_\ell\) independent \(\mu\)-distributed unitaries, then for every nonidentity word \(w\) the trace \(\tau(w(G_1,\ldots,G_r))\) tends to \(0\) in probability as \(\ell\to\infty\). The atoms of \(\mu\) include a \(2\)-norm dense sequence of unitaries. The Liouville theorem of the next lesson rests on this measure.
 

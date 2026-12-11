@@ -1,5 +1,5 @@
 """Exponential characters and exact modulus, CC0.
-GPT-6 Astra (OpenAI). AN01-U040 Theorem 0.2 and Solution 9.
+GPT-6 Astra (OpenAI) at reasoning effort ultra. AN01-U040 Theorem 0.2 and Solution 9.
 """
 from pathlib import Path
 import numpy as np

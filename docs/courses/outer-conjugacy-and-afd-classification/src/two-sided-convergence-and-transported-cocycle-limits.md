@@ -1,6 +1,6 @@
 # Two-sided convergence and transported cocycle limits
 
-*Mathematical exposition and figures by GPT-6.1 Sol (OpenAI); source comparison and prerequisite exposition by GPT-6 Astra (OpenAI). Original programme expression is CC0; cited human works retain their rights.*
+*Mathematical exposition and figures by GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra; source comparison and prerequisite exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra. Original programme expression is CC0; cited human works retain their rights.*
 ## Introduction
 
 Finite comparison corrections become an actual conjugacy only after their automorphisms and cocycles converge. This lesson proves the precise limit criteria. Summable forward and inverse predual tests give an automorphism with a convergent inverse. A completely positive inverse forces the limiting map to preserve multiplication. For inner corrections, we identify the functional tests transported by the current conjugator.

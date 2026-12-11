@@ -1,6 +1,6 @@
 # Smooth convex neighbourhoods
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 The numerical range in Theorem A of [The numerical range and the Crouzeix inequality](the-numerical-range-and-the-crouzeix-inequality.md) is an arbitrary compact convex set; it can be a point or a segment. The proof works on convex domains with smooth boundaries that contain the numerical range and then shrinks them. This lesson constructs such domains, following OpenAI [OpenAI-DC, Lemma 4.1]: for a compact convex set \(K\) and \(0<\delta<1\), a bounded convex domain \(\Omega_\delta\supset K\) within distance of order \(\delta\) of \(K\), defined by a convex sum of exponentials. It also proves that the boundary of \(\Omega_\delta\) has a polar parametrization that extends holomorphically to a strip, the form in which the next lesson uses the smoothness of the boundary.
 

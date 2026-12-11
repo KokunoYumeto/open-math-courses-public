@@ -1,6 +1,6 @@
 # Common crossed products
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 After the previous lesson, two close algebras \(P\) and \(Q\) on one Hilbert space are normalized by a single strongly continuous unitary group \(U\). This lesson forms the two crossed products by the action \(\operatorname{Ad}U\) on the same Hilbert space \(L^2(\mathbb R,H)\). It describes them as fixed-point algebras (Lemma 1.1), shows that they are as close as \(P\) and \(Q\) at every matrix level (Lemma 2.1), and proves that if the crossed product of \(Q\) is a factor of type II\(_\infty\), then \(P\) and \(Q\) are conjugate by a unitary near the identity (Proposition 3.2). The proof conjugates finite corners of the crossed products with the theorem for finite factors, inflates the conjugating unitary, and descends to \(H\) through the completely positive criterion. No factoriality of the crossed product of \(P\) is assumed [OpenAI-289, Section 8].
 

@@ -1,6 +1,6 @@
 # Hyperbolic polynomials and spectrahedral cones
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A real symmetric matrix depending linearly on a parameter, \(L(x)=\sum_ix_iA_i\), defines the convex cone \(\{x:L(x)\succeq0\}\) of parameters at which it is positive semidefinite. Such cones are called *spectrahedral*; they are the feasible sets of semidefinite programming. The polynomial \(\det L(x)\) has a special property: restricted to every line in a direction where \(L\) is positive definite, it has only real roots. Polynomials with this property are called *hyperbolic*, and each of them defines a convex cone, its *hyperbolicity cone*. Every spectrahedral cone with an interior point is a hyperbolicity cone. Whether the converse holds is the geometric form of the *generalized Lax conjecture*. This course proves the theorem of OpenAI [OpenAI-NS] that it fails: an explicit polynomial of degree \(20\) in \(23\) variables has a hyperbolicity cone that no linear matrix inequality, of any size, describes.
 

@@ -1,6 +1,6 @@
 # Almost commuting matrices and small embeddings
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 This lesson proves Theorem 2.4 of [Close operator algebras](close-operator-algebras.md): one-sided gaps between von Neumann algebras can tend to \(0\) while every unitary implementing a spatial embedding stays a fixed distance from \(I\) [OpenAI-289c, Section 4]. The algebras are those of [A circle family and a near inclusion](a-circle-family-and-a-near-inclusion.md), built from Voiculescu's almost commuting clock and shift matrices \(U_n,V_n\). Three steps remain.
 

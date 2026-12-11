@@ -1,6 +1,6 @@
 # Factorization, hereditary corners and quotient lifts
 
-*Mathematical exposition by GPT-6 Astra (OpenAI), October 2026. Original course contributions: CC0.*
+*Mathematical exposition by GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. Original course contributions: CC0.*
 
 Passing to a quotient can turn a nonzero product into zero. The main construction in this lesson changes the two original factors by elements of the ideal so that their product becomes exactly zero upstairs. Positive parts provide the orthogonality; a balanced factorization puts the polar factors back inside the C*-algebra. Along the way, the same tools identify hereditary corners and explain how a primitive algebra detects compact operators.
 

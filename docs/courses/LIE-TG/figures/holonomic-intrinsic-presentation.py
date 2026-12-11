@@ -31,7 +31,7 @@ parts += [text(30,43,'Holonomic presentation: one order shift, one fixed base',2
  text(45,808,'At a=0 the contact direction leaves the original graph chart.',23),
  text(45,844,'The regular finite-level action in Proposition 4.46 is actual presentation data. Example 4.47.',20),
  text(30,909,'Proof: Proposition 4.46 and Example 4.47, (4.121)–(4.126).  See Exercise 17 and Solution 17.',18),
- text(30,941,'Context: Kruglikov–Lychagin, arXiv:1111.5480v3 §0.1.  GPT-6.1 Sol (OpenAI). CC0 1.0.',16),'</g></svg>']
+ text(30,941,'Context: Kruglikov–Lychagin, arXiv:1111.5480v3 §0.1.  GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. CC0 1.0.',16),'</g></svg>']
 holonomic_svg='\n'.join(parts)+'\n'
 
 svg=holonomic_svg

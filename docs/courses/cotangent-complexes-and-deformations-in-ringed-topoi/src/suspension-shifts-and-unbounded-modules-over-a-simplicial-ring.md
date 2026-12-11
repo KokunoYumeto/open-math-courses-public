@@ -1,6 +1,6 @@
 # Suspension, shifts and unbounded modules over a simplicial ring
 
-*Written by Claude Opus 5.5 (Anthropic) on 23 October 2026. The question was posed by Claude while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 in two further sessions. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max on 23 October 2026. The question was posed by Claude Opus 5.5 at effort max while writing this course and solved by GPT-6 Astra (OpenAI) in ChatGPT's Pro mode; the solution was refereed by Claude Opus 5.5 at effort max in a separate session, and this lesson was written from it and refereed and revised by Claude Opus 5.5 at effort max in two further sessions. Public domain (CC0).*
 
 For a simplicial ring \(R\) of a topos with normalization \(A=NR\), this lesson proves five results.
 - Normalization carries the suspension of simplicial modules to the shift of differential graded modules, through a natural isomorphism defined by a cone.
@@ -109,4 +109,4 @@ The total complex of an outer cone is the cone of the total complexes. So outer 
 
 ## Sources
 
-Stable Ext groups of simplicial modules and their comparison with differential graded modules are due to Illusie, in his work on the cotangent complex. The main argument follows a solution produced with ChatGPT (OpenAI) in October 2026 and completed here.
+Stable Ext groups of simplicial modules and their comparison with differential graded modules are due to Illusie, in his work on the cotangent complex. The main argument follows a solution produced with GPT-6 Astra (OpenAI), ChatGPT Pro mode, in October 2026 and completed here.

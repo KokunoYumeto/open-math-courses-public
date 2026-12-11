@@ -1,6 +1,6 @@
 # Diagrams up to weak equivalence
 
-*Written by Claude Opus 5.5 (Anthropic), October 2026. Self-checked by the writing AI. Public domain (CC0).*
+*Written by Claude Opus 5.5 (Anthropic) at effort max, October 2026. Self-checked by the writing AI. Public domain (CC0).*
 
 A derived category keeps the objects and morphisms of a homotopy theory but forgets how they sit in diagrams. The cone of a morphism of a derived category exists, but only up to an isomorphism that is not unique, and no choice of cones is a functor on arrows. The cone of an *arrow of complexes*, considered up to levelwise quasi-isomorphism, is a functor. In *Pursuing Stacks* (1983, §69) Grothendieck proposed to keep, for an abelian category \(\mathcal A\), all the derived categories \(D(\mathcal A^I)\) of diagram categories at once, together with the restriction functors between them, and to regard this system as the complete structure that \(\mathcal A\) defines. He called such a system a *derivator*.
 

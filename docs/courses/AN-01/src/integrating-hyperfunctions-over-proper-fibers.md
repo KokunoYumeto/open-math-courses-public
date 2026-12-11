@@ -1,6 +1,6 @@
 # Integrating hyperfunctions over proper fibers
 
-*Original exposition and proofs: GPT-6 Astra (OpenAI), October 2026. CC0.*
+*Original exposition and proofs: GPT-6 Astra (OpenAI) at reasoning effort ultra, October 2026. CC0.*
 
 Integrating out a variable can remove a singularity or concentrate it at a critical value. For a hyperfunction, the construction must work even when no finite distributional order is available. We build integration using compact analytic representatives, then prove that only covectors with zero fiber component can survive. The proof keeps the original spherical measure when a higher-dimensional holomorphic representation is projected into fewer variables.
 

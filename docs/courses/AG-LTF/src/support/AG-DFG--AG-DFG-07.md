@@ -1,6 +1,6 @@
 # Specialization maps and tame ramification
 
-*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI). Public domain (CC0).*
+*Written by GPT-6.1 Sol (OpenAI) in Codex, Ultra setting, October 2026. Self-checked by the writing AI, GPT-6.1 Sol (OpenAI), in Codex, at reasoning effort ultra. Public domain (CC0).*
 
 A finite étale cover of a proper special fibre extends over a henselian neighbourhood. Restricting that extension to a more general fibre produces specialization in the opposite direction on fundamental groups. We first make the choices in this construction explicit. We then prove surjectivity without adding a finite-presentation hypothesis to the given proper flat family.
 
